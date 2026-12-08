@@ -1,4 +1,4 @@
-// Halaman orang tua: dilindungi soal hitungan, berisi progres tiap profil & pengaturan.
+// Halaman orang tua: dikunci PIN orang tua (atau soal hitungan bila belum ada PIN), berisi progres tiap profil & pengaturan.
 import { useMemo, useState, type FormEvent } from 'react';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { db, type Profil, type Progres } from '@/shared/db/db';
@@ -13,6 +13,7 @@ import { AvatarBulat } from '@/features/profil/AvatarBulat';
 import { useProfil } from '@/features/profil/ProfilContext';
 import { adaSesi, mintaSinkron } from '@/features/akun/sinkron';
 import { KartuAkun } from '@/features/akun/KartuAkun';
+import { adaPin, cocokPin, hapusPin, PIN_SAH, simpanPin } from './kunci';
 
 const KUNCI_SESI = 'tanggailmu.orangTua';
 
@@ -40,13 +41,77 @@ export function OrangTuaPage() {
   );
 }
 
-/** Soal perkalian sederhana agar anak kecil tidak masuk tanpa sengaja. */
+type Tahap = 'pin' | 'hitung' | 'lupa' | 'buat';
+
+/**
+ * Kunci anak agar anak tidak masuk tanpa sengaja.
+ * - Sudah ada PIN orang tua → tanya PIN (lupa PIN → soal hitungan sulit, lalu buat PIN baru).
+ * - Belum ada PIN → soal hitungan, lalu ditawari membuat PIN.
+ */
 function Gerbang({ onLolos }: { onLolos: () => void }) {
+  const [tahap, setTahap] = useState<Tahap>(() => (adaPin() ? 'pin' : 'hitung'));
+
+  return (
+    <div className="mx-auto flex max-w-md flex-col items-center gap-4 rounded-3xl bg-white p-6 text-center shadow-md">
+      <span className="text-5xl" aria-hidden>🔐</span>
+      {tahap === 'pin' && <MasukPin onLolos={onLolos} onLupa={() => setTahap('lupa')} />}
+      {tahap === 'hitung' && (
+        <SoalHitung
+          sulit={false}
+          pesan="Kunci anak: halaman ini untuk orang tua/pendamping, supaya anak tidak mengubah pengaturan atau menghapus profil tanpa sengaja. Jawab soal ini dulu:"
+          onLolos={() => setTahap('buat')}
+        />
+      )}
+      {tahap === 'lupa' && (
+        <SoalHitung
+          sulit
+          pesan="Lupa PIN? Jawab soal ini untuk membuat PIN baru:"
+          onLolos={() => {
+            hapusPin();
+            setTahap('buat');
+          }}
+          onBatal={() => setTahap('pin')}
+        />
+      )}
+      {tahap === 'buat' && <BuatPin onSelesai={onLolos} bolehLewati />}
+    </div>
+  );
+}
+
+function MasukPin({ onLolos, onLupa }: { onLolos: () => void; onLupa: () => void }) {
+  const [pin, setPin] = useState('');
+  const [salah, setSalah] = useState(false);
+
+  function periksa(e: FormEvent) {
+    e.preventDefault();
+    if (cocokPin(pin)) onLolos();
+    else {
+      setSalah(true);
+      setPin('');
+    }
+  }
+
+  return (
+    <form onSubmit={periksa} className="flex w-full flex-col items-center gap-4">
+      <p className="text-lg text-stone-700">Masukkan PIN orang tua</p>
+      <InputPin nilai={pin} onUbah={(v) => { setPin(v); setSalah(false); }} label="PIN orang tua" />
+      {salah && <p className="font-semibold text-rose-600">PIN salah, coba lagi.</p>}
+      <Tombol type="submit" ukuran="besar" disabled={!PIN_SAH.test(pin)}>
+        Masuk
+      </Tombol>
+      <button type="button" onClick={onLupa} className="text-sm font-semibold text-ilmu-700 underline">
+        Lupa PIN?
+      </button>
+    </form>
+  );
+}
+
+function SoalHitung({ sulit, pesan, onLolos, onBatal }: { sulit: boolean; pesan: string; onLolos: () => void; onBatal?: () => void }) {
   const soal = useMemo(() => {
-    const a = 11 + Math.floor(Math.random() * 9); // 11–19
-    const b = 3 + Math.floor(Math.random() * 6); // 3–8
+    const a = sulit ? 13 + Math.floor(Math.random() * 17) : 11 + Math.floor(Math.random() * 9); // 13–29 : 11–19
+    const b = sulit ? 12 + Math.floor(Math.random() * 8) : 3 + Math.floor(Math.random() * 6); // 12–19 : 3–8
     return { a, b, hasil: a * b };
-  }, []);
+  }, [sulit]);
   const [jawaban, setJawaban] = useState('');
   const [salah, setSalah] = useState(false);
 
@@ -60,9 +125,8 @@ function Gerbang({ onLolos }: { onLolos: () => void }) {
   }
 
   return (
-    <form onSubmit={periksa} className="mx-auto flex max-w-md flex-col items-center gap-4 rounded-3xl bg-white p-6 text-center shadow-md">
-      <span className="text-5xl" aria-hidden>🔐</span>
-      <p className="text-lg text-stone-700">Untuk orang tua/pendamping. Jawab soal ini dulu:</p>
+    <form onSubmit={periksa} className="flex w-full flex-col items-center gap-4">
+      <p className="text-lg text-stone-700">{pesan}</p>
       <label className="flex flex-col items-center gap-3">
         <span className="text-4xl font-extrabold text-stone-800">
           {soal.a} × {soal.b} = ?
@@ -82,9 +146,124 @@ function Gerbang({ onLolos }: { onLolos: () => void }) {
       </label>
       {salah && <p className="font-semibold text-rose-600">Belum tepat, coba lagi.</p>}
       <Tombol type="submit" ukuran="besar" disabled={!jawaban}>
-        Masuk
+        Lanjut
       </Tombol>
+      {onBatal && (
+        <button type="button" onClick={onBatal} className="text-sm font-semibold text-stone-500 underline">
+          Kembali ke PIN
+        </button>
+      )}
     </form>
+  );
+}
+
+/** Membuat PIN orang tua 4 angka (diketik dua kali). */
+function BuatPin({ onSelesai, bolehLewati, onBatal }: { onSelesai: () => void; bolehLewati?: boolean; onBatal?: () => void }) {
+  const [pin, setPin] = useState('');
+  const [ulang, setUlang] = useState('');
+  const [beda, setBeda] = useState(false);
+
+  function simpan(e: FormEvent) {
+    e.preventDefault();
+    if (pin !== ulang) {
+      setBeda(true);
+      setUlang('');
+      return;
+    }
+    simpanPin(pin);
+    onSelesai();
+  }
+
+  return (
+    <form onSubmit={simpan} className="flex w-full flex-col items-center gap-4">
+      <p className="text-lg font-bold text-stone-800">Buat PIN orang tua</p>
+      <p className="text-sm text-stone-600">
+        4 angka yang hanya diketahui orang tua. Berikutnya cukup ketik PIN ini, tanpa soal hitungan. PIN hanya tersimpan di perangkat ini.
+      </p>
+      <InputPin nilai={pin} onUbah={(v) => { setPin(v); setBeda(false); }} label="PIN baru" fokus />
+      <InputPin nilai={ulang} onUbah={(v) => { setUlang(v); setBeda(false); }} label="Ketik ulang PIN" />
+      {beda && <p className="font-semibold text-rose-600">PIN tidak sama, ketik ulang.</p>}
+      <Tombol type="submit" ukuran="besar" disabled={!PIN_SAH.test(pin) || !PIN_SAH.test(ulang)}>
+        Simpan PIN
+      </Tombol>
+      {bolehLewati && (
+        <button type="button" onClick={onSelesai} className="text-sm font-semibold text-stone-500 underline">
+          Nanti saja
+        </button>
+      )}
+      {onBatal && (
+        <button type="button" onClick={onBatal} className="text-sm font-semibold text-stone-500 underline">
+          Batal
+        </button>
+      )}
+    </form>
+  );
+}
+
+function InputPin({ nilai, onUbah, label, fokus = true }: { nilai: string; onUbah: (v: string) => void; label: string; fokus?: boolean }) {
+  return (
+    <label className="flex flex-col items-center gap-1 text-sm font-bold text-stone-600">
+      {label}
+      <input
+        type="password"
+        inputMode="numeric"
+        pattern="[0-9]*"
+        autoComplete="off"
+        maxLength={4}
+        value={nilai}
+        onChange={(e) => onUbah(e.target.value.replace(/\D/g, '').slice(0, 4))}
+        autoFocus={fokus}
+        aria-label={label}
+        className="min-h-14 w-40 rounded-2xl border-2 border-stone-300 text-center text-3xl tracking-[0.5em] focus:border-ilmu-500 focus:outline-none"
+      />
+    </label>
+  );
+}
+
+/** Pengaturan PIN di dasbor: buat, ganti, atau hapus. */
+function PengaturanPin() {
+  const [punya, setPunya] = useState(adaPin);
+  const [ubahPin, setUbahPin] = useState(false);
+
+  return (
+    <section>
+      <h2 className="mb-3 text-xl font-extrabold text-stone-800">🔐 Kunci halaman orang tua</h2>
+      <div className="flex flex-col gap-3 rounded-3xl bg-white p-4 shadow-sm ring-1 ring-stone-200">
+        {ubahPin ? (
+          <BuatPin
+            onSelesai={() => {
+              setPunya(true);
+              setUbahPin(false);
+            }}
+            onBatal={() => setUbahPin(false)}
+          />
+        ) : (
+          <>
+            <p className="text-stone-600">
+              {punya
+                ? 'PIN orang tua aktif. Halaman ini hanya terbuka dengan PIN.'
+                : 'Belum ada PIN. Halaman ini dibuka dengan soal hitungan. Buat PIN supaya anak yang sudah pandai berhitung pun tidak bisa masuk.'}
+            </p>
+            <div className="flex flex-wrap gap-2">
+              <Tombol varian="kedua" onClick={() => setUbahPin(true)}>
+                {punya ? 'Ganti PIN' : 'Buat PIN'}
+              </Tombol>
+              {punya && (
+                <Tombol
+                  varian="kedua"
+                  onClick={() => {
+                    hapusPin();
+                    setPunya(false);
+                  }}
+                >
+                  Hapus PIN
+                </Tombol>
+              )}
+            </div>
+          </>
+        )}
+      </div>
+    </section>
   );
 }
 
@@ -110,6 +289,7 @@ function DasborOrangTua() {
         </div>
       </section>
       <Pengaturan />
+      <PengaturanPin />
       <KartuAkun />
 
       <section className="rounded-3xl bg-ilmu-50 p-5 text-stone-700 ring-1 ring-ilmu-100">
