@@ -24,6 +24,7 @@ import type {
   Mapel,
   Pelajaran,
   Permainan,
+  Gaya,
 } from './tipe';
 
 const berkas = import.meta.glob('../../content/**/*.json', { eager: true, import: 'default' }) as Record<
@@ -92,25 +93,44 @@ function bangunMapel(f: Folder, jenjangId: string, jalurId: string): Mapel {
   };
 }
 
-function bangunJalur(f: Folder, jenjangId: string): Jalur {
+/**
+ * Game arena (Lari & Terbang) dibuat otomatis untuk setiap jalur yang punya soal acak
+ * (dari resep Kuis Kilat / Hujan Jawaban), dengan tema sesuai jenjang.
+ */
+function tambahGameArena(daftar: Permainan[], gaya: Gaya | undefined): Permainan[] {
+  const resep = daftar.flatMap((p) => (p.jenis === 'kilat' || p.jenis === 'hujan' ? p.resep : []));
+  if (!resep.length || daftar.some((p) => p.jenis === 'lari' || p.jenis === 'terbang')) return daftar;
+  const anak = gaya === 'anak' || gaya === undefined;
+  const lari: Permainan =
+    gaya === 'dewasa'
+      ? { id: 'lari-malam', jenis: 'lari', tema: 'malam', judul: 'Lari Malam', ikon: '🌃', keterangan: 'Lari di kota malam, pilih jalur jawaban yang benar', resep }
+      : anak
+        ? { id: 'lari-kebun', jenis: 'lari', tema: 'kebun', judul: 'Lari di Kebun', ikon: '🏃', keterangan: 'Berlari dan lewati gerbang jawaban yang benar', resep }
+        : { id: 'lari-kota', jenis: 'lari', tema: 'kota', judul: 'Lari di Kota', ikon: '🏃‍♀️', keterangan: 'Pindah jalur ke jawaban yang benar', resep };
+  const terbang: Permainan = anak
+    ? { id: 'pesawat-kertas', jenis: 'terbang', tema: 'pesawat', judul: 'Pesawat Kertas', ikon: '✈️', keterangan: 'Ketuk untuk terbang lewat awan jawaban', resep }
+    : { id: 'roket-angkasa', jenis: 'terbang', tema: gaya === 'dewasa' ? 'roket-cepat' : 'roket', judul: 'Roket Angkasa', ikon: '🚀', keterangan: 'Terbangkan roket lewat celah asteroid yang benar', resep };
+  return [lari, terbang, ...daftar];
+}
+
+function bangunJalur(f: Folder, jenjangId: string, gaya?: Gaya): Jalur {
   const id = keSlug(f.segmen);
   return {
     id,
     kunci: `${jenjangId}.${id}`,
     info: (f.info as InfoJalur) ?? { jenis: 'jalur', nama: id, status: 'segera' },
     mapel: anak(f).map((m) => bangunMapel(m, jenjangId, id)),
-    permainan: f.permainan?.permainan ?? [],
+    permainan: tambahGameArena(f.permainan?.permainan ?? [], gaya),
     bank: f.bank,
   };
 }
 
 export const daftarJenjang: Jenjang[] = anak(akar).map((f) => {
   const id = keSlug(f.segmen);
-  return {
-    id,
-    info: (f.info as InfoJenjang) ?? { jenis: 'jenjang', nama: id, ikon: '📚', status: 'segera', gaya: 'anak' },
-    jalur: anak(f).map((j) => bangunJalur(j, id)),
-  };
+  const info = (f.info as InfoJenjang) ?? { jenis: 'jenjang', nama: id, ikon: '📚', status: 'segera', gaya: 'anak' };
+  // Bagian untuk semua umur (mis. Belajar Bahasa) memakai tema game tingkat menengah.
+  const gayaGame: Gaya = info.terpisah ? 'remaja' : info.gaya;
+  return { id, info, jalur: anak(f).map((j) => bangunJalur(j, id, gayaGame)) };
 });
 
 // ---------- Fungsi pencarian ----------

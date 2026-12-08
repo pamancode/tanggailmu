@@ -259,7 +259,10 @@ export type Permainan =
   /** ⚡ Kuis Kilat & 🌧️ Hujan Jawaban: soal tak terbatas dari resep bank soal jalur ini. */
   | { id: string; jenis: 'kilat' | 'hujan'; judul: string; ikon: string; keterangan?: string; resep: ResepSoal[]; detik?: number }
   /** 🧪 Lab Kimia virtual. */
-  | { id: string; jenis: 'lab-kimia'; judul: string; ikon: string; keterangan?: string };
+  | { id: string; jenis: 'lab-kimia'; judul: string; ikon: string; keterangan?: string }
+  /** 🏃 Lari Pintar & ✈️/🚀 Terbang Pintar: game arena dengan soal dari bank soal jalur. Tema mengikuti jenjang. */
+  | { id: string; jenis: 'lari'; judul: string; ikon: string; keterangan?: string; resep: ResepSoal[]; tema?: 'kebun' | 'kota' | 'malam' }
+  | { id: string; jenis: 'terbang'; judul: string; ikon: string; keterangan?: string; resep: ResepSoal[]; tema?: 'pesawat' | 'roket' | 'roket-cepat' };
 
 // ---------- Hasil olahan katalog (dipakai komponen) ----------
 export interface Pelajaran extends DataPelajaran {

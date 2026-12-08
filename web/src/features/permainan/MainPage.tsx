@@ -16,6 +16,8 @@ import { PecahkanBalon } from './PecahkanBalon';
 import { KuisKilat } from './KuisKilat';
 import { HujanJawaban } from './HujanJawaban';
 import { LabKimia } from './lab/LabKimia';
+import { LariPintar } from './arena/LariPintar';
+import { TerbangPintar } from './arena/TerbangPintar';
 import type { BankSoal } from '@/features/katalog/tipe';
 import { kunciPermainan } from './DaftarPermainanPage';
 
@@ -77,6 +79,10 @@ function IsiPermainan({ permainan, bank, idRekor, onSelesai }: { permainan: Perm
       return <HujanJawaban idRekor={idRekor} resep={permainan.resep} bank={bank} onSelesai={onSelesai} />;
     case 'lab-kimia':
       return <LabKimia onSelesai={onSelesai} />;
+    case 'lari':
+      return <LariPintar idRekor={idRekor} resep={permainan.resep} bank={bank} tema={permainan.tema} onSelesai={onSelesai} />;
+    case 'terbang':
+      return <TerbangPintar idRekor={idRekor} resep={permainan.resep} bank={bank} tema={permainan.tema} onSelesai={onSelesai} />;
     default:
       return <p>Permainan belum didukung.</p>;
   }

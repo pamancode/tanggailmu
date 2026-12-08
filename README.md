@@ -7,9 +7,12 @@ sampai Dewasa. Bisa dipakai **offline**, **tanpa iklan**, **tanpa pelacak**, dan
 **🌐 Coba langsung (tanpa install):** <https://pamancode.github.io/tanggailmu/>
 
 <p>
-  <img src="docs/screenshots/chrome-online.png" alt="Halaman pembuka Tangga Ilmu" width="420">
-  <img src="docs/screenshots/6-hp-b.png" alt="Daftar pelajaran Matematika" width="180">
-  <img src="docs/screenshots/panduan.png" alt="Belajar bahasa Inggris dengan cara baca" width="180">
+  <img src="docs/screenshots/beranda-laptop.jpg" alt="Halaman pembuka Tangga Ilmu di laptop" width="49%">
+  <img src="docs/screenshots/jenjang-laptop.jpg" alt="Beranda: sapaan dan pilihan jenjang" width="49%">
+</p>
+<p>
+  <img src="docs/screenshots/tampilan-hp.jpg" alt="Tampilan di HP: beranda, daftar pelajaran, dan game Lari di Kebun" width="64%">
+  <img src="docs/screenshots/game-roket.jpg" alt="Game Roket Angkasa" width="34%">
 </p>
 
 > Demo online tidak memakai server, jadi fitur akun disembunyikan dan progres tersimpan di perangkat.
@@ -130,7 +133,12 @@ tanggailmu/
 - **Latihan** di akhir setiap pelajaran, dengan umpan balik ramah ("Hebat!", "Ayo coba lagi!") dan tanpa hukuman.
 - **Bank soal acak**: soal dirakit ulang setiap kali latihan dibuka, dan urutan pilihan jawabannya juga diacak. Saat ini tersedia ±6.000 variasi soal Membaca dan ±35.000 variasi soal Berhitung, bertema kekinian (robot, roket, dino, gim, piza, dan lainnya).
 - **🎲 Tantangan Acak**: 10 soal acak dari seluruh bank soal satu mapel.
-- **Taman Bermain**: Cocokkan Pasangan, Pecahkan Balon, Susun Kata.
+- **Taman Bermain**: Cocokkan Pasangan, Pecahkan Balon, Susun Kata, Kuis Kilat, Hujan Jawaban.
+- **Game arena** (otomatis ada di setiap kelas/jurusan yang punya bank soal, soalnya diambil dari bank soal itu):
+  - 🏃 **Lari Pintar**: berlari di jalan tiga jalur dan pindah ke gerbang jawaban yang benar.
+    Temanya mengikuti jenjang: *Lari di Kebun* (PAUD–SD), *Lari di Kota* (SMP–SMK & Belajar Bahasa), *Lari Malam* (Kuliah & Dewasa).
+  - ✈️ **Pesawat Kertas** (PAUD–SD) / 🚀 **Roket Angkasa** (SMP ke atas): ketuk untuk terbang lewat celah jawaban yang benar.
+  - Makin banyak jawaban benar, makin cepat. Ada nyawa, level, bintang bonus, dan rekor pribadi.
 - **Bintang 1–5 & lencana** untuk menambah semangat (100% = 5 bintang, ≥80% = 4, ≥60% = 3, ≥40% = 2, sisanya 1).
 - **Akun (opsional)**: daftar dengan email + kata sandi, atau dengan akun Google. Progres tersimpan di server dan tersinkron
   antar perangkat. Tanpa akun pun semua fitur tetap jalan, dan progres tersimpan di perangkat itu saja.

@@ -8,7 +8,7 @@ import { fileURLToPath } from 'node:url';
 const AKAR = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'src', 'content');
 const JENIS_LANGKAH = ['teks', 'contoh', 'daftar', 'tips', 'frasa', 'kartu-huruf', 'suku-kata', 'kata', 'kalimat', 'kartu-angka', 'hitung-benda', 'nilai-tempat', 'papan-angka'];
 const JENIS_SOAL = ['dengar-pilih', 'pilih-gambar', 'pilihan-ganda', 'hitung-benda', 'susun-kata'];
-const JENIS_PERMAINAN = ['kilat', 'hujan', 'lab-kimia', 'cocokkan', 'balon', 'susun-kata'];
+const JENIS_PERMAINAN = ['kilat', 'hujan', 'lari', 'terbang', 'lab-kimia', 'cocokkan', 'balon', 'susun-kata'];
 const JENIS_INFO = ['jenjang', 'jalur', 'mapel', 'bab'];
 const JENIS_RESEP = ['terapan', 'faktor-kelipatan', 'keliling-luas', 'pecahan', 'nilai-angka', 'uang', 'jam', 'konversi', 'data', 'pernyataan', 'tabel', 'dengar-huruf', 'huruf-awal', 'dengar-suku', 'dengar-kata', 'baca-gambar', 'susun-kata', 'suku-hilang', 'jumlah-suku', 'baca-kalimat',
   'hitung-benda', 'dengar-angka', 'tambah', 'kurang', 'bandingkan', 'urutan', 'nilai-tempat', 'loncat', 'cerita',
@@ -115,7 +115,7 @@ function cekPermainan(p, d) {
     if (g.jenis === 'cocokkan' && !(g.pasangan?.length >= 2)) salah(p, `${label}: minimal 2 pasangan`);
     if (g.jenis === 'balon') g.ronde?.forEach((r, j) => (!r.benar || !r.salah?.length) && salah(p, `${label} ronde #${j + 1}: perlu "benar" dan "salah"`));
     if (g.jenis === 'susun-kata' && !(g.kata?.length >= 1)) salah(p, `${label}: minimal 1 kata`);
-    if ((g.jenis === 'kilat' || g.jenis === 'hujan') && !(g.resep?.length >= 1)) salah(p, `${label}: perlu "resep"`);
+    if (['kilat', 'hujan', 'lari', 'terbang'].includes(g.jenis) && !(g.resep?.length >= 1)) salah(p, `${label}: perlu "resep"`);
     for (const r of g.resep ?? []) if (!JENIS_RESEP.includes(r.jenis)) salah(p, `${label}: resep "${r.jenis}" tidak dikenal`);
   }
 }
