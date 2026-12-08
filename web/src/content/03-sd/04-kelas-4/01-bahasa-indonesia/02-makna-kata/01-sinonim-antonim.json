@@ -1,0 +1,197 @@
+{
+  "judul": "Persamaan dan Lawan Kata",
+  "ikon": "🔁",
+  "menit": 5,
+  "ringkasan": "Sinonim adalah kata yang maknanya sama; antonim adalah kata yang maknanya berlawanan.",
+  "tujuan": [
+    "Menyebutkan sinonim sebuah kata",
+    "Menyebutkan antonim sebuah kata"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Sinonim (persamaan kata)",
+      "butir": [
+        "pandai = pintar",
+        "indah = elok",
+        "gembira = senang",
+        "cepat = lekas",
+        "sedih = pilu",
+        "hadiah = kado"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Antonim (lawan kata)",
+      "butir": [
+        "tinggi >< rendah",
+        "panas >< dingin",
+        "siang >< malam",
+        "kaya >< miskin",
+        "rajin >< malas",
+        "maju >< mundur"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Sinonim kata \"pandai\" adalah…",
+      "pilihan": [
+        "pintar",
+        "bodoh",
+        "malas",
+        "lambat"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Sinonim adalah kata yang maknanya sama; antonim adalah kata yang maknanya berlawanan."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "pandai",
+          "pintar"
+        ],
+        [
+          "indah",
+          "elok"
+        ],
+        [
+          "gembira",
+          "senang"
+        ],
+        [
+          "cepat",
+          "lekas"
+        ],
+        [
+          "sedih",
+          "pilu"
+        ],
+        [
+          "hadiah",
+          "kado"
+        ],
+        [
+          "rumah",
+          "kediaman"
+        ],
+        [
+          "bohong",
+          "dusta"
+        ],
+        [
+          "wanita",
+          "perempuan"
+        ],
+        [
+          "marah",
+          "murka"
+        ],
+        [
+          "ibu",
+          "bunda"
+        ],
+        [
+          "sunyi",
+          "sepi"
+        ],
+        [
+          "benar",
+          "betul"
+        ],
+        [
+          "pria",
+          "laki-laki"
+        ]
+      ],
+      "tanyaB": [
+        "Sinonim kata \"{a}\" adalah…",
+        "Persamaan kata \"{a}\" adalah…"
+      ],
+      "tanyaA": [
+        "Sinonim kata \"{b}\" adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "tinggi",
+          "rendah"
+        ],
+        [
+          "panas",
+          "dingin"
+        ],
+        [
+          "siang",
+          "malam"
+        ],
+        [
+          "kaya",
+          "miskin"
+        ],
+        [
+          "rajin",
+          "malas"
+        ],
+        [
+          "maju",
+          "mundur"
+        ],
+        [
+          "buka",
+          "tutup"
+        ],
+        [
+          "naik",
+          "turun"
+        ],
+        [
+          "kuat",
+          "lemah"
+        ],
+        [
+          "jujur",
+          "curang"
+        ],
+        [
+          "terang",
+          "gelap"
+        ],
+        [
+          "masuk",
+          "keluar"
+        ],
+        [
+          "lama",
+          "baru"
+        ],
+        [
+          "ramai",
+          "sepi"
+        ],
+        [
+          "pandai",
+          "bodoh"
+        ],
+        [
+          "tebal",
+          "tipis"
+        ]
+      ],
+      "tanyaB": [
+        "Antonim kata \"{a}\" adalah…",
+        "Lawan kata \"{a}\" adalah…"
+      ],
+      "tanyaA": [
+        "Antonim kata \"{b}\" adalah…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

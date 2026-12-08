@@ -1,0 +1,138 @@
+{
+  "judul": "Mengukur Sudut",
+  "ikon": "📐",
+  "menit": 5,
+  "ringkasan": "Sudut diukur dengan busur derajat dalam satuan derajat (°).",
+  "tujuan": [
+    "Menentukan jenis sudut dari besarnya",
+    "Memakai busur derajat"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Jenis sudut",
+      "butir": [
+        "Sudut lancip: lebih dari 0° dan kurang dari 90°",
+        "Sudut siku-siku: tepat 90°",
+        "Sudut tumpul: lebih dari 90° dan kurang dari 180°",
+        "Sudut lurus: tepat 180°"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "Letakkan titik tengah busur di titik sudut dan garis 0° berimpit dengan salah satu kaki sudut."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Sudut 120° termasuk sudut…",
+      "pilihan": [
+        "tumpul",
+        "lancip",
+        "siku-siku",
+        "lurus"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Sudut diukur dengan busur derajat dalam satuan derajat (°)."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "30°",
+          "sudut lancip"
+        ],
+        [
+          "45°",
+          "sudut lancip"
+        ],
+        [
+          "60°",
+          "sudut lancip"
+        ],
+        [
+          "75°",
+          "sudut lancip"
+        ],
+        [
+          "89°",
+          "sudut lancip"
+        ],
+        [
+          "90°",
+          "sudut siku-siku"
+        ],
+        [
+          "100°",
+          "sudut tumpul"
+        ],
+        [
+          "120°",
+          "sudut tumpul"
+        ],
+        [
+          "135°",
+          "sudut tumpul"
+        ],
+        [
+          "150°",
+          "sudut tumpul"
+        ],
+        [
+          "179°",
+          "sudut tumpul"
+        ],
+        [
+          "180°",
+          "sudut lurus"
+        ]
+      ],
+      "tanyaB": [
+        "Sudut {a} termasuk…"
+      ],
+      "tanyaA": [
+        "Contoh besar {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "3.00",
+          "90°"
+        ],
+        [
+          "6.00",
+          "180°"
+        ],
+        [
+          "9.00",
+          "90°"
+        ],
+        [
+          "1.00",
+          "30°"
+        ],
+        [
+          "2.00",
+          "60°"
+        ],
+        [
+          "4.00",
+          "120°"
+        ],
+        [
+          "5.00",
+          "150°"
+        ]
+      ],
+      "tanyaB": [
+        "Sudut terkecil yang dibentuk jarum jam pada pukul {a} adalah…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

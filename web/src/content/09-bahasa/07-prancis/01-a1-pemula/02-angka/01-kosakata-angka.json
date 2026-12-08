@@ -1,0 +1,107 @@
+{
+  "judul": "Angka",
+  "ikon": "🔢",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨un⁩, ⁨deux⁩, ⁨trois⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"angka\" dalam bahasa Prancis",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Prancis"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🔢 Angka",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": ang/ong/eng = bunyi sengau lewat hidung (g hampir tidak terdengar). zh = seperti \"s\" pada kata Inggris \"measure\". ü = bibir dibulatkan sambil bilang \"i\"; ö = bibir bulat sambil bilang \"e\". r diucapkan di tenggorokan, seperti berkumur pelan. é seperti \"enak\", e seperti \"emas\". Huruf terakhir kata Prancis sering tidak dibaca."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "un",
+      "baca": "eng",
+      "arti": "satu",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "deux",
+      "baca": "dö",
+      "arti": "dua",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "trois",
+      "baca": "trwa",
+      "arti": "tiga",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "quatre",
+      "baca": "katr",
+      "arti": "empat",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "cinq",
+      "baca": "sengk",
+      "arti": "lima",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "six",
+      "baca": "sis",
+      "arti": "enam",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "sept",
+      "baca": "sét",
+      "arti": "tujuh",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "huit",
+      "baca": "wit",
+      "arti": "delapan",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "neuf",
+      "baca": "nöf",
+      "arti": "sembilan",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "dix",
+      "baca": "dis",
+      "arti": "sepuluh",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Kata benda punya jenis: le (maskulin), la (feminin)."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "angka",
+      "nama": "Prancis",
+      "lang": "fr-FR"
+    }
+  ],
+  "jumlahSoal": 8
+}

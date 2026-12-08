@@ -1,0 +1,44 @@
+{
+  "menit": 7,
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Jika 2x − 4 = 10, maka x = …",
+      "pilihan": [
+        "7",
+        "3",
+        "6"
+      ],
+      "jawaban": 0
+    }
+  ],
+  "jumlahSoal": 8,
+  "judul": "Persamaan Linear Satu Variabel",
+  "ikon": "⚖️",
+  "ringkasan": "Mencari nilai x.",
+  "langkah": [
+    {
+      "jenis": "teks",
+      "isi": "Bayangkan persamaan seperti timbangan: apa yang dilakukan di ruas kiri harus dilakukan juga di ruas kanan."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "3x + 5 = 20",
+      "isi": "3x = 20 − 5\n3x = 15\nx = 15 : 3 = 5"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cek jawabanmu dengan memasukkan nilai x ke persamaan awal."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "plsv",
+      "maks": 12
+    }
+  ],
+  "tujuan": [
+    "Menyelesaikan persamaan linear satu variabel",
+    "Memeriksa jawaban dengan substitusi"
+  ]
+}

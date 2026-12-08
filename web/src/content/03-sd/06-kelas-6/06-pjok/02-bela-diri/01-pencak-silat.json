@@ -1,0 +1,99 @@
+{
+  "judul": "Gerak Dasar Pencak Silat",
+  "ikon": "🥋",
+  "menit": 5,
+  "ringkasan": "Pencak silat adalah bela diri asli Indonesia yang diakui UNESCO pada 2019.",
+  "tujuan": [
+    "Menyebutkan gerak dasar pencak silat",
+    "Menjelaskan nilai sportivitas dalam bela diri"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Gerak dasar",
+      "butir": [
+        "Kuda-kuda: posisi kaki yang kokoh",
+        "Sikap pasang: sikap siap menghadapi lawan",
+        "Pukulan: serangan dengan tangan",
+        "Tendangan: serangan dengan kaki",
+        "Tangkisan: menahan serangan lawan",
+        "Elakan: menghindari serangan lawan"
+      ]
+    },
+    {
+      "jenis": "teks",
+      "judul": "Warisan budaya",
+      "isi": "Pencak silat diakui UNESCO sebagai Warisan Budaya Takbenda pada 12 Desember 2019. Pencak silat melatih kedisiplinan dan rasa hormat, bukan untuk berkelahi."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Gerak menghindari serangan lawan dalam pencak silat disebut…",
+      "pilihan": [
+        "elakan",
+        "pukulan",
+        "tendangan",
+        "kuda-kuda"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Pencak silat adalah bela diri asli Indonesia yang diakui UNESCO pada 2019."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "kuda-kuda",
+          "posisi kaki yang kokoh sebagai tumpuan"
+        ],
+        [
+          "sikap pasang",
+          "sikap siap menghadapi lawan"
+        ],
+        [
+          "pukulan",
+          "serangan dengan tangan"
+        ],
+        [
+          "tendangan",
+          "serangan dengan kaki"
+        ],
+        [
+          "tangkisan",
+          "menahan serangan lawan"
+        ],
+        [
+          "elakan",
+          "menghindari serangan lawan"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam pencak silat, {a} adalah…"
+      ],
+      "tanyaA": [
+        "Dalam pencak silat, gerak {b} disebut…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "pencak silat",
+      "benar": [
+        "Pencak silat adalah bela diri asli Indonesia.",
+        "Pencak silat diakui UNESCO pada tahun 2019.",
+        "Kuda-kuda membuat tubuh kokoh.",
+        "Pesilat menghormati lawan sebelum bertanding.",
+        "Pencak silat melatih kedisiplinan."
+      ],
+      "salah": [
+        "Pencak silat berasal dari Eropa.",
+        "Pencak silat dipelajari untuk berkelahi di jalan.",
+        "Kuda-kuda dilakukan dengan berdiri satu kaki sambil menutup mata.",
+        "Pesilat boleh menyerang lawan yang sudah menyerah.",
+        "Pencak silat tidak memerlukan pemanasan."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

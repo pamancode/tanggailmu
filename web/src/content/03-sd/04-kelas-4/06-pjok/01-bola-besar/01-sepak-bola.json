@@ -1,0 +1,170 @@
+{
+  "judul": "Teknik Dasar Sepak Bola",
+  "ikon": "⚽",
+  "menit": 5,
+  "ringkasan": "Menendang, menggiring, menghentikan bola, dan aturan dasar sepak bola.",
+  "tujuan": [
+    "Melakukan teknik dasar sepak bola",
+    "Menyebutkan aturan dasar sepak bola"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Teknik dasar",
+      "butir": [
+        "Mengoper: menendang dengan kaki bagian dalam",
+        "Menggiring (dribbling): membawa bola dengan kaki",
+        "Menghentikan bola (stopping)",
+        "Menyundul (heading): memakai dahi"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Aturan dasar",
+      "butir": [
+        "Satu regu 11 pemain",
+        "Waktu 2 × 45 menit",
+        "Hanya penjaga gawang yang boleh memegang bola di daerah penalti"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Jumlah pemain satu regu sepak bola adalah…",
+      "pilihan": [
+        "11",
+        "5",
+        "6",
+        "9"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Menendang, menggiring, menghentikan bola, dan aturan dasar sepak bola."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "sepak bola",
+          "11 pemain"
+        ],
+        [
+          "futsal",
+          "5 pemain"
+        ],
+        [
+          "bola voli",
+          "6 pemain"
+        ],
+        [
+          "bola basket",
+          "5 pemain"
+        ],
+        [
+          "kasti",
+          "12 pemain"
+        ]
+      ],
+      "tanyaB": [
+        "Satu regu {a} terdiri atas…"
+      ],
+      "tanyaA": [
+        "Permainan dengan satu regu {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "mengoper bola jarak pendek",
+          "kaki bagian dalam"
+        ],
+        [
+          "menendang bola jarak jauh",
+          "punggung kaki"
+        ],
+        [
+          "menyundul bola",
+          "dahi"
+        ],
+        [
+          "menghentikan bola melambung",
+          "dada atau paha"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam sepak bola, {a} biasanya memakai…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "aturan sepak bola",
+      "benar": [
+        "Satu regu sepak bola terdiri atas 11 pemain.",
+        "Waktu normal sepak bola adalah 2 × 45 menit.",
+        "Penjaga gawang boleh memegang bola di daerah penaltinya.",
+        "Wasit memimpin pertandingan.",
+        "Gol terjadi jika bola melewati garis gawang sepenuhnya."
+      ],
+      "salah": [
+        "Semua pemain sepak bola boleh memegang bola.",
+        "Satu regu sepak bola terdiri atas 6 pemain.",
+        "Waktu normal sepak bola adalah 2 × 10 menit.",
+        "Gol terjadi jika bola mengenai tiang saja.",
+        "Pertandingan sepak bola tidak memakai wasit."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "menggiring bola",
+          "dribbling"
+        ],
+        [
+          "mengoper bola",
+          "passing"
+        ],
+        [
+          "menghentikan bola",
+          "stopping"
+        ],
+        [
+          "menyundul bola",
+          "heading"
+        ],
+        [
+          "menendang ke gawang",
+          "shooting"
+        ]
+      ],
+      "tanyaB": [
+        "Istilah untuk {a} adalah…"
+      ],
+      "tanyaA": [
+        "Dalam sepak bola, {b} artinya…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "teknik sepak bola",
+      "benar": [
+        "Mengoper jarak pendek paling tepat memakai kaki bagian dalam.",
+        "Menyundul bola memakai dahi.",
+        "Menggiring bola dilakukan dengan sentuhan kaki yang terkendali.",
+        "Pandangan diarahkan ke bola dan sekitar saat menggiring.",
+        "Penjaga gawang menjaga gawang dari serangan lawan."
+      ],
+      "salah": [
+        "Menyundul bola memakai ubun-ubun belakang kepala.",
+        "Mengoper bola dilakukan dengan tangan oleh semua pemain.",
+        "Menggiring bola dilakukan dengan menendangnya sejauh mungkin.",
+        "Penjaga gawang tidak boleh menyentuh bola sama sekali.",
+        "Saat menggiring, mata harus terpejam."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

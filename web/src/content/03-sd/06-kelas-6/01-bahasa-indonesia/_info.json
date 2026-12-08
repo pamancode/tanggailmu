@@ -1,0 +1,11 @@
+{
+  "jenis": "mapel",
+  "nama": "Bahasa Indonesia",
+  "ikon": "📖",
+  "warna": "#ef4444",
+  "keterangan": "Teks laporan, pidato, kalimat langsung, biografi, dan surat resmi",
+  "lencana": {
+    "nama": "Lulus Bahasa Indonesia Kelas 6",
+    "ikon": "📖"
+  }
+}

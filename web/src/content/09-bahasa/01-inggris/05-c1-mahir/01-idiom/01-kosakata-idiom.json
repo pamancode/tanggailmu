@@ -1,0 +1,107 @@
+{
+  "judul": "Idiom Sehari-hari",
+  "ikon": "💡",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨a piece of cake⁩, ⁨spill the beans⁩, ⁨break the ice⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"idiom sehari-hari\" dalam bahasa Inggris",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Inggris"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "💡 Idiom Sehari-hari",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": suku kata dipisah tanda \"-\", dan yang ditulis HURUF BESAR diucapkan lebih keras/panjang. é dibaca seperti \"enak\", e seperti \"emas\". th = ujung lidah di antara gigi. Huruf ganda (ii, uu) dibaca panjang."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "a piece of cake",
+      "baca": "e piis ov kéik",
+      "arti": "sangat mudah",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "spill the beans",
+      "baca": "spil dhe biinz",
+      "arti": "mengungkap rahasia",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "break the ice",
+      "baca": "bréik dhe ais",
+      "arti": "mencairkan suasana",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "back to square one",
+      "baca": "bék tu skwér wan",
+      "arti": "memulai lagi dari awal",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "under the weather",
+      "baca": "AN-der dhe WÉ-dher",
+      "arti": "sedang tidak enak badan",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "hit the nail on the head",
+      "baca": "hit dhe néil on dhe héd",
+      "arti": "tepat sasaran",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "put off",
+      "baca": "put of",
+      "arti": "menunda",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "kill two birds with one stone",
+      "baca": "kil tuu berdz widh wan stoun",
+      "arti": "sekali dayung dua pulau terlampaui",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "once in a blue moon",
+      "baca": "wans in e bluu muun",
+      "arti": "sangat jarang",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "tighten one's belt",
+      "baca": "TAI-ten wanz bélt",
+      "arti": "berhemat",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Dengarkan pengucapan lalu tirukan keras-keras."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "c1",
+      "tema": "idiom",
+      "nama": "Inggris",
+      "lang": "en-US"
+    }
+  ],
+  "jumlahSoal": 8
+}

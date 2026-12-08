@@ -1,0 +1,42 @@
+{
+  "judul": "Pengandaian tipe 2",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "If + past, would + verb. Untuk hal yang tidak nyata saat ini.",
+  "tujuan": [
+    "Memahami: Pengandaian tipe 2",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "If + past, would + verb. Untuk hal yang tidak nyata saat ini."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "If I had more time, I would learn Japanese."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "If I ___ rich, I would travel the world.",
+      "pilihan": [
+        "were",
+        "am",
+        "will be",
+        "have been"
+      ],
+      "jawaban": 0,
+      "penjelasan": "If + past, would + verb. Untuk hal yang tidak nyata saat ini.",
+      "tanpaSuara": true
+    }
+  ]
+}

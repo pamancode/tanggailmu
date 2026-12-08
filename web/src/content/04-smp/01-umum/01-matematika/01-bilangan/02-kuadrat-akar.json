@@ -1,0 +1,29 @@
+{
+  "menit": 7,
+  "latihan": [],
+  "jumlahSoal": 8,
+  "judul": "Kuadrat dan Akar",
+  "ikon": "²",
+  "ringkasan": "n² dan √n.",
+  "langkah": [
+    {
+      "jenis": "teks",
+      "isi": "Kuadrat adalah bilangan dikali dirinya sendiri. Akar kuadrat adalah kebalikannya."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "7² = 7 × 7 = 49\n√49 = 7"
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "akar-kuadrat",
+      "maks": 20
+    }
+  ],
+  "tujuan": [
+    "Menghitung kuadrat bilangan",
+    "Menentukan akar kuadrat"
+  ]
+}

@@ -1,0 +1,463 @@
+{
+  "judul": "Penilaian Akhir Semester 1",
+  "ikon": "📝",
+  "menit": 5,
+  "ringkasan": "Soal campuran dari semua bab Matematika semester 1. Kerjakan dengan tenang ya!",
+  "tujuan": [
+    "Mengerjakan soal campuran Matematika semester 1",
+    "Mengetahui bab mana yang perlu diulang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Siap ulangan?",
+      "isi": "Ulangan ini berisi soal dari semua bab Matematika semester 1: Bilangan 1 sampai 10, Penjumlahan sampai 10, Pengurangan sampai 10, Mengenal Bentuk."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Baca soal pelan-pelan. Kalau ragu, buka lagi bab yang berhubungan, lalu coba ulangi ulangan ini."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "matematika-s1"
+    },
+    {
+      "jenis": "hitung-benda",
+      "min": 1,
+      "maks": 5
+    },
+    {
+      "jenis": "dengar-angka",
+      "maks": 5
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "1",
+          "satu"
+        ],
+        [
+          "2",
+          "dua"
+        ],
+        [
+          "3",
+          "tiga"
+        ],
+        [
+          "4",
+          "empat"
+        ],
+        [
+          "5",
+          "lima"
+        ]
+      ],
+      "tanyaB": [
+        "Angka {a} dibaca…",
+        "Lambang {a} dibaca…"
+      ],
+      "tanyaA": [
+        "Angka \"{b}\" ditulis…",
+        "Lambang bilangan \"{b}\" adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "🍎",
+          "1"
+        ],
+        [
+          "🍎🍎",
+          "2"
+        ],
+        [
+          "🍎🍎🍎",
+          "3"
+        ],
+        [
+          "🍎🍎🍎🍎",
+          "4"
+        ],
+        [
+          "🍎🍎🍎🍎🍎",
+          "5"
+        ],
+        [
+          "⭐",
+          "1"
+        ],
+        [
+          "⭐⭐",
+          "2"
+        ],
+        [
+          "⭐⭐⭐",
+          "3"
+        ],
+        [
+          "⭐⭐⭐⭐",
+          "4"
+        ],
+        [
+          "⭐⭐⭐⭐⭐",
+          "5"
+        ]
+      ],
+      "tanyaB": [
+        "Ada berapa? {a}",
+        "Hitung: {a}"
+      ]
+    },
+    {
+      "jenis": "hitung-benda",
+      "min": 6,
+      "maks": 10
+    },
+    {
+      "jenis": "dengar-angka",
+      "maks": 10
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "1",
+          "satu"
+        ],
+        [
+          "2",
+          "dua"
+        ],
+        [
+          "3",
+          "tiga"
+        ],
+        [
+          "4",
+          "empat"
+        ],
+        [
+          "5",
+          "lima"
+        ],
+        [
+          "6",
+          "enam"
+        ],
+        [
+          "7",
+          "tujuh"
+        ],
+        [
+          "8",
+          "delapan"
+        ],
+        [
+          "9",
+          "sembilan"
+        ],
+        [
+          "10",
+          "sepuluh"
+        ]
+      ],
+      "tanyaB": [
+        "Angka {a} dibaca…",
+        "Lambang {a} dibaca…"
+      ],
+      "tanyaA": [
+        "Angka \"{b}\" ditulis…",
+        "Lambang bilangan \"{b}\" adalah…"
+      ]
+    },
+    {
+      "jenis": "bandingkan",
+      "maks": 10
+    },
+    {
+      "jenis": "urutan",
+      "maks": 10
+    },
+    {
+      "jenis": "tambah",
+      "maks": 10,
+      "benda": true
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "penjumlahan",
+      "benar": [
+        "2 + 3 = 5",
+        "4 + 4 = 8",
+        "1 + 6 = 7",
+        "5 + 5 = 10",
+        "3 + 3 = 6",
+        "0 + 7 = 7",
+        "6 + 2 = 8",
+        "1 + 1 = 2"
+      ],
+      "salah": [
+        "2 + 3 = 6",
+        "4 + 4 = 7",
+        "1 + 6 = 5",
+        "5 + 5 = 9",
+        "3 + 3 = 5",
+        "0 + 7 = 0",
+        "6 + 2 = 9",
+        "1 + 1 = 3"
+      ]
+    },
+    {
+      "jenis": "cerita",
+      "operasi": "+",
+      "maks": 10
+    },
+    {
+      "jenis": "tambah",
+      "maks": 10
+    },
+    {
+      "jenis": "kurang",
+      "maks": 10,
+      "benda": true
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "pengurangan",
+      "benar": [
+        "5 − 2 = 3",
+        "8 − 4 = 4",
+        "7 − 1 = 6",
+        "10 − 5 = 5",
+        "6 − 6 = 0",
+        "9 − 3 = 6",
+        "4 − 0 = 4",
+        "3 − 1 = 2"
+      ],
+      "salah": [
+        "5 − 2 = 4",
+        "8 − 4 = 5",
+        "7 − 1 = 8",
+        "10 − 5 = 6",
+        "6 − 6 = 1",
+        "9 − 3 = 5",
+        "4 − 0 = 0",
+        "3 − 1 = 4"
+      ]
+    },
+    {
+      "jenis": "cerita",
+      "operasi": "-",
+      "maks": 10
+    },
+    {
+      "jenis": "kurang",
+      "maks": 10
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "jam dinding",
+          "lingkaran"
+        ],
+        [
+          "roda sepeda",
+          "lingkaran"
+        ],
+        [
+          "koin",
+          "lingkaran"
+        ],
+        [
+          "piring",
+          "lingkaran"
+        ],
+        [
+          "penggaris segitiga",
+          "segitiga"
+        ],
+        [
+          "segitiga pengaman mobil",
+          "segitiga"
+        ],
+        [
+          "ubin lantai",
+          "persegi"
+        ],
+        [
+          "papan catur",
+          "persegi"
+        ],
+        [
+          "sapu tangan",
+          "persegi"
+        ],
+        [
+          "papan tulis",
+          "persegi panjang"
+        ],
+        [
+          "pintu",
+          "persegi panjang"
+        ],
+        [
+          "buku tulis",
+          "persegi panjang"
+        ],
+        [
+          "layar TV",
+          "persegi panjang"
+        ]
+      ],
+      "tanyaB": [
+        "Bentuk permukaan {a} adalah…",
+        "{a} berbentuk…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "bangun datar",
+      "benar": [
+        "Lingkaran tidak punya sudut.",
+        "Segitiga punya 3 sisi.",
+        "Persegi punya 4 sisi sama panjang.",
+        "Persegi panjang punya 4 sudut.",
+        "Segitiga punya 3 sudut.",
+        "Persegi punya 4 sudut."
+      ],
+      "salah": [
+        "Lingkaran punya 4 sudut.",
+        "Segitiga punya 5 sisi.",
+        "Persegi punya 3 sisi.",
+        "Persegi panjang tidak punya sudut.",
+        "Segitiga punya 4 sudut.",
+        "Lingkaran punya 3 sisi lurus."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "dadu",
+          "kubus"
+        ],
+        [
+          "kotak kubus rubik",
+          "kubus"
+        ],
+        [
+          "kardus",
+          "balok"
+        ],
+        [
+          "lemari",
+          "balok"
+        ],
+        [
+          "batu bata",
+          "balok"
+        ],
+        [
+          "kotak pensil",
+          "balok"
+        ],
+        [
+          "kaleng susu",
+          "tabung"
+        ],
+        [
+          "pipa paralon",
+          "tabung"
+        ],
+        [
+          "drum",
+          "tabung"
+        ],
+        [
+          "bola sepak",
+          "bola"
+        ],
+        [
+          "kelereng",
+          "bola"
+        ],
+        [
+          "jeruk",
+          "bola"
+        ]
+      ],
+      "tanyaB": [
+        "Bentuk {a} seperti bangun…",
+        "{a} berbentuk…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "bangun ruang",
+      "benar": [
+        "Dadu berbentuk kubus.",
+        "Kardus berbentuk balok.",
+        "Kaleng susu berbentuk tabung.",
+        "Bola sepak berbentuk bola.",
+        "Bangun ruang bisa dipegang.",
+        "Kubus punya 6 sisi sama besar.",
+        "Bola tidak punya sudut.",
+        "Tabung bisa menggelinding."
+      ],
+      "salah": [
+        "Dadu berbentuk tabung.",
+        "Kaleng susu berbentuk kubus.",
+        "Bola punya banyak sudut tajam.",
+        "Lemari berbentuk bola.",
+        "Kubus punya 3 sisi.",
+        "Kelereng berbentuk balok.",
+        "Bangun ruang tidak bisa dipegang.",
+        "Batu bata berbentuk bola."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "kubus",
+          "semua sisinya persegi sama besar"
+        ],
+        [
+          "balok",
+          "sisinya persegi panjang"
+        ],
+        [
+          "tabung",
+          "alas dan tutupnya lingkaran"
+        ],
+        [
+          "bola",
+          "bulat tanpa sudut"
+        ],
+        [
+          "kerucut",
+          "alasnya lingkaran dan ujungnya runcing"
+        ],
+        [
+          "limas",
+          "alasnya segi empat dan ujungnya runcing"
+        ]
+      ],
+      "tanyaB": [
+        "Ciri bangun {a} adalah…"
+      ],
+      "tanyaA": [
+        "Bangun yang {b} adalah…"
+      ]
+    }
+  ],
+  "jumlahSoal": 15
+}

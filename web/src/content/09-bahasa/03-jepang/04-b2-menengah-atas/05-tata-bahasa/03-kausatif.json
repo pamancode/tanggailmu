@@ -1,0 +1,55 @@
+{
+  "judul": "Kausatif ～させる",
+  "ikon": "🧩",
+  "menit": 8,
+  "ringkasan": "Menyuruh/membiarkan orang lain melakukan. Golongan 1: u → a + せる (いく→いかせる). G…",
+  "tujuan": [
+    "Memahami: Kausatif ～させる",
+    "Menjawab 2 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Menyuruh/membiarkan orang lain melakukan. Golongan 1: u → a + せる (いく→いかせる). Golongan 2: る → させる. する→させる, くる→こさせる."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "ははは こどもに やさいを たべさせました。= Ibu menyuruh anak makan sayur.\nぶちょうは わたしを しゅっちょうに いかせました。= Manajer menyuruh saya dinas luar."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Bentuk kausatif \"まつ\" (matsu = menunggu) adalah…",
+      "pilihan": [
+        "またせる (mataseru)",
+        "まちさせる (machisaseru)",
+        "まてる (materu)",
+        "またれる (matareru)"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Menyuruh/membiarkan orang lain melakukan. Golongan 1: u → a + せる (いく→いかせる). Golongan 2: る → させる. する→させる, くる→こさせる.",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Membuat Anda menunggu\" (sopan) = お___して すみません。",
+      "pilihan": [
+        "またせ (mata se)",
+        "まち (machi)",
+        "また (mata)",
+        "まって (matte)"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Menyuruh/membiarkan orang lain melakukan. Golongan 1: u → a + せる (いく→いかせる). Golongan 2: る → させる. する→させる, くる→こさせる.",
+      "tanpaSuara": true
+    }
+  ]
+}

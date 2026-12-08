@@ -1,0 +1,103 @@
+{
+  "judul": "Belanja & Tempat",
+  "ikon": "🛒",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨얼마예요?⁩, ⁨비싸요⁩, ⁨싸요⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"belanja & tempat\" dalam bahasa Korea",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Korea"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🛒 Belanja & Tempat",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "얼마예요?",
+      "baca": "eolmayeyo?",
+      "arti": "berapa harganya?",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "비싸요",
+      "baca": "bissayo",
+      "arti": "mahal",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "싸요",
+      "baca": "ssayo",
+      "arti": "murah",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "이거 주세요",
+      "baca": "igeo juseyo",
+      "arti": "tolong beri ini",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "가게",
+      "baca": "gage",
+      "arti": "toko",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "역",
+      "baca": "yeok",
+      "arti": "stasiun",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "화장실",
+      "baca": "hwajangsil",
+      "arti": "toilet",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "어디예요?",
+      "baca": "eodiyeyo?",
+      "arti": "di mana?",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "오른쪽",
+      "baca": "oreunjjok",
+      "arti": "kanan",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "왼쪽",
+      "baca": "oenjjok",
+      "arti": "kiri",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Hangeul bisa dikuasai dalam beberapa hari: 14 konsonan dan 10 vokal dasar."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a2",
+      "tema": "belanja",
+      "nama": "Korea",
+      "lang": "ko-KR"
+    }
+  ],
+  "jumlahSoal": 8
+}

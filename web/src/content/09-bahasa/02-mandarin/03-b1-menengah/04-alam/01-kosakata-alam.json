@@ -1,0 +1,103 @@
+{
+  "judul": "Alam & Lingkungan",
+  "ikon": "🌿",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨山⁩, ⁨海⁩, ⁨河⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"alam & lingkungan\" dalam bahasa Mandarin",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Mandarin"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🌿 Alam & Lingkungan",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "山",
+      "baca": "shān",
+      "arti": "gunung",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "海",
+      "baca": "hǎi",
+      "arti": "laut",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "河",
+      "baca": "hé",
+      "arti": "sungai",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "森林",
+      "baca": "sēnlín",
+      "arti": "hutan",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "海滩",
+      "baca": "hǎitān",
+      "arti": "pantai",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "树",
+      "baca": "shù",
+      "arti": "pohon",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "花",
+      "baca": "huā",
+      "arti": "bunga",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "垃圾",
+      "baca": "lājī",
+      "arti": "sampah",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "污染",
+      "baca": "wūrǎn",
+      "arti": "polusi",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "回收",
+      "baca": "huíshōu",
+      "arti": "mendaur ulang",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Hafalkan pinyin dan nadanya bersama hanzi-nya."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "b1",
+      "tema": "alam",
+      "nama": "Mandarin",
+      "lang": "zh-CN"
+    }
+  ],
+  "jumlahSoal": 8
+}

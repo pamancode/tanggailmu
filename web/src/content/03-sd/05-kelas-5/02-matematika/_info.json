@@ -1,0 +1,11 @@
+{
+  "jenis": "mapel",
+  "nama": "Matematika",
+  "ikon": "🔢",
+  "warna": "#3b82f6",
+  "keterangan": "Operasi pecahan, persen, kecepatan, debit, skala, volume, bangun ruang, dan data",
+  "lencana": {
+    "nama": "Lulus Matematika Kelas 5",
+    "ikon": "🔢"
+  }
+}

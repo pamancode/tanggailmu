@@ -1,0 +1,103 @@
+{
+  "judul": "Rumah & Perabot",
+  "ikon": "🏠",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨家⁩, ⁨部屋⁩, ⁨ドア⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"rumah & perabot\" dalam bahasa Jepang",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jepang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🏠 Rumah & Perabot",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "家",
+      "baca": "ie",
+      "arti": "rumah",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "部屋",
+      "baca": "heya",
+      "arti": "kamar",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ドア",
+      "baca": "doa",
+      "arti": "pintu",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "窓",
+      "baca": "mado",
+      "arti": "jendela",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "机",
+      "baca": "tsukue",
+      "arti": "meja",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "椅子",
+      "baca": "isu",
+      "arti": "kursi",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ベッド",
+      "baca": "beddo",
+      "arti": "tempat tidur",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "台所",
+      "baca": "daidokoro",
+      "arti": "dapur",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "風呂場",
+      "baca": "furoba",
+      "arti": "kamar mandi",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "電気",
+      "baca": "denki",
+      "arti": "lampu",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Partikel (wa, ga, o, ni) adalah kunci tata bahasa Jepang."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "rumah",
+      "nama": "Jepang",
+      "lang": "ja-JP"
+    }
+  ],
+  "jumlahSoal": 8
+}

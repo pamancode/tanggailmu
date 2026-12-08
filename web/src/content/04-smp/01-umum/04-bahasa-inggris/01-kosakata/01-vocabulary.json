@@ -1,0 +1,28 @@
+{
+  "menit": 7,
+  "latihan": [],
+  "jumlahSoal": 8,
+  "judul": "Everyday Vocabulary",
+  "ikon": "💬",
+  "ringkasan": "Indonesia ⇄ Inggris.",
+  "langkah": [
+    {
+      "jenis": "teks",
+      "isi": "Latih kosakata dua arah: Indonesia ke Inggris, dan sebaliknya."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "kosakata",
+      "arah": "id-en"
+    },
+    {
+      "jenis": "kosakata",
+      "arah": "en-id"
+    }
+  ],
+  "tujuan": [
+    "Menerjemahkan kosakata dua arah",
+    "Memperkaya kosakata sehari-hari"
+  ]
+}

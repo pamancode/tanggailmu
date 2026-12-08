@@ -1,0 +1,107 @@
+{
+  "judul": "Kota & Transportasi",
+  "ikon": "🚌",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨der Bus⁩, ⁨der Zug⁩, ⁨das Auto⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"kota & transportasi\" dalam bahasa Jerman",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jerman"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🚌 Kota & Transportasi",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": é dibaca seperti \"enak\", e seperti \"emas\". kh = h kasar dari tenggorokan (seperti \"akhir\"). sy = \"sy\" seperti \"syarat\". ü = bibir dibulatkan seperti mau bilang \"u\" tetapi lidah bilang \"i\"; ö = bibir bulat sambil bilang \"e\". Huruf ganda (aa, ii, éé) dibaca panjang. r di akhir kata hampir tidak terdengar."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "der Bus",
+      "baca": "dér bus",
+      "arti": "bus",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "der Zug",
+      "baca": "dér tsuk",
+      "arti": "kereta",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "das Auto",
+      "baca": "das auto",
+      "arti": "mobil",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "das Fahrrad",
+      "baca": "das faarat",
+      "arti": "sepeda",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "das Krankenhaus",
+      "baca": "das krangkenhaus",
+      "arti": "rumah sakit",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "die Bank",
+      "baca": "dii bangk",
+      "arti": "bank",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "das Restaurant",
+      "baca": "das réstorong",
+      "arti": "restoran",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "der Park",
+      "baca": "dér park",
+      "arti": "taman",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "die Straße",
+      "baca": "dii sytrase",
+      "arti": "jalan raya",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "die Brücke",
+      "baca": "dii brüke",
+      "arti": "jembatan",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Kata benda dalam bahasa Jerman selalu diawali huruf kapital."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a2",
+      "tema": "kota",
+      "nama": "Jerman",
+      "lang": "de-DE"
+    }
+  ],
+  "jumlahSoal": 8
+}

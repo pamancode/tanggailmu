@@ -1,0 +1,103 @@
+{
+  "judul": "Teknologi Sehari-hari",
+  "ikon": "💻",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨パソコン⁩, ⁨携帯電話⁩, ⁨パスワード⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"teknologi sehari-hari\" dalam bahasa Jepang",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jepang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "💻 Teknologi Sehari-hari",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "パソコン",
+      "baca": "pasokon",
+      "arti": "komputer",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "携帯電話",
+      "baca": "keitai denwa",
+      "arti": "ponsel",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "パスワード",
+      "baca": "pasuwādo",
+      "arti": "kata sandi",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ダウンロードする",
+      "baca": "daunrōdo suru",
+      "arti": "mengunduh",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "画面",
+      "baca": "gamen",
+      "arti": "layar",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "メッセージ",
+      "baca": "messēji",
+      "arti": "pesan",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "アプリ",
+      "baca": "apuri",
+      "arti": "aplikasi",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "送る",
+      "baca": "okuru",
+      "arti": "mengirim",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "保存する",
+      "baca": "hozon suru",
+      "arti": "menyimpan",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "インターネット",
+      "baca": "intānetto",
+      "arti": "internet",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Kuasai hiragana dulu (46 huruf), lalu katakana, baru kanji."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "b1",
+      "tema": "teknologi",
+      "nama": "Jepang",
+      "lang": "ja-JP"
+    }
+  ],
+  "jumlahSoal": 8
+}

@@ -1,0 +1,107 @@
+{
+  "judul": "Warna",
+  "ikon": "🎨",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨rouge⁩, ⁨bleu⁩, ⁨jaune⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"warna\" dalam bahasa Prancis",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Prancis"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🎨 Warna",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": ang/ong/eng = bunyi sengau lewat hidung (g hampir tidak terdengar). zh = seperti \"s\" pada kata Inggris \"measure\". ü = bibir dibulatkan sambil bilang \"i\"; ö = bibir bulat sambil bilang \"e\". r diucapkan di tenggorokan, seperti berkumur pelan. é seperti \"enak\", e seperti \"emas\". Huruf terakhir kata Prancis sering tidak dibaca."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "rouge",
+      "baca": "ruzh",
+      "arti": "merah",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "bleu",
+      "baca": "blö",
+      "arti": "biru",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "jaune",
+      "baca": "zhon",
+      "arti": "kuning",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "vert",
+      "baca": "vér",
+      "arti": "hijau",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "blanc",
+      "baca": "blang",
+      "arti": "putih",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "noir",
+      "baca": "nwar",
+      "arti": "hitam",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "orange",
+      "baca": "orangzh",
+      "arti": "oranye",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "violet",
+      "baca": "vyolé",
+      "arti": "ungu",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "marron",
+      "baca": "marong",
+      "arti": "cokelat",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "gris",
+      "baca": "gri",
+      "arti": "abu-abu",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Kata benda punya jenis: le (maskulin), la (feminin)."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "warna",
+      "nama": "Prancis",
+      "lang": "fr-FR"
+    }
+  ],
+  "jumlahSoal": 8
+}

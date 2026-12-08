@@ -1,0 +1,11 @@
+{
+  "jenis": "mapel",
+  "nama": "Matematika",
+  "ikon": "🔢",
+  "warna": "#3b82f6",
+  "keterangan": "Bilangan sampai 100, penjumlahan, pengurangan, bentuk, ukuran, waktu",
+  "lencana": {
+    "nama": "Lulus Matematika Kelas 1",
+    "ikon": "🔢"
+  }
+}

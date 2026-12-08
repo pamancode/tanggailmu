@@ -1,0 +1,107 @@
+{
+  "judul": "Hubungan & Kepribadian",
+  "ikon": "🤝",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨freundlich⁩, ⁨ehrlich⁩, ⁨geduldig⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"hubungan & kepribadian\" dalam bahasa Jerman",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jerman"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🤝 Hubungan & Kepribadian",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": é dibaca seperti \"enak\", e seperti \"emas\". kh = h kasar dari tenggorokan (seperti \"akhir\"). sy = \"sy\" seperti \"syarat\". ü = bibir dibulatkan seperti mau bilang \"u\" tetapi lidah bilang \"i\"; ö = bibir bulat sambil bilang \"e\". Huruf ganda (aa, ii, éé) dibaca panjang. r di akhir kata hampir tidak terdengar."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "freundlich",
+      "baca": "froindlikh",
+      "arti": "ramah",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ehrlich",
+      "baca": "éérlikh",
+      "arti": "jujur",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "geduldig",
+      "baca": "geduldikh",
+      "arti": "sabar",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "faul",
+      "baca": "faul",
+      "arti": "malas",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "fleißig",
+      "baca": "flaisikh",
+      "arti": "rajin",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "schüchtern",
+      "baca": "syükhtern",
+      "arti": "pemalu",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "heiraten",
+      "baca": "hairaten",
+      "arti": "menikah",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "der Nachbar",
+      "baca": "dér nakhbar",
+      "arti": "tetangga",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "vertrauen",
+      "baca": "fertrauen",
+      "arti": "memercayai",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "streiten",
+      "baca": "sytraiten",
+      "arti": "bertengkar",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Setiap kata benda punya artikel: der (maskulin), die (feminin), das (netral). Hafalkan bersama katanya."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "b1",
+      "tema": "hubungan",
+      "nama": "Jerman",
+      "lang": "de-DE"
+    }
+  ],
+  "jumlahSoal": 8
+}

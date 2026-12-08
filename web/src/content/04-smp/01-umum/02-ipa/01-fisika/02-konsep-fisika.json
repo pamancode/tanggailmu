@@ -1,0 +1,127 @@
+{
+  "menit": 7,
+  "latihan": [],
+  "jumlahSoal": 10,
+  "judul": "Satuan, Tekanan & Kalor",
+  "ikon": "🌡️",
+  "ringkasan": "Konsep fisika SMP.",
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Rumus & konsep",
+      "butir": [
+        "Kelajuan = jarak : waktu",
+        "Tekanan = gaya : luas",
+        "Kalor berpindah secara konduksi, konveksi, radiasi"
+      ]
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "fisika"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "panjang",
+          "meter (m)"
+        ],
+        [
+          "massa",
+          "kilogram (kg)"
+        ],
+        [
+          "waktu",
+          "sekon (s)"
+        ],
+        [
+          "suhu",
+          "kelvin (K)"
+        ],
+        [
+          "kuat arus listrik",
+          "ampere (A)"
+        ],
+        [
+          "jumlah zat",
+          "mol (mol)"
+        ],
+        [
+          "intensitas cahaya",
+          "kandela (cd)"
+        ]
+      ],
+      "tanyaB": [
+        "Satuan SI untuk besaran {a} adalah…"
+      ],
+      "tanyaA": [
+        "{b} adalah satuan SI untuk besaran…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "gaya",
+          "newton (N)"
+        ],
+        [
+          "energi",
+          "joule (J)"
+        ],
+        [
+          "daya",
+          "watt (W)"
+        ],
+        [
+          "tekanan",
+          "pascal (Pa)"
+        ],
+        [
+          "kecepatan",
+          "meter per sekon (m/s)"
+        ],
+        [
+          "massa jenis",
+          "kilogram per meter kubik (kg/m³)"
+        ],
+        [
+          "frekuensi",
+          "hertz (Hz)"
+        ]
+      ],
+      "tanyaB": [
+        "Satuan SI untuk {a} adalah…"
+      ],
+      "tanyaA": [
+        "{b} adalah satuan untuk…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "konsep fisika SMP",
+      "benar": [
+        "Kecepatan = jarak : waktu.",
+        "Massa jenis = massa : volume.",
+        "Benda yang massa jenisnya lebih kecil dari air akan terapung.",
+        "Gaya gravitasi menarik benda ke pusat Bumi.",
+        "Bunyi tidak dapat merambat di ruang hampa.",
+        "Cahaya merambat lurus."
+      ],
+      "salah": [
+        "Kecepatan = jarak × waktu.",
+        "Bunyi dapat merambat di ruang hampa.",
+        "Satuan massa dalam SI adalah gram.",
+        "Benda dengan massa jenis lebih besar dari air selalu terapung.",
+        "Satuan gaya adalah joule.",
+        "Cahaya hanya merambat melalui air."
+      ]
+    }
+  ],
+  "tujuan": [
+    "Memahami rumus kelajuan dan tekanan",
+    "Membedakan konduksi, konveksi, radiasi"
+  ]
+}

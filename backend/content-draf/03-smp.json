@@ -1,0 +1,102 @@
+{
+  "id": "smp",
+  "name": "SMP",
+  "tagline": "Memahami lebih dalam",
+  "description": "Materi Sekolah Menengah Pertama kelas 7–9: matematika, IPA, dan bahasa Inggris.",
+  "icon": "📘",
+  "color": "#3b82f6",
+  "order": 3,
+  "subjects": [
+    {
+      "id": "smp-matematika",
+      "name": "Matematika",
+      "icon": "📐",
+      "lessons": [
+        {
+          "id": "smp-mtk-bilangan-bulat",
+          "title": "Operasi Bilangan Bulat",
+          "summary": "Menjumlah, mengurangi, mengali, dan membagi bilangan positif dan negatif.",
+          "minutes": 12,
+          "blocks": [
+            { "type": "paragraph", "text": "Bilangan bulat terdiri dari bilangan negatif (…, −3, −2, −1), nol, dan bilangan positif (1, 2, 3, …). Bayangkan garis bilangan: ke kanan makin besar, ke kiri makin kecil." },
+            { "type": "heading", "text": "Penjumlahan dan pengurangan" },
+            { "type": "list", "items": ["Menambah bilangan positif = bergerak ke kanan: −2 + 5 = 3", "Menambah bilangan negatif = bergerak ke kiri: 4 + (−6) = −2", "Mengurangi = menambah lawannya: 3 − (−4) = 3 + 4 = 7"] },
+            { "type": "heading", "text": "Perkalian dan pembagian" },
+            { "type": "list", "items": ["Positif × positif = positif", "Negatif × negatif = positif: (−3) × (−4) = 12", "Positif × negatif = negatif: 5 × (−2) = −10", "Aturan yang sama berlaku untuk pembagian: (−12) : 3 = −4"] },
+            { "type": "example", "title": "Penerapan", "text": "Suhu di puncak gunung pagi hari −3 °C. Siang hari naik 8 °C. Suhu siang = −3 + 8 = 5 °C." }
+          ],
+          "quiz": [
+            { "question": "Hasil dari −7 + 4 adalah…", "options": ["−11", "−3", "3"], "answer": 1 },
+            { "question": "Hasil dari 6 − (−2) adalah…", "options": ["4", "8", "−8"], "answer": 1, "explanation": "Mengurangi bilangan negatif sama dengan menambah: 6 + 2 = 8." },
+            { "question": "Hasil dari (−5) × (−3) adalah…", "options": ["15", "−15", "−8"], "answer": 0, "explanation": "Negatif dikali negatif hasilnya positif." }
+          ]
+        },
+        {
+          "id": "smp-mtk-plsv",
+          "title": "Persamaan Linear Satu Variabel",
+          "summary": "Mencari nilai x pada persamaan seperti 2x + 3 = 11.",
+          "minutes": 12,
+          "blocks": [
+            { "type": "paragraph", "text": "Persamaan linear satu variabel (PLSV) adalah kalimat terbuka dengan satu variabel berpangkat satu, dihubungkan tanda sama dengan (=). Contoh: 2x + 3 = 11." },
+            { "type": "tip", "text": "Prinsip utama: apa pun yang kamu lakukan di ruas kiri, lakukan juga di ruas kanan, supaya tetap seimbang seperti timbangan." },
+            { "type": "example", "title": "Selesaikan 2x + 3 = 11", "text": "2x + 3 − 3 = 11 − 3  →  2x = 8\n2x : 2 = 8 : 2  →  x = 4\nCek: 2(4) + 3 = 11 ✔" },
+            { "type": "example", "title": "Soal cerita", "text": "Harga 3 buku dan sebuah pulpen Rp5.000 adalah Rp20.000. Berapa harga satu buku?\n3x + 5.000 = 20.000 → 3x = 15.000 → x = 5.000.\nHarga satu buku Rp5.000." }
+          ],
+          "quiz": [
+            { "question": "Nilai x dari x + 7 = 15 adalah…", "options": ["8", "22", "7"], "answer": 0 },
+            { "question": "Nilai x dari 3x − 4 = 11 adalah…", "options": ["3", "5", "7"], "answer": 1, "explanation": "3x = 15, jadi x = 5." },
+            { "question": "Langkah pertama menyelesaikan 2x + 6 = 10 adalah…", "options": ["Kedua ruas dikurangi 6", "Kedua ruas dikali 6", "Ruas kiri saja dibagi 2"], "answer": 0 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "smp-ipa",
+      "name": "IPA",
+      "icon": "🔬",
+      "lessons": [
+        {
+          "id": "smp-ipa-fotosintesis",
+          "title": "Fotosintesis",
+          "summary": "Bagaimana tumbuhan membuat makanan sendiri dan menghasilkan oksigen.",
+          "minutes": 10,
+          "blocks": [
+            { "type": "paragraph", "text": "Fotosintesis adalah proses tumbuhan hijau membuat makanan (glukosa) dengan bantuan energi cahaya matahari. Proses ini terjadi di kloroplas, terutama di sel-sel daun." },
+            { "type": "example", "title": "Persamaan reaksi", "text": "6CO₂ + 6H₂O  —(cahaya, klorofil)→  C₆H₁₂O₆ + 6O₂\nKarbon dioksida + air → glukosa + oksigen" },
+            { "type": "list", "items": ["Bahan: karbon dioksida (dari udara melalui stomata) dan air (dari akar)", "Syarat: cahaya matahari dan klorofil", "Hasil: glukosa (makanan) dan oksigen (dilepas ke udara)"] },
+            { "type": "tip", "text": "Oksigen yang kita hirup sebagian besar berasal dari fotosintesis tumbuhan dan alga. Menjaga hutan dan laut berarti menjaga napas kita." }
+          ],
+          "quiz": [
+            { "question": "Fotosintesis terjadi di bagian sel yang disebut…", "options": ["Mitokondria", "Kloroplas", "Inti sel"], "answer": 1 },
+            { "question": "Gas yang dihasilkan fotosintesis adalah…", "options": ["Oksigen", "Karbon dioksida", "Nitrogen"], "answer": 0 },
+            { "question": "Karbon dioksida masuk ke daun melalui…", "options": ["Akar", "Stomata", "Bunga"], "answer": 1 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "smp-inggris",
+      "name": "Bahasa Inggris",
+      "icon": "🇬🇧",
+      "lessons": [
+        {
+          "id": "smp-ing-simple-present",
+          "title": "Simple Present Tense",
+          "summary": "Membicarakan kebiasaan dan fakta umum.",
+          "minutes": 10,
+          "blocks": [
+            { "type": "paragraph", "text": "Simple present tense dipakai untuk kebiasaan (habits) dan fakta umum (general truths)." },
+            { "type": "example", "title": "Rumus", "text": "(+) Subject + V1(s/es) + …  → She reads every night.\n(−) Subject + do/does not + V1 → She does not read.\n(?) Do/Does + subject + V1? → Does she read?" },
+            { "type": "list", "items": ["I / You / We / They → kata kerja biasa: They play football.", "He / She / It → tambah -s/-es: He plays, She watches, It goes.", "Fakta: The sun rises in the east. Water boils at 100 °C."] },
+            { "type": "tip", "text": "Kata penanda waktu: always, usually, often, sometimes, never, every day." }
+          ],
+          "quiz": [
+            { "question": "My father ___ coffee every morning.", "options": ["drink", "drinks", "drinking"], "answer": 1 },
+            { "question": "They ___ not like spicy food.", "options": ["do", "does", "is"], "answer": 0 },
+            { "question": "___ she go to school by bus?", "options": ["Do", "Is", "Does"], "answer": 2 }
+          ]
+        }
+      ]
+    }
+  ]
+}

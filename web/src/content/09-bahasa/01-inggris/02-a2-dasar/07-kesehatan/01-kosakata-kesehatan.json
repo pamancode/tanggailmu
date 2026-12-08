@@ -1,0 +1,107 @@
+{
+  "judul": "Kesehatan",
+  "ikon": "🩺",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨sick⁩, ⁨doctor⁩, ⁨medicine⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"kesehatan\" dalam bahasa Inggris",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Inggris"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🩺 Kesehatan",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": suku kata dipisah tanda \"-\", dan yang ditulis HURUF BESAR diucapkan lebih keras/panjang. é dibaca seperti \"enak\", e seperti \"emas\". th = ujung lidah di antara gigi. Huruf ganda (ii, uu) dibaca panjang."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "sick",
+      "baca": "sik",
+      "arti": "sakit",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "doctor",
+      "baca": "DOK-ter",
+      "arti": "dokter",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "medicine",
+      "baca": "MÉD-sin",
+      "arti": "obat",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "fever",
+      "baca": "FII-ver",
+      "arti": "demam",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "headache",
+      "baca": "HÉD-éik",
+      "arti": "sakit kepala",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "cough",
+      "baca": "kof",
+      "arti": "batuk",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "to rest",
+      "baca": "tu rést",
+      "arti": "beristirahat",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "healthy",
+      "baca": "HÉL-thi",
+      "arti": "sehat",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "pharmacy",
+      "baca": "FAR-me-si",
+      "arti": "apotek",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "wound",
+      "baca": "wuund",
+      "arti": "luka",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Dengarkan pengucapan lalu tirukan keras-keras."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a2",
+      "tema": "kesehatan",
+      "nama": "Inggris",
+      "lang": "en-US"
+    }
+  ],
+  "jumlahSoal": 8
+}

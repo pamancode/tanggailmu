@@ -1,0 +1,166 @@
+{
+  "judul": "My Hobby",
+  "ikon": "🎨",
+  "menit": 15,
+  "ringkasan": "Menyebutkan hobi dalam bahasa Inggris.",
+  "tujuan": [
+    "Menyebutkan hobi dalam bahasa Inggris",
+    "Menanyakan hobi teman"
+  ],
+  "langkah": [
+    {
+      "jenis": "frasa",
+      "asing": "What is your hobby?",
+      "baca": "wot iz yor HO-bi?",
+      "arti": "Apa hobimu?",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "My hobby is reading.",
+      "baca": "mai HO-bi iz RII-ding",
+      "arti": "Hobi saya membaca.",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "reading",
+      "baca": "RII-ding",
+      "arti": "membaca",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "swimming",
+      "baca": "SWI-ming",
+      "arti": "berenang",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "drawing",
+      "baca": "DRO-ing",
+      "arti": "menggambar",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "singing",
+      "baca": "SING-ing",
+      "arti": "bernyanyi",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "dancing",
+      "baca": "DÉN-sing",
+      "arti": "menari",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "cooking",
+      "baca": "KU-king",
+      "arti": "memasak",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "fishing",
+      "baca": "FI-sying",
+      "arti": "memancing",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "cycling",
+      "baca": "SAI-kling",
+      "arti": "bersepeda",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "playing football",
+      "baca": "PLÉI-ing FUT-bool",
+      "arti": "bermain sepak bola",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "gardening",
+      "baca": "GAR-de-ning",
+      "arti": "berkebun",
+      "lang": "en-US"
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"My hobby is swimming\" artinya…",
+      "pilihan": [
+        "Hobi saya berenang",
+        "Hobi saya membaca",
+        "Saya tidak bisa berenang",
+        "Hobi saya memancing"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Menyebutkan hobi dalam bahasa Inggris."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "reading",
+          "membaca"
+        ],
+        [
+          "swimming",
+          "berenang"
+        ],
+        [
+          "drawing",
+          "menggambar"
+        ],
+        [
+          "singing",
+          "bernyanyi"
+        ],
+        [
+          "dancing",
+          "menari"
+        ],
+        [
+          "cooking",
+          "memasak"
+        ],
+        [
+          "fishing",
+          "memancing"
+        ],
+        [
+          "cycling",
+          "bersepeda"
+        ],
+        [
+          "playing football",
+          "bermain sepak bola"
+        ],
+        [
+          "gardening",
+          "berkebun"
+        ]
+      ],
+      "tanyaB": [
+        "Arti \"{a}\" adalah…",
+        "\"{a}\" dalam bahasa Indonesia adalah…"
+      ],
+      "tanyaA": [
+        "Bahasa Inggris dari \"{b}\" adalah…"
+      ],
+      "tanpaSuara": true
+    }
+  ],
+  "jumlahSoal": 6
+}

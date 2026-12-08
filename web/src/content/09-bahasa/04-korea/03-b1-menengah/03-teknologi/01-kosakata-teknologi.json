@@ -1,0 +1,103 @@
+{
+  "judul": "Teknologi Sehari-hari",
+  "ikon": "💻",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨컴퓨터⁩, ⁨휴대폰⁩, ⁨비밀번호⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"teknologi sehari-hari\" dalam bahasa Korea",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Korea"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "💻 Teknologi Sehari-hari",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "컴퓨터",
+      "baca": "keompyuteo",
+      "arti": "komputer",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "휴대폰",
+      "baca": "hyudaepon",
+      "arti": "ponsel",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "비밀번호",
+      "baca": "bimilbeonho",
+      "arti": "kata sandi",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "다운로드하다",
+      "baca": "daunrodeuhada",
+      "arti": "mengunduh",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "화면",
+      "baca": "hwamyeon",
+      "arti": "layar",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "메시지",
+      "baca": "mesiji",
+      "arti": "pesan",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "앱",
+      "baca": "aep",
+      "arti": "aplikasi",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "보내다",
+      "baca": "bonaeda",
+      "arti": "mengirim",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "저장하다",
+      "baca": "jeojanghada",
+      "arti": "menyimpan",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "인터넷",
+      "baca": "inteonet",
+      "arti": "internet",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Hangeul bisa dikuasai dalam beberapa hari: 14 konsonan dan 10 vokal dasar."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "b1",
+      "tema": "teknologi",
+      "nama": "Korea",
+      "lang": "ko-KR"
+    }
+  ],
+  "jumlahSoal": 8
+}

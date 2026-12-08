@@ -1,0 +1,592 @@
+{
+  "permainan": [
+    {
+      "id": "auto-hujan",
+      "jenis": "hujan",
+      "judul": "Hujan Jawaban",
+      "ikon": "🌧️",
+      "keterangan": "Tangkap jawaban yang benar sebelum jatuh!",
+      "resep": [
+        {
+          "jenis": "anggaran"
+        },
+        {
+          "jenis": "persen"
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "uang"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "dana darurat",
+              "tabungan untuk kejadian tak terduga, idealnya 3–6 bulan pengeluaran"
+            ],
+            [
+              "asuransi",
+              "perlindungan risiko dengan membayar premi"
+            ],
+            [
+              "investasi",
+              "menanamkan uang agar nilainya bertambah di masa depan"
+            ],
+            [
+              "inflasi",
+              "kenaikan harga yang membuat nilai uang turun"
+            ],
+            [
+              "diversifikasi",
+              "menyebar investasi ke beberapa jenis aset"
+            ],
+            [
+              "bunga majemuk",
+              "bunga yang dihitung dari pokok ditambah bunga sebelumnya"
+            ]
+          ],
+          "tanyaB": [
+            "{a} adalah…"
+          ],
+          "tanyaA": [
+            "Istilah untuk {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "OJK (Otoritas Jasa Keuangan)",
+              "mengawasi lembaga jasa keuangan dan memberi izin usaha"
+            ],
+            [
+              "LPS (Lembaga Penjamin Simpanan)",
+              "menjamin simpanan nasabah bank"
+            ],
+            [
+              "Bank Indonesia",
+              "bank sentral yang menjaga nilai rupiah"
+            ],
+            [
+              "BPJS Kesehatan",
+              "jaminan kesehatan nasional"
+            ]
+          ],
+          "tanyaB": [
+            "Peran {a} adalah…"
+          ],
+          "tanyaA": [
+            "Lembaga yang berperan {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "aman finansial",
+          "benar": [
+            "Investasi yang menjanjikan untung tetap sangat tinggi tanpa risiko patut dicurigai sebagai penipuan.",
+            "Cek izin pinjaman online dan investasi di situs resmi OJK.",
+            "Jangan membagikan kode OTP kepada siapa pun.",
+            "Dana darurat sebaiknya mudah dicairkan.",
+            "Semakin tinggi potensi imbal hasil, umumnya semakin tinggi risikonya.",
+            "Cicilan utang sebaiknya tidak melebihi sekitar sepertiga penghasilan."
+          ],
+          "salah": [
+            "Investasi dengan untung 10% per hari pasti aman.",
+            "Kode OTP boleh diberikan ke petugas yang menelepon.",
+            "Pinjaman online ilegal aman karena prosesnya cepat.",
+            "Dana darurat sebaiknya disimpan di aset yang sulit dicairkan.",
+            "Investasi tanpa risiko pasti memberi untung besar.",
+            "Meminjam untuk menutup utang lain adalah cara aman keluar dari utang."
+          ]
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "digital"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "phishing",
+              "penipuan berupa pesan/situs palsu untuk mencuri data login"
+            ],
+            [
+              "malware",
+              "program jahat yang merusak atau mencuri data"
+            ],
+            [
+              "ransomware",
+              "program jahat yang mengunci data lalu meminta tebusan"
+            ],
+            [
+              "autentikasi dua faktor (2FA)",
+              "verifikasi tambahan selain kata sandi"
+            ],
+            [
+              "hoaks",
+              "informasi palsu yang sengaja disebarkan"
+            ],
+            [
+              "social engineering",
+              "manipulasi psikologis agar korban memberikan data rahasia"
+            ],
+            [
+              "jejak digital",
+              "rekam aktivitas kita di internet yang sulit dihapus"
+            ]
+          ],
+          "tanyaB": [
+            "{a} adalah…"
+          ],
+          "tanyaA": [
+            "Istilah untuk {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Bu4h!Mangga#2024",
+              "kuat"
+            ],
+            [
+              "T3rbang_Ke-Bulan!",
+              "kuat"
+            ],
+            [
+              "123456",
+              "lemah"
+            ],
+            [
+              "password",
+              "lemah"
+            ],
+            [
+              "tanggallahir1990",
+              "lemah"
+            ],
+            [
+              "qwerty",
+              "lemah"
+            ]
+          ],
+          "tanyaB": [
+            "Kata sandi \"{a}\" termasuk…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "keamanan digital",
+          "benar": [
+            "Gunakan kata sandi berbeda untuk setiap akun penting.",
+            "Aktifkan autentikasi dua faktor.",
+            "Perbarui aplikasi dan sistem operasi secara berkala.",
+            "Periksa alamat situs sebelum memasukkan kata sandi.",
+            "Cek kebenaran berita dari beberapa sumber tepercaya sebelum membagikannya.",
+            "Jangan memasang aplikasi dari sumber yang tidak jelas."
+          ],
+          "salah": [
+            "Memakai satu kata sandi untuk semua akun itu aman.",
+            "Tautan hadiah dari nomor tak dikenal pasti aman diklik.",
+            "Kode OTP boleh dibagikan ke teman dekat.",
+            "Wi-Fi publik aman untuk membuka mobile banking tanpa perlindungan.",
+            "Berita viral pasti benar.",
+            "Pembaruan aplikasi sebaiknya selalu ditunda selamanya."
+          ]
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "kerja"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "CV (curriculum vitae)",
+              "ringkasan data diri, pendidikan, pengalaman, dan keterampilan"
+            ],
+            [
+              "surat lamaran",
+              "surat yang menyatakan minat melamar posisi tertentu"
+            ],
+            [
+              "portofolio",
+              "kumpulan contoh hasil karya"
+            ],
+            [
+              "surat referensi",
+              "surat rekomendasi dari atasan atau dosen"
+            ],
+            [
+              "wawancara kerja",
+              "tanya jawab untuk menilai kecocokan pelamar"
+            ],
+            [
+              "psikotes",
+              "tes untuk mengukur kemampuan berpikir dan kepribadian"
+            ]
+          ],
+          "tanyaB": [
+            "{a} adalah…"
+          ],
+          "tanyaA": [
+            "Dokumen/tahap yang berupa {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Situation",
+              "situasi atau latar belakang masalah"
+            ],
+            [
+              "Task",
+              "tugas atau tanggung jawabmu"
+            ],
+            [
+              "Action",
+              "tindakan yang kamu lakukan"
+            ],
+            [
+              "Result",
+              "hasil dari tindakanmu"
+            ]
+          ],
+          "tanyaB": [
+            "Dalam metode STAR, \"{a}\" berarti…"
+          ],
+          "tanyaA": [
+            "Dalam metode STAR, {b} disebut…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "melamar kerja",
+          "benar": [
+            "Sesuaikan CV dengan lowongan yang dilamar.",
+            "Datang wawancara 10–15 menit lebih awal.",
+            "Pelajari profil perusahaan sebelum wawancara.",
+            "Jawab pertanyaan wawancara dengan jujur dan disertai contoh.",
+            "Lowongan yang meminta biaya pendaftaran patut dicurigai sebagai penipuan.",
+            "Kirim ucapan terima kasih setelah wawancara."
+          ],
+          "salah": [
+            "Melebih-lebihkan pengalaman di CV dengan data palsu itu wajar.",
+            "Datang terlambat ke wawancara tidak masalah.",
+            "Lowongan resmi biasanya meminta transfer uang pendaftaran.",
+            "Menjelekkan atasan lama saat wawancara memberi kesan baik.",
+            "Satu CV yang sama tanpa diubah pasti cocok untuk semua lowongan.",
+            "Tidak perlu tahu apa pun tentang perusahaan sebelum wawancara."
+          ]
+        },
+        {
+          "jenis": "kosakata"
+        }
+      ]
+    },
+    {
+      "id": "auto-kilat-literasi-keuangan",
+      "jenis": "kilat",
+      "judul": "Kuis Kilat Literasi Keuangan",
+      "ikon": "⚡",
+      "keterangan": "60 detik · combo · rekor",
+      "resep": [
+        {
+          "jenis": "anggaran"
+        },
+        {
+          "jenis": "persen"
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "uang"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "dana darurat",
+              "tabungan untuk kejadian tak terduga, idealnya 3–6 bulan pengeluaran"
+            ],
+            [
+              "asuransi",
+              "perlindungan risiko dengan membayar premi"
+            ],
+            [
+              "investasi",
+              "menanamkan uang agar nilainya bertambah di masa depan"
+            ],
+            [
+              "inflasi",
+              "kenaikan harga yang membuat nilai uang turun"
+            ],
+            [
+              "diversifikasi",
+              "menyebar investasi ke beberapa jenis aset"
+            ],
+            [
+              "bunga majemuk",
+              "bunga yang dihitung dari pokok ditambah bunga sebelumnya"
+            ]
+          ],
+          "tanyaB": [
+            "{a} adalah…"
+          ],
+          "tanyaA": [
+            "Istilah untuk {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "OJK (Otoritas Jasa Keuangan)",
+              "mengawasi lembaga jasa keuangan dan memberi izin usaha"
+            ],
+            [
+              "LPS (Lembaga Penjamin Simpanan)",
+              "menjamin simpanan nasabah bank"
+            ],
+            [
+              "Bank Indonesia",
+              "bank sentral yang menjaga nilai rupiah"
+            ],
+            [
+              "BPJS Kesehatan",
+              "jaminan kesehatan nasional"
+            ]
+          ],
+          "tanyaB": [
+            "Peran {a} adalah…"
+          ],
+          "tanyaA": [
+            "Lembaga yang berperan {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "aman finansial",
+          "benar": [
+            "Investasi yang menjanjikan untung tetap sangat tinggi tanpa risiko patut dicurigai sebagai penipuan.",
+            "Cek izin pinjaman online dan investasi di situs resmi OJK.",
+            "Jangan membagikan kode OTP kepada siapa pun.",
+            "Dana darurat sebaiknya mudah dicairkan.",
+            "Semakin tinggi potensi imbal hasil, umumnya semakin tinggi risikonya.",
+            "Cicilan utang sebaiknya tidak melebihi sekitar sepertiga penghasilan."
+          ],
+          "salah": [
+            "Investasi dengan untung 10% per hari pasti aman.",
+            "Kode OTP boleh diberikan ke petugas yang menelepon.",
+            "Pinjaman online ilegal aman karena prosesnya cepat.",
+            "Dana darurat sebaiknya disimpan di aset yang sulit dicairkan.",
+            "Investasi tanpa risiko pasti memberi untung besar.",
+            "Meminjam untuk menutup utang lain adalah cara aman keluar dari utang."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "auto-kilat-literasi-digital",
+      "jenis": "kilat",
+      "judul": "Kuis Kilat Literasi Digital",
+      "ikon": "⚡",
+      "keterangan": "60 detik · combo · rekor",
+      "resep": [
+        {
+          "jenis": "fakta",
+          "kelompok": "digital"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "phishing",
+              "penipuan berupa pesan/situs palsu untuk mencuri data login"
+            ],
+            [
+              "malware",
+              "program jahat yang merusak atau mencuri data"
+            ],
+            [
+              "ransomware",
+              "program jahat yang mengunci data lalu meminta tebusan"
+            ],
+            [
+              "autentikasi dua faktor (2FA)",
+              "verifikasi tambahan selain kata sandi"
+            ],
+            [
+              "hoaks",
+              "informasi palsu yang sengaja disebarkan"
+            ],
+            [
+              "social engineering",
+              "manipulasi psikologis agar korban memberikan data rahasia"
+            ],
+            [
+              "jejak digital",
+              "rekam aktivitas kita di internet yang sulit dihapus"
+            ]
+          ],
+          "tanyaB": [
+            "{a} adalah…"
+          ],
+          "tanyaA": [
+            "Istilah untuk {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Bu4h!Mangga#2024",
+              "kuat"
+            ],
+            [
+              "T3rbang_Ke-Bulan!",
+              "kuat"
+            ],
+            [
+              "123456",
+              "lemah"
+            ],
+            [
+              "password",
+              "lemah"
+            ],
+            [
+              "tanggallahir1990",
+              "lemah"
+            ],
+            [
+              "qwerty",
+              "lemah"
+            ]
+          ],
+          "tanyaB": [
+            "Kata sandi \"{a}\" termasuk…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "keamanan digital",
+          "benar": [
+            "Gunakan kata sandi berbeda untuk setiap akun penting.",
+            "Aktifkan autentikasi dua faktor.",
+            "Perbarui aplikasi dan sistem operasi secara berkala.",
+            "Periksa alamat situs sebelum memasukkan kata sandi.",
+            "Cek kebenaran berita dari beberapa sumber tepercaya sebelum membagikannya.",
+            "Jangan memasang aplikasi dari sumber yang tidak jelas."
+          ],
+          "salah": [
+            "Memakai satu kata sandi untuk semua akun itu aman.",
+            "Tautan hadiah dari nomor tak dikenal pasti aman diklik.",
+            "Kode OTP boleh dibagikan ke teman dekat.",
+            "Wi-Fi publik aman untuk membuka mobile banking tanpa perlindungan.",
+            "Berita viral pasti benar.",
+            "Pembaruan aplikasi sebaiknya selalu ditunda selamanya."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "auto-kilat-dunia-kerja",
+      "jenis": "kilat",
+      "judul": "Kuis Kilat Siap Kerja",
+      "ikon": "⚡",
+      "keterangan": "60 detik · combo · rekor",
+      "resep": [
+        {
+          "jenis": "fakta",
+          "kelompok": "kerja"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "CV (curriculum vitae)",
+              "ringkasan data diri, pendidikan, pengalaman, dan keterampilan"
+            ],
+            [
+              "surat lamaran",
+              "surat yang menyatakan minat melamar posisi tertentu"
+            ],
+            [
+              "portofolio",
+              "kumpulan contoh hasil karya"
+            ],
+            [
+              "surat referensi",
+              "surat rekomendasi dari atasan atau dosen"
+            ],
+            [
+              "wawancara kerja",
+              "tanya jawab untuk menilai kecocokan pelamar"
+            ],
+            [
+              "psikotes",
+              "tes untuk mengukur kemampuan berpikir dan kepribadian"
+            ]
+          ],
+          "tanyaB": [
+            "{a} adalah…"
+          ],
+          "tanyaA": [
+            "Dokumen/tahap yang berupa {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Situation",
+              "situasi atau latar belakang masalah"
+            ],
+            [
+              "Task",
+              "tugas atau tanggung jawabmu"
+            ],
+            [
+              "Action",
+              "tindakan yang kamu lakukan"
+            ],
+            [
+              "Result",
+              "hasil dari tindakanmu"
+            ]
+          ],
+          "tanyaB": [
+            "Dalam metode STAR, \"{a}\" berarti…"
+          ],
+          "tanyaA": [
+            "Dalam metode STAR, {b} disebut…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "melamar kerja",
+          "benar": [
+            "Sesuaikan CV dengan lowongan yang dilamar.",
+            "Datang wawancara 10–15 menit lebih awal.",
+            "Pelajari profil perusahaan sebelum wawancara.",
+            "Jawab pertanyaan wawancara dengan jujur dan disertai contoh.",
+            "Lowongan yang meminta biaya pendaftaran patut dicurigai sebagai penipuan.",
+            "Kirim ucapan terima kasih setelah wawancara."
+          ],
+          "salah": [
+            "Melebih-lebihkan pengalaman di CV dengan data palsu itu wajar.",
+            "Datang terlambat ke wawancara tidak masalah.",
+            "Lowongan resmi biasanya meminta transfer uang pendaftaran.",
+            "Menjelekkan atasan lama saat wawancara memberi kesan baik.",
+            "Satu CV yang sama tanpa diubah pasti cocok untuk semua lowongan.",
+            "Tidak perlu tahu apa pun tentang perusahaan sebelum wawancara."
+          ]
+        },
+        {
+          "jenis": "kosakata"
+        }
+      ]
+    }
+  ]
+}

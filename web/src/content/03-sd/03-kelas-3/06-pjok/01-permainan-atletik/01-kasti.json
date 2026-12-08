@@ -1,0 +1,96 @@
+{
+  "judul": "Permainan Bola Kecil: Kasti",
+  "ikon": "🥎",
+  "menit": 5,
+  "ringkasan": "Memukul, melempar, dan menangkap bola dalam permainan kasti.",
+  "tujuan": [
+    "Melakukan gerak dasar memukul, melempar, dan menangkap",
+    "Bermain kasti dengan sportif"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Gerak dasar kasti",
+      "butir": [
+        "Memukul bola dengan kayu pemukul",
+        "Melempar bola ke teman satu regu",
+        "Menangkap bola dengan dua tangan",
+        "Berlari ke tiang hinggap"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "Selalu perhatikan teman di sekitar saat mengayunkan pemukul."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Alat untuk memukul bola dalam kasti disebut…",
+      "pilihan": [
+        "kayu pemukul",
+        "raket",
+        "tongkat golf",
+        "sepatu"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Memukul, melempar, dan menangkap bola dalam permainan kasti."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "kasti",
+          "kayu pemukul dan bola kecil"
+        ],
+        [
+          "bulu tangkis",
+          "raket dan kok"
+        ],
+        [
+          "tenis meja",
+          "bet dan bola pingpong"
+        ],
+        [
+          "sepak bola",
+          "bola besar dan gawang"
+        ],
+        [
+          "bola basket",
+          "bola basket dan ring"
+        ],
+        [
+          "bola voli",
+          "bola voli dan net"
+        ]
+      ],
+      "tanyaB": [
+        "Alat utama permainan {a} adalah…"
+      ],
+      "tanyaA": [
+        "Permainan yang memakai {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "permainan kasti",
+      "benar": [
+        "Kasti dimainkan oleh dua regu.",
+        "Bola kasti dipukul dengan kayu pemukul.",
+        "Pemain berlari ke tiang hinggap setelah memukul.",
+        "Bola ditangkap dengan dua tangan agar tidak lepas.",
+        "Kasti termasuk permainan bola kecil."
+      ],
+      "salah": [
+        "Kasti dimainkan oleh satu orang saja.",
+        "Bola kasti dipukul dengan raket.",
+        "Kasti termasuk permainan bola besar.",
+        "Pemain kasti tidak boleh berlari.",
+        "Bola kasti ditendang ke gawang."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

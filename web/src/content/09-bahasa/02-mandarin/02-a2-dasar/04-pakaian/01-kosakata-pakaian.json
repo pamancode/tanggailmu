@@ -1,0 +1,103 @@
+{
+  "judul": "Pakaian",
+  "ikon": "👕",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨衬衫⁩, ⁨裤子⁩, ⁨鞋⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"pakaian\" dalam bahasa Mandarin",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Mandarin"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "👕 Pakaian",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "衬衫",
+      "baca": "chènshān",
+      "arti": "kemeja",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "裤子",
+      "baca": "kùzi",
+      "arti": "celana",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "鞋",
+      "baca": "xié",
+      "arti": "sepatu",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "帽子",
+      "baca": "màozi",
+      "arti": "topi",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "裙子",
+      "baca": "qúnzi",
+      "arti": "rok",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "夹克",
+      "baca": "jiákè",
+      "arti": "jaket",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "袜子",
+      "baca": "wàzi",
+      "arti": "kaus kaki",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "连衣裙",
+      "baca": "liányīqún",
+      "arti": "gaun",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "穿",
+      "baca": "chuān",
+      "arti": "memakai (pakaian)",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "尺码",
+      "baca": "chǐmǎ",
+      "arti": "ukuran",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Hafalkan pinyin dan nadanya bersama hanzi-nya."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a2",
+      "tema": "pakaian",
+      "nama": "Mandarin",
+      "lang": "zh-CN"
+    }
+  ],
+  "jumlahSoal": 8
+}

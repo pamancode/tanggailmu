@@ -1,0 +1,150 @@
+{
+  "menit": 7,
+  "latihan": [],
+  "jumlahSoal": 10,
+  "judul": "Debit dan Kredit",
+  "ikon": "📒",
+  "ringkasan": "Aturan pencatatan jurnal.",
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Bertambah dicatat di…",
+      "butir": [
+        "Aset & Beban → Debit",
+        "Kewajiban, Modal & Pendapatan → Kredit"
+      ]
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "akuntansi"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "kas",
+          "aset (harta)"
+        ],
+        [
+          "piutang usaha",
+          "aset (harta)"
+        ],
+        [
+          "peralatan",
+          "aset (harta)"
+        ],
+        [
+          "perlengkapan",
+          "aset (harta)"
+        ],
+        [
+          "utang usaha",
+          "liabilitas (kewajiban)"
+        ],
+        [
+          "utang bank",
+          "liabilitas (kewajiban)"
+        ],
+        [
+          "modal pemilik",
+          "ekuitas (modal)"
+        ],
+        [
+          "pendapatan jasa",
+          "pendapatan"
+        ],
+        [
+          "beban gaji",
+          "beban"
+        ],
+        [
+          "beban sewa",
+          "beban"
+        ]
+      ],
+      "tanyaB": [
+        "Akun {a} termasuk kelompok…"
+      ],
+      "tanyaA": [
+        "Contoh akun {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "aset bertambah",
+          "debit"
+        ],
+        [
+          "aset berkurang",
+          "kredit"
+        ],
+        [
+          "liabilitas bertambah",
+          "kredit"
+        ],
+        [
+          "liabilitas berkurang",
+          "debit"
+        ],
+        [
+          "modal bertambah",
+          "kredit"
+        ],
+        [
+          "modal berkurang",
+          "debit"
+        ],
+        [
+          "pendapatan bertambah",
+          "kredit"
+        ],
+        [
+          "beban bertambah",
+          "debit"
+        ]
+      ],
+      "tanyaB": [
+        "Jika {a}, akun itu dicatat di sisi…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "membeli peralatan secara tunai",
+          "Peralatan (D), Kas (K)"
+        ],
+        [
+          "menerima pendapatan jasa tunai",
+          "Kas (D), Pendapatan Jasa (K)"
+        ],
+        [
+          "membayar gaji karyawan",
+          "Beban Gaji (D), Kas (K)"
+        ],
+        [
+          "pemilik menyetor modal tunai",
+          "Kas (D), Modal (K)"
+        ],
+        [
+          "membeli perlengkapan secara kredit",
+          "Perlengkapan (D), Utang Usaha (K)"
+        ],
+        [
+          "membayar utang usaha",
+          "Utang Usaha (D), Kas (K)"
+        ]
+      ],
+      "tanyaB": [
+        "Jurnal untuk transaksi \"{a}\" adalah…"
+      ]
+    }
+  ],
+  "tujuan": [
+    "Menentukan sisi debit atau kredit suatu akun"
+  ]
+}

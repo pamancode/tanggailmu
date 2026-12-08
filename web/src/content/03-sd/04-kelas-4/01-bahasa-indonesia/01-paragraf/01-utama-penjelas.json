@@ -1,0 +1,168 @@
+{
+  "judul": "Kalimat Utama dan Kalimat Penjelas",
+  "ikon": "🔎",
+  "menit": 6,
+  "ringkasan": "Kalimat utama memuat ide pokok; kalimat penjelas menerangkannya.",
+  "tujuan": [
+    "Menunjukkan kalimat utama dan kalimat penjelas",
+    "Menentukan letak kalimat utama"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Dua jenis kalimat",
+      "isi": "Kalimat utama berisi ide pokok paragraf. Kalimat penjelas memberi keterangan, contoh, atau alasan untuk kalimat utama."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "(1) Lingkungan sekolah kami asri. (2) Banyak pohon rindang di halaman. (3) Taman bunga tertata rapi. (4) Udaranya sejuk.\n\nKalimat utama: (1). Kalimat penjelas: (2), (3), (4)."
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Letak kalimat utama",
+      "butir": [
+        "Di awal paragraf → paragraf deduktif",
+        "Di akhir paragraf → paragraf induktif",
+        "Di awal dan akhir → paragraf campuran"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Kalimat yang berisi ide pokok disebut kalimat…",
+      "pilihan": [
+        "utama",
+        "penjelas",
+        "tanya",
+        "seru"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Kalimat utama memuat ide pokok; kalimat penjelas menerangkannya."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Lingkungan sekolah kami asri.",
+          "kalimat utama"
+        ],
+        [
+          "Banyak pohon rindang di halaman.",
+          "kalimat penjelas"
+        ],
+        [
+          "Taman bunga tertata rapi.",
+          "kalimat penjelas"
+        ],
+        [
+          "Udaranya sejuk.",
+          "kalimat penjelas"
+        ]
+      ],
+      "tanyaB": [
+        "Pada paragraf \"Lingkungan sekolah kami asri. Banyak pohon rindang di halaman. Taman bunga tertata rapi. Udaranya sejuk.\", kalimat \"{a}\" adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Kebun Paman ditanami cabai, tomat, dan terong. Ada juga pohon mangga di sudut kebun. Jadi, kebun Paman ditanami berbagai tanaman.",
+          "paragraf induktif (kalimat utama di akhir)"
+        ],
+        [
+          "Kucingku sangat manja. Ia suka tidur di pangkuanku. Ia selalu mengeong minta dielus.",
+          "paragraf deduktif (kalimat utama di awal)"
+        ],
+        [
+          "Membaca itu penting. Membaca menambah pengetahuan. Membaca juga melatih daya pikir. Karena itu, membaca sangat penting.",
+          "paragraf campuran (kalimat utama di awal dan akhir)"
+        ],
+        [
+          "Pasar itu selalu ramai. Pedagang berjualan sejak subuh. Pembeli datang silih berganti.",
+          "paragraf deduktif (kalimat utama di awal)"
+        ],
+        [
+          "Andi bangun pagi. Ia membersihkan kamar. Ia membantu ibu menyapu. Andi memang anak yang rajin.",
+          "paragraf induktif (kalimat utama di akhir)"
+        ]
+      ],
+      "tanyaB": [
+        "Paragraf \"{a}\" termasuk…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "kalimat utama dan penjelas",
+      "benar": [
+        "Kalimat utama memuat ide pokok.",
+        "Satu paragraf memiliki satu kalimat utama.",
+        "Kalimat penjelas mendukung kalimat utama.",
+        "Paragraf deduktif diawali kalimat utama.",
+        "Paragraf induktif diakhiri kalimat utama."
+      ],
+      "salah": [
+        "Kalimat penjelas memuat ide pokok.",
+        "Satu paragraf harus memiliki tiga kalimat utama.",
+        "Paragraf induktif diawali kalimat utama.",
+        "Kalimat penjelas tidak berhubungan dengan kalimat utama.",
+        "Paragraf deduktif diakhiri kalimat utama."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Lingkungan sekolah kami asri. Banyak pohon rindang di halaman. Udaranya sejuk.",
+          "Lingkungan sekolah kami asri."
+        ],
+        [
+          "Kucingku sangat manja. Ia suka tidur di pangkuanku. Ia selalu minta dielus.",
+          "Kucingku sangat manja."
+        ],
+        [
+          "Pasar itu selalu ramai. Pedagang berjualan sejak subuh. Pembeli datang silih berganti.",
+          "Pasar itu selalu ramai."
+        ],
+        [
+          "Andi bangun pagi. Ia membersihkan kamar. Ia membantu ibu menyapu. Andi memang anak yang rajin.",
+          "Andi memang anak yang rajin."
+        ],
+        [
+          "Bayam mengandung zat besi. Wortel kaya vitamin A. Tomat kaya vitamin C. Jadi, sayuran sangat bermanfaat bagi tubuh.",
+          "Jadi, sayuran sangat bermanfaat bagi tubuh."
+        ],
+        [
+          "Desa Sukamaju sangat subur. Sawahnya hijau membentang. Hasil panennya selalu melimpah.",
+          "Desa Sukamaju sangat subur."
+        ]
+      ],
+      "tanyaB": [
+        "Kalimat utama paragraf \"{a}\" adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "paragraf",
+      "benar": [
+        "Paragraf terdiri atas kalimat utama dan kalimat penjelas.",
+        "Baris pertama paragraf biasanya ditulis menjorok ke dalam.",
+        "Semua kalimat dalam satu paragraf membahas hal yang sama.",
+        "Kalimat utama bersifat umum.",
+        "Kalimat penjelas bersifat lebih khusus atau rinci."
+      ],
+      "salah": [
+        "Satu paragraf boleh membahas banyak hal yang tidak berhubungan.",
+        "Kalimat utama bersifat paling rinci.",
+        "Paragraf tidak memerlukan kalimat utama.",
+        "Kalimat penjelas selalu berupa pertanyaan.",
+        "Paragraf hanya boleh terdiri atas satu kata."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

@@ -1,0 +1,90 @@
+{
+  "judul": "Tekstur: Kasar dan Halus",
+  "ikon": "🪵",
+  "menit": 5,
+  "ringkasan": "Tekstur adalah sifat permukaan benda yang bisa diraba.",
+  "tujuan": [
+    "Membedakan tekstur kasar dan halus",
+    "Membuat gosokan tekstur (frottage)"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Apa itu tekstur?",
+      "isi": "Tekstur adalah sifat permukaan benda: kasar atau halus. Kita bisa merasakannya dengan meraba."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Gosokan tekstur",
+      "isi": "Letakkan kertas di atas daun atau koin, lalu gosok dengan krayon miring. Teksturnya akan tercetak!"
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Permukaan kaca jendela teksturnya…",
+      "pilihan": [
+        "halus",
+        "kasar",
+        "berduri",
+        "berbulu"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Tekstur adalah sifat permukaan benda yang bisa diraba."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "kertas amplas",
+          "kasar"
+        ],
+        [
+          "kulit durian",
+          "kasar"
+        ],
+        [
+          "batu bata",
+          "kasar"
+        ],
+        [
+          "kulit kayu pohon",
+          "kasar"
+        ],
+        [
+          "parutan kelapa",
+          "kasar"
+        ],
+        [
+          "kaca jendela",
+          "halus"
+        ],
+        [
+          "kain sutra",
+          "halus"
+        ],
+        [
+          "kulit apel",
+          "halus"
+        ],
+        [
+          "permukaan keramik",
+          "halus"
+        ],
+        [
+          "kertas HVS",
+          "halus"
+        ]
+      ],
+      "tanyaB": [
+        "Tekstur {a} terasa…"
+      ],
+      "tanyaA": [
+        "Benda yang teksturnya {b} adalah…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

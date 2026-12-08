@@ -1,0 +1,135 @@
+{
+  "judul": "Bekerja Sama di Rumah dan Sekolah",
+  "ikon": "🤝",
+  "menit": 6,
+  "ringkasan": "Gotong royong artinya bekerja bersama-sama agar pekerjaan cepat selesai.",
+  "tujuan": [
+    "Menjelaskan arti gotong royong",
+    "Memberi contoh kerja sama"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Gotong royong",
+      "isi": "Gotong royong artinya mengerjakan sesuatu bersama-sama. Pekerjaan berat menjadi ringan."
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Contoh",
+      "butir": [
+        "Piket kelas bersama",
+        "Membersihkan rumah bersama keluarga",
+        "Kerja bakti di lingkungan"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "\"Berat sama dipikul, ringan sama dijinjing.\""
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Gotong royong artinya…",
+      "pilihan": [
+        "bekerja bersama-sama",
+        "bekerja sendirian",
+        "bermain sendiri",
+        "tidur siang"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Gotong royong artinya bekerja bersama-sama agar pekerjaan cepat selesai."
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Contoh gotong royong di sekolah adalah…",
+      "pilihan": [
+        "piket kelas bersama",
+        "mencontek",
+        "berkelahi",
+        "pulang lebih dulu"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Gotong royong artinya bekerja bersama-sama agar pekerjaan cepat selesai."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "pernyataan",
+      "topik": "gotong royong",
+      "benar": [
+        "Piket kelas bersama.",
+        "Kerja bakti membersihkan lingkungan.",
+        "Membersihkan rumah bersama keluarga.",
+        "Membantu teman membawa barang berat.",
+        "Mengerjakan tugas kelompok bersama.",
+        "Menanam pohon bersama warga."
+      ],
+      "salah": [
+        "Membiarkan teman piket sendirian.",
+        "Pulang saat kerja bakti dimulai.",
+        "Hanya menonton teman bekerja.",
+        "Tidak mau ikut tugas kelompok.",
+        "Merusak hasil kerja teman.",
+        "Menyuruh orang lain bekerja sendiri."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Piket kelas bersama.",
+          "sikap yang baik"
+        ],
+        [
+          "Kerja bakti membersihkan lingkungan.",
+          "sikap yang baik"
+        ],
+        [
+          "Membersihkan rumah bersama keluarga.",
+          "sikap yang baik"
+        ],
+        [
+          "Membantu teman membawa barang berat.",
+          "sikap yang baik"
+        ],
+        [
+          "Mengerjakan tugas kelompok bersama.",
+          "sikap yang baik"
+        ],
+        [
+          "Menanam pohon bersama warga.",
+          "sikap yang baik"
+        ],
+        [
+          "Membiarkan teman piket sendirian.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Pulang saat kerja bakti dimulai.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Hanya menonton teman bekerja.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Tidak mau ikut tugas kelompok.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Merusak hasil kerja teman.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Menyuruh orang lain bekerja sendiri.",
+          "sikap yang tidak baik"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" termasuk…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

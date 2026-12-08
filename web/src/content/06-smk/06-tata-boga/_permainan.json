@@ -1,0 +1,160 @@
+{
+  "permainan": [
+    {
+      "id": "auto-hujan",
+      "jenis": "hujan",
+      "judul": "Hujan Jawaban",
+      "ikon": "🌧️",
+      "keterangan": "Tangkap jawaban yang benar sebelum jatuh!",
+      "resep": [
+        {
+          "jenis": "fakta",
+          "kelompok": "boga"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "merebus (boiling)",
+              "memasak dalam air mendidih"
+            ],
+            [
+              "mengukus (steaming)",
+              "memasak dengan uap air panas"
+            ],
+            [
+              "menggoreng (deep frying)",
+              "memasak dalam minyak banyak hingga bahan terendam"
+            ],
+            [
+              "menumis (sautéing)",
+              "memasak dengan sedikit minyak sambil diaduk"
+            ],
+            [
+              "memanggang (baking)",
+              "memasak dengan udara panas di dalam oven"
+            ],
+            [
+              "membakar (grilling)",
+              "memasak di atas sumber panas langsung"
+            ],
+            [
+              "blanching",
+              "merebus sebentar lalu langsung didinginkan di air es"
+            ]
+          ],
+          "tanyaB": [
+            "Teknik {a} adalah…"
+          ],
+          "tanyaA": [
+            "Teknik {b} disebut…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "higiene dan sanitasi dapur",
+          "benar": [
+            "Cuci tangan dengan sabun sebelum mengolah makanan.",
+            "Talenan untuk daging mentah dipisah dari talenan sayur siap makan.",
+            "Makanan matang disimpan dalam keadaan tertutup.",
+            "Rambut diikat dan memakai penutup kepala saat memasak.",
+            "Bakteri berkembang cepat pada suhu 5–60°C (zona bahaya).",
+            "Bahan yang masuk lebih dulu dipakai lebih dulu (FIFO)."
+          ],
+          "salah": [
+            "Satu talenan boleh dipakai untuk daging mentah lalu langsung untuk buah tanpa dicuci.",
+            "Makanan matang boleh dibiarkan terbuka seharian.",
+            "Juru masak boleh bekerja saat sedang diare.",
+            "Suhu 5–60°C adalah suhu paling aman menyimpan makanan lama.",
+            "Memasak tidak perlu cuci tangan jika memakai celemek.",
+            "Bahan terbaru selalu dipakai lebih dulu."
+          ]
+        },
+        {
+          "jenis": "resep-skala"
+        },
+        {
+          "jenis": "persen"
+        }
+      ]
+    },
+    {
+      "id": "auto-kilat-dasar-boga",
+      "jenis": "kilat",
+      "judul": "Kuis Kilat Dasar Tata Boga",
+      "ikon": "⚡",
+      "keterangan": "60 detik · combo · rekor",
+      "resep": [
+        {
+          "jenis": "fakta",
+          "kelompok": "boga"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "merebus (boiling)",
+              "memasak dalam air mendidih"
+            ],
+            [
+              "mengukus (steaming)",
+              "memasak dengan uap air panas"
+            ],
+            [
+              "menggoreng (deep frying)",
+              "memasak dalam minyak banyak hingga bahan terendam"
+            ],
+            [
+              "menumis (sautéing)",
+              "memasak dengan sedikit minyak sambil diaduk"
+            ],
+            [
+              "memanggang (baking)",
+              "memasak dengan udara panas di dalam oven"
+            ],
+            [
+              "membakar (grilling)",
+              "memasak di atas sumber panas langsung"
+            ],
+            [
+              "blanching",
+              "merebus sebentar lalu langsung didinginkan di air es"
+            ]
+          ],
+          "tanyaB": [
+            "Teknik {a} adalah…"
+          ],
+          "tanyaA": [
+            "Teknik {b} disebut…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "higiene dan sanitasi dapur",
+          "benar": [
+            "Cuci tangan dengan sabun sebelum mengolah makanan.",
+            "Talenan untuk daging mentah dipisah dari talenan sayur siap makan.",
+            "Makanan matang disimpan dalam keadaan tertutup.",
+            "Rambut diikat dan memakai penutup kepala saat memasak.",
+            "Bakteri berkembang cepat pada suhu 5–60°C (zona bahaya).",
+            "Bahan yang masuk lebih dulu dipakai lebih dulu (FIFO)."
+          ],
+          "salah": [
+            "Satu talenan boleh dipakai untuk daging mentah lalu langsung untuk buah tanpa dicuci.",
+            "Makanan matang boleh dibiarkan terbuka seharian.",
+            "Juru masak boleh bekerja saat sedang diare.",
+            "Suhu 5–60°C adalah suhu paling aman menyimpan makanan lama.",
+            "Memasak tidak perlu cuci tangan jika memakai celemek.",
+            "Bahan terbaru selalu dipakai lebih dulu."
+          ]
+        },
+        {
+          "jenis": "resep-skala"
+        },
+        {
+          "jenis": "persen"
+        }
+      ]
+    }
+  ]
+}

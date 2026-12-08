@@ -1,0 +1,55 @@
+{
+  "judul": "Past Perfect",
+  "ikon": "🧩",
+  "menit": 8,
+  "ringkasan": "had + verb 3 untuk kejadian yang terjadi lebih dulu sebelum kejadian lampau l…",
+  "tujuan": [
+    "Memahami: Past Perfect",
+    "Menjawab 2 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "had + verb 3 untuk kejadian yang terjadi lebih dulu sebelum kejadian lampau lain."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "When I arrived, the film had already started.\nShe had never flown before that trip."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "By the time we got there, the party ___.",
+      "pilihan": [
+        "had finished",
+        "finished",
+        "has finished",
+        "was finish"
+      ],
+      "jawaban": 0,
+      "penjelasan": "had + verb 3 untuk kejadian yang terjadi lebih dulu sebelum kejadian lampau lain.",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "He was hungry because he ___ breakfast.",
+      "pilihan": [
+        "hadn't eaten",
+        "didn't eaten",
+        "hasn't eat",
+        "not ate"
+      ],
+      "jawaban": 0,
+      "penjelasan": "had + verb 3 untuk kejadian yang terjadi lebih dulu sebelum kejadian lampau lain.",
+      "tanpaSuara": true
+    }
+  ]
+}

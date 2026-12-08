@@ -1,0 +1,2670 @@
+{
+  "kamus": [
+    {
+      "id": "halo",
+      "asing": "你好",
+      "baca": "nǐ hǎo",
+      "tema": "salam",
+      "level": "a1"
+    },
+    {
+      "id": "terima kasih",
+      "asing": "谢谢",
+      "baca": "xièxie",
+      "tema": "salam",
+      "level": "a1"
+    },
+    {
+      "id": "sama-sama",
+      "asing": "不客气",
+      "baca": "bú kèqi",
+      "tema": "salam",
+      "level": "a1"
+    },
+    {
+      "id": "maaf",
+      "asing": "对不起",
+      "baca": "duìbuqǐ",
+      "tema": "salam",
+      "level": "a1"
+    },
+    {
+      "id": "sampai jumpa",
+      "asing": "再见",
+      "baca": "zàijiàn",
+      "tema": "salam",
+      "level": "a1"
+    },
+    {
+      "id": "nama saya ...",
+      "asing": "我叫...",
+      "baca": "wǒ jiào ...",
+      "tema": "salam",
+      "level": "a1"
+    },
+    {
+      "id": "selamat pagi",
+      "asing": "早上好",
+      "baca": "zǎoshang hǎo",
+      "tema": "salam",
+      "level": "a1"
+    },
+    {
+      "id": "apa kabar?",
+      "asing": "你好吗?",
+      "baca": "nǐ hǎo ma?",
+      "tema": "salam",
+      "level": "a1"
+    },
+    {
+      "id": "saya",
+      "asing": "我",
+      "baca": "wǒ",
+      "tema": "salam",
+      "level": "a1"
+    },
+    {
+      "id": "kamu",
+      "asing": "你",
+      "baca": "nǐ",
+      "tema": "salam",
+      "level": "a1"
+    },
+    {
+      "id": "satu",
+      "asing": "一",
+      "baca": "yī",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "dua",
+      "asing": "二",
+      "baca": "èr",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "tiga",
+      "asing": "三",
+      "baca": "sān",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "empat",
+      "asing": "四",
+      "baca": "sì",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "lima",
+      "asing": "五",
+      "baca": "wǔ",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "enam",
+      "asing": "六",
+      "baca": "liù",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "tujuh",
+      "asing": "七",
+      "baca": "qī",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "delapan",
+      "asing": "八",
+      "baca": "bā",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "sembilan",
+      "asing": "九",
+      "baca": "jiǔ",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "sepuluh",
+      "asing": "十",
+      "baca": "shí",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "ayah",
+      "asing": "爸爸",
+      "baca": "bàba",
+      "tema": "keluarga",
+      "level": "a1"
+    },
+    {
+      "id": "ibu",
+      "asing": "妈妈",
+      "baca": "māma",
+      "tema": "keluarga",
+      "level": "a1"
+    },
+    {
+      "id": "kakak laki-laki",
+      "asing": "哥哥",
+      "baca": "gēge",
+      "tema": "keluarga",
+      "level": "a1"
+    },
+    {
+      "id": "kakak perempuan",
+      "asing": "姐姐",
+      "baca": "jiějie",
+      "tema": "keluarga",
+      "level": "a1"
+    },
+    {
+      "id": "adik laki-laki",
+      "asing": "弟弟",
+      "baca": "dìdi",
+      "tema": "keluarga",
+      "level": "a1"
+    },
+    {
+      "id": "adik perempuan",
+      "asing": "妹妹",
+      "baca": "mèimei",
+      "tema": "keluarga",
+      "level": "a1"
+    },
+    {
+      "id": "teman",
+      "asing": "朋友",
+      "baca": "péngyou",
+      "tema": "keluarga",
+      "level": "a1"
+    },
+    {
+      "id": "guru",
+      "asing": "老师",
+      "baca": "lǎoshī",
+      "tema": "keluarga",
+      "level": "a1"
+    },
+    {
+      "id": "murid",
+      "asing": "学生",
+      "baca": "xuésheng",
+      "tema": "keluarga",
+      "level": "a1"
+    },
+    {
+      "id": "orang",
+      "asing": "人",
+      "baca": "rén",
+      "tema": "keluarga",
+      "level": "a1"
+    },
+    {
+      "id": "merah",
+      "asing": "红色",
+      "baca": "hóngsè",
+      "tema": "warna",
+      "level": "a1"
+    },
+    {
+      "id": "biru",
+      "asing": "蓝色",
+      "baca": "lánsè",
+      "tema": "warna",
+      "level": "a1"
+    },
+    {
+      "id": "kuning",
+      "asing": "黄色",
+      "baca": "huángsè",
+      "tema": "warna",
+      "level": "a1"
+    },
+    {
+      "id": "hijau",
+      "asing": "绿色",
+      "baca": "lǜsè",
+      "tema": "warna",
+      "level": "a1"
+    },
+    {
+      "id": "putih",
+      "asing": "白色",
+      "baca": "báisè",
+      "tema": "warna",
+      "level": "a1"
+    },
+    {
+      "id": "hitam",
+      "asing": "黑色",
+      "baca": "hēisè",
+      "tema": "warna",
+      "level": "a1"
+    },
+    {
+      "id": "oranye",
+      "asing": "橙色",
+      "baca": "chéngsè",
+      "tema": "warna",
+      "level": "a1"
+    },
+    {
+      "id": "ungu",
+      "asing": "紫色",
+      "baca": "zǐsè",
+      "tema": "warna",
+      "level": "a1"
+    },
+    {
+      "id": "cokelat",
+      "asing": "棕色",
+      "baca": "zōngsè",
+      "tema": "warna",
+      "level": "a1"
+    },
+    {
+      "id": "abu-abu",
+      "asing": "灰色",
+      "baca": "huīsè",
+      "tema": "warna",
+      "level": "a1"
+    },
+    {
+      "id": "Senin",
+      "asing": "星期一",
+      "baca": "xīngqīyī",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "Selasa",
+      "asing": "星期二",
+      "baca": "xīngqī'èr",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "Rabu",
+      "asing": "星期三",
+      "baca": "xīngqīsān",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "Kamis",
+      "asing": "星期四",
+      "baca": "xīngqīsì",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "Jumat",
+      "asing": "星期五",
+      "baca": "xīngqīwǔ",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "Sabtu",
+      "asing": "星期六",
+      "baca": "xīngqīliù",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "hari Minggu",
+      "asing": "星期天",
+      "baca": "xīngqītiān",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "pagi",
+      "asing": "早上",
+      "baca": "zǎoshang",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "malam",
+      "asing": "晚上",
+      "baca": "wǎnshang",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "minggu (7 hari)",
+      "asing": "星期",
+      "baca": "xīngqī",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "jam (60 menit)",
+      "asing": "小时",
+      "baca": "xiǎoshí",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "kepala",
+      "asing": "头",
+      "baca": "tóu",
+      "tema": "tubuh",
+      "level": "a1"
+    },
+    {
+      "id": "mata",
+      "asing": "眼睛",
+      "baca": "yǎnjing",
+      "tema": "tubuh",
+      "level": "a1"
+    },
+    {
+      "id": "telinga",
+      "asing": "耳朵",
+      "baca": "ěrduo",
+      "tema": "tubuh",
+      "level": "a1"
+    },
+    {
+      "id": "hidung",
+      "asing": "鼻子",
+      "baca": "bízi",
+      "tema": "tubuh",
+      "level": "a1"
+    },
+    {
+      "id": "mulut",
+      "asing": "嘴",
+      "baca": "zuǐ",
+      "tema": "tubuh",
+      "level": "a1"
+    },
+    {
+      "id": "tangan",
+      "asing": "手",
+      "baca": "shǒu",
+      "tema": "tubuh",
+      "level": "a1"
+    },
+    {
+      "id": "kaki",
+      "asing": "脚",
+      "baca": "jiǎo",
+      "tema": "tubuh",
+      "level": "a1"
+    },
+    {
+      "id": "rambut",
+      "asing": "头发",
+      "baca": "tóufa",
+      "tema": "tubuh",
+      "level": "a1"
+    },
+    {
+      "id": "gigi",
+      "asing": "牙齿",
+      "baca": "yáchǐ",
+      "tema": "tubuh",
+      "level": "a1"
+    },
+    {
+      "id": "perut",
+      "asing": "肚子",
+      "baca": "dùzi",
+      "tema": "tubuh",
+      "level": "a1"
+    },
+    {
+      "id": "kucing",
+      "asing": "猫",
+      "baca": "māo",
+      "tema": "hewan",
+      "level": "a1"
+    },
+    {
+      "id": "anjing",
+      "asing": "狗",
+      "baca": "gǒu",
+      "tema": "hewan",
+      "level": "a1"
+    },
+    {
+      "id": "burung",
+      "asing": "鸟",
+      "baca": "niǎo",
+      "tema": "hewan",
+      "level": "a1"
+    },
+    {
+      "id": "ikan",
+      "asing": "鱼",
+      "baca": "yú",
+      "tema": "hewan",
+      "level": "a1"
+    },
+    {
+      "id": "sapi",
+      "asing": "牛",
+      "baca": "niú",
+      "tema": "hewan",
+      "level": "a1"
+    },
+    {
+      "id": "kuda",
+      "asing": "马",
+      "baca": "mǎ",
+      "tema": "hewan",
+      "level": "a1"
+    },
+    {
+      "id": "ayam",
+      "asing": "鸡",
+      "baca": "jī",
+      "tema": "hewan",
+      "level": "a1"
+    },
+    {
+      "id": "gajah",
+      "asing": "大象",
+      "baca": "dàxiàng",
+      "tema": "hewan",
+      "level": "a1"
+    },
+    {
+      "id": "monyet",
+      "asing": "猴子",
+      "baca": "hóuzi",
+      "tema": "hewan",
+      "level": "a1"
+    },
+    {
+      "id": "harimau",
+      "asing": "老虎",
+      "baca": "lǎohǔ",
+      "tema": "hewan",
+      "level": "a1"
+    },
+    {
+      "id": "rumah",
+      "asing": "房子",
+      "baca": "fángzi",
+      "tema": "rumah",
+      "level": "a1"
+    },
+    {
+      "id": "kamar",
+      "asing": "房间",
+      "baca": "fángjiān",
+      "tema": "rumah",
+      "level": "a1"
+    },
+    {
+      "id": "pintu",
+      "asing": "门",
+      "baca": "mén",
+      "tema": "rumah",
+      "level": "a1"
+    },
+    {
+      "id": "jendela",
+      "asing": "窗户",
+      "baca": "chuānghu",
+      "tema": "rumah",
+      "level": "a1"
+    },
+    {
+      "id": "meja",
+      "asing": "桌子",
+      "baca": "zhuōzi",
+      "tema": "rumah",
+      "level": "a1"
+    },
+    {
+      "id": "kursi",
+      "asing": "椅子",
+      "baca": "yǐzi",
+      "tema": "rumah",
+      "level": "a1"
+    },
+    {
+      "id": "tempat tidur",
+      "asing": "床",
+      "baca": "chuáng",
+      "tema": "rumah",
+      "level": "a1"
+    },
+    {
+      "id": "dapur",
+      "asing": "厨房",
+      "baca": "chúfáng",
+      "tema": "rumah",
+      "level": "a1"
+    },
+    {
+      "id": "kamar mandi",
+      "asing": "浴室",
+      "baca": "yùshì",
+      "tema": "rumah",
+      "level": "a1"
+    },
+    {
+      "id": "lampu",
+      "asing": "灯",
+      "baca": "dēng",
+      "tema": "rumah",
+      "level": "a1"
+    },
+    {
+      "id": "buku",
+      "asing": "书",
+      "baca": "shū",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "pena",
+      "asing": "笔",
+      "baca": "bǐ",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "pensil",
+      "asing": "铅笔",
+      "baca": "qiānbǐ",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "tas",
+      "asing": "书包",
+      "baca": "shūbāo",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "sekolah",
+      "asing": "学校",
+      "baca": "xuéxiào",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "ruang kelas",
+      "asing": "教室",
+      "baca": "jiàoshì",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "penghapus",
+      "asing": "橡皮",
+      "baca": "xiàngpí",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "pelajaran",
+      "asing": "课",
+      "baca": "kè",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "pekerjaan rumah (PR)",
+      "asing": "作业",
+      "baca": "zuòyè",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "kertas",
+      "asing": "纸",
+      "baca": "zhǐ",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "makan",
+      "asing": "吃",
+      "baca": "chī",
+      "tema": "kerja-dasar",
+      "level": "a1"
+    },
+    {
+      "id": "minum",
+      "asing": "喝",
+      "baca": "hē",
+      "tema": "kerja-dasar",
+      "level": "a1"
+    },
+    {
+      "id": "tidur",
+      "asing": "睡觉",
+      "baca": "shuìjiào",
+      "tema": "kerja-dasar",
+      "level": "a1"
+    },
+    {
+      "id": "pergi",
+      "asing": "去",
+      "baca": "qù",
+      "tema": "kerja-dasar",
+      "level": "a1"
+    },
+    {
+      "id": "datang",
+      "asing": "来",
+      "baca": "lái",
+      "tema": "kerja-dasar",
+      "level": "a1"
+    },
+    {
+      "id": "melihat",
+      "asing": "看",
+      "baca": "kàn",
+      "tema": "kerja-dasar",
+      "level": "a1"
+    },
+    {
+      "id": "mendengar",
+      "asing": "听",
+      "baca": "tīng",
+      "tema": "kerja-dasar",
+      "level": "a1"
+    },
+    {
+      "id": "berbicara",
+      "asing": "说",
+      "baca": "shuō",
+      "tema": "kerja-dasar",
+      "level": "a1"
+    },
+    {
+      "id": "membaca",
+      "asing": "读",
+      "baca": "dú",
+      "tema": "kerja-dasar",
+      "level": "a1"
+    },
+    {
+      "id": "menulis",
+      "asing": "写",
+      "baca": "xiě",
+      "tema": "kerja-dasar",
+      "level": "a1"
+    },
+    {
+      "id": "besar",
+      "asing": "大",
+      "baca": "dà",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "kecil",
+      "asing": "小",
+      "baca": "xiǎo",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "panjang",
+      "asing": "长",
+      "baca": "cháng",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "pendek",
+      "asing": "短",
+      "baca": "duǎn",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "panas (cuaca)",
+      "asing": "热",
+      "baca": "rè",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "dingin (cuaca)",
+      "asing": "冷",
+      "baca": "lěng",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "baru",
+      "asing": "新",
+      "baca": "xīn",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "lama, tua (barang)",
+      "asing": "旧",
+      "baca": "jiù",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "cantik",
+      "asing": "漂亮",
+      "baca": "piàoliang",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "mudah",
+      "asing": "容易",
+      "baca": "róngyì",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "sulit",
+      "asing": "难",
+      "baca": "nán",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "nasi",
+      "asing": "米饭",
+      "baca": "mǐfàn",
+      "tema": "makanan",
+      "level": "a2"
+    },
+    {
+      "id": "mi",
+      "asing": "面条",
+      "baca": "miàntiáo",
+      "tema": "makanan",
+      "level": "a2"
+    },
+    {
+      "id": "air",
+      "asing": "水",
+      "baca": "shuǐ",
+      "tema": "makanan",
+      "level": "a2"
+    },
+    {
+      "id": "teh",
+      "asing": "茶",
+      "baca": "chá",
+      "tema": "makanan",
+      "level": "a2"
+    },
+    {
+      "id": "makan",
+      "asing": "吃",
+      "baca": "chī",
+      "tema": "makanan",
+      "level": "a2"
+    },
+    {
+      "id": "minum",
+      "asing": "喝",
+      "baca": "hē",
+      "tema": "makanan",
+      "level": "a2"
+    },
+    {
+      "id": "enak",
+      "asing": "好吃",
+      "baca": "hǎochī",
+      "tema": "makanan",
+      "level": "a2"
+    },
+    {
+      "id": "lapar",
+      "asing": "饿",
+      "baca": "è",
+      "tema": "makanan",
+      "level": "a2"
+    },
+    {
+      "id": "restoran",
+      "asing": "饭馆",
+      "baca": "fànguǎn",
+      "tema": "makanan",
+      "level": "a2"
+    },
+    {
+      "id": "buah",
+      "asing": "水果",
+      "baca": "shuǐguǒ",
+      "tema": "makanan",
+      "level": "a2"
+    },
+    {
+      "id": "hari ini",
+      "asing": "今天",
+      "baca": "jīntiān",
+      "tema": "waktu",
+      "level": "a2"
+    },
+    {
+      "id": "besok",
+      "asing": "明天",
+      "baca": "míngtiān",
+      "tema": "waktu",
+      "level": "a2"
+    },
+    {
+      "id": "kemarin",
+      "asing": "昨天",
+      "baca": "zuótiān",
+      "tema": "waktu",
+      "level": "a2"
+    },
+    {
+      "id": "sekarang",
+      "asing": "现在",
+      "baca": "xiànzài",
+      "tema": "waktu",
+      "level": "a2"
+    },
+    {
+      "id": "pukul (jam berapa)",
+      "asing": "点",
+      "baca": "diǎn",
+      "tema": "waktu",
+      "level": "a2"
+    },
+    {
+      "id": "belajar",
+      "asing": "学习",
+      "baca": "xuéxí",
+      "tema": "waktu",
+      "level": "a2"
+    },
+    {
+      "id": "bekerja",
+      "asing": "工作",
+      "baca": "gōngzuò",
+      "tema": "waktu",
+      "level": "a2"
+    },
+    {
+      "id": "tidur",
+      "asing": "睡觉",
+      "baca": "shuìjiào",
+      "tema": "waktu",
+      "level": "a2"
+    },
+    {
+      "id": "pergi",
+      "asing": "去",
+      "baca": "qù",
+      "tema": "waktu",
+      "level": "a2"
+    },
+    {
+      "id": "pulang ke rumah",
+      "asing": "回家",
+      "baca": "huí jiā",
+      "tema": "waktu",
+      "level": "a2"
+    },
+    {
+      "id": "berapa harganya?",
+      "asing": "多少钱?",
+      "baca": "duōshao qián?",
+      "tema": "belanja",
+      "level": "a2"
+    },
+    {
+      "id": "mahal",
+      "asing": "贵",
+      "baca": "guì",
+      "tema": "belanja",
+      "level": "a2"
+    },
+    {
+      "id": "murah",
+      "asing": "便宜",
+      "baca": "piányi",
+      "tema": "belanja",
+      "level": "a2"
+    },
+    {
+      "id": "membeli",
+      "asing": "买",
+      "baca": "mǎi",
+      "tema": "belanja",
+      "level": "a2"
+    },
+    {
+      "id": "menjual",
+      "asing": "卖",
+      "baca": "mài",
+      "tema": "belanja",
+      "level": "a2"
+    },
+    {
+      "id": "uang",
+      "asing": "钱",
+      "baca": "qián",
+      "tema": "belanja",
+      "level": "a2"
+    },
+    {
+      "id": "toko",
+      "asing": "商店",
+      "baca": "shāngdiàn",
+      "tema": "belanja",
+      "level": "a2"
+    },
+    {
+      "id": "besar",
+      "asing": "大",
+      "baca": "dà",
+      "tema": "belanja",
+      "level": "a2"
+    },
+    {
+      "id": "kecil",
+      "asing": "小",
+      "baca": "xiǎo",
+      "tema": "belanja",
+      "level": "a2"
+    },
+    {
+      "id": "mau",
+      "asing": "要",
+      "baca": "yào",
+      "tema": "belanja",
+      "level": "a2"
+    },
+    {
+      "id": "kemeja",
+      "asing": "衬衫",
+      "baca": "chènshān",
+      "tema": "pakaian",
+      "level": "a2"
+    },
+    {
+      "id": "celana",
+      "asing": "裤子",
+      "baca": "kùzi",
+      "tema": "pakaian",
+      "level": "a2"
+    },
+    {
+      "id": "sepatu",
+      "asing": "鞋",
+      "baca": "xié",
+      "tema": "pakaian",
+      "level": "a2"
+    },
+    {
+      "id": "topi",
+      "asing": "帽子",
+      "baca": "màozi",
+      "tema": "pakaian",
+      "level": "a2"
+    },
+    {
+      "id": "rok",
+      "asing": "裙子",
+      "baca": "qúnzi",
+      "tema": "pakaian",
+      "level": "a2"
+    },
+    {
+      "id": "jaket",
+      "asing": "夹克",
+      "baca": "jiákè",
+      "tema": "pakaian",
+      "level": "a2"
+    },
+    {
+      "id": "kaus kaki",
+      "asing": "袜子",
+      "baca": "wàzi",
+      "tema": "pakaian",
+      "level": "a2"
+    },
+    {
+      "id": "gaun",
+      "asing": "连衣裙",
+      "baca": "liányīqún",
+      "tema": "pakaian",
+      "level": "a2"
+    },
+    {
+      "id": "memakai (pakaian)",
+      "asing": "穿",
+      "baca": "chuān",
+      "tema": "pakaian",
+      "level": "a2"
+    },
+    {
+      "id": "ukuran",
+      "asing": "尺码",
+      "baca": "chǐmǎ",
+      "tema": "pakaian",
+      "level": "a2"
+    },
+    {
+      "id": "cuaca",
+      "asing": "天气",
+      "baca": "tiānqì",
+      "tema": "cuaca",
+      "level": "a2"
+    },
+    {
+      "id": "hujan",
+      "asing": "雨",
+      "baca": "yǔ",
+      "tema": "cuaca",
+      "level": "a2"
+    },
+    {
+      "id": "matahari",
+      "asing": "太阳",
+      "baca": "tàiyáng",
+      "tema": "cuaca",
+      "level": "a2"
+    },
+    {
+      "id": "awan",
+      "asing": "云",
+      "baca": "yún",
+      "tema": "cuaca",
+      "level": "a2"
+    },
+    {
+      "id": "angin",
+      "asing": "风",
+      "baca": "fēng",
+      "tema": "cuaca",
+      "level": "a2"
+    },
+    {
+      "id": "salju",
+      "asing": "雪",
+      "baca": "xuě",
+      "tema": "cuaca",
+      "level": "a2"
+    },
+    {
+      "id": "cerah",
+      "asing": "晴天",
+      "baca": "qíngtiān",
+      "tema": "cuaca",
+      "level": "a2"
+    },
+    {
+      "id": "berawan",
+      "asing": "多云",
+      "baca": "duōyún",
+      "tema": "cuaca",
+      "level": "a2"
+    },
+    {
+      "id": "badai",
+      "asing": "暴风雨",
+      "baca": "bàofēngyǔ",
+      "tema": "cuaca",
+      "level": "a2"
+    },
+    {
+      "id": "suhu",
+      "asing": "温度",
+      "baca": "wēndù",
+      "tema": "cuaca",
+      "level": "a2"
+    },
+    {
+      "id": "bus",
+      "asing": "公共汽车",
+      "baca": "gōnggòng qìchē",
+      "tema": "kota",
+      "level": "a2"
+    },
+    {
+      "id": "kereta",
+      "asing": "火车",
+      "baca": "huǒchē",
+      "tema": "kota",
+      "level": "a2"
+    },
+    {
+      "id": "mobil",
+      "asing": "汽车",
+      "baca": "qìchē",
+      "tema": "kota",
+      "level": "a2"
+    },
+    {
+      "id": "sepeda",
+      "asing": "自行车",
+      "baca": "zìxíngchē",
+      "tema": "kota",
+      "level": "a2"
+    },
+    {
+      "id": "rumah sakit",
+      "asing": "医院",
+      "baca": "yīyuàn",
+      "tema": "kota",
+      "level": "a2"
+    },
+    {
+      "id": "bank",
+      "asing": "银行",
+      "baca": "yínháng",
+      "tema": "kota",
+      "level": "a2"
+    },
+    {
+      "id": "taman",
+      "asing": "公园",
+      "baca": "gōngyuán",
+      "tema": "kota",
+      "level": "a2"
+    },
+    {
+      "id": "jalan raya",
+      "asing": "街",
+      "baca": "jiē",
+      "tema": "kota",
+      "level": "a2"
+    },
+    {
+      "id": "jembatan",
+      "asing": "桥",
+      "baca": "qiáo",
+      "tema": "kota",
+      "level": "a2"
+    },
+    {
+      "id": "sakit",
+      "asing": "生病",
+      "baca": "shēngbìng",
+      "tema": "kesehatan",
+      "level": "a2"
+    },
+    {
+      "id": "dokter",
+      "asing": "医生",
+      "baca": "yīshēng",
+      "tema": "kesehatan",
+      "level": "a2"
+    },
+    {
+      "id": "obat",
+      "asing": "药",
+      "baca": "yào",
+      "tema": "kesehatan",
+      "level": "a2"
+    },
+    {
+      "id": "demam",
+      "asing": "发烧",
+      "baca": "fāshāo",
+      "tema": "kesehatan",
+      "level": "a2"
+    },
+    {
+      "id": "sakit kepala",
+      "asing": "头疼",
+      "baca": "tóuténg",
+      "tema": "kesehatan",
+      "level": "a2"
+    },
+    {
+      "id": "batuk",
+      "asing": "咳嗽",
+      "baca": "késou",
+      "tema": "kesehatan",
+      "level": "a2"
+    },
+    {
+      "id": "beristirahat",
+      "asing": "休息",
+      "baca": "xiūxi",
+      "tema": "kesehatan",
+      "level": "a2"
+    },
+    {
+      "id": "sehat",
+      "asing": "健康",
+      "baca": "jiànkāng",
+      "tema": "kesehatan",
+      "level": "a2"
+    },
+    {
+      "id": "apotek",
+      "asing": "药店",
+      "baca": "yàodiàn",
+      "tema": "kesehatan",
+      "level": "a2"
+    },
+    {
+      "id": "luka",
+      "asing": "伤口",
+      "baca": "shāngkǒu",
+      "tema": "kesehatan",
+      "level": "a2"
+    },
+    {
+      "id": "musik",
+      "asing": "音乐",
+      "baca": "yīnyuè",
+      "tema": "hobi",
+      "level": "a2"
+    },
+    {
+      "id": "olahraga",
+      "asing": "运动",
+      "baca": "yùndòng",
+      "tema": "hobi",
+      "level": "a2"
+    },
+    {
+      "id": "menyanyi",
+      "asing": "唱歌",
+      "baca": "chànggē",
+      "tema": "hobi",
+      "level": "a2"
+    },
+    {
+      "id": "menari",
+      "asing": "跳舞",
+      "baca": "tiàowǔ",
+      "tema": "hobi",
+      "level": "a2"
+    },
+    {
+      "id": "berenang",
+      "asing": "游泳",
+      "baca": "yóuyǒng",
+      "tema": "hobi",
+      "level": "a2"
+    },
+    {
+      "id": "memasak",
+      "asing": "做饭",
+      "baca": "zuòfàn",
+      "tema": "hobi",
+      "level": "a2"
+    },
+    {
+      "id": "film",
+      "asing": "电影",
+      "baca": "diànyǐng",
+      "tema": "hobi",
+      "level": "a2"
+    },
+    {
+      "id": "menggambar",
+      "asing": "画画",
+      "baca": "huàhuà",
+      "tema": "hobi",
+      "level": "a2"
+    },
+    {
+      "id": "sepak bola",
+      "asing": "足球",
+      "baca": "zúqiú",
+      "tema": "hobi",
+      "level": "a2"
+    },
+    {
+      "id": "bermain",
+      "asing": "玩",
+      "baca": "wán",
+      "tema": "hobi",
+      "level": "a2"
+    },
+    {
+      "id": "senang",
+      "asing": "高兴",
+      "baca": "gāoxìng",
+      "tema": "perasaan",
+      "level": "a2"
+    },
+    {
+      "id": "sedih",
+      "asing": "难过",
+      "baca": "nánguò",
+      "tema": "perasaan",
+      "level": "a2"
+    },
+    {
+      "id": "marah",
+      "asing": "生气",
+      "baca": "shēngqì",
+      "tema": "perasaan",
+      "level": "a2"
+    },
+    {
+      "id": "takut",
+      "asing": "害怕",
+      "baca": "hàipà",
+      "tema": "perasaan",
+      "level": "a2"
+    },
+    {
+      "id": "lelah",
+      "asing": "累",
+      "baca": "lèi",
+      "tema": "perasaan",
+      "level": "a2"
+    },
+    {
+      "id": "terkejut",
+      "asing": "惊讶",
+      "baca": "jīngyà",
+      "tema": "perasaan",
+      "level": "a2"
+    },
+    {
+      "id": "gugup",
+      "asing": "紧张",
+      "baca": "jǐnzhāng",
+      "tema": "perasaan",
+      "level": "a2"
+    },
+    {
+      "id": "bangga",
+      "asing": "骄傲",
+      "baca": "jiāo'ào",
+      "tema": "perasaan",
+      "level": "a2"
+    },
+    {
+      "id": "cinta",
+      "asing": "爱",
+      "baca": "ài",
+      "tema": "perasaan",
+      "level": "a2"
+    },
+    {
+      "id": "khawatir",
+      "asing": "担心",
+      "baca": "dānxīn",
+      "tema": "perasaan",
+      "level": "a2"
+    },
+    {
+      "id": "bandara",
+      "asing": "机场",
+      "baca": "jīchǎng",
+      "tema": "perjalanan",
+      "level": "b1"
+    },
+    {
+      "id": "tiket",
+      "asing": "票",
+      "baca": "piào",
+      "tema": "perjalanan",
+      "level": "b1"
+    },
+    {
+      "id": "hotel",
+      "asing": "酒店",
+      "baca": "jiǔdiàn",
+      "tema": "perjalanan",
+      "level": "b1"
+    },
+    {
+      "id": "paspor",
+      "asing": "护照",
+      "baca": "hùzhào",
+      "tema": "perjalanan",
+      "level": "b1"
+    },
+    {
+      "id": "kereta cepat",
+      "asing": "高铁",
+      "baca": "gāotiě",
+      "tema": "perjalanan",
+      "level": "b1"
+    },
+    {
+      "id": "berwisata",
+      "asing": "旅游",
+      "baca": "lǚyóu",
+      "tema": "perjalanan",
+      "level": "b1"
+    },
+    {
+      "id": "peta",
+      "asing": "地图",
+      "baca": "dìtú",
+      "tema": "perjalanan",
+      "level": "b1"
+    },
+    {
+      "id": "memesan",
+      "asing": "预订",
+      "baca": "yùdìng",
+      "tema": "perjalanan",
+      "level": "b1"
+    },
+    {
+      "id": "bagasi",
+      "asing": "行李",
+      "baca": "xíngli",
+      "tema": "perjalanan",
+      "level": "b1"
+    },
+    {
+      "id": "terlambat",
+      "asing": "晚点",
+      "baca": "wǎndiǎn",
+      "tema": "perjalanan",
+      "level": "b1"
+    },
+    {
+      "id": "perusahaan",
+      "asing": "公司",
+      "baca": "gōngsī",
+      "tema": "kerja",
+      "level": "b1"
+    },
+    {
+      "id": "rapat",
+      "asing": "开会",
+      "baca": "kāihuì",
+      "tema": "kerja",
+      "level": "b1"
+    },
+    {
+      "id": "rekan kerja",
+      "asing": "同事",
+      "baca": "tóngshì",
+      "tema": "kerja",
+      "level": "b1"
+    },
+    {
+      "id": "gaji",
+      "asing": "工资",
+      "baca": "gōngzī",
+      "tema": "kerja",
+      "level": "b1"
+    },
+    {
+      "id": "wawancara",
+      "asing": "面试",
+      "baca": "miànshì",
+      "tema": "kerja",
+      "level": "b1"
+    },
+    {
+      "id": "pengalaman",
+      "asing": "经验",
+      "baca": "jīngyàn",
+      "tema": "kerja",
+      "level": "b1"
+    },
+    {
+      "id": "manajer",
+      "asing": "经理",
+      "baca": "jīnglǐ",
+      "tema": "kerja",
+      "level": "b1"
+    },
+    {
+      "id": "lembur",
+      "asing": "加班",
+      "baca": "jiābān",
+      "tema": "kerja",
+      "level": "b1"
+    },
+    {
+      "id": "kantor",
+      "asing": "办公室",
+      "baca": "bàngōngshì",
+      "tema": "kerja",
+      "level": "b1"
+    },
+    {
+      "id": "pelanggan",
+      "asing": "客户",
+      "baca": "kèhù",
+      "tema": "kerja",
+      "level": "b1"
+    },
+    {
+      "id": "komputer",
+      "asing": "电脑",
+      "baca": "diànnǎo",
+      "tema": "teknologi",
+      "level": "b1"
+    },
+    {
+      "id": "ponsel",
+      "asing": "手机",
+      "baca": "shǒujī",
+      "tema": "teknologi",
+      "level": "b1"
+    },
+    {
+      "id": "kata sandi",
+      "asing": "密码",
+      "baca": "mìmǎ",
+      "tema": "teknologi",
+      "level": "b1"
+    },
+    {
+      "id": "mengunduh",
+      "asing": "下载",
+      "baca": "xiàzài",
+      "tema": "teknologi",
+      "level": "b1"
+    },
+    {
+      "id": "layar",
+      "asing": "屏幕",
+      "baca": "píngmù",
+      "tema": "teknologi",
+      "level": "b1"
+    },
+    {
+      "id": "pesan",
+      "asing": "信息",
+      "baca": "xìnxī",
+      "tema": "teknologi",
+      "level": "b1"
+    },
+    {
+      "id": "aplikasi",
+      "asing": "应用",
+      "baca": "yìngyòng",
+      "tema": "teknologi",
+      "level": "b1"
+    },
+    {
+      "id": "mengirim",
+      "asing": "发送",
+      "baca": "fāsòng",
+      "tema": "teknologi",
+      "level": "b1"
+    },
+    {
+      "id": "menyimpan",
+      "asing": "保存",
+      "baca": "bǎocún",
+      "tema": "teknologi",
+      "level": "b1"
+    },
+    {
+      "id": "internet",
+      "asing": "互联网",
+      "baca": "hùliánwǎng",
+      "tema": "teknologi",
+      "level": "b1"
+    },
+    {
+      "id": "gunung",
+      "asing": "山",
+      "baca": "shān",
+      "tema": "alam",
+      "level": "b1"
+    },
+    {
+      "id": "laut",
+      "asing": "海",
+      "baca": "hǎi",
+      "tema": "alam",
+      "level": "b1"
+    },
+    {
+      "id": "sungai",
+      "asing": "河",
+      "baca": "hé",
+      "tema": "alam",
+      "level": "b1"
+    },
+    {
+      "id": "hutan",
+      "asing": "森林",
+      "baca": "sēnlín",
+      "tema": "alam",
+      "level": "b1"
+    },
+    {
+      "id": "pantai",
+      "asing": "海滩",
+      "baca": "hǎitān",
+      "tema": "alam",
+      "level": "b1"
+    },
+    {
+      "id": "pohon",
+      "asing": "树",
+      "baca": "shù",
+      "tema": "alam",
+      "level": "b1"
+    },
+    {
+      "id": "bunga",
+      "asing": "花",
+      "baca": "huā",
+      "tema": "alam",
+      "level": "b1"
+    },
+    {
+      "id": "sampah",
+      "asing": "垃圾",
+      "baca": "lājī",
+      "tema": "alam",
+      "level": "b1"
+    },
+    {
+      "id": "polusi",
+      "asing": "污染",
+      "baca": "wūrǎn",
+      "tema": "alam",
+      "level": "b1"
+    },
+    {
+      "id": "mendaur ulang",
+      "asing": "回收",
+      "baca": "huíshōu",
+      "tema": "alam",
+      "level": "b1"
+    },
+    {
+      "id": "ramah",
+      "asing": "友好",
+      "baca": "yǒuhǎo",
+      "tema": "hubungan",
+      "level": "b1"
+    },
+    {
+      "id": "jujur",
+      "asing": "诚实",
+      "baca": "chéngshí",
+      "tema": "hubungan",
+      "level": "b1"
+    },
+    {
+      "id": "sabar",
+      "asing": "耐心",
+      "baca": "nàixīn",
+      "tema": "hubungan",
+      "level": "b1"
+    },
+    {
+      "id": "malas",
+      "asing": "懒",
+      "baca": "lǎn",
+      "tema": "hubungan",
+      "level": "b1"
+    },
+    {
+      "id": "rajin",
+      "asing": "勤奋",
+      "baca": "qínfèn",
+      "tema": "hubungan",
+      "level": "b1"
+    },
+    {
+      "id": "pemalu",
+      "asing": "害羞",
+      "baca": "hàixiū",
+      "tema": "hubungan",
+      "level": "b1"
+    },
+    {
+      "id": "menikah",
+      "asing": "结婚",
+      "baca": "jiéhūn",
+      "tema": "hubungan",
+      "level": "b1"
+    },
+    {
+      "id": "tetangga",
+      "asing": "邻居",
+      "baca": "línjū",
+      "tema": "hubungan",
+      "level": "b1"
+    },
+    {
+      "id": "memercayai",
+      "asing": "信任",
+      "baca": "xìnrèn",
+      "tema": "hubungan",
+      "level": "b1"
+    },
+    {
+      "id": "bertengkar",
+      "asing": "吵架",
+      "baca": "chǎojià",
+      "tema": "hubungan",
+      "level": "b1"
+    },
+    {
+      "id": "menurut saya",
+      "asing": "我认为",
+      "baca": "wǒ rènwéi",
+      "tema": "opini",
+      "level": "b2"
+    },
+    {
+      "id": "setuju",
+      "asing": "同意",
+      "baca": "tóngyì",
+      "tema": "opini",
+      "level": "b2"
+    },
+    {
+      "id": "tidak setuju",
+      "asing": "不同意",
+      "baca": "bù tóngyì",
+      "tema": "opini",
+      "level": "b2"
+    },
+    {
+      "id": "pertama",
+      "asing": "首先",
+      "baca": "shǒuxiān",
+      "tema": "opini",
+      "level": "b2"
+    },
+    {
+      "id": "selain itu",
+      "asing": "此外",
+      "baca": "cǐwài",
+      "tema": "opini",
+      "level": "b2"
+    },
+    {
+      "id": "namun",
+      "asing": "然而",
+      "baca": "rán'ér",
+      "tema": "opini",
+      "level": "b2"
+    },
+    {
+      "id": "oleh karena itu",
+      "asing": "因此",
+      "baca": "yīncǐ",
+      "tema": "opini",
+      "level": "b2"
+    },
+    {
+      "id": "contohnya",
+      "asing": "例如",
+      "baca": "lìrú",
+      "tema": "opini",
+      "level": "b2"
+    },
+    {
+      "id": "kesimpulannya",
+      "asing": "总之",
+      "baca": "zǒngzhī",
+      "tema": "opini",
+      "level": "b2"
+    },
+    {
+      "id": "pendapat",
+      "asing": "意见",
+      "baca": "yìjiàn",
+      "tema": "opini",
+      "level": "b2"
+    },
+    {
+      "id": "pemerintah",
+      "asing": "政府",
+      "baca": "zhèngfǔ",
+      "tema": "masyarakat",
+      "level": "b2"
+    },
+    {
+      "id": "ekonomi",
+      "asing": "经济",
+      "baca": "jīngjì",
+      "tema": "masyarakat",
+      "level": "b2"
+    },
+    {
+      "id": "lingkungan",
+      "asing": "环境",
+      "baca": "huánjìng",
+      "tema": "masyarakat",
+      "level": "b2"
+    },
+    {
+      "id": "pendidikan",
+      "asing": "教育",
+      "baca": "jiàoyù",
+      "tema": "masyarakat",
+      "level": "b2"
+    },
+    {
+      "id": "teknologi",
+      "asing": "科技",
+      "baca": "kējì",
+      "tema": "masyarakat",
+      "level": "b2"
+    },
+    {
+      "id": "kesehatan",
+      "asing": "健康",
+      "baca": "jiànkāng",
+      "tema": "masyarakat",
+      "level": "b2"
+    },
+    {
+      "id": "masalah",
+      "asing": "问题",
+      "baca": "wèntí",
+      "tema": "masyarakat",
+      "level": "b2"
+    },
+    {
+      "id": "perkembangan",
+      "asing": "发展",
+      "baca": "fāzhǎn",
+      "tema": "masyarakat",
+      "level": "b2"
+    },
+    {
+      "id": "budaya",
+      "asing": "文化",
+      "baca": "wénhuà",
+      "tema": "masyarakat",
+      "level": "b2"
+    },
+    {
+      "id": "berita",
+      "asing": "新闻",
+      "baca": "xīnwén",
+      "tema": "masyarakat",
+      "level": "b2"
+    },
+    {
+      "id": "uang",
+      "asing": "钱",
+      "baca": "qián",
+      "tema": "keuangan",
+      "level": "b2"
+    },
+    {
+      "id": "tabungan",
+      "asing": "存款",
+      "baca": "cúnkuǎn",
+      "tema": "keuangan",
+      "level": "b2"
+    },
+    {
+      "id": "pinjaman",
+      "asing": "贷款",
+      "baca": "dàikuǎn",
+      "tema": "keuangan",
+      "level": "b2"
+    },
+    {
+      "id": "bunga (bank)",
+      "asing": "利息",
+      "baca": "lìxī",
+      "tema": "keuangan",
+      "level": "b2"
+    },
+    {
+      "id": "pajak",
+      "asing": "税",
+      "baca": "shuì",
+      "tema": "keuangan",
+      "level": "b2"
+    },
+    {
+      "id": "anggaran",
+      "asing": "预算",
+      "baca": "yùsuàn",
+      "tema": "keuangan",
+      "level": "b2"
+    },
+    {
+      "id": "investasi",
+      "asing": "投资",
+      "baca": "tóuzī",
+      "tema": "keuangan",
+      "level": "b2"
+    },
+    {
+      "id": "utang",
+      "asing": "债务",
+      "baca": "zhàiwù",
+      "tema": "keuangan",
+      "level": "b2"
+    },
+    {
+      "id": "asuransi",
+      "asing": "保险",
+      "baca": "bǎoxiǎn",
+      "tema": "keuangan",
+      "level": "b2"
+    },
+    {
+      "id": "keuntungan",
+      "asing": "利润",
+      "baca": "lìrùn",
+      "tema": "keuangan",
+      "level": "b2"
+    },
+    {
+      "id": "percobaan",
+      "asing": "实验",
+      "baca": "shíyàn",
+      "tema": "sains",
+      "level": "b2"
+    },
+    {
+      "id": "teori",
+      "asing": "理论",
+      "baca": "lǐlùn",
+      "tema": "sains",
+      "level": "b2"
+    },
+    {
+      "id": "bukti",
+      "asing": "证据",
+      "baca": "zhèngjù",
+      "tema": "sains",
+      "level": "b2"
+    },
+    {
+      "id": "ilmuwan",
+      "asing": "科学家",
+      "baca": "kēxuéjiā",
+      "tema": "sains",
+      "level": "b2"
+    },
+    {
+      "id": "penemuan",
+      "asing": "发现",
+      "baca": "fāxiàn",
+      "tema": "sains",
+      "level": "b2"
+    },
+    {
+      "id": "data",
+      "asing": "数据",
+      "baca": "shùjù",
+      "tema": "sains",
+      "level": "b2"
+    },
+    {
+      "id": "laboratorium",
+      "asing": "实验室",
+      "baca": "shíyànshì",
+      "tema": "sains",
+      "level": "b2"
+    },
+    {
+      "id": "mengukur",
+      "asing": "测量",
+      "baca": "cèliáng",
+      "tema": "sains",
+      "level": "b2"
+    },
+    {
+      "id": "mengamati",
+      "asing": "观察",
+      "baca": "guānchá",
+      "tema": "sains",
+      "level": "b2"
+    },
+    {
+      "id": "hipotesis",
+      "asing": "假设",
+      "baca": "jiǎshè",
+      "tema": "sains",
+      "level": "b2"
+    },
+    {
+      "id": "sekali dayung dua pulau terlampaui",
+      "asing": "一举两得",
+      "baca": "yì jǔ liǎng dé",
+      "tema": "chengyu",
+      "level": "c1"
+    },
+    {
+      "id": "pantang menyerah",
+      "asing": "坚持不懈",
+      "baca": "jiānchí bú xiè",
+      "tema": "chengyu",
+      "level": "c1"
+    },
+    {
+      "id": "sekali lihat langsung paham",
+      "asing": "一目了然",
+      "baca": "yí mù liǎo rán",
+      "tema": "chengyu",
+      "level": "c1"
+    },
+    {
+      "id": "berhenti di tengah jalan",
+      "asing": "半途而废",
+      "baca": "bàn tú ér fèi",
+      "tema": "chengyu",
+      "level": "c1"
+    },
+    {
+      "id": "sudah punya rencana matang",
+      "asing": "胸有成竹",
+      "baca": "xiōng yǒu chéng zhú",
+      "tema": "chengyu",
+      "level": "c1"
+    },
+    {
+      "id": "terus menyempurnakan diri",
+      "asing": "精益求精",
+      "baca": "jīng yì qiú jīng",
+      "tema": "chengyu",
+      "level": "c1"
+    },
+    {
+      "id": "bimbang, tidak fokus",
+      "asing": "三心二意",
+      "baca": "sān xīn èr yì",
+      "tema": "chengyu",
+      "level": "c1"
+    },
+    {
+      "id": "seperti ikan mendapat air (merasa sangat cocok)",
+      "asing": "如鱼得水",
+      "baca": "rú yú dé shuǐ",
+      "tema": "chengyu",
+      "level": "c1"
+    },
+    {
+      "id": "menganalisis",
+      "asing": "分析",
+      "baca": "fēnxī",
+      "tema": "formal",
+      "level": "c1"
+    },
+    {
+      "id": "penelitian",
+      "asing": "研究",
+      "baca": "yánjiū",
+      "tema": "formal",
+      "level": "c1"
+    },
+    {
+      "id": "secara signifikan",
+      "asing": "显著",
+      "baca": "xiǎnzhù",
+      "tema": "formal",
+      "level": "c1"
+    },
+    {
+      "id": "berdasarkan",
+      "asing": "根据",
+      "baca": "gēnjù",
+      "tema": "formal",
+      "level": "c1"
+    },
+    {
+      "id": "dengan demikian",
+      "asing": "从而",
+      "baca": "cóng'ér",
+      "tema": "formal",
+      "level": "c1"
+    },
+    {
+      "id": "hipotesis",
+      "asing": "假设",
+      "baca": "jiǎshè",
+      "tema": "formal",
+      "level": "c1"
+    },
+    {
+      "id": "kesimpulan",
+      "asing": "结论",
+      "baca": "jiélùn",
+      "tema": "formal",
+      "level": "c1"
+    },
+    {
+      "id": "data",
+      "asing": "数据",
+      "baca": "shùjù",
+      "tema": "formal",
+      "level": "c1"
+    },
+    {
+      "id": "mempertimbangkan",
+      "asing": "考虑",
+      "baca": "kǎolǜ",
+      "tema": "kerja-lanjut",
+      "level": "c1"
+    },
+    {
+      "id": "menekankan",
+      "asing": "强调",
+      "baca": "qiángdiào",
+      "tema": "kerja-lanjut",
+      "level": "c1"
+    },
+    {
+      "id": "mengusulkan",
+      "asing": "提议",
+      "baca": "tíyì",
+      "tema": "kerja-lanjut",
+      "level": "c1"
+    },
+    {
+      "id": "mencapai",
+      "asing": "实现",
+      "baca": "shíxiàn",
+      "tema": "kerja-lanjut",
+      "level": "c1"
+    },
+    {
+      "id": "mengatasi",
+      "asing": "克服",
+      "baca": "kèfú",
+      "tema": "kerja-lanjut",
+      "level": "c1"
+    },
+    {
+      "id": "mendukung",
+      "asing": "支持",
+      "baca": "zhīchí",
+      "tema": "kerja-lanjut",
+      "level": "c1"
+    },
+    {
+      "id": "menolak",
+      "asing": "拒绝",
+      "baca": "jùjué",
+      "tema": "kerja-lanjut",
+      "level": "c1"
+    },
+    {
+      "id": "membandingkan",
+      "asing": "比较",
+      "baca": "bǐjiào",
+      "tema": "kerja-lanjut",
+      "level": "c1"
+    },
+    {
+      "id": "mengembangkan",
+      "asing": "发展",
+      "baca": "fāzhǎn",
+      "tema": "kerja-lanjut",
+      "level": "c1"
+    },
+    {
+      "id": "memengaruhi",
+      "asing": "影响",
+      "baca": "yǐngxiǎng",
+      "tema": "kerja-lanjut",
+      "level": "c1"
+    },
+    {
+      "id": "kebebasan",
+      "asing": "自由",
+      "baca": "zìyóu",
+      "tema": "abstrak",
+      "level": "c1"
+    },
+    {
+      "id": "keadilan",
+      "asing": "正义",
+      "baca": "zhèngyì",
+      "tema": "abstrak",
+      "level": "c1"
+    },
+    {
+      "id": "tanggung jawab",
+      "asing": "责任",
+      "baca": "zérèn",
+      "tema": "abstrak",
+      "level": "c1"
+    },
+    {
+      "id": "kesempatan",
+      "asing": "机会",
+      "baca": "jīhuì",
+      "tema": "abstrak",
+      "level": "c1"
+    },
+    {
+      "id": "tantangan",
+      "asing": "挑战",
+      "baca": "tiǎozhàn",
+      "tema": "abstrak",
+      "level": "c1"
+    },
+    {
+      "id": "kemajuan",
+      "asing": "进步",
+      "baca": "jìnbù",
+      "tema": "abstrak",
+      "level": "c1"
+    },
+    {
+      "id": "keberlanjutan",
+      "asing": "可持续性",
+      "baca": "kěchíxùxìng",
+      "tema": "abstrak",
+      "level": "c1"
+    },
+    {
+      "id": "kesetaraan",
+      "asing": "平等",
+      "baca": "píngděng",
+      "tema": "abstrak",
+      "level": "c1"
+    },
+    {
+      "id": "kepercayaan",
+      "asing": "信任",
+      "baca": "xìnrèn",
+      "tema": "abstrak",
+      "level": "c1"
+    },
+    {
+      "id": "kebijaksanaan",
+      "asing": "智慧",
+      "baca": "zhìhuì",
+      "tema": "abstrak",
+      "level": "c1"
+    },
+    {
+      "id": "perjalanan seribu li dimulai dari satu langkah",
+      "asing": "千里之行,始于足下",
+      "baca": "qiān lǐ zhī xíng, shǐ yú zú xià",
+      "tema": "peribahasa",
+      "level": "c2"
+    },
+    {
+      "id": "latihan membuat sempurna",
+      "asing": "熟能生巧",
+      "baca": "shú néng shēng qiǎo",
+      "tema": "peribahasa",
+      "level": "c2"
+    },
+    {
+      "id": "jangan menilai dari luarnya",
+      "asing": "人不可貌相",
+      "baca": "rén bù kě mào xiàng",
+      "tema": "peribahasa",
+      "level": "c2"
+    },
+    {
+      "id": "waktu adalah emas",
+      "asing": "一寸光阴一寸金",
+      "baca": "yí cùn guāngyīn yí cùn jīn",
+      "tema": "peribahasa",
+      "level": "c2"
+    },
+    {
+      "id": "bersatu kita teguh",
+      "asing": "团结就是力量",
+      "baca": "tuánjié jiù shì lìliang",
+      "tema": "peribahasa",
+      "level": "c2"
+    },
+    {
+      "id": "belajar tidak mengenal usia",
+      "asing": "活到老,学到老",
+      "baca": "huó dào lǎo, xué dào lǎo",
+      "tema": "peribahasa",
+      "level": "c2"
+    },
+    {
+      "id": "bahasa kiasan",
+      "asing": "比喻",
+      "baca": "bǐyù",
+      "tema": "nuansa",
+      "level": "c2"
+    },
+    {
+      "id": "sindiran",
+      "asing": "讽刺",
+      "baca": "fěngcì",
+      "tema": "nuansa",
+      "level": "c2"
+    },
+    {
+      "id": "makna tersirat",
+      "asing": "言外之意",
+      "baca": "yán wài zhī yì",
+      "tema": "nuansa",
+      "level": "c2"
+    },
+    {
+      "id": "rendah hati",
+      "asing": "谦虚",
+      "baca": "qiānxū",
+      "tema": "nuansa",
+      "level": "c2"
+    },
+    {
+      "id": "sopan santun",
+      "asing": "礼貌",
+      "baca": "lǐmào",
+      "tema": "nuansa",
+      "level": "c2"
+    },
+    {
+      "id": "bahasa tulis (resmi)",
+      "asing": "书面语",
+      "baca": "shūmiànyǔ",
+      "tema": "nuansa",
+      "level": "c2"
+    },
+    {
+      "id": "bahasa lisan",
+      "asing": "口语",
+      "baca": "kǒuyǔ",
+      "tema": "nuansa",
+      "level": "c2"
+    },
+    {
+      "id": "fasih",
+      "asing": "流利",
+      "baca": "liúlì",
+      "tema": "nuansa",
+      "level": "c2"
+    },
+    {
+      "id": "nostalgia",
+      "asing": "怀旧",
+      "baca": "huáijiù",
+      "tema": "perasaan-halus",
+      "level": "c2"
+    },
+    {
+      "id": "keraguan",
+      "asing": "怀疑",
+      "baca": "huáiyí",
+      "tema": "perasaan-halus",
+      "level": "c2"
+    },
+    {
+      "id": "kekaguman",
+      "asing": "钦佩",
+      "baca": "qīnpèi",
+      "tema": "perasaan-halus",
+      "level": "c2"
+    },
+    {
+      "id": "penyesalan",
+      "asing": "后悔",
+      "baca": "hòuhuǐ",
+      "tema": "perasaan-halus",
+      "level": "c2"
+    },
+    {
+      "id": "rasa syukur",
+      "asing": "感激",
+      "baca": "gǎnjī",
+      "tema": "perasaan-halus",
+      "level": "c2"
+    },
+    {
+      "id": "rasa malu",
+      "asing": "羞耻",
+      "baca": "xiūchǐ",
+      "tema": "perasaan-halus",
+      "level": "c2"
+    },
+    {
+      "id": "kecemburuan",
+      "asing": "嫉妒",
+      "baca": "jídù",
+      "tema": "perasaan-halus",
+      "level": "c2"
+    },
+    {
+      "id": "kelegaan",
+      "asing": "宽慰",
+      "baca": "kuānwèi",
+      "tema": "perasaan-halus",
+      "level": "c2"
+    },
+    {
+      "id": "keputusasaan",
+      "asing": "绝望",
+      "baca": "juéwàng",
+      "tema": "perasaan-halus",
+      "level": "c2"
+    },
+    {
+      "id": "perjanjian (antarnegara)",
+      "asing": "条约",
+      "baca": "tiáoyuē",
+      "tema": "hukum",
+      "level": "c2"
+    },
+    {
+      "id": "undang-undang",
+      "asing": "法律",
+      "baca": "fǎlǜ",
+      "tema": "hukum",
+      "level": "c2"
+    },
+    {
+      "id": "hak asasi manusia",
+      "asing": "人权",
+      "baca": "rénquán",
+      "tema": "hukum",
+      "level": "c2"
+    },
+    {
+      "id": "kedaulatan",
+      "asing": "主权",
+      "baca": "zhǔquán",
+      "tema": "hukum",
+      "level": "c2"
+    },
+    {
+      "id": "warga negara",
+      "asing": "公民",
+      "baca": "gōngmín",
+      "tema": "hukum",
+      "level": "c2"
+    },
+    {
+      "id": "pengadilan",
+      "asing": "法院",
+      "baca": "fǎyuàn",
+      "tema": "hukum",
+      "level": "c2"
+    },
+    {
+      "id": "saksi",
+      "asing": "证人",
+      "baca": "zhèngrén",
+      "tema": "hukum",
+      "level": "c2"
+    },
+    {
+      "id": "konstitusi",
+      "asing": "宪法",
+      "baca": "xiànfǎ",
+      "tema": "hukum",
+      "level": "c2"
+    },
+    {
+      "id": "pemungutan suara",
+      "asing": "投票",
+      "baca": "tóupiào",
+      "tema": "hukum",
+      "level": "c2"
+    },
+    {
+      "id": "hakim",
+      "asing": "法官",
+      "baca": "fǎguān",
+      "tema": "hukum",
+      "level": "c2"
+    }
+  ],
+  "fakta": [
+    {
+      "kelompok": "a1",
+      "tanya": "\"Dia adalah guru\" = 她___老师。",
+      "jawab": "是",
+      "salah": [
+        "的",
+        "吗",
+        "不"
+      ],
+      "penjelasan": "Kalimat dengan 是 (shì): 是 berarti \"adalah\". Pola: A 是 B.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a1",
+      "tanya": "Partikel tanya di akhir kalimat ya/tidak adalah…",
+      "jawab": "吗 (ma)",
+      "salah": [
+        "的 (de)",
+        "了 (le)",
+        "是 (shì)"
+      ],
+      "penjelasan": "Pertanyaan dengan 吗 (ma): Tambahkan 吗 di akhir kalimat untuk membuat pertanyaan ya/tidak.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a2",
+      "tanya": "\"Saya sudah membeli\" = 我买___。",
+      "jawab": "了",
+      "salah": [
+        "吗",
+        "的",
+        "很"
+      ],
+      "penjelasan": "Partikel 了 (le): 了 setelah kata kerja menunjukkan tindakan sudah selesai.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a2",
+      "tanya": "\"Dua buah apel\" = 两___苹果",
+      "jawab": "个",
+      "salah": [
+        "是",
+        "了",
+        "的"
+      ],
+      "penjelasan": "Penggolong 个 (ge): Angka + penggolong + benda. 个 adalah penggolong umum.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b1",
+      "tanya": "\"Kakak lebih tinggi dari saya\" = 哥哥___我高。",
+      "jawab": "比",
+      "salah": [
+        "跟",
+        "和",
+        "在"
+      ],
+      "penjelasan": "Pola 比 (bǐ) untuk membandingkan: A 比 B + sifat = A lebih ... daripada B.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b1",
+      "tanya": "Pasangan yang tepat untuk 因为 adalah…",
+      "jawab": "所以",
+      "salah": [
+        "但是",
+        "如果",
+        "虽然"
+      ],
+      "penjelasan": "Pola 因为…所以…: Karena …, maka … (sebab-akibat).",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b2",
+      "tanya": "\"Tolong tutup pintunya\" = 请___门关上。",
+      "jawab": "把",
+      "salah": [
+        "被",
+        "比",
+        "给"
+      ],
+      "penjelasan": "Kalimat 把 (bǎ): Subjek + 把 + objek + kata kerja + pelengkap. Menekankan apa yang dilakukan pada objek.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b2",
+      "tanya": "Penanda kalimat pasif adalah…",
+      "jawab": "被",
+      "salah": [
+        "把",
+        "的",
+        "了"
+      ],
+      "penjelasan": "Kalimat pasif 被 (bèi): Objek + 被 + pelaku + kata kerja. Sering untuk kejadian kurang menyenangkan.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c1",
+      "tanya": "Pasangan untuk 不但 adalah…",
+      "jawab": "而且",
+      "salah": [
+        "所以",
+        "因为",
+        "如果"
+      ],
+      "penjelasan": "Pola 不但…而且…: Tidak hanya …, tetapi juga …",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c1",
+      "tanya": "Pasangan untuk 即使 adalah…",
+      "jawab": "也",
+      "salah": [
+        "就",
+        "才",
+        "还是"
+      ],
+      "penjelasan": "Pola 即使…也…: Meskipun/sekalipun …, tetap …",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c2",
+      "tanya": "Padanan formal untuk 的 dalam bahasa tulis adalah…",
+      "jawab": "之",
+      "salah": [
+        "了",
+        "吗",
+        "个"
+      ],
+      "penjelasan": "Bahasa tulis vs lisan: Bahasa tulis memakai kata lebih formal, mis. 之 (milik, formal) untuk 的.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c2",
+      "tanya": "Jawaban sopan saat dipuji adalah…",
+      "jawab": "过奖了",
+      "salah": [
+        "当然",
+        "我知道",
+        "没关系"
+      ],
+      "penjelasan": "Merendah (谦辞): Dalam situasi formal orang Tiongkok merendahkan diri, mis. 过奖了 (Anda terlalu memuji).",
+      "tanpaSuara": true
+    }
+  ]
+}

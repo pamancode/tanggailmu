@@ -1,0 +1,103 @@
+{
+  "judul": "Hewan",
+  "ikon": "🐾",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨고양이⁩, ⁨개⁩, ⁨새⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"hewan\" dalam bahasa Korea",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Korea"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🐾 Hewan",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "고양이",
+      "baca": "goyangi",
+      "arti": "kucing",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "개",
+      "baca": "gae",
+      "arti": "anjing",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "새",
+      "baca": "sae",
+      "arti": "burung",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "물고기",
+      "baca": "mulgogi",
+      "arti": "ikan",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "소",
+      "baca": "so",
+      "arti": "sapi",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "말",
+      "baca": "mal",
+      "arti": "kuda",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "닭",
+      "baca": "dak",
+      "arti": "ayam",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "코끼리",
+      "baca": "kokkiri",
+      "arti": "gajah",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "원숭이",
+      "baca": "wonsungi",
+      "arti": "monyet",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "호랑이",
+      "baca": "horangi",
+      "arti": "harimau",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Hangeul bisa dikuasai dalam beberapa hari: 14 konsonan dan 10 vokal dasar."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "hewan",
+      "nama": "Korea",
+      "lang": "ko-KR"
+    }
+  ],
+  "jumlahSoal": 8
+}

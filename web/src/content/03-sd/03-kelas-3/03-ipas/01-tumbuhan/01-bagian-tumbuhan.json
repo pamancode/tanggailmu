@@ -1,0 +1,127 @@
+{
+  "judul": "Akar, Batang, Daun, Bunga, Buah",
+  "ikon": "🌻",
+  "menit": 5,
+  "ringkasan": "Setiap bagian tumbuhan memiliki fungsi.",
+  "tujuan": [
+    "Menyebutkan bagian tumbuhan dan fungsinya"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Bagian dan fungsi",
+      "butir": [
+        "Akar: menyerap air dan zat hara, menguatkan tumbuhan",
+        "Batang: menyalurkan air dan makanan, menopang tumbuhan",
+        "Daun: tempat membuat makanan (fotosintesis)",
+        "Bunga: alat perkembangbiakan",
+        "Buah: melindungi biji",
+        "Biji: calon tumbuhan baru"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Bagian tumbuhan tempat membuat makanan adalah…",
+      "pilihan": [
+        "daun",
+        "akar",
+        "batang",
+        "biji"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Setiap bagian tumbuhan memiliki fungsi."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "akar",
+          "menyerap air dan zat hara dari tanah"
+        ],
+        [
+          "batang",
+          "menyalurkan air dan makanan ke seluruh tumbuhan"
+        ],
+        [
+          "daun",
+          "tempat membuat makanan (fotosintesis)"
+        ],
+        [
+          "bunga",
+          "alat perkembangbiakan"
+        ],
+        [
+          "buah",
+          "melindungi biji"
+        ],
+        [
+          "biji",
+          "calon tumbuhan baru"
+        ]
+      ],
+      "tanyaB": [
+        "Fungsi {a} adalah…"
+      ],
+      "tanyaA": [
+        "Bagian tumbuhan yang berfungsi {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "wortel",
+          "akar"
+        ],
+        [
+          "singkong",
+          "akar"
+        ],
+        [
+          "lobak",
+          "akar"
+        ],
+        [
+          "tebu",
+          "batang"
+        ],
+        [
+          "kentang",
+          "batang (umbi batang)"
+        ],
+        [
+          "bayam",
+          "daun"
+        ],
+        [
+          "kangkung",
+          "daun dan batang muda"
+        ],
+        [
+          "kembang kol",
+          "bunga"
+        ],
+        [
+          "brokoli",
+          "bunga"
+        ],
+        [
+          "kacang tanah",
+          "biji"
+        ],
+        [
+          "jagung",
+          "biji"
+        ]
+      ],
+      "tanyaB": [
+        "Bagian {a} yang biasa kita makan adalah…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

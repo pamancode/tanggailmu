@@ -1,0 +1,28 @@
+{
+  "menit": 7,
+  "latihan": [],
+  "jumlahSoal": 8,
+  "judul": "Aturan Pangkat",
+  "ikon": "📉",
+  "ringkasan": "d/dx (axⁿ) = n·a·xⁿ⁻¹.",
+  "langkah": [
+    {
+      "jenis": "teks",
+      "isi": "Turunan f'(x) adalah limit perubahan f(x) ketika perubahan x mendekati nol. Untuk polinomial, cukup pakai aturan pangkat."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "f(x) = 5x³ − 4x + 9",
+      "isi": "f'(x) = 15x² − 4"
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "turunan"
+    }
+  ],
+  "tujuan": [
+    "Memahami arti turunan",
+    "Menurunkan polinomial dengan aturan pangkat"
+  ]
+}

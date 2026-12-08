@@ -1,0 +1,103 @@
+{
+  "judul": "Salam & Perkenalan",
+  "ikon": "👋",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨안녕하세요⁩, ⁨감사합니다⁩, ⁨죄송합니다⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"salam & perkenalan\" dalam bahasa Korea",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Korea"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "👋 Salam & Perkenalan",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "안녕하세요",
+      "baca": "annyeonghaseyo",
+      "arti": "halo",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "감사합니다",
+      "baca": "gamsahamnida",
+      "arti": "terima kasih",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "죄송합니다",
+      "baca": "joesonghamnida",
+      "arti": "maaf",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "안녕히 가세요",
+      "baca": "annyeonghi gaseyo",
+      "arti": "selamat jalan (diucapkan kepada orang yang pergi)",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "반갑습니다",
+      "baca": "bangapseumnida",
+      "arti": "senang bertemu",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "제 이름은 ...입니다",
+      "baca": "je ireumeun ...imnida",
+      "arti": "nama saya ...",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "네",
+      "baca": "ne",
+      "arti": "ya",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "아니요",
+      "baca": "aniyo",
+      "arti": "tidak",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "잘 먹겠습니다",
+      "baca": "jal meokgesseumnida",
+      "arti": "selamat makan",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "저기요",
+      "baca": "jeogiyo",
+      "arti": "permisi (memanggil orang)",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Hangeul bisa dikuasai dalam beberapa hari: 14 konsonan dan 10 vokal dasar."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "salam",
+      "nama": "Korea",
+      "lang": "ko-KR"
+    }
+  ],
+  "jumlahSoal": 8
+}

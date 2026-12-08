@@ -1,0 +1,139 @@
+{
+  "judul": "Bagian-Bagian Surat Resmi",
+  "ikon": "📨",
+  "menit": 5,
+  "ringkasan": "Surat resmi dipakai untuk keperluan lembaga atau organisasi dengan bahasa baku.",
+  "tujuan": [
+    "Menyebutkan bagian surat resmi",
+    "Membedakan surat resmi dan surat pribadi"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Bagian surat resmi",
+      "butir": [
+        "Kop surat: nama dan alamat lembaga",
+        "Tempat dan tanggal surat",
+        "Nomor, lampiran, dan perihal (hal)",
+        "Alamat tujuan",
+        "Salam pembuka: \"Dengan hormat,\"",
+        "Isi surat",
+        "Salam penutup: \"Hormat kami,\"",
+        "Tanda tangan dan nama terang"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "Surat resmi memakai bahasa baku; surat pribadi boleh memakai bahasa akrab."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Bagian surat resmi yang memuat nama dan alamat lembaga disebut…",
+      "pilihan": [
+        "kop surat",
+        "perihal",
+        "lampiran",
+        "isi surat"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Surat resmi dipakai untuk keperluan lembaga atau organisasi dengan bahasa baku."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "kop surat",
+          "nama dan alamat lembaga pengirim"
+        ],
+        [
+          "perihal",
+          "pokok atau maksud surat"
+        ],
+        [
+          "lampiran",
+          "keterangan berkas yang disertakan"
+        ],
+        [
+          "nomor surat",
+          "kode urutan surat yang dikeluarkan lembaga"
+        ],
+        [
+          "salam pembuka",
+          "kata pembuka seperti \"Dengan hormat,\""
+        ],
+        [
+          "nama terang",
+          "nama lengkap penanda tangan surat"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam surat resmi, {a} berisi…"
+      ],
+      "tanyaA": [
+        "Bagian surat resmi yang berisi {b} disebut…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Dengan hormat,",
+          "surat resmi"
+        ],
+        [
+          "Hormat kami,",
+          "surat resmi"
+        ],
+        [
+          "Perihal: Undangan Rapat Orang Tua",
+          "surat resmi"
+        ],
+        [
+          "Nomor: 012/SD-M/IX/2026",
+          "surat resmi"
+        ],
+        [
+          "Halo, Sahabatku Rina!",
+          "surat pribadi"
+        ],
+        [
+          "Salam rindu dari Bandung,",
+          "surat pribadi"
+        ],
+        [
+          "Kangen banget sama kamu!",
+          "surat pribadi"
+        ]
+      ],
+      "tanyaB": [
+        "Ungkapan \"{a}\" biasanya dipakai dalam…"
+      ],
+      "tanyaA": [
+        "Contoh ungkapan dalam {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "surat resmi",
+      "benar": [
+        "Surat resmi memakai bahasa baku.",
+        "Surat resmi biasanya memiliki kop surat.",
+        "Perihal menunjukkan maksud surat.",
+        "Surat resmi ditandatangani oleh pihak yang berwenang.",
+        "Surat undangan rapat dari sekolah termasuk surat resmi."
+      ],
+      "salah": [
+        "Surat resmi boleh memakai bahasa gaul.",
+        "Surat resmi tidak memerlukan tanggal.",
+        "Perihal berisi nama penerima surat.",
+        "Surat untuk sahabat termasuk surat resmi.",
+        "Kop surat ditulis paling bawah setelah tanda tangan."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

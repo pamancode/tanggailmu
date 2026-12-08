@@ -1,0 +1,11 @@
+{
+  "jenis": "mapel",
+  "nama": "Fisika",
+  "ikon": "🧲",
+  "warna": "#0ea5e9",
+  "keterangan": "Besaran, dinamika, energi, listrik",
+  "lencana": {
+    "nama": "Fisikawan Muda",
+    "ikon": "🧲"
+  }
+}

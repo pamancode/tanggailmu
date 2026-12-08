@@ -1,0 +1,133 @@
+{
+  "judul": "Lawan Kata (Antonim)",
+  "ikon": "↔️",
+  "menit": 6,
+  "ringkasan": "Antonim adalah kata yang artinya berlawanan.",
+  "tujuan": [
+    "Menyebutkan lawan kata",
+    "Memakai lawan kata dalam kalimat"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Apa itu antonim?",
+      "isi": "Antonim adalah kata-kata yang artinya berlawanan."
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Contoh antonim",
+      "butir": [
+        "besar ↔ kecil",
+        "tinggi ↔ pendek",
+        "panas ↔ dingin",
+        "siang ↔ malam",
+        "naik ↔ turun",
+        "masuk ↔ keluar",
+        "buka ↔ tutup",
+        "senang ↔ sedih"
+      ]
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Dalam kalimat",
+      "isi": "Gajah itu besar, semut itu kecil."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Lawan kata \"naik\" adalah…",
+      "pilihan": [
+        "turun",
+        "tinggi",
+        "atas",
+        "lari"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Antonim adalah kata yang artinya berlawanan."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "besar",
+          "kecil"
+        ],
+        [
+          "tinggi",
+          "pendek"
+        ],
+        [
+          "panas",
+          "dingin"
+        ],
+        [
+          "siang",
+          "malam"
+        ],
+        [
+          "naik",
+          "turun"
+        ],
+        [
+          "masuk",
+          "keluar"
+        ],
+        [
+          "buka",
+          "tutup"
+        ],
+        [
+          "senang",
+          "sedih"
+        ],
+        [
+          "cepat",
+          "lambat"
+        ],
+        [
+          "tebal",
+          "tipis"
+        ],
+        [
+          "berat",
+          "ringan"
+        ],
+        [
+          "kaya",
+          "miskin"
+        ],
+        [
+          "atas",
+          "bawah"
+        ],
+        [
+          "datang",
+          "pergi"
+        ],
+        [
+          "bersih",
+          "kotor"
+        ],
+        [
+          "basah",
+          "kering"
+        ],
+        [
+          "terang",
+          "gelap"
+        ]
+      ],
+      "tanyaB": [
+        "Lawan kata \"{a}\" adalah…",
+        "Antonim dari \"{a}\" adalah…"
+      ],
+      "tanyaA": [
+        "Lawan kata \"{b}\" adalah…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

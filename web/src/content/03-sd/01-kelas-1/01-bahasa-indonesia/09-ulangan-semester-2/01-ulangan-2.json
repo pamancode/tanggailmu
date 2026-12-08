@@ -1,0 +1,425 @@
+{
+  "judul": "Penilaian Akhir Tahun",
+  "ikon": "📝",
+  "menit": 5,
+  "ringkasan": "Soal campuran dari semua bab Bahasa Indonesia semester 2. Kerjakan dengan tenang ya!",
+  "tujuan": [
+    "Mengerjakan soal campuran Bahasa Indonesia semester 2",
+    "Mengetahui bab mana yang perlu diulang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Siap ulangan?",
+      "isi": "Ulangan ini berisi soal dari semua bab Bahasa Indonesia semester 2: Membaca Kalimat, Keluargaku, Membaca Cerita."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Baca soal pelan-pelan. Kalau ragu, buka lagi bab yang berhubungan, lalu coba ulangi ulangan ini."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "bahasa-indonesia-s2"
+    },
+    {
+      "jenis": "baca-kalimat"
+    },
+    {
+      "jenis": "baca-gambar"
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "penulisan kalimat",
+      "benar": [
+        "Kalimat diawali huruf kapital.",
+        "Kalimat berita diakhiri tanda titik.",
+        "Nama orang diawali huruf kapital.",
+        "Nama kota diawali huruf kapital.",
+        "Nama hari diawali huruf kapital.",
+        "Kata \"Budi\" ditulis dengan B besar.",
+        "Kata \"Jakarta\" ditulis dengan J besar.",
+        "Huruf kapital disebut juga huruf besar."
+      ],
+      "salah": [
+        "Kalimat diawali huruf kecil.",
+        "Nama orang ditulis dengan huruf kecil semua.",
+        "Kalimat berita diakhiri tanda tanya.",
+        "Nama hari tidak perlu huruf kapital.",
+        "Tanda titik ditaruh di awal kalimat.",
+        "Kata \"jakarta\" sudah benar ditulis kecil.",
+        "Huruf kapital disebut huruf kecil.",
+        "Kalimat tidak perlu tanda baca."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Ani makan roti.",
+          "benar"
+        ],
+        [
+          "ani makan roti.",
+          "salah: awal kalimat harus kapital"
+        ],
+        [
+          "Ani makan roti",
+          "salah: kurang tanda titik"
+        ],
+        [
+          "Ayah pergi ke bandung.",
+          "salah: nama kota harus kapital"
+        ],
+        [
+          "Ayah pergi ke Bandung.",
+          "benar"
+        ],
+        [
+          "adik tidur.",
+          "salah: awal kalimat harus kapital"
+        ],
+        [
+          "Hari ini hari Senin.",
+          "benar"
+        ],
+        [
+          "Hari ini hari senin.",
+          "salah: nama hari harus kapital"
+        ]
+      ],
+      "tanyaB": [
+        "Penulisan \"{a}\" itu…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Siapa namamu",
+          "?"
+        ],
+        [
+          "Di mana rumahmu",
+          "?"
+        ],
+        [
+          "Kapan kamu datang",
+          "?"
+        ],
+        [
+          "Apa warna kesukaanmu",
+          "?"
+        ],
+        [
+          "Ayo kita belajar",
+          "!"
+        ],
+        [
+          "Tolong tutup pintunya",
+          "!"
+        ],
+        [
+          "Ayo bermain bola",
+          "!"
+        ],
+        [
+          "Adik minum susu",
+          "."
+        ],
+        [
+          "Ibu memasak di dapur",
+          "."
+        ],
+        [
+          "Mengapa kamu sedih",
+          "?"
+        ],
+        [
+          "Jangan buang sampah sembarangan",
+          "!"
+        ],
+        [
+          "Ayah membaca koran",
+          "."
+        ]
+      ],
+      "tanyaB": [
+        "Kalimat \"{a}\" sebaiknya diakhiri tanda…",
+        "Tanda baca yang tepat untuk \"{a}\" adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "tanda baca",
+      "benar": [
+        "Tanda tanya dipakai untuk kalimat bertanya.",
+        "Tanda seru dipakai untuk ajakan atau perintah.",
+        "Tanda titik dipakai untuk kalimat berita.",
+        "\"Siapa\" adalah kata tanya.",
+        "\"Di mana\" adalah kata tanya.",
+        "\"Kapan\" adalah kata tanya."
+      ],
+      "salah": [
+        "Tanda tanya dipakai untuk kalimat berita.",
+        "Tanda seru dipakai untuk bertanya.",
+        "\"Ayo\" adalah kata tanya.",
+        "Kalimat tanya diakhiri tanda titik.",
+        "\"Meja\" adalah kata tanya.",
+        "Tanda titik dipakai untuk bertanya."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "ayah",
+          "orang tua laki-laki"
+        ],
+        [
+          "ibu",
+          "orang tua perempuan"
+        ],
+        [
+          "kakak",
+          "saudara yang lebih tua"
+        ],
+        [
+          "adik",
+          "saudara yang lebih muda"
+        ],
+        [
+          "kakek",
+          "ayah dari ayah atau ibu"
+        ],
+        [
+          "nenek",
+          "ibu dari ayah atau ibu"
+        ],
+        [
+          "paman",
+          "saudara laki-laki ayah atau ibu"
+        ],
+        [
+          "bibi",
+          "saudara perempuan ayah atau ibu"
+        ],
+        [
+          "sepupu",
+          "anak dari paman atau bibi"
+        ]
+      ],
+      "tanyaB": [
+        "{a} adalah…",
+        "Siapakah {a} itu?"
+      ],
+      "tanyaA": [
+        "{b} disebut…",
+        "Sebutan untuk {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "keluarga",
+      "benar": [
+        "Ayah dan ibu adalah orang tua kita.",
+        "Kita harus sayang kepada keluarga.",
+        "Kita membantu orang tua di rumah.",
+        "Kakek dan nenek perlu kita hormati.",
+        "Kakak dan adik harus rukun.",
+        "Kita berpamitan sebelum pergi."
+      ],
+      "salah": [
+        "Kita boleh membentak orang tua.",
+        "Kakak dan adik harus selalu bertengkar.",
+        "Kita tidak perlu membantu di rumah.",
+        "Kakek dan nenek boleh diejek.",
+        "Pergi tanpa pamit itu baik.",
+        "Keluarga tidak perlu disayangi."
+      ]
+    },
+    {
+      "jenis": "baca-kalimat"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "bangun tidur",
+          "pagi"
+        ],
+        [
+          "sarapan",
+          "pagi"
+        ],
+        [
+          "berangkat sekolah",
+          "pagi"
+        ],
+        [
+          "makan siang",
+          "siang"
+        ],
+        [
+          "tidur siang",
+          "siang"
+        ],
+        [
+          "mandi sore",
+          "sore"
+        ],
+        [
+          "makan malam",
+          "malam"
+        ],
+        [
+          "tidur malam",
+          "malam"
+        ]
+      ],
+      "tanyaB": [
+        "Kegiatan \"{a}\" biasanya dilakukan pada…",
+        "Kapan kita biasanya {a}?"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "kebiasaan baik di rumah",
+      "benar": [
+        "Merapikan tempat tidur setelah bangun.",
+        "Sarapan sebelum berangkat sekolah.",
+        "Menaruh sepatu di raknya.",
+        "Membantu ibu menyapu.",
+        "Belajar sebelum tidur.",
+        "Gosok gigi sebelum tidur."
+      ],
+      "salah": [
+        "Tidur larut malam setiap hari.",
+        "Berangkat sekolah tanpa sarapan setiap hari.",
+        "Melempar sepatu sembarangan.",
+        "Tidak mau membantu orang tua.",
+        "Bermain gawai sampai tengah malam.",
+        "Tidur tanpa gosok gigi."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Siapa pemilik Mimi?",
+          "Kiki"
+        ],
+        [
+          "Apa nama kucing Kiki?",
+          "Mimi"
+        ],
+        [
+          "Apa warna bulu Mimi?",
+          "putih"
+        ],
+        [
+          "Apa minuman kesukaan Mimi?",
+          "susu"
+        ],
+        [
+          "Kapan Kiki bermain dengan Mimi?",
+          "setiap sore"
+        ],
+        [
+          "Di mana Kiki bermain dengan Mimi?",
+          "di taman"
+        ],
+        [
+          "Bulu Mimi terasa…",
+          "lembut"
+        ],
+        [
+          "Mimi adalah seekor…",
+          "kucing"
+        ]
+      ],
+      "tanyaB": [
+        "Cerita \"Kucing Kecil\": {a}"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "cerita \"Kucing Kecil\"",
+      "benar": [
+        "Kiki punya kucing.",
+        "Nama kucingnya Mimi.",
+        "Bulu Mimi putih.",
+        "Mimi suka susu.",
+        "Kiki bermain di taman.",
+        "Mimi masih kecil."
+      ],
+      "salah": [
+        "Nama kucingnya Kiki.",
+        "Bulu Mimi hitam.",
+        "Mimi suka kopi.",
+        "Kiki bermain di pasar.",
+        "Mimi adalah anjing.",
+        "Kiki bermain setiap pagi buta."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Bagaimana cuaca hari itu?",
+          "hujan deras"
+        ],
+        [
+          "Apa yang dibawa Doni?",
+          "payung"
+        ],
+        [
+          "Siapa yang lupa membawa payung?",
+          "Rara"
+        ],
+        [
+          "Apa yang dilakukan Doni?",
+          "berbagi payung dengan Rara"
+        ],
+        [
+          "Apa yang diucapkan Rara?",
+          "terima kasih"
+        ],
+        [
+          "Ke mana Doni pergi?",
+          "ke sekolah"
+        ],
+        [
+          "Pesan cerita ini adalah…",
+          "suka menolong teman"
+        ]
+      ],
+      "tanyaB": [
+        "Cerita \"Hari Hujan\": {a}"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "cerita \"Hari Hujan\"",
+      "benar": [
+        "Hari itu hujan deras.",
+        "Doni membawa payung.",
+        "Rara lupa membawa payung.",
+        "Doni menolong Rara.",
+        "Rara berterima kasih.",
+        "Doni berangkat ke sekolah."
+      ],
+      "salah": [
+        "Hari itu sangat panas.",
+        "Rara membawa dua payung.",
+        "Doni meninggalkan Rara.",
+        "Rara marah kepada Doni.",
+        "Doni pergi ke pasar.",
+        "Doni lupa membawa payung."
+      ]
+    }
+  ],
+  "jumlahSoal": 15
+}

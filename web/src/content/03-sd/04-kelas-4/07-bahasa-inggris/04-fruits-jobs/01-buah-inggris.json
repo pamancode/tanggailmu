@@ -1,0 +1,158 @@
+{
+  "judul": "Fruits",
+  "ikon": "🍎",
+  "menit": 14,
+  "ringkasan": "Nama-nama buah dalam bahasa Inggris.",
+  "tujuan": [
+    "Menyebutkan nama buah dalam bahasa Inggris"
+  ],
+  "langkah": [
+    {
+      "jenis": "frasa",
+      "asing": "apple",
+      "baca": "É-pel",
+      "arti": "apel",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "banana",
+      "baca": "be-NÉ-na",
+      "arti": "pisang",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "mango",
+      "baca": "MÉNG-gou",
+      "arti": "mangga",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "grape",
+      "baca": "gréip",
+      "arti": "anggur",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "watermelon",
+      "baca": "WO-ter-mé-len",
+      "arti": "semangka",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "pineapple",
+      "baca": "PAIN-é-pel",
+      "arti": "nanas",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "papaya",
+      "baca": "pe-PAI-ya",
+      "arti": "pepaya",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "strawberry",
+      "baca": "STRO-bé-ri",
+      "arti": "stroberi",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "coconut",
+      "baca": "KOU-ke-nat",
+      "arti": "kelapa",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "lemon",
+      "baca": "LÉ-men",
+      "arti": "lemon",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "I like bananas.",
+      "baca": "ai laik be-NÉ-naz",
+      "arti": "Saya suka pisang.",
+      "lang": "en-US"
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Watermelon\" artinya…",
+      "pilihan": [
+        "semangka",
+        "melon",
+        "nanas",
+        "pepaya"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Nama-nama buah dalam bahasa Inggris."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "apple",
+          "apel"
+        ],
+        [
+          "banana",
+          "pisang"
+        ],
+        [
+          "mango",
+          "mangga"
+        ],
+        [
+          "grape",
+          "anggur"
+        ],
+        [
+          "watermelon",
+          "semangka"
+        ],
+        [
+          "pineapple",
+          "nanas"
+        ],
+        [
+          "papaya",
+          "pepaya"
+        ],
+        [
+          "strawberry",
+          "stroberi"
+        ],
+        [
+          "coconut",
+          "kelapa"
+        ],
+        [
+          "lemon",
+          "lemon"
+        ]
+      ],
+      "tanyaB": [
+        "Arti kata \"{a}\" adalah…",
+        "\"{a}\" dalam bahasa Indonesia adalah…"
+      ],
+      "tanyaA": [
+        "Bahasa Inggris dari \"{b}\" adalah…"
+      ],
+      "tanpaSuara": true
+    }
+  ],
+  "jumlahSoal": 6
+}

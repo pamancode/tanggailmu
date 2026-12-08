@@ -1,0 +1,42 @@
+{
+  "judul": "Imparfait",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "Untuk kebiasaan atau keadaan di masa lalu.",
+  "tujuan": [
+    "Memahami: Imparfait",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Untuk kebiasaan atau keadaan di masa lalu."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "Quand j'étais petit, je jouais au foot."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Dulu saya tinggal di Lyon\" = J'___ à Lyon.",
+      "pilihan": [
+        "habitais",
+        "habiterai",
+        "ai habité",
+        "habite"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Untuk kebiasaan atau keadaan di masa lalu.",
+      "tanpaSuara": true
+    }
+  ]
+}

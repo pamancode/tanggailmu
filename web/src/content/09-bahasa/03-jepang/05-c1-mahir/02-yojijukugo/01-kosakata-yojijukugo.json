@@ -1,0 +1,89 @@
+{
+  "judul": "Yojijukugo (Idiom 4 Kanji)",
+  "ikon": "🀄",
+  "menit": 8,
+  "ringkasan": "8 kata & frasa: ⁨一期一会⁩, ⁨一石二鳥⁩, ⁨七転八起⁩, …",
+  "tujuan": [
+    "Mengenal 8 kata & frasa bertema \"yojijukugo (idiom 4 kanji)\" dalam bahasa Jepang",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jepang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🀄 Yojijukugo (Idiom 4 Kanji)",
+      "isi": "Di pelajaran ini ada 8 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "一期一会",
+      "baca": "ichigo ichie",
+      "arti": "sekali seumur hidup",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "一石二鳥",
+      "baca": "isseki nichō",
+      "arti": "sekali dayung dua pulau terlampaui",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "七転八起",
+      "baca": "shichiten hakki",
+      "arti": "jatuh tujuh kali bangkit delapan kali",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "十人十色",
+      "baca": "jūnin toiro",
+      "arti": "masing-masing punya pendapat",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "一生懸命",
+      "baca": "isshōkenmei",
+      "arti": "berusaha sekuat tenaga",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "朝令暮改",
+      "baca": "chōrei bokai",
+      "arti": "berubah-ubah tiap pagi dan sore",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "旧態依然",
+      "baca": "kyūtai izen",
+      "arti": "tidak ada perubahan sejak dulu",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "誠心誠意",
+      "baca": "seishin seii",
+      "arti": "sepenuh hati",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Partikel (wa, ga, o, ni) adalah kunci tata bahasa Jepang."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "c1",
+      "tema": "yojijukugo",
+      "nama": "Jepang",
+      "lang": "ja-JP"
+    }
+  ],
+  "jumlahSoal": 8
+}

@@ -1,0 +1,55 @@
+{
+  "judul": "～ざるを得ない・～わけにはいかない",
+  "ikon": "🧩",
+  "menit": 8,
+  "ringkasan": "～ざるを得ない = terpaksa harus (tidak ada pilihan). ～わけにはいかない = tidak bisa begitu s…",
+  "tujuan": [
+    "Memahami: ～ざるを得ない・～わけにはいかない",
+    "Menjawab 2 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "～ざるを得ない = terpaksa harus (tidak ada pilihan). ～わけにはいかない = tidak bisa begitu saja (karena alasan moral/sosial)."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "台風なので、中止せざるを得ない。= Karena topan, terpaksa dibatalkan.\n約束したから、行かない わけには いかない。= Karena sudah janji, tidak bisa tidak pergi."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Bentuk ～ざるを得ない dari する adalah…",
+      "pilihan": [
+        "せざるを得ない",
+        "しざるを得ない",
+        "さざるを得ない",
+        "するざるを得ない"
+      ],
+      "jawaban": 0,
+      "penjelasan": "～ざるを得ない = terpaksa harus (tidak ada pilihan). ～わけにはいかない = tidak bisa begitu saja (karena alasan moral/sosial).",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Makna \"～ざるを得ない\" adalah…",
+      "pilihan": [
+        "terpaksa harus",
+        "tidak boleh",
+        "pernah",
+        "ingin sekali"
+      ],
+      "jawaban": 0,
+      "penjelasan": "～ざるを得ない = terpaksa harus (tidak ada pilihan). ～わけにはいかない = tidak bisa begitu saja (karena alasan moral/sosial).",
+      "tanpaSuara": true
+    }
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "judul": "Penilaian Akhir Tahun",
+  "ikon": "📝",
+  "menit": 5,
+  "ringkasan": "Soal campuran dari semua bab Matematika semester 2. Kerjakan dengan tenang ya!",
+  "tujuan": [
+    "Mengerjakan soal campuran Matematika semester 2",
+    "Mengetahui bab mana yang perlu diulang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Siap ulangan?",
+      "isi": "Ulangan ini berisi soal dari semua bab Matematika semester 2: Pengukuran dan Waktu, Bangun Datar, Penyajian Data."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Baca soal pelan-pelan. Kalau ragu, buka lagi bab yang berhubungan, lalu coba ulangi ulangan ini."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "matematika-s2"
+    },
+    {
+      "jenis": "konversi",
+      "satuan": [
+        [
+          "km",
+          "m",
+          1000
+        ],
+        [
+          "m",
+          "cm",
+          100
+        ],
+        [
+          "cm",
+          "mm",
+          10
+        ],
+        [
+          "kg",
+          "g",
+          1000
+        ],
+        [
+          "kg",
+          "ons",
+          10
+        ],
+        [
+          "ons",
+          "g",
+          100
+        ]
+      ],
+      "maks": 20
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "jarak Jakarta ke Bandung",
+          "kilometer (km)"
+        ],
+        [
+          "jarak rumah ke kota lain",
+          "kilometer (km)"
+        ],
+        [
+          "panjang lapangan sepak bola",
+          "meter (m)"
+        ],
+        [
+          "tinggi pohon kelapa",
+          "meter (m)"
+        ],
+        [
+          "panjang buku tulis",
+          "sentimeter (cm)"
+        ],
+        [
+          "panjang pensil",
+          "sentimeter (cm)"
+        ],
+        [
+          "tebal koin",
+          "milimeter (mm)"
+        ],
+        [
+          "panjang semut",
+          "milimeter (mm)"
+        ]
+      ],
+      "tanyaB": [
+        "Satuan yang paling cocok untuk {a} adalah…"
+      ],
+      "tanyaA": [
+        "Contoh yang paling cocok diukur dalam {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "jam",
+      "menit": 5
+    },
+    {
+      "jenis": "konversi",
+      "satuan": [
+        [
+          "jam",
+          "menit",
+          60
+        ],
+        [
+          "menit",
+          "detik",
+          60
+        ],
+        [
+          "hari",
+          "jam",
+          24
+        ]
+      ],
+      "maks": 10
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "07.00 sampai 09.00",
+          "2 jam"
+        ],
+        [
+          "08.00 sampai 08.30",
+          "30 menit"
+        ],
+        [
+          "13.00 sampai 16.00",
+          "3 jam"
+        ],
+        [
+          "06.15 sampai 06.45",
+          "30 menit"
+        ],
+        [
+          "10.00 sampai 11.15",
+          "1 jam 15 menit"
+        ],
+        [
+          "14.30 sampai 15.00",
+          "30 menit"
+        ],
+        [
+          "09.00 sampai 13.00",
+          "4 jam"
+        ],
+        [
+          "07.30 sampai 09.00",
+          "1 jam 30 menit"
+        ]
+      ],
+      "tanyaB": [
+        "Lama waktu dari pukul {a} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "persegi",
+          "4 sisi sama panjang dan 4 sudut siku-siku"
+        ],
+        [
+          "persegi panjang",
+          "sisi berhadapan sama panjang dan 4 sudut siku-siku"
+        ],
+        [
+          "segitiga",
+          "3 sisi dan 3 sudut"
+        ],
+        [
+          "jajargenjang",
+          "dua pasang sisi sejajar tetapi sudutnya tidak siku-siku"
+        ],
+        [
+          "trapesium",
+          "hanya sepasang sisi yang sejajar"
+        ],
+        [
+          "lingkaran",
+          "tidak memiliki sudut"
+        ]
+      ],
+      "tanyaB": [
+        "Ciri bangun {a} adalah…"
+      ],
+      "tanyaA": [
+        "Bangun dengan ciri \"{b}\" adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "pojok meja",
+          "sudut siku-siku"
+        ],
+        [
+          "pojok papan tulis",
+          "sudut siku-siku"
+        ],
+        [
+          "jarum jam pukul 3.00",
+          "sudut siku-siku"
+        ],
+        [
+          "jarum jam pukul 1.00",
+          "sudut lancip"
+        ],
+        [
+          "jarum jam pukul 2.00",
+          "sudut lancip"
+        ],
+        [
+          "ujung potongan pizza kecil",
+          "sudut lancip"
+        ],
+        [
+          "jarum jam pukul 5.00",
+          "sudut tumpul"
+        ],
+        [
+          "jarum jam pukul 4.00",
+          "sudut tumpul"
+        ]
+      ],
+      "tanyaB": [
+        "Sudut pada {a} termasuk…"
+      ],
+      "tanyaA": [
+        "Contoh {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "data",
+      "maks": 10
+    }
+  ],
+  "jumlahSoal": 15
+}

@@ -1,0 +1,103 @@
+{
+  "judul": "Berpendapat",
+  "ikon": "🗣️",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨我认为⁩, ⁨同意⁩, ⁨不同意⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"berpendapat\" dalam bahasa Mandarin",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Mandarin"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🗣️ Berpendapat",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "我认为",
+      "baca": "wǒ rènwéi",
+      "arti": "menurut saya",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "同意",
+      "baca": "tóngyì",
+      "arti": "setuju",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "不同意",
+      "baca": "bù tóngyì",
+      "arti": "tidak setuju",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "首先",
+      "baca": "shǒuxiān",
+      "arti": "pertama",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "此外",
+      "baca": "cǐwài",
+      "arti": "selain itu",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "然而",
+      "baca": "rán'ér",
+      "arti": "namun",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "因此",
+      "baca": "yīncǐ",
+      "arti": "oleh karena itu",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "例如",
+      "baca": "lìrú",
+      "arti": "contohnya",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "总之",
+      "baca": "zǒngzhī",
+      "arti": "kesimpulannya",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "意见",
+      "baca": "yìjiàn",
+      "arti": "pendapat",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Mandarin punya 4 nada. Nada mengubah arti: mā (ibu), mǎ (kuda)."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "b2",
+      "tema": "opini",
+      "nama": "Mandarin",
+      "lang": "zh-CN"
+    }
+  ],
+  "jumlahSoal": 8
+}

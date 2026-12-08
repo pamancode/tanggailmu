@@ -1,0 +1,185 @@
+{
+  "judul": "Penilaian Akhir Tahun",
+  "ikon": "📝",
+  "menit": 5,
+  "ringkasan": "Soal campuran dari semua bab PJOK semester 2. Kerjakan dengan tenang ya!",
+  "tujuan": [
+    "Mengerjakan soal campuran PJOK semester 2",
+    "Mengetahui bab mana yang perlu diulang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Siap ulangan?",
+      "isi": "Ulangan ini berisi soal dari semua bab PJOK semester 2: Bermain Bola dan Hidup Sehat."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Baca soal pelan-pelan. Kalau ragu, buka lagi bab yang berhubungan, lalu coba ulangi ulangan ini."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "pjok-s2"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "menggiring bola",
+          "mendorong bola pelan-pelan dengan kaki sambil berjalan"
+        ],
+        [
+          "menendang bola",
+          "mengayunkan kaki mengenai bola dengan kuat"
+        ],
+        [
+          "menghentikan bola",
+          "menahan bola dengan telapak kaki"
+        ],
+        [
+          "mengoper bola",
+          "menendang bola pelan ke arah teman"
+        ],
+        [
+          "memantulkan bola",
+          "mendorong bola ke lantai dengan telapak tangan"
+        ]
+      ],
+      "tanyaB": [
+        "Cara {a} adalah…"
+      ],
+      "tanyaA": [
+        "\"{b}\" disebut…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "bermain bola",
+      "benar": [
+        "Mengoper bola kepada teman.",
+        "Bermain sesuai aturan.",
+        "Meminta maaf jika tidak sengaja menabrak teman.",
+        "Menghargai keputusan wasit.",
+        "Bergantian menjadi penjaga gawang."
+      ],
+      "salah": [
+        "Menjegal teman dengan sengaja.",
+        "Marah saat timnya kalah.",
+        "Memegang bola dengan tangan saat sepak bola (bukan kiper).",
+        "Mendorong teman dari belakang.",
+        "Mengejek teman yang salah menendang."
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "aturan sepak bola sederhana",
+      "benar": [
+        "Hanya penjaga gawang yang boleh memegang bola di daerahnya.",
+        "Gol terjadi jika bola masuk gawang lawan.",
+        "Wasit memimpin jalannya pertandingan.",
+        "Pemain tidak boleh menjegal lawan.",
+        "Bola dioper dengan kaki."
+      ],
+      "salah": [
+        "Semua pemain boleh memegang bola dengan tangan.",
+        "Gol terjadi jika bola keluar lapangan.",
+        "Menjegal lawan diperbolehkan.",
+        "Pertandingan tidak memerlukan wasit.",
+        "Bola harus selalu dibawa dengan tangan."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "nasi",
+          "karbohidrat (sumber tenaga)"
+        ],
+        [
+          "roti",
+          "karbohidrat (sumber tenaga)"
+        ],
+        [
+          "singkong",
+          "karbohidrat (sumber tenaga)"
+        ],
+        [
+          "jagung",
+          "karbohidrat (sumber tenaga)"
+        ],
+        [
+          "ubi",
+          "karbohidrat (sumber tenaga)"
+        ],
+        [
+          "telur",
+          "protein (pembangun tubuh)"
+        ],
+        [
+          "ikan",
+          "protein (pembangun tubuh)"
+        ],
+        [
+          "tahu",
+          "protein (pembangun tubuh)"
+        ],
+        [
+          "tempe",
+          "protein (pembangun tubuh)"
+        ],
+        [
+          "daging ayam",
+          "protein (pembangun tubuh)"
+        ],
+        [
+          "bayam",
+          "vitamin dan mineral (pengatur tubuh)"
+        ],
+        [
+          "wortel",
+          "vitamin dan mineral (pengatur tubuh)"
+        ],
+        [
+          "jeruk",
+          "vitamin dan mineral (pengatur tubuh)"
+        ],
+        [
+          "pepaya",
+          "vitamin dan mineral (pengatur tubuh)"
+        ],
+        [
+          "brokoli",
+          "vitamin dan mineral (pengatur tubuh)"
+        ]
+      ],
+      "tanyaB": [
+        "{a} termasuk sumber…"
+      ],
+      "tanyaA": [
+        "Makanan sumber {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "makanan sehat",
+      "benar": [
+        "Sayur dan buah mengandung vitamin.",
+        "Nasi adalah sumber tenaga.",
+        "Air putih adalah minuman paling sehat.",
+        "Ikan dan telur membantu pertumbuhan.",
+        "Sarapan membuat kita bertenaga saat belajar."
+      ],
+      "salah": [
+        "Minuman bersoda lebih sehat dari air putih.",
+        "Permen adalah sumber protein.",
+        "Makan sayur tidak ada manfaatnya.",
+        "Lebih baik tidak sarapan sebelum sekolah.",
+        "Makan mi instan setiap hari itu sehat."
+      ]
+    }
+  ],
+  "jumlahSoal": 15
+}

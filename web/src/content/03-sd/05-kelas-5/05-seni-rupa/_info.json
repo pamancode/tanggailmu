@@ -1,0 +1,11 @@
+{
+  "jenis": "mapel",
+  "nama": "Seni Rupa",
+  "ikon": "🎨",
+  "warna": "#a855f7",
+  "keterangan": "Gambar perspektif, poster, dan anyaman",
+  "lencana": {
+    "nama": "Lulus Seni Rupa Kelas 5",
+    "ikon": "🎨"
+  }
+}

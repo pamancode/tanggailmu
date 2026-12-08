@@ -1,0 +1,133 @@
+{
+  "judul": "Mengukur Panjang: cm dan m",
+  "ikon": "📏",
+  "menit": 6,
+  "ringkasan": "Panjang diukur dengan penggaris (cm) dan meteran (m). 1 m = 100 cm.",
+  "tujuan": [
+    "Mengukur dengan penggaris",
+    "Mengubah meter ke sentimeter"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Satuan baku",
+      "isi": "Satuan tidak baku (jengkal, langkah) hasilnya bisa berbeda-beda. Satuan baku (cm, m) hasilnya sama untuk semua orang."
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Alat ukur",
+      "butir": [
+        "Penggaris → sentimeter (cm)",
+        "Meteran → meter (m)"
+      ]
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Ingat",
+      "isi": "1 meter = 100 sentimeter"
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "1 meter = … cm",
+      "pilihan": [
+        "100",
+        "10",
+        "1.000",
+        "50"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Panjang diukur dengan penggaris (cm) dan meteran (m). 1 m = 100 cm."
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Alat untuk mengukur panjang pensil adalah…",
+      "pilihan": [
+        "penggaris",
+        "timbangan",
+        "jam",
+        "termometer"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Panjang diukur dengan penggaris (cm) dan meteran (m). 1 m = 100 cm."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "konversi",
+      "satuan": [
+        [
+          "m",
+          "cm",
+          100
+        ]
+      ],
+      "maks": 9
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "panjang pensil",
+          "sentimeter (cm)"
+        ],
+        [
+          "lebar buku",
+          "sentimeter (cm)"
+        ],
+        [
+          "panjang penghapus",
+          "sentimeter (cm)"
+        ],
+        [
+          "panjang lapangan",
+          "meter (m)"
+        ],
+        [
+          "tinggi tiang bendera",
+          "meter (m)"
+        ],
+        [
+          "panjang kolam renang",
+          "meter (m)"
+        ]
+      ],
+      "tanyaB": [
+        "Satuan yang paling cocok untuk mengukur {a} adalah…"
+      ]
+    },
+    {
+      "jenis": "konversi",
+      "satuan": [
+        [
+          "m",
+          "cm",
+          100
+        ]
+      ],
+      "maks": 30
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "mengukur panjang",
+      "benar": [
+        "1 meter sama dengan 100 sentimeter.",
+        "Penggaris dipakai untuk mengukur panjang pensil.",
+        "Meteran dipakai untuk mengukur panjang kelas.",
+        "Satuan baku hasilnya sama untuk semua orang.",
+        "Jengkal adalah satuan tidak baku.",
+        "Mengukur dimulai dari angka 0 pada penggaris."
+      ],
+      "salah": [
+        "1 meter sama dengan 10 sentimeter.",
+        "Timbangan dipakai untuk mengukur panjang.",
+        "Jengkal adalah satuan baku.",
+        "Hasil mengukur dengan jengkal selalu sama untuk semua orang.",
+        "Mengukur dimulai dari angka 5 pada penggaris.",
+        "Jam dipakai untuk mengukur panjang meja."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

@@ -1,0 +1,107 @@
+{
+  "judul": "Kata Kerja Dasar",
+  "ikon": "🏃",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨comer⁩, ⁨beber⁩, ⁨dormir⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"kata kerja dasar\" dalam bahasa Spanyol",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Spanyol"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🏃 Kata Kerja Dasar",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": hampir semua huruf dibaca seperti bahasa Indonesia. é dibaca seperti \"enak\". th = ujung lidah di antara gigi (logat Spanyol). kh = h kasar dari tenggorokan (seperti \"akhir\"). c dibaca seperti \"cari\". r di awal kata dan rr digetarkan kuat."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "comer",
+      "baca": "komér",
+      "arti": "makan",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "beber",
+      "baca": "bébér",
+      "arti": "minum",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "dormir",
+      "baca": "dormir",
+      "arti": "tidur",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ir",
+      "baca": "ir",
+      "arti": "pergi",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "venir",
+      "baca": "bénir",
+      "arti": "datang",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ver",
+      "baca": "bér",
+      "arti": "melihat",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "oír",
+      "baca": "oir",
+      "arti": "mendengar",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "hablar",
+      "baca": "ablar",
+      "arti": "berbicara",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "leer",
+      "baca": "léér",
+      "arti": "membaca",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "escribir",
+      "baca": "éskribir",
+      "arti": "menulis",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Tanda tanya dan seru dibuka terbalik: ¿…? ¡…!"
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "kerja-dasar",
+      "nama": "Spanyol",
+      "lang": "es-ES"
+    }
+  ],
+  "jumlahSoal": 8
+}

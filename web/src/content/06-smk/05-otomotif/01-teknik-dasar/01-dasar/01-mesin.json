@@ -1,0 +1,118 @@
+{
+  "menit": 7,
+  "latihan": [],
+  "jumlahSoal": 10,
+  "judul": "Cara Kerja Mesin",
+  "ikon": "⚙️",
+  "ringkasan": "Mesin 4 tak, busi, oli, radiator.",
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Mesin 4 tak",
+      "butir": [
+        "Hisap: campuran udara + bahan bakar masuk",
+        "Kompresi: dipadatkan piston",
+        "Usaha: dibakar → piston terdorong",
+        "Buang: gas sisa keluar"
+      ]
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "otomotif"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "langkah hisap",
+          "campuran udara dan bahan bakar masuk ke silinder"
+        ],
+        [
+          "langkah kompresi",
+          "campuran dipadatkan oleh piston"
+        ],
+        [
+          "langkah usaha (kerja)",
+          "campuran terbakar dan mendorong piston ke bawah"
+        ],
+        [
+          "langkah buang",
+          "gas sisa pembakaran dikeluarkan"
+        ]
+      ],
+      "tanyaB": [
+        "Pada mesin 4 tak, {a} adalah saat…"
+      ],
+      "tanyaA": [
+        "Langkah ketika {b} disebut…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "busi",
+          "memercikkan api untuk membakar campuran di mesin bensin"
+        ],
+        [
+          "piston",
+          "bergerak naik-turun di dalam silinder"
+        ],
+        [
+          "poros engkol (crankshaft)",
+          "mengubah gerak naik-turun menjadi gerak putar"
+        ],
+        [
+          "karburator",
+          "mencampur udara dan bahan bakar"
+        ],
+        [
+          "radiator",
+          "mendinginkan air pendingin mesin"
+        ],
+        [
+          "aki",
+          "menyimpan energi listrik"
+        ],
+        [
+          "oli mesin",
+          "melumasi komponen mesin agar tidak aus"
+        ],
+        [
+          "katup (klep)",
+          "membuka dan menutup saluran masuk dan buang"
+        ]
+      ],
+      "tanyaB": [
+        "Fungsi {a} adalah…"
+      ],
+      "tanyaA": [
+        "Komponen yang berfungsi {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "mesin kendaraan",
+      "benar": [
+        "Mesin diesel tidak memakai busi.",
+        "Mesin diesel menyalakan bahan bakar dengan udara bertekanan dan bersuhu tinggi.",
+        "Mesin 4 tak menyelesaikan satu siklus dalam dua putaran poros engkol.",
+        "Mesin 2 tak menyelesaikan satu siklus dalam satu putaran poros engkol.",
+        "Oli harus diganti secara berkala."
+      ],
+      "salah": [
+        "Mesin diesel memakai busi untuk pembakaran.",
+        "Mesin 4 tak menyelesaikan satu siklus dalam satu putaran poros engkol.",
+        "Oli mesin tidak perlu diganti.",
+        "Radiator berfungsi memercikkan api.",
+        "Aki berfungsi mendinginkan mesin."
+      ]
+    }
+  ],
+  "tujuan": [
+    "Menjelaskan siklus mesin 4 tak",
+    "Mengenal komponen mesin dan fungsinya"
+  ]
+}

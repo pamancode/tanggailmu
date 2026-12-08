@@ -1,0 +1,157 @@
+{
+  "judul": "Tema, Tokoh, Latar, Alur, dan Amanat",
+  "ikon": "📚",
+  "menit": 5,
+  "ringkasan": "Unsur intrinsik adalah unsur pembangun cerita dari dalam.",
+  "tujuan": [
+    "Menyebutkan unsur intrinsik cerita",
+    "Menentukan unsur intrinsik dari sebuah cerita"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Unsur intrinsik",
+      "butir": [
+        "Tema: gagasan pokok cerita",
+        "Tokoh: pelaku dalam cerita",
+        "Penokohan: watak atau sifat tokoh",
+        "Latar: tempat, waktu, dan suasana",
+        "Alur: rangkaian peristiwa",
+        "Sudut pandang: posisi pengarang dalam bercerita",
+        "Amanat: pesan yang ingin disampaikan"
+      ]
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Cerita \"Kancil dan Siput\"",
+      "isi": "Kancil yang sombong menantang Siput lomba lari di tepi sungai pada pagi hari. Siput yang cerdik meminta teman-temannya berjajar di sepanjang sungai. Setiap kali Kancil memanggil, ada siput yang menjawab di depannya. Kancil kelelahan dan mengaku kalah.\n\nTokoh: Kancil (sombong), Siput (cerdik)\nLatar: tepi sungai, pagi hari\nAmanat: jangan sombong dan meremehkan orang lain."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Pesan yang ingin disampaikan pengarang disebut…",
+      "pilihan": [
+        "amanat",
+        "tema",
+        "latar",
+        "alur"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Unsur intrinsik adalah unsur pembangun cerita dari dalam."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "tema",
+          "gagasan pokok yang mendasari cerita"
+        ],
+        [
+          "tokoh",
+          "pelaku dalam cerita"
+        ],
+        [
+          "penokohan",
+          "watak atau sifat tokoh"
+        ],
+        [
+          "latar",
+          "tempat, waktu, dan suasana cerita"
+        ],
+        [
+          "alur",
+          "rangkaian peristiwa dalam cerita"
+        ],
+        [
+          "sudut pandang",
+          "posisi pengarang dalam bercerita"
+        ],
+        [
+          "amanat",
+          "pesan yang ingin disampaikan pengarang"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam cerita, {a} adalah…"
+      ],
+      "tanyaA": [
+        "Unsur cerita yang berupa {b} disebut…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Siapa tokoh yang sombong?",
+          "Kancil"
+        ],
+        [
+          "Siapa tokoh yang cerdik?",
+          "Siput"
+        ],
+        [
+          "Di mana latar tempatnya?",
+          "tepi sungai"
+        ],
+        [
+          "Kapan latar waktunya?",
+          "pagi hari"
+        ],
+        [
+          "Siapa yang kalah?",
+          "Kancil"
+        ],
+        [
+          "Apa amanatnya?",
+          "jangan sombong dan meremehkan orang lain"
+        ]
+      ],
+      "tanyaB": [
+        "Cerita \"Kancil dan Siput\": {a}"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "alur maju",
+          "peristiwa diceritakan urut dari awal sampai akhir"
+        ],
+        [
+          "alur mundur",
+          "cerita dimulai dari akhir lalu kembali ke masa lalu"
+        ],
+        [
+          "alur campuran",
+          "gabungan alur maju dan alur mundur"
+        ]
+      ],
+      "tanyaB": [
+        "{a} adalah…"
+      ],
+      "tanyaA": [
+        "Alur yang {b} disebut…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "sudut pandang orang pertama",
+          "memakai kata \"aku\" atau \"saya\""
+        ],
+        [
+          "sudut pandang orang ketiga",
+          "memakai kata \"dia\" atau nama tokoh"
+        ]
+      ],
+      "tanyaB": [
+        "{a}…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

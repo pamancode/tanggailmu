@@ -1,0 +1,129 @@
+{
+  "judul": "Kegiatan di Rumah",
+  "ikon": "🏠",
+  "menit": 8,
+  "ringkasan": "Membaca kalimat tentang kegiatan sehari-hari di rumah.",
+  "tujuan": [
+    "Membaca kalimat kegiatan di rumah",
+    "Menceritakan urutan kegiatan pagi hari"
+  ],
+  "langkah": [
+    {
+      "jenis": "kalimat",
+      "kalimat": "Aku bangun pagi.",
+      "gambar": "⏰"
+    },
+    {
+      "jenis": "kalimat",
+      "kalimat": "Aku mandi dan gosok gigi.",
+      "gambar": "🪥"
+    },
+    {
+      "jenis": "kalimat",
+      "kalimat": "Aku sarapan bersama keluarga.",
+      "gambar": "🍳"
+    },
+    {
+      "jenis": "kalimat",
+      "kalimat": "Aku berangkat ke sekolah.",
+      "gambar": "🎒"
+    },
+    {
+      "jenis": "teks",
+      "isi": "Urutan kegiatan pagi: bangun → mandi → sarapan → berangkat sekolah."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Setelah bangun tidur, sebaiknya kita…",
+      "pilihan": [
+        "mandi dan gosok gigi",
+        "langsung tidur lagi",
+        "bermain di jalan",
+        "makan permen"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Membaca kalimat tentang kegiatan sehari-hari di rumah."
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Makan di pagi hari disebut…",
+      "pilihan": [
+        "sarapan",
+        "makan malam",
+        "jajan",
+        "camilan"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Membaca kalimat tentang kegiatan sehari-hari di rumah."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "baca-kalimat"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "bangun tidur",
+          "pagi"
+        ],
+        [
+          "sarapan",
+          "pagi"
+        ],
+        [
+          "berangkat sekolah",
+          "pagi"
+        ],
+        [
+          "makan siang",
+          "siang"
+        ],
+        [
+          "tidur siang",
+          "siang"
+        ],
+        [
+          "mandi sore",
+          "sore"
+        ],
+        [
+          "makan malam",
+          "malam"
+        ],
+        [
+          "tidur malam",
+          "malam"
+        ]
+      ],
+      "tanyaB": [
+        "Kegiatan \"{a}\" biasanya dilakukan pada…",
+        "Kapan kita biasanya {a}?"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "kebiasaan baik di rumah",
+      "benar": [
+        "Merapikan tempat tidur setelah bangun.",
+        "Sarapan sebelum berangkat sekolah.",
+        "Menaruh sepatu di raknya.",
+        "Membantu ibu menyapu.",
+        "Belajar sebelum tidur.",
+        "Gosok gigi sebelum tidur."
+      ],
+      "salah": [
+        "Tidur larut malam setiap hari.",
+        "Berangkat sekolah tanpa sarapan setiap hari.",
+        "Melempar sepatu sembarangan.",
+        "Tidak mau membantu orang tua.",
+        "Bermain gawai sampai tengah malam.",
+        "Tidur tanpa gosok gigi."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

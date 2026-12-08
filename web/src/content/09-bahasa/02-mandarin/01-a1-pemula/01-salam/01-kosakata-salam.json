@@ -1,0 +1,103 @@
+{
+  "judul": "Salam & Perkenalan",
+  "ikon": "👋",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨你好⁩, ⁨谢谢⁩, ⁨不客气⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"salam & perkenalan\" dalam bahasa Mandarin",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Mandarin"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "👋 Salam & Perkenalan",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "你好",
+      "baca": "nǐ hǎo",
+      "arti": "halo",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "谢谢",
+      "baca": "xièxie",
+      "arti": "terima kasih",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "不客气",
+      "baca": "bú kèqi",
+      "arti": "sama-sama",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "对不起",
+      "baca": "duìbuqǐ",
+      "arti": "maaf",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "再见",
+      "baca": "zàijiàn",
+      "arti": "sampai jumpa",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "我叫...",
+      "baca": "wǒ jiào ...",
+      "arti": "nama saya ...",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "早上好",
+      "baca": "zǎoshang hǎo",
+      "arti": "selamat pagi",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "你好吗?",
+      "baca": "nǐ hǎo ma?",
+      "arti": "apa kabar?",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "我",
+      "baca": "wǒ",
+      "arti": "saya",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "你",
+      "baca": "nǐ",
+      "arti": "kamu",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Mandarin punya 4 nada. Nada mengubah arti: mā (ibu), mǎ (kuda)."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "salam",
+      "nama": "Mandarin",
+      "lang": "zh-CN"
+    }
+  ],
+  "jumlahSoal": 8
+}

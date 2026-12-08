@@ -1,0 +1,68 @@
+{
+  "judul": "Masa depan: will dan be going to",
+  "ikon": "🧩",
+  "menit": 9,
+  "ringkasan": "will untuk keputusan spontan, janji, atau prediksi. be going to untuk rencana…",
+  "tujuan": [
+    "Memahami: Masa depan: will dan be going to",
+    "Menjawab 3 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "will untuk keputusan spontan, janji, atau prediksi. be going to untuk rencana yang sudah dibuat atau tanda yang terlihat."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "It's cold. I'll close the window. (spontan)\nI'm going to visit Bali next month. (rencana)\nLook at those clouds! It's going to rain."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "The phone is ringing. — I ___ answer it!",
+      "pilihan": [
+        "'ll",
+        "'m going to",
+        "am",
+        "was"
+      ],
+      "jawaban": 0,
+      "penjelasan": "will untuk keputusan spontan, janji, atau prediksi. be going to untuk rencana yang sudah dibuat atau tanda yang terlihat.",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "We bought tickets. We ___ watch the concert on Friday.",
+      "pilihan": [
+        "are going to",
+        "will be",
+        "are",
+        "went"
+      ],
+      "jawaban": 0,
+      "penjelasan": "will untuk keputusan spontan, janji, atau prediksi. be going to untuk rencana yang sudah dibuat atau tanda yang terlihat.",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Look at the sky! It ___ rain.",
+      "pilihan": [
+        "is going to",
+        "will to",
+        "goes",
+        "is raining to"
+      ],
+      "jawaban": 0,
+      "penjelasan": "will untuk keputusan spontan, janji, atau prediksi. be going to untuk rencana yang sudah dibuat atau tanda yang terlihat.",
+      "tanpaSuara": true
+    }
+  ]
+}

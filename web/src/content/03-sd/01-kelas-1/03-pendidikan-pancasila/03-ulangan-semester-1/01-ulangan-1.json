@@ -1,0 +1,276 @@
+{
+  "judul": "Penilaian Akhir Semester 1",
+  "ikon": "📝",
+  "menit": 5,
+  "ringkasan": "Soal campuran dari semua bab Pendidikan Pancasila semester 1. Kerjakan dengan tenang ya!",
+  "tujuan": [
+    "Mengerjakan soal campuran Pendidikan Pancasila semester 1",
+    "Mengetahui bab mana yang perlu diulang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Siap ulangan?",
+      "isi": "Ulangan ini berisi soal dari semua bab Pendidikan Pancasila semester 1: Mengenal Simbol Pancasila, Aturan di Rumah dan di Sekolah."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Baca soal pelan-pelan. Kalau ragu, buka lagi bab yang berhubungan, lalu coba ulangi ulangan ini."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "pendidikan-pancasila-s1"
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "Garuda Pancasila",
+      "benar": [
+        "Garuda Pancasila adalah lambang negara.",
+        "Semboyan Indonesia adalah Bhinneka Tunggal Ika.",
+        "Bhinneka Tunggal Ika artinya berbeda-beda tetapi tetap satu.",
+        "Di dada Garuda ada perisai.",
+        "Garuda mencengkeram pita bertuliskan semboyan.",
+        "Perisai Garuda berisi lima simbol.",
+        "Garuda Pancasila dipasang di kelas."
+      ],
+      "salah": [
+        "Lambang negara Indonesia adalah harimau.",
+        "Bhinneka Tunggal Ika artinya semua harus sama.",
+        "Di dada Garuda ada bintang saja.",
+        "Perisai Garuda berisi tiga simbol.",
+        "Garuda memegang bendera.",
+        "Semboyan Indonesia adalah Tut Wuri Handayani.",
+        "Garuda Pancasila adalah burung merpati."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "bintang",
+          "sila pertama"
+        ],
+        [
+          "rantai",
+          "sila kedua"
+        ],
+        [
+          "pohon beringin",
+          "sila ketiga"
+        ],
+        [
+          "kepala banteng",
+          "sila keempat"
+        ],
+        [
+          "padi dan kapas",
+          "sila kelima"
+        ]
+      ],
+      "tanyaB": [
+        "Simbol {a} melambangkan…",
+        "{a} adalah simbol…"
+      ],
+      "tanyaA": [
+        "Simbol untuk {b} adalah…",
+        "Lambang {b} berupa…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "simbol Pancasila",
+      "benar": [
+        "Bintang adalah simbol sila pertama.",
+        "Rantai adalah simbol sila kedua.",
+        "Pohon beringin adalah simbol sila ketiga.",
+        "Kepala banteng adalah simbol sila keempat.",
+        "Padi dan kapas adalah simbol sila kelima.",
+        "Pancasila punya lima sila."
+      ],
+      "salah": [
+        "Bintang adalah simbol sila kelima.",
+        "Rantai adalah simbol sila pertama.",
+        "Pohon beringin adalah simbol sila kedua.",
+        "Padi dan kapas adalah simbol sila ketiga.",
+        "Kepala banteng adalah simbol sila pertama.",
+        "Pancasila punya tiga sila."
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "aturan di rumah",
+      "benar": [
+        "Merapikan tempat tidur sendiri.",
+        "Menaruh mainan di tempatnya.",
+        "Makan bersama keluarga.",
+        "Tidur tepat waktu.",
+        "Meminta izin sebelum keluar rumah.",
+        "Mematikan lampu yang tidak dipakai.",
+        "Membantu mencuci piring."
+      ],
+      "salah": [
+        "Mencoret-coret dinding rumah.",
+        "Pulang terlambat tanpa kabar.",
+        "Membiarkan mainan berserakan.",
+        "Bermain gawai saat makan.",
+        "Membanting pintu.",
+        "Membiarkan keran air menyala.",
+        "Tidur sangat larut malam."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Merapikan tempat tidur sendiri.",
+          "sikap yang baik"
+        ],
+        [
+          "Menaruh mainan di tempatnya.",
+          "sikap yang baik"
+        ],
+        [
+          "Makan bersama keluarga.",
+          "sikap yang baik"
+        ],
+        [
+          "Tidur tepat waktu.",
+          "sikap yang baik"
+        ],
+        [
+          "Meminta izin sebelum keluar rumah.",
+          "sikap yang baik"
+        ],
+        [
+          "Mematikan lampu yang tidak dipakai.",
+          "sikap yang baik"
+        ],
+        [
+          "Membantu mencuci piring.",
+          "sikap yang baik"
+        ],
+        [
+          "Mencoret-coret dinding rumah.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Pulang terlambat tanpa kabar.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Membiarkan mainan berserakan.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Bermain gawai saat makan.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Membanting pintu.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Membiarkan keran air menyala.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Tidur sangat larut malam.",
+          "sikap yang tidak baik"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" termasuk…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "aturan di sekolah",
+      "benar": [
+        "Datang tepat waktu.",
+        "Memakai seragam rapi.",
+        "Mengangkat tangan sebelum bertanya.",
+        "Antre saat membeli jajan.",
+        "Membuang sampah di tempat sampah.",
+        "Mendengarkan guru menjelaskan.",
+        "Ikut piket kelas."
+      ],
+      "salah": [
+        "Mencontek saat ulangan.",
+        "Berlari-lari di dalam kelas.",
+        "Mencoret meja kelas.",
+        "Menyerobot antrean.",
+        "Berbicara saat guru menjelaskan.",
+        "Bolos sekolah.",
+        "Membuang sampah ke laci."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Datang tepat waktu.",
+          "sikap yang baik"
+        ],
+        [
+          "Memakai seragam rapi.",
+          "sikap yang baik"
+        ],
+        [
+          "Mengangkat tangan sebelum bertanya.",
+          "sikap yang baik"
+        ],
+        [
+          "Antre saat membeli jajan.",
+          "sikap yang baik"
+        ],
+        [
+          "Membuang sampah di tempat sampah.",
+          "sikap yang baik"
+        ],
+        [
+          "Mendengarkan guru menjelaskan.",
+          "sikap yang baik"
+        ],
+        [
+          "Ikut piket kelas.",
+          "sikap yang baik"
+        ],
+        [
+          "Mencontek saat ulangan.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Berlari-lari di dalam kelas.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Mencoret meja kelas.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Menyerobot antrean.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Berbicara saat guru menjelaskan.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Bolos sekolah.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Membuang sampah ke laci.",
+          "sikap yang tidak baik"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" termasuk…"
+      ]
+    }
+  ],
+  "jumlahSoal": 15
+}

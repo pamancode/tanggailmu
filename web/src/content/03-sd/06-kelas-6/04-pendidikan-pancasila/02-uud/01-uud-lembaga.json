@@ -1,0 +1,114 @@
+{
+  "judul": "UUD 1945 dan Lembaga Negara",
+  "ikon": "🏛️",
+  "menit": 5,
+  "ringkasan": "UUD 1945 adalah konstitusi Indonesia yang mengatur lembaga-lembaga negara.",
+  "tujuan": [
+    "Menjelaskan isi pokok UUD 1945",
+    "Menyebutkan tugas lembaga negara"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "UUD 1945",
+      "butir": [
+        "Disahkan PPKI pada 18 Agustus 1945",
+        "Pembukaan terdiri atas 4 alinea",
+        "Rumusan Pancasila ada di alinea keempat",
+        "Telah diamandemen (diubah) 4 kali pada 1999–2002"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Lembaga negara",
+      "butir": [
+        "MPR: mengubah dan menetapkan UUD",
+        "DPR: membentuk undang-undang bersama presiden",
+        "DPD: mewakili kepentingan daerah",
+        "Presiden: menjalankan pemerintahan sebagai kepala negara dan kepala pemerintahan",
+        "Mahkamah Agung (MA): mengadili pada tingkat kasasi",
+        "Mahkamah Konstitusi (MK): menguji undang-undang terhadap UUD",
+        "Badan Pemeriksa Keuangan (BPK): memeriksa pengelolaan keuangan negara",
+        "Komisi Yudisial (KY): mengusulkan pengangkatan hakim agung"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Lembaga yang menguji undang-undang terhadap UUD adalah…",
+      "pilihan": [
+        "Mahkamah Konstitusi",
+        "Mahkamah Agung",
+        "BPK",
+        "DPD"
+      ],
+      "jawaban": 0,
+      "penjelasan": "UUD 1945 adalah konstitusi Indonesia yang mengatur lembaga-lembaga negara."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "MPR",
+          "mengubah dan menetapkan UUD"
+        ],
+        [
+          "DPR",
+          "membentuk undang-undang bersama presiden"
+        ],
+        [
+          "DPD",
+          "mewakili kepentingan daerah"
+        ],
+        [
+          "Presiden",
+          "menjalankan pemerintahan sebagai kepala negara dan kepala pemerintahan"
+        ],
+        [
+          "Mahkamah Agung (MA)",
+          "mengadili pada tingkat kasasi"
+        ],
+        [
+          "Mahkamah Konstitusi (MK)",
+          "menguji undang-undang terhadap UUD"
+        ],
+        [
+          "Badan Pemeriksa Keuangan (BPK)",
+          "memeriksa pengelolaan keuangan negara"
+        ],
+        [
+          "Komisi Yudisial (KY)",
+          "mengusulkan pengangkatan hakim agung"
+        ]
+      ],
+      "tanyaB": [
+        "Tugas {a} adalah…"
+      ],
+      "tanyaA": [
+        "Lembaga negara yang bertugas {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "UUD 1945",
+      "benar": [
+        "UUD 1945 disahkan pada 18 Agustus 1945.",
+        "Pembukaan UUD 1945 terdiri atas empat alinea.",
+        "Rumusan Pancasila terdapat pada alinea keempat Pembukaan UUD 1945.",
+        "UUD 1945 telah diamandemen sebanyak empat kali.",
+        "UUD 1945 adalah hukum dasar tertulis negara Indonesia."
+      ],
+      "salah": [
+        "UUD 1945 disahkan pada 1 Juni 1945.",
+        "Pembukaan UUD 1945 terdiri atas sepuluh alinea.",
+        "Rumusan Pancasila terdapat pada alinea pertama.",
+        "UUD 1945 belum pernah diubah sama sekali.",
+        "UUD 1945 disahkan oleh BPUPKI."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

@@ -1,0 +1,177 @@
+{
+  "judul": "Huruf Vokal A I U E O",
+  "ikon": "🅰️",
+  "menit": 10,
+  "ringkasan": "Ada lima huruf vokal: a, i, u, e, o.",
+  "tujuan": [
+    "Menyebutkan lima huruf vokal",
+    "Menemukan huruf vokal di awal kata"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Huruf vokal",
+      "isi": "Ada lima huruf istimewa yang disebut huruf vokal: A, I, U, E, O."
+    },
+    {
+      "jenis": "kartu-huruf",
+      "huruf": "A",
+      "gambar": "🐔",
+      "kata": "Ayam"
+    },
+    {
+      "jenis": "kartu-huruf",
+      "huruf": "I",
+      "gambar": "🐟",
+      "kata": "Ikan"
+    },
+    {
+      "jenis": "kartu-huruf",
+      "huruf": "U",
+      "gambar": "🐍",
+      "kata": "Ular"
+    },
+    {
+      "jenis": "kartu-huruf",
+      "huruf": "E",
+      "gambar": "🦅",
+      "kata": "Elang"
+    },
+    {
+      "jenis": "kartu-huruf",
+      "huruf": "O",
+      "gambar": "🌊",
+      "kata": "Ombak"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Nyanyikan: a-i-u-e-o, a-i-u-e-o! Lima huruf vokal."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "dengar-pilih",
+      "suara": "Mana huruf I?",
+      "pilihan": [
+        "A",
+        "I",
+        "U"
+      ],
+      "jawaban": 1
+    },
+    {
+      "jenis": "dengar-pilih",
+      "suara": "Mana huruf O?",
+      "pilihan": [
+        "E",
+        "O",
+        "A"
+      ],
+      "jawaban": 1
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Huruf vokal ada…",
+      "pilihan": [
+        "5",
+        "3",
+        "10",
+        "26"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Ada lima huruf vokal: a, i, u, e, o."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "dengar-huruf",
+      "huruf": "AIUEO"
+    },
+    {
+      "jenis": "huruf-awal",
+      "huruf": "AIUEO"
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "huruf vokal",
+      "benar": [
+        "A adalah huruf vokal.",
+        "I adalah huruf vokal.",
+        "U adalah huruf vokal.",
+        "E adalah huruf vokal.",
+        "O adalah huruf vokal.",
+        "Ada lima huruf vokal.",
+        "Kata \"ikan\" diawali huruf vokal.",
+        "Kata \"ular\" diawali huruf vokal."
+      ],
+      "salah": [
+        "B adalah huruf vokal.",
+        "K adalah huruf vokal.",
+        "Ada sepuluh huruf vokal.",
+        "Kata \"bola\" diawali huruf vokal.",
+        "M adalah huruf vokal.",
+        "Kata \"sapi\" diawali huruf vokal.",
+        "S adalah huruf vokal.",
+        "Huruf vokal hanya ada dua."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "ayam",
+          "A"
+        ],
+        [
+          "ikan",
+          "I"
+        ],
+        [
+          "ular",
+          "U"
+        ],
+        [
+          "elang",
+          "E"
+        ],
+        [
+          "ombak",
+          "O"
+        ],
+        [
+          "apel",
+          "A"
+        ],
+        [
+          "itik",
+          "I"
+        ],
+        [
+          "udang",
+          "U"
+        ],
+        [
+          "ember",
+          "E"
+        ],
+        [
+          "obat",
+          "O"
+        ],
+        [
+          "anggur",
+          "A"
+        ],
+        [
+          "ulat",
+          "U"
+        ]
+      ],
+      "tanyaB": [
+        "Kata \"{a}\" diawali huruf…",
+        "Huruf pertama kata \"{a}\" adalah…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

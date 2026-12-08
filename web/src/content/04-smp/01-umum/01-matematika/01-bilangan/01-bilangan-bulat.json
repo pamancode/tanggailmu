@@ -1,0 +1,49 @@
+{
+  "menit": 7,
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "(−4) × (−6) = …",
+      "pilihan": [
+        "24",
+        "−24",
+        "−10"
+      ],
+      "jawaban": 0
+    }
+  ],
+  "jumlahSoal": 8,
+  "judul": "Operasi Bilangan Bulat",
+  "ikon": "➖",
+  "ringkasan": "Positif, negatif, dan aturan tandanya.",
+  "langkah": [
+    {
+      "jenis": "teks",
+      "isi": "Bilangan bulat terdiri atas bilangan negatif, nol, dan positif: …, −2, −1, 0, 1, 2, …"
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Aturan tanda perkalian",
+      "butir": [
+        "positif × positif = positif",
+        "negatif × negatif = positif",
+        "positif × negatif = negatif"
+      ]
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Mengurangi bilangan negatif",
+      "isi": "5 − (−3) = 5 + 3 = 8"
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "bilangan-bulat",
+      "maks": 20
+    }
+  ],
+  "tujuan": [
+    "Menghitung operasi bilangan negatif",
+    "Menerapkan aturan tanda perkalian"
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "judul": "Aturan di Rumah",
+  "ikon": "🏠",
+  "menit": 5,
+  "ringkasan": "Aturan di rumah membuat keluarga hidup rukun, tertib, dan sehat.",
+  "tujuan": [
+    "Menyebutkan contoh aturan di rumah",
+    "Menjelaskan manfaat mematuhi aturan"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Contoh aturan di rumah",
+      "butir": [
+        "Bangun pagi dan merapikan tempat tidur",
+        "Makan bersama keluarga",
+        "Menaruh barang di tempatnya",
+        "Belajar sebelum bermain gawai",
+        "Tidur tepat waktu"
+      ]
+    },
+    {
+      "jenis": "teks",
+      "judul": "Manfaatnya",
+      "isi": "Jika aturan dipatuhi, rumah menjadi rapi dan keluarga hidup rukun."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Contoh mematuhi aturan di rumah adalah…",
+      "pilihan": [
+        "merapikan mainan setelah dipakai",
+        "tidur larut malam",
+        "membuang sampah sembarangan",
+        "bermain terus tanpa belajar"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Aturan di rumah membuat keluarga hidup rukun, tertib, dan sehat."
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Manfaat mematuhi aturan di rumah adalah…",
+      "pilihan": [
+        "rumah rapi dan keluarga rukun",
+        "sering dimarahi",
+        "rumah berantakan",
+        "tidak punya teman"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Aturan di rumah membuat keluarga hidup rukun, tertib, dan sehat."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "pernyataan",
+      "topik": "aturan di rumah",
+      "benar": [
+        "Merapikan tempat tidur sendiri.",
+        "Menaruh mainan di tempatnya.",
+        "Makan bersama keluarga.",
+        "Tidur tepat waktu.",
+        "Meminta izin sebelum keluar rumah.",
+        "Mematikan lampu yang tidak dipakai.",
+        "Membantu mencuci piring."
+      ],
+      "salah": [
+        "Mencoret-coret dinding rumah.",
+        "Pulang terlambat tanpa kabar.",
+        "Membiarkan mainan berserakan.",
+        "Bermain gawai saat makan.",
+        "Membanting pintu.",
+        "Membiarkan keran air menyala.",
+        "Tidur sangat larut malam."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Merapikan tempat tidur sendiri.",
+          "sikap yang baik"
+        ],
+        [
+          "Menaruh mainan di tempatnya.",
+          "sikap yang baik"
+        ],
+        [
+          "Makan bersama keluarga.",
+          "sikap yang baik"
+        ],
+        [
+          "Tidur tepat waktu.",
+          "sikap yang baik"
+        ],
+        [
+          "Meminta izin sebelum keluar rumah.",
+          "sikap yang baik"
+        ],
+        [
+          "Mematikan lampu yang tidak dipakai.",
+          "sikap yang baik"
+        ],
+        [
+          "Membantu mencuci piring.",
+          "sikap yang baik"
+        ],
+        [
+          "Mencoret-coret dinding rumah.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Pulang terlambat tanpa kabar.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Membiarkan mainan berserakan.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Bermain gawai saat makan.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Membanting pintu.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Membiarkan keran air menyala.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Tidur sangat larut malam.",
+          "sikap yang tidak baik"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" termasuk…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

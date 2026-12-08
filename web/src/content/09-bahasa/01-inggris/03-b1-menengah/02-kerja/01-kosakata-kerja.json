@@ -1,0 +1,107 @@
+{
+  "judul": "Dunia Kerja",
+  "ikon": "💼",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨job interview⁩, ⁨experience⁩, ⁨deadline⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"dunia kerja\" dalam bahasa Inggris",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Inggris"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "💼 Dunia Kerja",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": suku kata dipisah tanda \"-\", dan yang ditulis HURUF BESAR diucapkan lebih keras/panjang. é dibaca seperti \"enak\", e seperti \"emas\". th = ujung lidah di antara gigi. Huruf ganda (ii, uu) dibaca panjang."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "job interview",
+      "baca": "job IN-ter-vyu",
+      "arti": "wawancara kerja",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "experience",
+      "baca": "ik-SPI-ri-ens",
+      "arti": "pengalaman",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "deadline",
+      "baca": "DÉD-lain",
+      "arti": "tenggat waktu",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "meeting",
+      "baca": "MII-ting",
+      "arti": "rapat",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "colleague",
+      "baca": "KO-liig",
+      "arti": "rekan kerja",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "salary",
+      "baca": "SÉ-le-ri",
+      "arti": "gaji",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "apply for a job",
+      "baca": "e-PLAI for e job",
+      "arti": "melamar pekerjaan",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "responsibility",
+      "baca": "ri-SPON-se-BI-le-ti",
+      "arti": "tanggung jawab",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "get promoted",
+      "baca": "gét pre-MOU-tid",
+      "arti": "naik jabatan",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "remote work",
+      "baca": "ri-MOUT werk",
+      "arti": "kerja jarak jauh",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Pakai kata baru dalam kalimatmu sendiri hari ini juga."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "b1",
+      "tema": "kerja",
+      "nama": "Inggris",
+      "lang": "en-US"
+    }
+  ],
+  "jumlahSoal": 8
+}

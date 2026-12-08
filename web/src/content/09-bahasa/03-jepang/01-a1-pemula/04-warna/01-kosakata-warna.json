@@ -1,0 +1,103 @@
+{
+  "judul": "Warna",
+  "ikon": "🎨",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨赤⁩, ⁨青⁩, ⁨黄色⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"warna\" dalam bahasa Jepang",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jepang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🎨 Warna",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "赤",
+      "baca": "aka",
+      "arti": "merah",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "青",
+      "baca": "ao",
+      "arti": "biru",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "黄色",
+      "baca": "kiiro",
+      "arti": "kuning",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "緑",
+      "baca": "midori",
+      "arti": "hijau",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "白",
+      "baca": "shiro",
+      "arti": "putih",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "黒",
+      "baca": "kuro",
+      "arti": "hitam",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "オレンジ色",
+      "baca": "orenji-iro",
+      "arti": "oranye",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "紫",
+      "baca": "murasaki",
+      "arti": "ungu",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "茶色",
+      "baca": "chairo",
+      "arti": "cokelat",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "灰色",
+      "baca": "haiiro",
+      "arti": "abu-abu",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Partikel (wa, ga, o, ni) adalah kunci tata bahasa Jepang."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "warna",
+      "nama": "Jepang",
+      "lang": "ja-JP"
+    }
+  ],
+  "jumlahSoal": 8
+}

@@ -1,0 +1,42 @@
+{
+  "judul": "Penggolong 个 (ge)",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "Angka + penggolong + benda. 个 adalah penggolong umum.",
+  "tujuan": [
+    "Memahami: Penggolong 个 (ge)",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Angka + penggolong + benda. 个 adalah penggolong umum."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "三个人 (sān ge rén) = tiga orang"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Dua buah apel\" = 两___苹果",
+      "pilihan": [
+        "个",
+        "是",
+        "了",
+        "的"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Angka + penggolong + benda. 个 adalah penggolong umum.",
+      "tanpaSuara": true
+    }
+  ]
+}

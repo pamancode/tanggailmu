@@ -1,0 +1,169 @@
+{
+  "judul": "Menuju Kemerdekaan",
+  "ikon": "🇮🇩",
+  "menit": 5,
+  "ringkasan": "Kebangkitan nasional, Sumpah Pemuda, dan Proklamasi Kemerdekaan.",
+  "tujuan": [
+    "Menyebutkan peristiwa penting menuju kemerdekaan",
+    "Menghargai jasa para pahlawan"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Peristiwa penting",
+      "butir": [
+        "20 Mei 1908: berdirinya Budi Utomo (Hari Kebangkitan Nasional)",
+        "28 Oktober 1928: Sumpah Pemuda",
+        "16 Agustus 1945: Peristiwa Rengasdengklok",
+        "17 Agustus 1945: Proklamasi Kemerdekaan di Jalan Pegangsaan Timur 56, Jakarta"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Tokoh proklamasi",
+      "butir": [
+        "Soekarno dan Mohammad Hatta: proklamator",
+        "Sayuti Melik: mengetik naskah proklamasi",
+        "Fatmawati: menjahit bendera pusaka"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Naskah proklamasi diketik oleh…",
+      "pilihan": [
+        "Sayuti Melik",
+        "Soekarno",
+        "Fatmawati",
+        "Ahmad Soebardjo"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Kebangkitan nasional, Sumpah Pemuda, dan Proklamasi Kemerdekaan."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Berdirinya Budi Utomo",
+          "20 Mei 1908"
+        ],
+        [
+          "Sumpah Pemuda",
+          "28 Oktober 1928"
+        ],
+        [
+          "Peristiwa Rengasdengklok",
+          "16 Agustus 1945"
+        ],
+        [
+          "Proklamasi Kemerdekaan",
+          "17 Agustus 1945"
+        ],
+        [
+          "Pengesahan Pancasila dan UUD 1945 oleh PPKI",
+          "18 Agustus 1945"
+        ]
+      ],
+      "tanyaB": [
+        "{a} terjadi pada…"
+      ],
+      "tanyaA": [
+        "Peristiwa pada {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "mengetik naskah proklamasi",
+          "Sayuti Melik"
+        ],
+        [
+          "menjahit bendera pusaka",
+          "Fatmawati"
+        ],
+        [
+          "membacakan teks proklamasi",
+          "Soekarno"
+        ],
+        [
+          "mendampingi Soekarno sebagai proklamator",
+          "Mohammad Hatta"
+        ]
+      ],
+      "tanyaB": [
+        "Tokoh yang {a} adalah…"
+      ],
+      "tanyaA": [
+        "Peran {b} dalam proklamasi adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "proklamasi",
+      "benar": [
+        "Proklamasi dibacakan di Jalan Pegangsaan Timur 56, Jakarta.",
+        "Proklamasi dibacakan pada hari Jumat, 17 Agustus 1945.",
+        "Bendera pusaka dijahit oleh Fatmawati.",
+        "Soekarno dan Hatta disebut proklamator.",
+        "Hari Kebangkitan Nasional diperingati setiap 20 Mei."
+      ],
+      "salah": [
+        "Proklamasi dibacakan di Rengasdengklok.",
+        "Proklamasi dibacakan pada 28 Oktober 1928.",
+        "Naskah proklamasi diketik oleh Fatmawati.",
+        "Sumpah Pemuda terjadi pada tahun 1945.",
+        "Budi Utomo berdiri pada 17 Agustus 1945."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Budi Utomo",
+          "Hari Kebangkitan Nasional (20 Mei)"
+        ],
+        [
+          "Sumpah Pemuda",
+          "Hari Sumpah Pemuda (28 Oktober)"
+        ],
+        [
+          "Proklamasi Kemerdekaan",
+          "Hari Kemerdekaan (17 Agustus)"
+        ],
+        [
+          "Pertempuran 10 November 1945 di Surabaya",
+          "Hari Pahlawan (10 November)"
+        ]
+      ],
+      "tanyaB": [
+        "Peristiwa {a} diperingati sebagai…"
+      ],
+      "tanyaA": [
+        "{b} memperingati peristiwa…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "Sumpah Pemuda",
+      "benar": [
+        "Sumpah Pemuda diikrarkan pada 28 Oktober 1928.",
+        "Sumpah Pemuda berisi ikrar satu tanah air, satu bangsa, dan menjunjung bahasa persatuan.",
+        "Lagu Indonesia Raya pertama kali diperdengarkan pada Kongres Pemuda II.",
+        "Budi Utomo didirikan oleh para pelajar STOVIA.",
+        "Hari Pahlawan diperingati setiap 10 November."
+      ],
+      "salah": [
+        "Sumpah Pemuda diikrarkan pada 17 Agustus 1945.",
+        "Sumpah Pemuda berisi ikrar lima bahasa persatuan.",
+        "Budi Utomo didirikan pada tahun 1945.",
+        "Hari Pahlawan diperingati setiap 20 Mei.",
+        "Lagu Indonesia Raya diciptakan oleh Ismail Marzuki."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

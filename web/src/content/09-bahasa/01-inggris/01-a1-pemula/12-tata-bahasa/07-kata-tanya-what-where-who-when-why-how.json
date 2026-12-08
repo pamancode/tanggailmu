@@ -1,0 +1,68 @@
+{
+  "judul": "Kata tanya: what, where, who, when, why, how",
+  "ikon": "🧩",
+  "menit": 9,
+  "ringkasan": "what (apa), where (di mana), who (siapa), when (kapan), why (mengapa), how (b…",
+  "tujuan": [
+    "Memahami: Kata tanya: what, where, who, when, why, how",
+    "Menjawab 3 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "what (apa), where (di mana), who (siapa), when (kapan), why (mengapa), how (bagaimana)."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "What is your name?\nWhere do you live?\nHow are you?"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "___ is your birthday? — In May.",
+      "pilihan": [
+        "When",
+        "Where",
+        "Who",
+        "What color"
+      ],
+      "jawaban": 0,
+      "penjelasan": "what (apa), where (di mana), who (siapa), when (kapan), why (mengapa), how (bagaimana).",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "___ is that man? — He is my uncle.",
+      "pilihan": [
+        "Who",
+        "What",
+        "Where",
+        "How"
+      ],
+      "jawaban": 0,
+      "penjelasan": "what (apa), where (di mana), who (siapa), when (kapan), why (mengapa), how (bagaimana).",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "___ do you live? — In Bandung.",
+      "pilihan": [
+        "Where",
+        "When",
+        "Why",
+        "Who"
+      ],
+      "jawaban": 0,
+      "penjelasan": "what (apa), where (di mana), who (siapa), when (kapan), why (mengapa), how (bagaimana).",
+      "tanpaSuara": true
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "judul": "Menyiapkan Pameran Karya",
+  "ikon": "🏛️",
+  "menit": 5,
+  "ringkasan": "Pameran adalah kegiatan memajang karya untuk dilihat orang banyak.",
+  "tujuan": [
+    "Menyebutkan tahap persiapan pameran",
+    "Menyebutkan tugas panitia pameran"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Tahap pameran",
+      "butir": [
+        "Perencanaan: menentukan tema, waktu, tempat, dan membentuk panitia",
+        "Persiapan: mengumpulkan dan memilih karya, membuat label, menata ruang",
+        "Pelaksanaan: membuka pameran dan menyambut pengunjung",
+        "Evaluasi: menilai keberhasilan pameran"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Panitia",
+      "butir": [
+        "Ketua: memimpin kepanitiaan",
+        "Sekretaris: surat-menyurat dan pencatatan",
+        "Bendahara: mengatur keuangan",
+        "Kurator: memilih karya yang dipamerkan",
+        "Seksi dekorasi: menata ruang pameran"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Panitia yang bertugas memilih karya yang akan dipamerkan disebut…",
+      "pilihan": [
+        "kurator",
+        "bendahara",
+        "sekretaris",
+        "keamanan"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Pameran adalah kegiatan memajang karya untuk dilihat orang banyak."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "ketua panitia",
+          "memimpin dan mengoordinasi panitia"
+        ],
+        [
+          "sekretaris",
+          "mengurus surat-menyurat dan pencatatan"
+        ],
+        [
+          "bendahara",
+          "mengatur keuangan"
+        ],
+        [
+          "kurator",
+          "memilih karya yang dipamerkan"
+        ],
+        [
+          "seksi dekorasi",
+          "menata ruang pameran"
+        ],
+        [
+          "seksi publikasi",
+          "menyebarkan informasi pameran"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam pameran, tugas {a} adalah…"
+      ],
+      "tanyaA": [
+        "Dalam pameran, panitia yang bertugas {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "menentukan tema pameran",
+          "tahap perencanaan"
+        ],
+        [
+          "membentuk panitia",
+          "tahap perencanaan"
+        ],
+        [
+          "membuat label karya",
+          "tahap persiapan"
+        ],
+        [
+          "menata karya di ruang pameran",
+          "tahap persiapan"
+        ],
+        [
+          "menyambut pengunjung",
+          "tahap pelaksanaan"
+        ],
+        [
+          "menilai keberhasilan pameran",
+          "tahap evaluasi"
+        ]
+      ],
+      "tanyaB": [
+        "Kegiatan \"{a}\" termasuk…"
+      ],
+      "tanyaA": [
+        "Contoh kegiatan pada {b} pameran adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "pameran",
+      "benar": [
+        "Pameran memajang karya untuk dilihat pengunjung.",
+        "Kurator memilih karya yang dipamerkan.",
+        "Setiap karya diberi label nama pembuat dan judul.",
+        "Tema pameran ditentukan pada tahap perencanaan.",
+        "Evaluasi dilakukan setelah pameran selesai."
+      ],
+      "salah": [
+        "Kurator bertugas mengatur keuangan.",
+        "Evaluasi dilakukan sebelum perencanaan.",
+        "Karya pameran tidak perlu diberi label.",
+        "Pameran harus diadakan tanpa panitia.",
+        "Bendahara memilih karya yang dipamerkan."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

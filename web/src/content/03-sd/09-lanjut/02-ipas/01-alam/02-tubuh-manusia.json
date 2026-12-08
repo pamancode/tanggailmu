@@ -1,0 +1,112 @@
+{
+  "menit": 7,
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Organ untuk berpikir adalah…",
+      "pilihan": [
+        "Otak",
+        "Lambung",
+        "Ginjal"
+      ],
+      "jawaban": 0
+    }
+  ],
+  "jumlahSoal": 10,
+  "judul": "Organ Tubuh Manusia",
+  "ikon": "🫀",
+  "ringkasan": "Jantung, paru-paru, dan fungsinya.",
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Organ penting",
+      "butir": [
+        "Jantung: memompa darah ke seluruh tubuh",
+        "Paru-paru: bernapas, mengambil oksigen",
+        "Lambung: mencerna makanan",
+        "Otak: pusat pengendali tubuh"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "Olahraga teratur membuat jantung dan paru-paru lebih kuat."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "tubuh"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "jantung",
+          "memompa darah ke seluruh tubuh"
+        ],
+        [
+          "paru-paru",
+          "tempat pertukaran oksigen dan karbon dioksida"
+        ],
+        [
+          "lambung",
+          "mencerna makanan dengan bantuan asam"
+        ],
+        [
+          "ginjal",
+          "menyaring darah dan membentuk urine"
+        ],
+        [
+          "otak",
+          "pusat pengendali tubuh"
+        ],
+        [
+          "usus halus",
+          "menyerap sari-sari makanan"
+        ],
+        [
+          "usus besar",
+          "menyerap air dari sisa makanan"
+        ],
+        [
+          "hati",
+          "menetralkan racun dan menghasilkan empedu"
+        ],
+        [
+          "kulit",
+          "melindungi tubuh dan mengeluarkan keringat"
+        ]
+      ],
+      "tanyaB": [
+        "Fungsi {a} adalah…"
+      ],
+      "tanyaA": [
+        "Organ yang berfungsi {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "organ tubuh manusia",
+      "benar": [
+        "Jantung terus berdenyut walaupun kita tidur.",
+        "Oksigen masuk ke darah melalui paru-paru.",
+        "Ginjal menghasilkan urine.",
+        "Sari makanan diserap di usus halus.",
+        "Olahraga teratur menyehatkan jantung.",
+        "Merokok merusak paru-paru."
+      ],
+      "salah": [
+        "Jantung berhenti berdenyut saat kita tidur.",
+        "Ginjal berfungsi untuk bernapas.",
+        "Sari makanan diserap di paru-paru.",
+        "Merokok menyehatkan paru-paru.",
+        "Otak berfungsi mencerna makanan.",
+        "Lambung berfungsi memompa darah."
+      ]
+    }
+  ],
+  "tujuan": [
+    "Menyebut organ tubuh penting",
+    "Menjelaskan fungsi jantung dan paru-paru"
+  ]
+}

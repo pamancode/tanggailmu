@@ -1,0 +1,10 @@
+{
+  "jenis": "jenjang",
+  "nama": "SMK",
+  "ikon": "🛠️",
+  "keterangan": "Pelajaran umum & kejuruan",
+  "status": "aktif",
+  "gaya": "remaja",
+  "warna": "#10b981",
+  "labelJalur": "Pilih jurusan"
+}

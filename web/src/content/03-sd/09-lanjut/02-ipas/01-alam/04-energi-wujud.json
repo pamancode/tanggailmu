@@ -1,0 +1,137 @@
+{
+  "menit": 7,
+  "latihan": [],
+  "jumlahSoal": 10,
+  "judul": "Energi dan Perubahan Wujud",
+  "ikon": "💧",
+  "ringkasan": "Menguap, membeku, magnet, bunyi.",
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Perubahan wujud",
+      "butir": [
+        "Mencair: padat → cair (es → air)",
+        "Membeku: cair → padat",
+        "Menguap: cair → gas",
+        "Mengembun: gas → cair"
+      ]
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "energi"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "mencair",
+          "padat → cair"
+        ],
+        [
+          "membeku",
+          "cair → padat"
+        ],
+        [
+          "menguap",
+          "cair → gas"
+        ],
+        [
+          "mengembun",
+          "gas → cair"
+        ],
+        [
+          "menyublim",
+          "padat → gas"
+        ],
+        [
+          "mengkristal (deposisi)",
+          "gas → padat"
+        ]
+      ],
+      "tanyaB": [
+        "Perubahan wujud \"{a}\" adalah…"
+      ],
+      "tanyaA": [
+        "Perubahan wujud {b} disebut…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "es batu berubah menjadi air",
+          "mencair"
+        ],
+        [
+          "air dimasukkan ke freezer menjadi es",
+          "membeku"
+        ],
+        [
+          "air mendidih berkurang",
+          "menguap"
+        ],
+        [
+          "bagian luar gelas es menjadi basah",
+          "mengembun"
+        ],
+        [
+          "kapur barus lama-lama habis",
+          "menyublim"
+        ],
+        [
+          "lilin dipanaskan meleleh",
+          "mencair"
+        ],
+        [
+          "pakaian basah dijemur menjadi kering",
+          "menguap"
+        ],
+        [
+          "embun di daun pada pagi hari",
+          "mengembun"
+        ]
+      ],
+      "tanyaB": [
+        "Peristiwa \"{a}\" adalah contoh…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "matahari",
+          "sumber energi cahaya dan panas"
+        ],
+        [
+          "baterai",
+          "energi kimia menjadi listrik"
+        ],
+        [
+          "kipas angin",
+          "listrik menjadi gerak"
+        ],
+        [
+          "lampu",
+          "listrik menjadi cahaya"
+        ],
+        [
+          "setrika",
+          "listrik menjadi panas"
+        ],
+        [
+          "radio",
+          "listrik menjadi bunyi"
+        ]
+      ],
+      "tanyaB": [
+        "Perubahan atau sumber energi pada {a} adalah…"
+      ]
+    }
+  ],
+  "tujuan": [
+    "Menjelaskan 4 perubahan wujud benda",
+    "Memberi contoh sumber energi"
+  ]
+}

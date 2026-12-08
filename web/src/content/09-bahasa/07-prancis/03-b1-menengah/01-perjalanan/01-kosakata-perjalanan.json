@@ -1,0 +1,107 @@
+{
+  "judul": "Perjalanan",
+  "ikon": "✈️",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨l'aéroport⁩, ⁨le billet⁩, ⁨l'hôtel⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"perjalanan\" dalam bahasa Prancis",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Prancis"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "✈️ Perjalanan",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": ang/ong/eng = bunyi sengau lewat hidung (g hampir tidak terdengar). zh = seperti \"s\" pada kata Inggris \"measure\". ü = bibir dibulatkan sambil bilang \"i\"; ö = bibir bulat sambil bilang \"e\". r diucapkan di tenggorokan, seperti berkumur pelan. é seperti \"enak\", e seperti \"emas\". Huruf terakhir kata Prancis sering tidak dibaca."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "l'aéroport",
+      "baca": "la-éropor",
+      "arti": "bandara",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le billet",
+      "baca": "le biyé",
+      "arti": "tiket",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "l'hôtel",
+      "baca": "lotél",
+      "arti": "hotel",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le passeport",
+      "baca": "le paspor",
+      "arti": "paspor",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la réservation",
+      "baca": "la rézérvasyong",
+      "arti": "reservasi",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "les bagages",
+      "baca": "lé bagazh",
+      "arti": "bagasi",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "en retard",
+      "baca": "ang retar",
+      "arti": "terlambat",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le voyage",
+      "baca": "le vwayazh",
+      "arti": "perjalanan",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "les vacances",
+      "baca": "lé vakangs",
+      "arti": "liburan",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la carte",
+      "baca": "la kart",
+      "arti": "peta",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Huruf terakhir kata Prancis sering tidak dibaca: \"petit\" dibaca \"peti\"."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "b1",
+      "tema": "perjalanan",
+      "nama": "Prancis",
+      "lang": "fr-FR"
+    }
+  ],
+  "jumlahSoal": 8
+}

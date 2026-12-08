@@ -1,0 +1,103 @@
+{
+  "judul": "Kegiatan & Waktu",
+  "ikon": "⏰",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨오늘⁩, ⁨내일⁩, ⁨어제⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"kegiatan & waktu\" dalam bahasa Korea",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Korea"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "⏰ Kegiatan & Waktu",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "오늘",
+      "baca": "oneul",
+      "arti": "hari ini",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "내일",
+      "baca": "naeil",
+      "arti": "besok",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "어제",
+      "baca": "eoje",
+      "arti": "kemarin",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "가다",
+      "baca": "gada",
+      "arti": "pergi",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "오다",
+      "baca": "oda",
+      "arti": "datang",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "공부하다",
+      "baca": "gongbuhada",
+      "arti": "belajar",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "일하다",
+      "baca": "ilhada",
+      "arti": "bekerja",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "자다",
+      "baca": "jada",
+      "arti": "tidur",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "보다",
+      "baca": "boda",
+      "arti": "menonton",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "집",
+      "baca": "jip",
+      "arti": "rumah",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Akhiran -요 membuat kalimat sopan."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a2",
+      "tema": "kegiatan",
+      "nama": "Korea",
+      "lang": "ko-KR"
+    }
+  ],
+  "jumlahSoal": 8
+}

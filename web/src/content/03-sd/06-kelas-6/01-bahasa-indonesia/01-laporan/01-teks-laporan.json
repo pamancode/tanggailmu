@@ -1,0 +1,185 @@
+{
+  "judul": "Struktur Teks Laporan",
+  "ikon": "🔍",
+  "menit": 6,
+  "ringkasan": "Teks laporan menyajikan hasil pengamatan secara objektif.",
+  "tujuan": [
+    "Menyebutkan struktur teks laporan",
+    "Menulis laporan pengamatan sederhana"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Struktur teks laporan",
+      "butir": [
+        "Pernyataan umum (definisi): penjelasan umum tentang objek",
+        "Deskripsi bagian: rincian ciri, bagian, atau manfaat",
+        "Penutup (simpulan): ringkasan atau kesimpulan"
+      ]
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "Kelapa adalah tumbuhan palem yang banyak tumbuh di daerah pantai tropis. (pernyataan umum)\nAkarnya serabut, batangnya tinggi tidak bercabang, dan daunnya menyirip. Hampir semua bagiannya bermanfaat: buahnya untuk santan, daunnya untuk ketupat, batangnya untuk kayu bangunan. (deskripsi bagian)\nKarena itu, kelapa disebut pohon kehidupan. (penutup)"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Teks laporan bersifat objektif: berdasarkan fakta, bukan pendapat pribadi."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Bagian teks laporan yang berisi penjelasan umum objek disebut…",
+      "pilihan": [
+        "pernyataan umum",
+        "deskripsi bagian",
+        "penutup",
+        "amanat"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Teks laporan menyajikan hasil pengamatan secara objektif."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Kelapa adalah tumbuhan palem yang banyak tumbuh di daerah pantai tropis.",
+          "pernyataan umum"
+        ],
+        [
+          "Akarnya serabut, batangnya tinggi tidak bercabang, dan daunnya menyirip.",
+          "deskripsi bagian"
+        ],
+        [
+          "Buahnya untuk santan, daunnya untuk ketupat, batangnya untuk kayu bangunan.",
+          "deskripsi bagian"
+        ],
+        [
+          "Karena itu, kelapa disebut pohon kehidupan.",
+          "penutup"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam teks laporan tentang kelapa, kalimat \"{a}\" termasuk bagian…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "teks laporan",
+      "benar": [
+        "Teks laporan disusun berdasarkan fakta.",
+        "Teks laporan bersifat objektif.",
+        "Teks laporan diawali pernyataan umum.",
+        "Deskripsi bagian berisi rincian objek yang diamati.",
+        "Teks laporan dapat berisi hasil pengamatan hewan atau tumbuhan."
+      ],
+      "salah": [
+        "Teks laporan berisi khayalan penulis.",
+        "Teks laporan harus memuat pendapat pribadi penulis.",
+        "Teks laporan selalu diawali salam penutup.",
+        "Teks laporan tidak boleh memuat fakta.",
+        "Deskripsi bagian berisi pantun."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "pernyataan umum",
+          "penjelasan umum tentang objek yang diamati"
+        ],
+        [
+          "deskripsi bagian",
+          "rincian ciri, bagian, atau manfaat objek"
+        ],
+        [
+          "penutup",
+          "kesimpulan dari isi laporan"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam teks laporan, {a} berisi…"
+      ],
+      "tanyaA": [
+        "Bagian teks laporan yang berisi {b} disebut…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Kucing adalah hewan mamalia yang banyak dipelihara manusia.",
+          "pernyataan umum"
+        ],
+        [
+          "Tubuh kucing ditutupi bulu dan memiliki kumis yang peka.",
+          "deskripsi bagian"
+        ],
+        [
+          "Kucing memakan daging dan ikan.",
+          "deskripsi bagian"
+        ],
+        [
+          "Kucing berkembang biak dengan melahirkan.",
+          "deskripsi bagian"
+        ],
+        [
+          "Dengan demikian, kucing adalah hewan yang cocok dijadikan sahabat manusia.",
+          "penutup"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam teks laporan tentang kucing, kalimat \"{a}\" termasuk bagian…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "laporan pengamatan tanaman kacang hijau",
+          "teks laporan"
+        ],
+        [
+          "cerita Timun Mas",
+          "dongeng"
+        ],
+        [
+          "resep membuat nasi goreng",
+          "teks petunjuk"
+        ],
+        [
+          "riwayat hidup R.A. Kartini",
+          "biografi"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" termasuk jenis…"
+      ],
+      "tanyaA": [
+        "Contoh {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "ciri teks laporan",
+      "benar": [
+        "Teks laporan memakai bahasa yang lugas dan jelas.",
+        "Teks laporan memuat istilah ilmiah yang sesuai.",
+        "Teks laporan disusun setelah melakukan pengamatan.",
+        "Kesimpulan teks laporan sesuai dengan isi pengamatan.",
+        "Teks laporan dapat dilengkapi gambar atau tabel."
+      ],
+      "salah": [
+        "Teks laporan memakai bahasa berbunga-bunga seperti puisi.",
+        "Teks laporan ditulis tanpa pengamatan.",
+        "Kesimpulan teks laporan boleh bertentangan dengan isinya.",
+        "Teks laporan berisi pendapat pribadi yang tidak bisa dibuktikan.",
+        "Teks laporan tidak boleh memuat tabel."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

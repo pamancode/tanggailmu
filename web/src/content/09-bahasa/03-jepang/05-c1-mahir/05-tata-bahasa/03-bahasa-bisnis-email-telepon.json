@@ -1,0 +1,68 @@
+{
+  "judul": "Bahasa bisnis: email & telepon",
+  "ikon": "🧩",
+  "menit": 9,
+  "ringkasan": "Ungkapan baku kantor Jepang: お世話になっております (salam pembuka email), よろしくお願いいたします …",
+  "tujuan": [
+    "Memahami: Bahasa bisnis: email & telepon",
+    "Menjawab 3 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Ungkapan baku kantor Jepang: お世話になっております (salam pembuka email), よろしくお願いいたします (penutup), 恐れ入りますが (mohon maaf, …), 少々お待ちください (mohon tunggu sebentar)."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "いつも お世話に なって おります。○○社の アンディです。\n恐れ入りますが、もう一度 お名前を お願いできますか。"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Kalimat pembuka email bisnis yang lazim adalah…",
+      "pilihan": [
+        "お世話になっております。",
+        "やあ、元気？",
+        "おやすみなさい。",
+        "いただきます。"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Ungkapan baku kantor Jepang: お世話になっております (salam pembuka email), よろしくお願いいたします (penutup), 恐れ入りますが (mohon maaf, …), 少々お待ちください (mohon tunggu sebentar).",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"少々お待ちください\" artinya…",
+      "pilihan": [
+        "mohon tunggu sebentar",
+        "terima kasih banyak",
+        "sampai jumpa",
+        "selamat datang"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Ungkapan baku kantor Jepang: お世話になっております (salam pembuka email), よろしくお願いいたします (penutup), 恐れ入りますが (mohon maaf, …), 少々お待ちください (mohon tunggu sebentar).",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Penutup email bisnis yang sopan adalah…",
+      "pilihan": [
+        "よろしくお願いいたします。",
+        "じゃあね。",
+        "ごちそうさま。",
+        "おめでとう。"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Ungkapan baku kantor Jepang: お世話になっております (salam pembuka email), よろしくお願いいたします (penutup), 恐れ入りますが (mohon maaf, …), 少々お待ちください (mohon tunggu sebentar).",
+      "tanpaSuara": true
+    }
+  ]
+}

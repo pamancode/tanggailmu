@@ -1,0 +1,104 @@
+{
+  "judul": "Bentuk Geometris dan Organik",
+  "ikon": "🔷",
+  "menit": 6,
+  "ringkasan": "Bentuk geometris teratur (lingkaran, persegi); bentuk organik bebas seperti di alam (daun, awan).",
+  "tujuan": [
+    "Membedakan bentuk geometris dan organik",
+    "Menggambar dengan kedua bentuk"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Bentuk geometris",
+      "butir": [
+        "Lingkaran",
+        "Persegi",
+        "Segitiga",
+        "Persegi panjang"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Bentuk organik",
+      "butir": [
+        "Daun",
+        "Awan",
+        "Bunga",
+        "Genangan air"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "Gambar rumah memakai bentuk geometris, lalu pohon dan awan memakai bentuk organik."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Bentuk awan termasuk bentuk…",
+      "pilihan": [
+        "organik",
+        "geometris",
+        "persegi",
+        "segitiga"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Bentuk geometris teratur (lingkaran, persegi); bentuk organik bebas seperti di alam (daun, awan)."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "lingkaran",
+          "geometris"
+        ],
+        [
+          "persegi",
+          "geometris"
+        ],
+        [
+          "segitiga",
+          "geometris"
+        ],
+        [
+          "persegi panjang",
+          "geometris"
+        ],
+        [
+          "jajargenjang",
+          "geometris"
+        ],
+        [
+          "daun",
+          "organik"
+        ],
+        [
+          "awan",
+          "organik"
+        ],
+        [
+          "kelopak bunga",
+          "organik"
+        ],
+        [
+          "genangan air",
+          "organik"
+        ],
+        [
+          "batu kali",
+          "organik"
+        ]
+      ],
+      "tanyaB": [
+        "Bentuk {a} termasuk bentuk…"
+      ],
+      "tanyaA": [
+        "Contoh bentuk {b} adalah…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

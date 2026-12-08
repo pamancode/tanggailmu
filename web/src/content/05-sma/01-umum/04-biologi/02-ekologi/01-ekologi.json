@@ -1,0 +1,135 @@
+{
+  "menit": 7,
+  "latihan": [],
+  "jumlahSoal": 10,
+  "judul": "Ekosistem",
+  "ikon": "🌿",
+  "ringkasan": "Rantai makanan & simbiosis.",
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Komponen rantai makanan",
+      "butir": [
+        "Produsen: tumbuhan",
+        "Konsumen I: herbivora",
+        "Konsumen II/III: karnivora",
+        "Pengurai: bakteri dan jamur"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Simbiosis",
+      "butir": [
+        "Mutualisme: saling untung (lebah & bunga)",
+        "Komensalisme: satu untung, satu tidak terpengaruh (anggrek & pohon)",
+        "Parasitisme: satu untung, satu rugi (benalu)"
+      ]
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "ekologi"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "produsen",
+          "makhluk hidup yang membuat makanan sendiri (tumbuhan hijau)"
+        ],
+        [
+          "konsumen tingkat I",
+          "pemakan produsen (herbivora)"
+        ],
+        [
+          "konsumen tingkat II",
+          "pemakan konsumen tingkat I"
+        ],
+        [
+          "dekomposer",
+          "pengurai sisa makhluk hidup (bakteri dan jamur)"
+        ],
+        [
+          "habitat",
+          "tempat hidup suatu makhluk hidup"
+        ],
+        [
+          "populasi",
+          "kumpulan individu sejenis di suatu tempat"
+        ],
+        [
+          "komunitas",
+          "kumpulan berbagai populasi di suatu tempat"
+        ],
+        [
+          "ekosistem",
+          "hubungan timbal balik makhluk hidup dengan lingkungannya"
+        ]
+      ],
+      "tanyaB": [
+        "{a} adalah…"
+      ],
+      "tanyaA": [
+        "Istilah untuk {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "lebah dan bunga",
+          "simbiosis mutualisme"
+        ],
+        [
+          "ikan remora dan hiu",
+          "simbiosis komensalisme"
+        ],
+        [
+          "anggrek dan pohon tempatnya menempel",
+          "simbiosis komensalisme"
+        ],
+        [
+          "benalu dan pohon inangnya",
+          "simbiosis parasitisme"
+        ],
+        [
+          "kutu dan kucing",
+          "simbiosis parasitisme"
+        ],
+        [
+          "bakteri Rhizobium dan akar kacang-kacangan",
+          "simbiosis mutualisme"
+        ]
+      ],
+      "tanyaB": [
+        "Hubungan {a} adalah…"
+      ],
+      "tanyaA": [
+        "Contoh {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "ekologi",
+      "benar": [
+        "Energi dalam ekosistem berasal dari Matahari.",
+        "Energi berkurang di setiap tingkat trofik.",
+        "Jaring-jaring makanan terdiri atas beberapa rantai makanan.",
+        "Pengurai mengembalikan zat hara ke tanah.",
+        "Rantai makanan selalu dimulai dari produsen."
+      ],
+      "salah": [
+        "Rantai makanan dimulai dari karnivora.",
+        "Energi bertambah di setiap tingkat trofik.",
+        "Pengurai adalah tumbuhan hijau.",
+        "Populasi adalah kumpulan berbagai jenis makhluk hidup.",
+        "Benalu dan pohon termasuk simbiosis mutualisme."
+      ]
+    }
+  ],
+  "tujuan": [
+    "Menyusun rantai makanan",
+    "Membedakan jenis simbiosis"
+  ]
+}

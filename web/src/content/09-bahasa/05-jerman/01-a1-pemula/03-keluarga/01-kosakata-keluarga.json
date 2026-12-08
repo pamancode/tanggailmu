@@ -1,0 +1,107 @@
+{
+  "judul": "Keluarga",
+  "ikon": "👨‍👩‍👧",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨der Vater⁩, ⁨die Mutter⁩, ⁨der Bruder⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"keluarga\" dalam bahasa Jerman",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jerman"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "👨‍👩‍👧 Keluarga",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": é dibaca seperti \"enak\", e seperti \"emas\". kh = h kasar dari tenggorokan (seperti \"akhir\"). sy = \"sy\" seperti \"syarat\". ü = bibir dibulatkan seperti mau bilang \"u\" tetapi lidah bilang \"i\"; ö = bibir bulat sambil bilang \"e\". Huruf ganda (aa, ii, éé) dibaca panjang. r di akhir kata hampir tidak terdengar."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "der Vater",
+      "baca": "dér faata",
+      "arti": "ayah",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "die Mutter",
+      "baca": "dii muta",
+      "arti": "ibu",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "der Bruder",
+      "baca": "dér bruuda",
+      "arti": "saudara laki-laki",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "die Schwester",
+      "baca": "dii syvésta",
+      "arti": "saudara perempuan",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "der Großvater",
+      "baca": "dér groosfaata",
+      "arti": "kakek",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "die Großmutter",
+      "baca": "dii groosmuta",
+      "arti": "nenek",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "das Kind",
+      "baca": "das kint",
+      "arti": "anak",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "der Freund",
+      "baca": "dér froint",
+      "arti": "teman",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "der Lehrer",
+      "baca": "dér lééra",
+      "arti": "guru",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "die Familie",
+      "baca": "dii famiilie",
+      "arti": "keluarga",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Setiap kata benda punya artikel: der (maskulin), die (feminin), das (netral). Hafalkan bersama katanya."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "keluarga",
+      "nama": "Jerman",
+      "lang": "de-DE"
+    }
+  ],
+  "jumlahSoal": 8
+}

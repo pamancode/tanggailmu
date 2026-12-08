@@ -1,0 +1,102 @@
+{
+  "judul": "Teknik Dasar Bola Basket",
+  "ikon": "🏀",
+  "menit": 5,
+  "ringkasan": "Menggiring (dribble), mengoper (passing), dan menembak (shooting).",
+  "tujuan": [
+    "Menyebutkan teknik dasar bola basket",
+    "Melakukan operan dada dan operan pantul"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Teknik dasar",
+      "butir": [
+        "Dribble: memantul-mantulkan bola sambil bergerak",
+        "Chest pass: operan setinggi dada",
+        "Bounce pass: operan dengan memantulkan bola ke lantai",
+        "Overhead pass: operan dari atas kepala",
+        "Lay-up: menembak sambil melangkah dua langkah lalu melompat"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Aturan dasar",
+      "butir": [
+        "Satu regu 5 pemain di lapangan",
+        "Bola dimainkan dengan tangan",
+        "Membawa bola lebih dari dua langkah tanpa dribble disebut traveling (pelanggaran)"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Operan bola basket setinggi dada disebut…",
+      "pilihan": [
+        "chest pass",
+        "bounce pass",
+        "overhead pass",
+        "lay-up"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Menggiring (dribble), mengoper (passing), dan menembak (shooting)."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "chest pass",
+          "operan setinggi dada"
+        ],
+        [
+          "bounce pass",
+          "operan dengan memantulkan bola ke lantai"
+        ],
+        [
+          "overhead pass",
+          "operan dari atas kepala"
+        ],
+        [
+          "dribble",
+          "memantul-mantulkan bola sambil bergerak"
+        ],
+        [
+          "lay-up",
+          "menembak sambil melangkah lalu melompat"
+        ],
+        [
+          "traveling",
+          "pelanggaran membawa bola lebih dari dua langkah tanpa dribble"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam bola basket, {a} adalah…"
+      ],
+      "tanyaA": [
+        "Dalam bola basket, {b} disebut…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "bola basket",
+      "benar": [
+        "Bola basket dimainkan dengan tangan.",
+        "Satu regu basket di lapangan terdiri atas 5 pemain.",
+        "Tujuan permainan basket adalah memasukkan bola ke ring lawan.",
+        "Saat dribble, pandangan sebaiknya tidak terus ke bola.",
+        "Traveling adalah pelanggaran."
+      ],
+      "salah": [
+        "Bola basket dimainkan dengan kaki.",
+        "Satu regu basket di lapangan terdiri atas 11 pemain.",
+        "Membawa bola sambil berlari tanpa dribble diperbolehkan.",
+        "Bola basket dimasukkan ke gawang.",
+        "Chest pass dilakukan dari bawah lutut."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

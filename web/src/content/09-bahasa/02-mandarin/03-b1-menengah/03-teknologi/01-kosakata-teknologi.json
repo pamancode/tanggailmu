@@ -1,0 +1,103 @@
+{
+  "judul": "Teknologi Sehari-hari",
+  "ikon": "💻",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨电脑⁩, ⁨手机⁩, ⁨密码⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"teknologi sehari-hari\" dalam bahasa Mandarin",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Mandarin"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "💻 Teknologi Sehari-hari",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "电脑",
+      "baca": "diànnǎo",
+      "arti": "komputer",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "手机",
+      "baca": "shǒujī",
+      "arti": "ponsel",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "密码",
+      "baca": "mìmǎ",
+      "arti": "kata sandi",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "下载",
+      "baca": "xiàzài",
+      "arti": "mengunduh",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "屏幕",
+      "baca": "píngmù",
+      "arti": "layar",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "信息",
+      "baca": "xìnxī",
+      "arti": "pesan",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "应用",
+      "baca": "yìngyòng",
+      "arti": "aplikasi",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "发送",
+      "baca": "fāsòng",
+      "arti": "mengirim",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "保存",
+      "baca": "bǎocún",
+      "arti": "menyimpan",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "互联网",
+      "baca": "hùliánwǎng",
+      "arti": "internet",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Mandarin punya 4 nada. Nada mengubah arti: mā (ibu), mǎ (kuda)."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "b1",
+      "tema": "teknologi",
+      "nama": "Mandarin",
+      "lang": "zh-CN"
+    }
+  ],
+  "jumlahSoal": 8
+}

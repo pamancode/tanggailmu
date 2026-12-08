@@ -1,0 +1,11 @@
+{
+  "jenis": "mapel",
+  "nama": "Bahasa Indonesia",
+  "ikon": "📖",
+  "warna": "#ef4444",
+  "keterangan": "Kalimat utama, sinonim-antonim, berita, kata hubung, puisi, dan pantun",
+  "lencana": {
+    "nama": "Lulus Bahasa Indonesia Kelas 4",
+    "ikon": "📖"
+  }
+}

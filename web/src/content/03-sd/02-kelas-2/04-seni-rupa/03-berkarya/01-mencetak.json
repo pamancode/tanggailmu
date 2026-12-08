@@ -1,0 +1,136 @@
+{
+  "judul": "Mencetak dengan Cap",
+  "ikon": "🖐️",
+  "menit": 5,
+  "ringkasan": "Membuat gambar dengan cap jari, cap daun, atau cap pelepah pisang.",
+  "tujuan": [
+    "Membuat karya cetak sederhana"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Langkah mencetak",
+      "butir": [
+        "Siapkan cat air dan kertas",
+        "Oleskan cat pada benda cetakan (jari, daun, potongan pelepah)",
+        "Tekan ke kertas",
+        "Angkat pelan-pelan, biarkan kering"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "Pakai celemek atau baju bekas agar baju tidak kotor."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Benda yang bisa dipakai untuk mencetak adalah…",
+      "pilihan": [
+        "daun",
+        "gelas kaca pecah",
+        "paku",
+        "pisau"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Membuat gambar dengan cap jari, cap daun, atau cap pelepah pisang."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "mengoleskan cat ke cetakan",
+          "langkah pertama"
+        ],
+        [
+          "menekan cetakan ke kertas",
+          "langkah kedua"
+        ],
+        [
+          "mengangkat cetakan pelan-pelan",
+          "langkah ketiga"
+        ],
+        [
+          "menjemur hasil sampai kering",
+          "langkah keempat"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam mencetak, \"{a}\" adalah…"
+      ],
+      "tanyaA": [
+        "Dalam mencetak, {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "mencetak",
+      "benar": [
+        "Cap jari bisa dibuat dengan cat air.",
+        "Daun bisa dipakai sebagai cetakan.",
+        "Pelepah pisang bisa dipotong untuk dijadikan cap.",
+        "Hasil cetakan perlu dikeringkan.",
+        "Memakai celemek menjaga baju tetap bersih."
+      ],
+      "salah": [
+        "Mencetak harus memakai paku.",
+        "Hasil cetakan langsung dilipat walau masih basah.",
+        "Cat dioleskan ke kertas lalu ditekan dengan pisau.",
+        "Mencetak tidak memerlukan cat atau tinta.",
+        "Cetakan harus dari pecahan kaca."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "cap jari",
+          "jari tangan"
+        ],
+        [
+          "cap daun",
+          "daun"
+        ],
+        [
+          "cap pelepah pisang",
+          "potongan pelepah pisang"
+        ],
+        [
+          "cap kentang",
+          "potongan kentang"
+        ],
+        [
+          "cap tutup botol",
+          "tutup botol bekas"
+        ]
+      ],
+      "tanyaB": [
+        "Cetakan untuk membuat {a} adalah…"
+      ],
+      "tanyaA": [
+        "Karya cetak dengan cetakan {b} disebut…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "alat dan bahan mencetak",
+      "benar": [
+        "Cat air bisa dipakai untuk mencetak.",
+        "Kentang bisa dipotong menjadi cap.",
+        "Pisau dipakai oleh orang dewasa untuk memotong cetakan.",
+        "Kertas gambar dipakai sebagai alas hasil cetak.",
+        "Tangan dicuci setelah mencetak."
+      ],
+      "salah": [
+        "Anak boleh bermain pisau tanpa pengawasan.",
+        "Cat dioleskan ke mata agar warnanya cerah.",
+        "Hasil cetakan langsung digulung walau basah.",
+        "Mencetak hanya bisa memakai tinta printer.",
+        "Tangan tidak perlu dicuci setelah mencetak."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

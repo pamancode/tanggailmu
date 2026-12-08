@@ -1,0 +1,103 @@
+{
+  "judul": "Sains & Penelitian",
+  "ikon": "🔬",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨実験⁩, ⁨理論⁩, ⁨証拠⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"sains & penelitian\" dalam bahasa Jepang",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jepang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🔬 Sains & Penelitian",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "実験",
+      "baca": "jikken",
+      "arti": "percobaan",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "理論",
+      "baca": "riron",
+      "arti": "teori",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "証拠",
+      "baca": "shōko",
+      "arti": "bukti",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "科学者",
+      "baca": "kagakusha",
+      "arti": "ilmuwan",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "発見",
+      "baca": "hakken",
+      "arti": "penemuan",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "データ",
+      "baca": "dēta",
+      "arti": "data",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "研究室",
+      "baca": "kenkyūshitsu",
+      "arti": "laboratorium",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "測る",
+      "baca": "hakaru",
+      "arti": "mengukur",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "観察する",
+      "baca": "kansatsu suru",
+      "arti": "mengamati",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "仮説",
+      "baca": "kasetsu",
+      "arti": "hipotesis",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Partikel (wa, ga, o, ni) adalah kunci tata bahasa Jepang."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "b2",
+      "tema": "sains",
+      "nama": "Jepang",
+      "lang": "ja-JP"
+    }
+  ],
+  "jumlahSoal": 8
+}

@@ -1,0 +1,42 @@
+{
+  "judul": "Perbedaan regional",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "Spanyol memakai \"vosotros\"; Amerika Latin memakai \"ustedes\" untuk \"kalian\".",
+  "tujuan": [
+    "Memahami: Perbedaan regional",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Spanyol memakai \"vosotros\"; Amerika Latin memakai \"ustedes\" untuk \"kalian\"."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "España: ¿Vosotros venís?\nLatinoamérica: ¿Ustedes vienen?"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Di Amerika Latin, \"kalian\" diterjemahkan…",
+      "pilihan": [
+        "ustedes",
+        "vosotros",
+        "vos",
+        "nosotros"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Spanyol memakai \"vosotros\"; Amerika Latin memakai \"ustedes\" untuk \"kalian\".",
+      "tanpaSuara": true
+    }
+  ]
+}

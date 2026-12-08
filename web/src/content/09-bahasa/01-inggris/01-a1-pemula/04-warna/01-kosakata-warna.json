@@ -1,0 +1,107 @@
+{
+  "judul": "Warna",
+  "ikon": "🎨",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨red⁩, ⁨blue⁩, ⁨yellow⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"warna\" dalam bahasa Inggris",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Inggris"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🎨 Warna",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": suku kata dipisah tanda \"-\", dan yang ditulis HURUF BESAR diucapkan lebih keras/panjang. é dibaca seperti \"enak\", e seperti \"emas\". th = ujung lidah di antara gigi. Huruf ganda (ii, uu) dibaca panjang."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "red",
+      "baca": "réd",
+      "arti": "merah",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "blue",
+      "baca": "bluu",
+      "arti": "biru",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "yellow",
+      "baca": "YÉ-lou",
+      "arti": "kuning",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "green",
+      "baca": "griin",
+      "arti": "hijau",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "white",
+      "baca": "wait",
+      "arti": "putih",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "black",
+      "baca": "blék",
+      "arti": "hitam",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "orange",
+      "baca": "O-rinj",
+      "arti": "oranye",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "purple",
+      "baca": "PER-pel",
+      "arti": "ungu",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "brown",
+      "baca": "braun",
+      "arti": "cokelat",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "gray",
+      "baca": "gréi",
+      "arti": "abu-abu",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Pakai kata baru dalam kalimatmu sendiri hari ini juga."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "warna",
+      "nama": "Inggris",
+      "lang": "en-US"
+    }
+  ],
+  "jumlahSoal": 8
+}

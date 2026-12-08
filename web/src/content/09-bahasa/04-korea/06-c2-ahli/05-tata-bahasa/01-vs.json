@@ -1,0 +1,42 @@
+{
+  "judul": "반말 vs 존댓말",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "Banmal (santai) hanya untuk teman akrab/lebih muda; jondaenmal untuk orang lain.",
+  "tujuan": [
+    "Memahami: 반말 vs 존댓말",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Banmal (santai) hanya untuk teman akrab/lebih muda; jondaenmal untuk orang lain."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "밥 먹었어? (santai) / 식사하셨어요? (hormat)"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Kepada nenek, cara bertanya \"sudah makan?\" yang tepat adalah…",
+      "pilihan": [
+        "식사하셨어요?",
+        "밥 먹었어?",
+        "먹었냐?",
+        "밥 먹어"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Banmal (santai) hanya untuk teman akrab/lebih muda; jondaenmal untuk orang lain.",
+      "tanpaSuara": true
+    }
+  ]
+}

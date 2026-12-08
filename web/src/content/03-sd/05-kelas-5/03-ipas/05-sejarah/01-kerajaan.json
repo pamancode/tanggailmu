@@ -1,0 +1,166 @@
+{
+  "judul": "Kerajaan Hindu-Buddha dan Islam",
+  "ikon": "🏯",
+  "menit": 5,
+  "ringkasan": "Kerajaan-kerajaan Nusantara dan peninggalannya.",
+  "tujuan": [
+    "Menyebutkan kerajaan Hindu-Buddha dan Islam beserta letaknya",
+    "Menyebutkan peninggalannya"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Kerajaan Hindu-Buddha",
+      "butir": [
+        "Kutai (Kalimantan Timur): kerajaan Hindu tertua, peninggalan prasasti Yupa",
+        "Tarumanegara (Jawa Barat): prasasti Ciaruteun",
+        "Sriwijaya (Sumatra Selatan): kerajaan Buddha, kerajaan maritim besar",
+        "Majapahit (Jawa Timur): Mahapatih Gajah Mada dan Sumpah Palapa"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Kerajaan Islam",
+      "butir": [
+        "Samudra Pasai (Aceh)",
+        "Demak (Jawa Tengah): Masjid Agung Demak",
+        "Gowa-Tallo (Sulawesi Selatan): Sultan Hasanuddin",
+        "Ternate (Maluku Utara)"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Kerajaan Hindu tertua di Indonesia adalah…",
+      "pilihan": [
+        "Kutai",
+        "Majapahit",
+        "Demak",
+        "Sriwijaya"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Kerajaan-kerajaan Nusantara dan peninggalannya."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Kutai",
+          "Kalimantan Timur"
+        ],
+        [
+          "Tarumanegara",
+          "Jawa Barat"
+        ],
+        [
+          "Sriwijaya",
+          "Sumatra Selatan"
+        ],
+        [
+          "Majapahit",
+          "Jawa Timur"
+        ],
+        [
+          "Samudra Pasai",
+          "Aceh"
+        ],
+        [
+          "Demak",
+          "Jawa Tengah"
+        ],
+        [
+          "Gowa-Tallo",
+          "Sulawesi Selatan"
+        ],
+        [
+          "Ternate",
+          "Maluku Utara"
+        ]
+      ],
+      "tanyaB": [
+        "Kerajaan {a} terletak di wilayah…"
+      ],
+      "tanyaA": [
+        "Kerajaan yang terletak di wilayah {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Kutai",
+          "kerajaan Hindu"
+        ],
+        [
+          "Tarumanegara",
+          "kerajaan Hindu"
+        ],
+        [
+          "Majapahit",
+          "kerajaan Hindu"
+        ],
+        [
+          "Sriwijaya",
+          "kerajaan Buddha"
+        ],
+        [
+          "Samudra Pasai",
+          "kerajaan Islam"
+        ],
+        [
+          "Demak",
+          "kerajaan Islam"
+        ],
+        [
+          "Gowa-Tallo",
+          "kerajaan Islam"
+        ],
+        [
+          "Ternate",
+          "kerajaan Islam"
+        ]
+      ],
+      "tanyaB": [
+        "Kerajaan {a} adalah…"
+      ],
+      "tanyaA": [
+        "Contoh {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "prasasti Yupa",
+          "Kutai"
+        ],
+        [
+          "prasasti Ciaruteun",
+          "Tarumanegara"
+        ],
+        [
+          "Sumpah Palapa",
+          "Majapahit"
+        ],
+        [
+          "Masjid Agung Demak",
+          "Demak"
+        ],
+        [
+          "prasasti Kedukan Bukit",
+          "Sriwijaya"
+        ]
+      ],
+      "tanyaB": [
+        "{a} adalah peninggalan Kerajaan…"
+      ],
+      "tanyaA": [
+        "Peninggalan Kerajaan {b} adalah…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

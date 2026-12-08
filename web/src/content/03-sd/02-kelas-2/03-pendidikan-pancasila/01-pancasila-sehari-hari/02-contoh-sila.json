@@ -1,0 +1,90 @@
+{
+  "judul": "Contoh Sikap Sesuai Sila",
+  "ikon": "🤝",
+  "menit": 5,
+  "ringkasan": "Mengamalkan Pancasila di rumah dan sekolah.",
+  "tujuan": [
+    "Memberi contoh sikap sesuai setiap sila"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Contoh pengamalan",
+      "butir": [
+        "Sila 1: berdoa sebelum belajar, menghormati teman beribadah",
+        "Sila 2: menolong teman yang jatuh, tidak mengejek",
+        "Sila 3: bermain dengan semua teman, cinta tanah air",
+        "Sila 4: musyawarah memilih ketua kelas",
+        "Sila 5: berbagi makanan, menghargai hasil kerja orang lain"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Musyawarah memilih ketua kelas sesuai sila ke…",
+      "pilihan": [
+        "4",
+        "1",
+        "2",
+        "5"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Mengamalkan Pancasila di rumah dan sekolah."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "berdoa sebelum belajar",
+          "sila pertama"
+        ],
+        [
+          "menghormati teman yang sedang beribadah",
+          "sila pertama"
+        ],
+        [
+          "menolong teman yang jatuh",
+          "sila kedua"
+        ],
+        [
+          "tidak mengejek teman",
+          "sila kedua"
+        ],
+        [
+          "bermain dengan teman dari suku berbeda",
+          "sila ketiga"
+        ],
+        [
+          "memakai produk dalam negeri",
+          "sila ketiga"
+        ],
+        [
+          "musyawarah memilih ketua kelas",
+          "sila keempat"
+        ],
+        [
+          "menerima hasil musyawarah",
+          "sila keempat"
+        ],
+        [
+          "berbagi makanan dengan teman",
+          "sila kelima"
+        ],
+        [
+          "menghargai hasil karya orang lain",
+          "sila kelima"
+        ]
+      ],
+      "tanyaB": [
+        "Sikap \"{a}\" sesuai dengan…"
+      ],
+      "tanyaA": [
+        "Contoh sikap sesuai {b} adalah…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

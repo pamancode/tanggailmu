@@ -1,0 +1,154 @@
+{
+  "judul": "Hidup Bersih dan Sehat",
+  "ikon": "🧼",
+  "menit": 5,
+  "ringkasan": "Cuci tangan, gosok gigi, makan bergizi, dan cukup tidur agar tubuh sehat.",
+  "tujuan": [
+    "Mempraktikkan cuci tangan yang benar",
+    "Menyebutkan kebiasaan hidup sehat"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Kebiasaan sehat",
+      "butir": [
+        "🧼 Cuci tangan pakai sabun sebelum makan",
+        "🪥 Gosok gigi pagi dan sebelum tidur",
+        "🥦 Makan sayur dan buah",
+        "😴 Tidur cukup",
+        "💧 Minum air putih"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cuci tangan sambil bernyanyi \"Selamat Ulang Tahun\" dua kali (±20 detik)."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Sebelum makan, kita harus…",
+      "pilihan": [
+        "cuci tangan pakai sabun",
+        "bermain tanah",
+        "menonton TV",
+        "tidur"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Cuci tangan, gosok gigi, makan bergizi, dan cukup tidur agar tubuh sehat."
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Gosok gigi sebaiknya dilakukan…",
+      "pilihan": [
+        "pagi dan sebelum tidur",
+        "seminggu sekali",
+        "hanya saat sakit gigi",
+        "tidak perlu"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Cuci tangan, gosok gigi, makan bergizi, dan cukup tidur agar tubuh sehat."
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Minuman paling sehat adalah…",
+      "pilihan": [
+        "air putih",
+        "minuman bersoda",
+        "sirup manis",
+        "kopi"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Cuci tangan, gosok gigi, makan bergizi, dan cukup tidur agar tubuh sehat."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "pernyataan",
+      "topik": "hidup bersih dan sehat",
+      "benar": [
+        "Cuci tangan pakai sabun sebelum makan.",
+        "Gosok gigi pagi dan sebelum tidur.",
+        "Makan sayur dan buah.",
+        "Minum air putih yang cukup.",
+        "Tidur cukup setiap malam.",
+        "Mandi dua kali sehari.",
+        "Memotong kuku yang panjang."
+      ],
+      "salah": [
+        "Jajan sembarangan di pinggir jalan.",
+        "Jarang mandi.",
+        "Makan permen sebelum tidur tanpa gosok gigi.",
+        "Minum minuman bersoda setiap hari.",
+        "Tidur sangat larut malam.",
+        "Makan tanpa cuci tangan.",
+        "Membiarkan kuku panjang dan kotor."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Cuci tangan pakai sabun sebelum makan.",
+          "sikap yang baik"
+        ],
+        [
+          "Gosok gigi pagi dan sebelum tidur.",
+          "sikap yang baik"
+        ],
+        [
+          "Makan sayur dan buah.",
+          "sikap yang baik"
+        ],
+        [
+          "Minum air putih yang cukup.",
+          "sikap yang baik"
+        ],
+        [
+          "Tidur cukup setiap malam.",
+          "sikap yang baik"
+        ],
+        [
+          "Mandi dua kali sehari.",
+          "sikap yang baik"
+        ],
+        [
+          "Memotong kuku yang panjang.",
+          "sikap yang baik"
+        ],
+        [
+          "Jajan sembarangan di pinggir jalan.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Jarang mandi.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Makan permen sebelum tidur tanpa gosok gigi.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Minum minuman bersoda setiap hari.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Tidur sangat larut malam.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Makan tanpa cuci tangan.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Membiarkan kuku panjang dan kotor.",
+          "sikap yang tidak baik"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" termasuk…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

@@ -1,0 +1,11 @@
+{
+  "jenis": "mapel",
+  "nama": "IPAS",
+  "ikon": "🔬",
+  "warna": "#22c55e",
+  "keterangan": "Tumbuhan, hewan, wujud benda, energi, gaya, lingkungan, dan pekerjaan",
+  "lencana": {
+    "nama": "Lulus IPAS Kelas 3",
+    "ikon": "🔬"
+  }
+}

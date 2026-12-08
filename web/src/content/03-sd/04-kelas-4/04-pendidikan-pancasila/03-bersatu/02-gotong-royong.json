@@ -1,0 +1,183 @@
+{
+  "judul": "Gotong Royong dan Musyawarah",
+  "ikon": "🧹",
+  "menit": 5,
+  "ringkasan": "Bekerja bersama dan memutuskan bersama untuk kepentingan umum.",
+  "tujuan": [
+    "Memberi contoh gotong royong",
+    "Melakukan musyawarah dengan baik"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Contoh gotong royong",
+      "butir": [
+        "Kerja bakti membersihkan lingkungan",
+        "Membangun pos ronda bersama",
+        "Piket kelas"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Sikap saat musyawarah",
+      "butir": [
+        "Menyampaikan pendapat dengan sopan",
+        "Mendengarkan pendapat orang lain",
+        "Tidak memaksakan kehendak",
+        "Menerima hasil keputusan bersama"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Sikap yang tepat jika usul kita tidak diterima dalam musyawarah adalah…",
+      "pilihan": [
+        "menerima keputusan dengan lapang dada",
+        "marah dan pergi",
+        "tidak mau ikut kegiatan",
+        "mengejek pemilik usul"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Bekerja bersama dan memutuskan bersama untuk kepentingan umum."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "pernyataan",
+      "topik": "bermusyawarah",
+      "benar": [
+        "Menyampaikan pendapat dengan sopan.",
+        "Mendengarkan pendapat teman sampai selesai.",
+        "Menerima hasil keputusan bersama.",
+        "Mengutamakan kepentingan bersama.",
+        "Mengacungkan tangan sebelum berbicara."
+      ],
+      "salah": [
+        "Memotong pembicaraan teman.",
+        "Memaksakan pendapat sendiri.",
+        "Marah ketika usulnya tidak dipilih.",
+        "Mengejek pendapat teman.",
+        "Tidak mau melaksanakan hasil musyawarah."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Menyampaikan pendapat dengan sopan.",
+          "sikap yang baik"
+        ],
+        [
+          "Mendengarkan pendapat teman sampai selesai.",
+          "sikap yang baik"
+        ],
+        [
+          "Menerima hasil keputusan bersama.",
+          "sikap yang baik"
+        ],
+        [
+          "Mengutamakan kepentingan bersama.",
+          "sikap yang baik"
+        ],
+        [
+          "Mengacungkan tangan sebelum berbicara.",
+          "sikap yang baik"
+        ],
+        [
+          "Memotong pembicaraan teman.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Memaksakan pendapat sendiri.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Marah ketika usulnya tidak dipilih.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Mengejek pendapat teman.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Tidak mau melaksanakan hasil musyawarah.",
+          "sikap yang tidak baik"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" termasuk…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "gotong royong",
+      "benar": [
+        "Kerja bakti adalah contoh gotong royong.",
+        "Gotong royong meringankan pekerjaan.",
+        "Gotong royong mempererat persatuan.",
+        "Piket kelas adalah bentuk gotong royong di sekolah."
+      ],
+      "salah": [
+        "Gotong royong membuat pekerjaan lebih berat.",
+        "Gotong royong hanya dilakukan oleh orang kaya.",
+        "Gotong royong berarti bekerja sendirian.",
+        "Kerja bakti merugikan warga."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "kerja bakti membersihkan selokan",
+          "gotong royong"
+        ],
+        [
+          "piket kelas bersama",
+          "gotong royong"
+        ],
+        [
+          "membangun pos ronda bersama warga",
+          "gotong royong"
+        ],
+        [
+          "memilih ketua kelas bersama",
+          "musyawarah"
+        ],
+        [
+          "menentukan tempat karya wisata bersama",
+          "musyawarah"
+        ],
+        [
+          "rapat warga menentukan jadwal ronda",
+          "musyawarah"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" adalah contoh…"
+      ],
+      "tanyaA": [
+        "Contoh {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "musyawarah",
+      "benar": [
+        "Musyawarah dilakukan untuk mencapai mufakat.",
+        "Mufakat berarti kesepakatan bersama.",
+        "Dalam musyawarah, setiap orang boleh menyampaikan pendapat.",
+        "Jika mufakat tidak tercapai, keputusan dapat diambil dengan pemungutan suara.",
+        "Hasil musyawarah harus dilaksanakan bersama."
+      ],
+      "salah": [
+        "Dalam musyawarah, hanya ketua yang boleh berpendapat.",
+        "Hasil musyawarah boleh diabaikan jika kita tidak setuju.",
+        "Mufakat berarti keputusan satu orang saja.",
+        "Musyawarah dilakukan dengan cara bertengkar.",
+        "Pendapat teman yang berbeda harus ditertawakan."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

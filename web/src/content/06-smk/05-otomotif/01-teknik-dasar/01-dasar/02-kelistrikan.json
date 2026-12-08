@@ -1,0 +1,23 @@
+{
+  "menit": 7,
+  "latihan": [],
+  "jumlahSoal": 8,
+  "judul": "Hukum Ohm di Kelistrikan Kendaraan",
+  "ikon": "🔋",
+  "ringkasan": "V = I × R.",
+  "langkah": [
+    {
+      "jenis": "contoh",
+      "judul": "Lampu 12 V, hambatan 6 Ω",
+      "isi": "I = V : R = 12 : 6 = 2 A"
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "ohm"
+    }
+  ],
+  "tujuan": [
+    "Menerapkan hukum Ohm pada kelistrikan kendaraan"
+  ]
+}

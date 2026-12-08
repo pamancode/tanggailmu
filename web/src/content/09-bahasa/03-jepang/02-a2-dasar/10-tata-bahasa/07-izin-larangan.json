@@ -1,0 +1,55 @@
+{
+  "judul": "Izin & larangan: ～てもいい・～てはいけない",
+  "ikon": "🧩",
+  "menit": 8,
+  "ringkasan": "～てもいいです = boleh. ～てはいけません = tidak boleh/dilarang.",
+  "tujuan": [
+    "Memahami: Izin & larangan: ～てもいい・～てはいけない",
+    "Menjawab 2 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "～てもいいです = boleh. ～てはいけません = tidak boleh/dilarang."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "しゃしんを とっても いいですか。= Bolehkah saya memotret?\nここで たばこを すっては いけません。= Dilarang merokok di sini."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Bolehkah saya masuk?\" = はいって ___ か。",
+      "pilihan": [
+        "もいいです",
+        "はいけません",
+        "ください",
+        "います"
+      ],
+      "jawaban": 0,
+      "penjelasan": "～てもいいです = boleh. ～てはいけません = tidak boleh/dilarang.",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Tidak boleh berbicara di sini\" = ここで はなしては ___。",
+      "pilihan": [
+        "いけません",
+        "いいです",
+        "ください",
+        "あります"
+      ],
+      "jawaban": 0,
+      "penjelasan": "～てもいいです = boleh. ～てはいけません = tidak boleh/dilarang.",
+      "tanpaSuara": true
+    }
+  ]
+}

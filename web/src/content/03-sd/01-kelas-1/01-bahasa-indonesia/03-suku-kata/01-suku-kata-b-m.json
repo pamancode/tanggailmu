@@ -1,0 +1,182 @@
+{
+  "judul": "Suku Kata ba bi bu be bo",
+  "ikon": "🅱️",
+  "menit": 8,
+  "ringkasan": "Huruf konsonan + vokal menjadi suku kata, misalnya b + a = ba.",
+  "tujuan": [
+    "Menggabungkan konsonan dan vokal menjadi suku kata",
+    "Membaca suku kata ba–bo dan ma–mo"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Apa itu suku kata?",
+      "isi": "Huruf konsonan digabung huruf vokal menjadi suku kata. b + a = ba."
+    },
+    {
+      "jenis": "suku-kata",
+      "judul": "Suku kata b",
+      "suku": [
+        "ba",
+        "bi",
+        "bu",
+        "be",
+        "bo"
+      ]
+    },
+    {
+      "jenis": "suku-kata",
+      "judul": "Suku kata m",
+      "suku": [
+        "ma",
+        "mi",
+        "mu",
+        "me",
+        "mo"
+      ]
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Gabungkan!",
+      "isi": "ba + ju = baju\nma + ta = mata"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Baca pelan-pelan, lalu cepat: ba… ju… baju!"
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "b + a dibaca…",
+      "pilihan": [
+        "ba",
+        "ab",
+        "bi",
+        "da"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Huruf konsonan + vokal menjadi suku kata, misalnya b + a = ba."
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "m + u dibaca…",
+      "pilihan": [
+        "mu",
+        "um",
+        "mi",
+        "nu"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Huruf konsonan + vokal menjadi suku kata, misalnya b + a = ba."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "dengar-suku",
+      "konsonan": "bm"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "b + a",
+          "ba"
+        ],
+        [
+          "b + i",
+          "bi"
+        ],
+        [
+          "b + u",
+          "bu"
+        ],
+        [
+          "b + e",
+          "be"
+        ],
+        [
+          "b + o",
+          "bo"
+        ],
+        [
+          "m + a",
+          "ma"
+        ],
+        [
+          "m + i",
+          "mi"
+        ],
+        [
+          "m + u",
+          "mu"
+        ],
+        [
+          "m + e",
+          "me"
+        ],
+        [
+          "m + o",
+          "mo"
+        ]
+      ],
+      "tanyaB": [
+        "{a} dibaca…",
+        "Gabungan {a} menjadi…"
+      ],
+      "tanyaA": [
+        "Suku kata \"{b}\" berasal dari…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "ba + ju",
+          "baju"
+        ],
+        [
+          "bu + ku",
+          "buku"
+        ],
+        [
+          "ma + ta",
+          "mata"
+        ],
+        [
+          "bo + la",
+          "bola"
+        ],
+        [
+          "ma + du",
+          "madu"
+        ],
+        [
+          "mi + nu + man",
+          "minuman"
+        ],
+        [
+          "bu + mi",
+          "bumi"
+        ],
+        [
+          "ma + ma",
+          "mama"
+        ],
+        [
+          "bi + bi",
+          "bibi"
+        ],
+        [
+          "me + ja",
+          "meja"
+        ]
+      ],
+      "tanyaB": [
+        "{a} dibaca…",
+        "Jika digabung, {a} menjadi kata…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

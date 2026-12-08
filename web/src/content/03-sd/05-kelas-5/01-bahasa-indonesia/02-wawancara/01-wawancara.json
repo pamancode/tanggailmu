@@ -1,0 +1,165 @@
+{
+  "judul": "Melakukan Wawancara",
+  "ikon": "🎤",
+  "menit": 5,
+  "ringkasan": "Wawancara adalah tanya jawab dengan narasumber untuk mendapatkan informasi.",
+  "tujuan": [
+    "Menyusun pertanyaan wawancara 5W + 1H",
+    "Melakukan wawancara dengan sopan"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Tahap wawancara",
+      "butir": [
+        "Persiapan: menentukan narasumber, tujuan, dan daftar pertanyaan",
+        "Pelaksanaan: memberi salam, memperkenalkan diri, bertanya dengan sopan, mencatat jawaban",
+        "Penutup: mengucapkan terima kasih, lalu menulis laporan"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "Orang yang diwawancarai disebut narasumber. Orang yang bertanya disebut pewawancara."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Orang yang memberi informasi dalam wawancara disebut…",
+      "pilihan": [
+        "narasumber",
+        "pewawancara",
+        "penonton",
+        "moderator"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Wawancara adalah tanya jawab dengan narasumber untuk mendapatkan informasi."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "menentukan narasumber",
+          "tahap persiapan"
+        ],
+        [
+          "menyusun daftar pertanyaan",
+          "tahap persiapan"
+        ],
+        [
+          "membuat janji dengan narasumber",
+          "tahap persiapan"
+        ],
+        [
+          "memberi salam dan memperkenalkan diri",
+          "tahap pelaksanaan"
+        ],
+        [
+          "mencatat jawaban narasumber",
+          "tahap pelaksanaan"
+        ],
+        [
+          "mengucapkan terima kasih",
+          "tahap penutup"
+        ],
+        [
+          "menulis laporan hasil wawancara",
+          "tahap penutup"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" termasuk…"
+      ],
+      "tanyaA": [
+        "Kegiatan pada {b} wawancara adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "sikap pewawancara",
+      "benar": [
+        "Memberi salam sebelum bertanya.",
+        "Memakai bahasa yang sopan.",
+        "Mendengarkan jawaban narasumber sampai selesai.",
+        "Mencatat jawaban dengan teliti.",
+        "Mengucapkan terima kasih di akhir wawancara."
+      ],
+      "salah": [
+        "Memotong jawaban narasumber.",
+        "Bertanya hal pribadi yang membuat narasumber tidak nyaman.",
+        "Datang terlambat tanpa kabar.",
+        "Bermain HP saat narasumber berbicara.",
+        "Memaksa narasumber menjawab."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Memberi salam sebelum bertanya.",
+          "sikap yang baik"
+        ],
+        [
+          "Memakai bahasa yang sopan.",
+          "sikap yang baik"
+        ],
+        [
+          "Mendengarkan jawaban narasumber sampai selesai.",
+          "sikap yang baik"
+        ],
+        [
+          "Mencatat jawaban dengan teliti.",
+          "sikap yang baik"
+        ],
+        [
+          "Mengucapkan terima kasih di akhir wawancara.",
+          "sikap yang baik"
+        ],
+        [
+          "Memotong jawaban narasumber.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Bertanya hal pribadi yang membuat narasumber tidak nyaman.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Datang terlambat tanpa kabar.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Bermain HP saat narasumber berbicara.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Memaksa narasumber menjawab.",
+          "sikap yang tidak baik"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" termasuk…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "wawancara",
+      "benar": [
+        "Wawancara adalah kegiatan tanya jawab untuk mendapatkan informasi.",
+        "Narasumber adalah orang yang memberi informasi.",
+        "Daftar pertanyaan disiapkan sebelum wawancara.",
+        "Hasil wawancara dapat ditulis menjadi laporan.",
+        "Pertanyaan wawancara dapat memakai kata tanya apa, siapa, kapan, di mana, mengapa, dan bagaimana."
+      ],
+      "salah": [
+        "Narasumber adalah orang yang bertanya.",
+        "Wawancara dilakukan tanpa pertanyaan.",
+        "Pewawancara boleh mengubah jawaban narasumber sesuka hati.",
+        "Daftar pertanyaan dibuat setelah wawancara selesai.",
+        "Wawancara tidak memerlukan salam pembuka."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

@@ -1,0 +1,68 @@
+{
+  "judul": "Bahasa hormat dasar (keigo) di tempat kerja",
+  "ikon": "🧩",
+  "menit": 9,
+  "ringkasan": "Sonkeigo meninggikan orang lain (いらっしゃる, めしあがる, おっしゃる). Kenjōgo merendahkan d…",
+  "tujuan": [
+    "Memahami: Bahasa hormat dasar (keigo) di tempat kerja",
+    "Menjawab 3 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Sonkeigo meninggikan orang lain (いらっしゃる, めしあがる, おっしゃる). Kenjōgo merendahkan diri (まいる, いただく, もうす). Teineigo = sopan biasa (です/ます)."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "社長は 何時に いらっしゃいますか。= Pukul berapa direktur datang?\nわたくしは アンディと もうします。= Nama saya Andi.\nいただきます。= (Saya) terima/makan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Di kantor Jepang: kepada pihak luar perusahaan, atasan sendiri pun dibicarakan dengan kenjōgo (tanpa \"さん\")."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Kenjōgo dari \"いう\" (berkata) adalah…",
+      "pilihan": [
+        "もうす (mōsu)",
+        "おっしゃる (ossharu)",
+        "いわれる (iwareru)",
+        "はなす (hanasu)"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Sonkeigo meninggikan orang lain (いらっしゃる, めしあがる, おっしゃる). Kenjōgo merendahkan diri (まいる, いただく, もうす). Teineigo = sopan biasa (です/ます).",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Sonkeigo dari \"たべる\" (makan) adalah…",
+      "pilihan": [
+        "めしあがる (meshiagaru)",
+        "いただく (itadaku)",
+        "まいる (mairu)",
+        "たべます (tabemasu)"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Sonkeigo meninggikan orang lain (いらっしゃる, めしあがる, おっしゃる). Kenjōgo merendahkan diri (まいる, いただく, もうす). Teineigo = sopan biasa (です/ます).",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Untuk menceritakan kegiatan DIRI SENDIRI ke pelanggan, dipakai…",
+      "pilihan": [
+        "kenjōgo",
+        "sonkeigo",
+        "bahasa akrab",
+        "bahasa anak-anak"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Sonkeigo meninggikan orang lain (いらっしゃる, めしあがる, おっしゃる). Kenjōgo merendahkan diri (まいる, いただく, もうす). Teineigo = sopan biasa (です/ます).",
+      "tanpaSuara": true
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "judul": "Bahasa Formal & Akademik",
+  "ikon": "🎓",
+  "menit": 8,
+  "ringkasan": "8 kata & frasa: ⁨분석하다⁩, ⁨연구⁩, ⁨결과⁩, …",
+  "tujuan": [
+    "Mengenal 8 kata & frasa bertema \"bahasa formal & akademik\" dalam bahasa Korea",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Korea"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🎓 Bahasa Formal & Akademik",
+      "isi": "Di pelajaran ini ada 8 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "분석하다",
+      "baca": "bunseokhada",
+      "arti": "menganalisis",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "연구",
+      "baca": "yeongu",
+      "arti": "penelitian",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "결과",
+      "baca": "gyeolgwa",
+      "arti": "hasil",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "바탕으로",
+      "baca": "batangeuro",
+      "arti": "berdasarkan",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "상당히",
+      "baca": "sangdanghi",
+      "arti": "secara signifikan",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "가설",
+      "baca": "gaseol",
+      "arti": "hipotesis",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "자료",
+      "baca": "jaryo",
+      "arti": "data",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "결론",
+      "baca": "gyeollon",
+      "arti": "kesimpulan",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Akhiran -요 membuat kalimat sopan."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "c1",
+      "tema": "formal",
+      "nama": "Korea",
+      "lang": "ko-KR"
+    }
+  ],
+  "jumlahSoal": 8
+}

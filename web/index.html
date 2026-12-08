@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#0b63e5" />
+    <meta name="description" content="Tangga Ilmu — belajar gratis untuk semua, bisa offline, tanpa iklan." />
+    <link rel="icon" href="/favicon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="/ikon/apple-touch-icon.png" />
+    <title>Tangga Ilmu</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <!-- Layar sambutan (hanya di aplikasi Android): banner + bar loading, lalu memudar. -->
+    <div id="pembuka" hidden>
+      <img src="/pembuka.jpg" alt="Tangga Ilmu — Naik Bersama Pengetahuan" />
+      <div class="jalur"><div class="isi"></div></div>
+    </div>
+    <style>
+      #pembuka { position: fixed; inset: 0; z-index: 9999; background: #fff; display: flex; flex-direction: column;
+        align-items: center; justify-content: center; gap: 28px; transition: opacity .45s ease; }
+      #pembuka[hidden] { display: none; }
+      #pembuka img { width: min(86vw, 520px); animation: naik .8s cubic-bezier(.2,.8,.2,1) both; }
+      #pembuka .jalur { width: min(50vw, 220px); height: 6px; border-radius: 9px; background: #e0ecff; overflow: hidden; }
+      #pembuka .isi { height: 100%; width: 0; border-radius: 9px; background: linear-gradient(90deg, #0b63e5, #22c55e, #f59e0b);
+        animation: isi 1.3s ease-in-out .2s forwards; }
+      #pembuka.hilang { opacity: 0; pointer-events: none; }
+      @keyframes naik { from { opacity: 0; transform: translateY(24px) scale(.96); } to { opacity: 1; transform: none; } }
+      @keyframes isi { to { width: 100%; } }
+      @media (prefers-reduced-motion: reduce) { #pembuka img, #pembuka .isi { animation: none; width: auto; } #pembuka .isi { width: 100%; } }
+    </style>
+    <script>
+      (function () {
+        var c = window.Capacitor, el = document.getElementById('pembuka');
+        if (!(c && c.isNativePlatform && c.isNativePlatform())) { el.remove(); return; }
+        el.hidden = false;
+        setTimeout(function () { el.classList.add('hilang'); setTimeout(function () { el.remove(); }, 500); }, 1600);
+      })();
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,42 @@
+{
+  "judul": "Lampau -았/었어요",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "가다 → 갔어요, 먹다 → 먹었어요, 하다 → 했어요.",
+  "tujuan": [
+    "Memahami: Lampau -았/었어요",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "가다 → 갔어요, 먹다 → 먹었어요, 하다 → 했어요."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "어제 영화를 봤어요. = Kemarin saya menonton film."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Bentuk lampau 하다 (sopan) adalah…",
+      "pilihan": [
+        "했어요",
+        "하었어요",
+        "핬어요",
+        "해요"
+      ],
+      "jawaban": 0,
+      "penjelasan": "가다 → 갔어요, 먹다 → 먹었어요, 하다 → 했어요.",
+      "tanpaSuara": true
+    }
+  ]
+}

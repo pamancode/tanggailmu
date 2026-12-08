@@ -1,0 +1,42 @@
+{
+  "judul": "Ne explétif",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "ne tanpa arti negatif dalam bahasa resmi, mis. setelah avant que, de peur que.",
+  "tujuan": [
+    "Memahami: Ne explétif",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "ne tanpa arti negatif dalam bahasa resmi, mis. setelah avant que, de peur que."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "Partez avant qu'il ne pleuve."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Pada \"avant qu'il ne pleuve\", kata \"ne\" berfungsi…",
+      "pilihan": [
+        "gaya resmi, bukan negatif",
+        "membuat kalimat negatif",
+        "menunjukkan masa depan",
+        "menunjukkan jamak"
+      ],
+      "jawaban": 0,
+      "penjelasan": "ne tanpa arti negatif dalam bahasa resmi, mis. setelah avant que, de peur que.",
+      "tanpaSuara": true
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "judul": "Membuat Kolase",
+  "ikon": "🧩",
+  "menit": 6,
+  "ringkasan": "Kolase adalah karya dari tempelan potongan kertas, daun, atau biji-bijian.",
+  "tujuan": [
+    "Menjelaskan apa itu kolase",
+    "Membuat kolase sederhana"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Apa itu kolase?",
+      "isi": "Kolase adalah gambar yang dibuat dengan menempelkan potongan bahan, seperti kertas warna, daun kering, atau biji kacang."
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Langkah membuat kolase",
+      "butir": [
+        "Gambar bentuk sederhana, misalnya ikan",
+        "Sobek kertas warna kecil-kecil",
+        "Oleskan lem pada gambar",
+        "Tempelkan sobekan kertas sampai penuh"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "Gunakan gunting dengan hati-hati, dan minta bantuan orang dewasa."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Kolase dibuat dengan cara…",
+      "pilihan": [
+        "menempel potongan bahan",
+        "mewarnai dengan krayon saja",
+        "menyanyi",
+        "menari"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Kolase adalah karya dari tempelan potongan kertas, daun, atau biji-bijian."
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Bahan alam untuk kolase misalnya…",
+      "pilihan": [
+        "daun kering",
+        "plastik bekas berbahaya",
+        "pecahan kaca",
+        "paku"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Kolase adalah karya dari tempelan potongan kertas, daun, atau biji-bijian."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "pernyataan",
+      "topik": "kolase",
+      "benar": [
+        "Kolase dibuat dengan menempel potongan bahan.",
+        "Daun kering bisa untuk kolase.",
+        "Kertas warna bisa untuk kolase.",
+        "Biji-bijian bisa untuk kolase.",
+        "Kolase memerlukan lem.",
+        "Gunting dipakai dengan hati-hati."
+      ],
+      "salah": [
+        "Kolase dibuat dengan menyanyi.",
+        "Pecahan kaca aman untuk kolase.",
+        "Kolase tidak perlu lem.",
+        "Gunting boleh dipakai untuk bercanda.",
+        "Kolase hanya bisa dari cat.",
+        "Paku adalah bahan kolase anak."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "menggambar pola",
+          "langkah pertama"
+        ],
+        [
+          "menyobek kertas warna",
+          "langkah kedua"
+        ],
+        [
+          "mengoles lem",
+          "langkah ketiga"
+        ],
+        [
+          "menempel sobekan kertas",
+          "langkah keempat"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam membuat kolase, \"{a}\" adalah…"
+      ],
+      "tanyaA": [
+        "Dalam membuat kolase, {b} adalah…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

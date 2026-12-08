@@ -1,0 +1,55 @@
+{
+  "judul": "Bentuk biasa (futsūkei) & bahasa akrab",
+  "ikon": "🧩",
+  "menit": 8,
+  "ringkasan": "Dengan teman dan keluarga, orang Jepang memakai bentuk biasa: です → だ, ～ます → b…",
+  "tujuan": [
+    "Memahami: Bentuk biasa (futsūkei) & bahasa akrab",
+    "Menjawab 2 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Dengan teman dan keluarga, orang Jepang memakai bentuk biasa: です → だ, ～ます → bentuk kamus, ～ました → bentuk た."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "Sopan: あした いきますか。\nAkrab: あした いく？\nSopan: きのう みました。→ Akrab: きのう みた。"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Di tempat kerja, gunakan bentuk sopan dengan atasan & pelanggan. Bentuk akrab hanya untuk teman dekat."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Bentuk akrab dari \"たべました\" adalah…",
+      "pilihan": [
+        "たべた (tabeta)",
+        "たべる (taberu)",
+        "たべない (tabenai)",
+        "たべて (tabete)"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Dengan teman dan keluarga, orang Jepang memakai bentuk biasa: です → だ, ～ます → bentuk kamus, ～ました → bentuk た.",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Bentuk akrab dari \"げんきです\" adalah…",
+      "pilihan": [
+        "げんきだ / げんき",
+        "げんきます",
+        "げんきでした",
+        "げんきくない"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Dengan teman dan keluarga, orang Jepang memakai bentuk biasa: です → だ, ～ます → bentuk kamus, ～ました → bentuk た.",
+      "tanpaSuara": true
+    }
+  ]
+}

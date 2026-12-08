@@ -1,0 +1,11 @@
+{
+  "jenis": "mapel",
+  "nama": "Logika Pemrograman",
+  "ikon": "💻",
+  "warna": "#6366f1",
+  "keterangan": "Biner, tipe data, SQL, Git",
+  "lencana": {
+    "nama": "Programmer Muda",
+    "ikon": "💻"
+  }
+}

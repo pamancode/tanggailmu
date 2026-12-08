@@ -1,0 +1,22 @@
+{
+  "menit": 7,
+  "latihan": [],
+  "jumlahSoal": 8,
+  "judul": "Academic Vocabulary",
+  "ikon": "📑",
+  "ringkasan": "Research, hypothesis, however…",
+  "langkah": [
+    {
+      "jenis": "teks",
+      "isi": "Kosakata yang sering muncul di jurnal ilmiah dan skripsi."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "kosakata"
+    }
+  ],
+  "tujuan": [
+    "Menguasai kosakata jurnal ilmiah dan skripsi"
+  ]
+}

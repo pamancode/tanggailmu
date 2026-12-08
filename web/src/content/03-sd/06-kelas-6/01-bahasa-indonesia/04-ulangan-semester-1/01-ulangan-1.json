@@ -1,0 +1,447 @@
+{
+  "judul": "Penilaian Akhir Semester 1",
+  "ikon": "📝",
+  "menit": 5,
+  "ringkasan": "Soal campuran dari semua bab Bahasa Indonesia semester 1. Kerjakan dengan tenang ya!",
+  "tujuan": [
+    "Mengerjakan soal campuran Bahasa Indonesia semester 1",
+    "Mengetahui bab mana yang perlu diulang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Siap ulangan?",
+      "isi": "Ulangan ini berisi soal dari semua bab Bahasa Indonesia semester 1: Teks Laporan Hasil Pengamatan, Pidato, Kalimat Langsung dan Tidak Langsung."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Baca soal pelan-pelan. Kalau ragu, buka lagi bab yang berhubungan, lalu coba ulangi ulangan ini."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "bahasa-indonesia-s1"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Kelapa adalah tumbuhan palem yang banyak tumbuh di daerah pantai tropis.",
+          "pernyataan umum"
+        ],
+        [
+          "Akarnya serabut, batangnya tinggi tidak bercabang, dan daunnya menyirip.",
+          "deskripsi bagian"
+        ],
+        [
+          "Buahnya untuk santan, daunnya untuk ketupat, batangnya untuk kayu bangunan.",
+          "deskripsi bagian"
+        ],
+        [
+          "Karena itu, kelapa disebut pohon kehidupan.",
+          "penutup"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam teks laporan tentang kelapa, kalimat \"{a}\" termasuk bagian…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "teks laporan",
+      "benar": [
+        "Teks laporan disusun berdasarkan fakta.",
+        "Teks laporan bersifat objektif.",
+        "Teks laporan diawali pernyataan umum.",
+        "Deskripsi bagian berisi rincian objek yang diamati.",
+        "Teks laporan dapat berisi hasil pengamatan hewan atau tumbuhan."
+      ],
+      "salah": [
+        "Teks laporan berisi khayalan penulis.",
+        "Teks laporan harus memuat pendapat pribadi penulis.",
+        "Teks laporan selalu diawali salam penutup.",
+        "Teks laporan tidak boleh memuat fakta.",
+        "Deskripsi bagian berisi pantun."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "pernyataan umum",
+          "penjelasan umum tentang objek yang diamati"
+        ],
+        [
+          "deskripsi bagian",
+          "rincian ciri, bagian, atau manfaat objek"
+        ],
+        [
+          "penutup",
+          "kesimpulan dari isi laporan"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam teks laporan, {a} berisi…"
+      ],
+      "tanyaA": [
+        "Bagian teks laporan yang berisi {b} disebut…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Kucing adalah hewan mamalia yang banyak dipelihara manusia.",
+          "pernyataan umum"
+        ],
+        [
+          "Tubuh kucing ditutupi bulu dan memiliki kumis yang peka.",
+          "deskripsi bagian"
+        ],
+        [
+          "Kucing memakan daging dan ikan.",
+          "deskripsi bagian"
+        ],
+        [
+          "Kucing berkembang biak dengan melahirkan.",
+          "deskripsi bagian"
+        ],
+        [
+          "Dengan demikian, kucing adalah hewan yang cocok dijadikan sahabat manusia.",
+          "penutup"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam teks laporan tentang kucing, kalimat \"{a}\" termasuk bagian…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "laporan pengamatan tanaman kacang hijau",
+          "teks laporan"
+        ],
+        [
+          "cerita Timun Mas",
+          "dongeng"
+        ],
+        [
+          "resep membuat nasi goreng",
+          "teks petunjuk"
+        ],
+        [
+          "riwayat hidup R.A. Kartini",
+          "biografi"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" termasuk jenis…"
+      ],
+      "tanyaA": [
+        "Contoh {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "ciri teks laporan",
+      "benar": [
+        "Teks laporan memakai bahasa yang lugas dan jelas.",
+        "Teks laporan memuat istilah ilmiah yang sesuai.",
+        "Teks laporan disusun setelah melakukan pengamatan.",
+        "Kesimpulan teks laporan sesuai dengan isi pengamatan.",
+        "Teks laporan dapat dilengkapi gambar atau tabel."
+      ],
+      "salah": [
+        "Teks laporan memakai bahasa berbunga-bunga seperti puisi.",
+        "Teks laporan ditulis tanpa pengamatan.",
+        "Kesimpulan teks laporan boleh bertentangan dengan isinya.",
+        "Teks laporan berisi pendapat pribadi yang tidak bisa dibuktikan.",
+        "Teks laporan tidak boleh memuat tabel."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Assalamualaikum, selamat pagi, dan salam sejahtera bagi kita semua.",
+          "salam pembuka"
+        ],
+        [
+          "Puji syukur kita panjatkan kepada Tuhan Yang Maha Esa.",
+          "pendahuluan"
+        ],
+        [
+          "Yang saya hormati Bapak Kepala Sekolah dan Bapak/Ibu Guru.",
+          "pendahuluan"
+        ],
+        [
+          "Sampah plastik sulit terurai dan dapat mencemari sungai.",
+          "isi"
+        ],
+        [
+          "Oleh karena itu, mari kita kurangi pemakaian kantong plastik.",
+          "penutup"
+        ],
+        [
+          "Mohon maaf apabila ada kata-kata yang kurang berkenan.",
+          "penutup"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam pidato, kalimat \"{a}\" termasuk bagian…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "berpidato",
+      "benar": [
+        "Berbicara dengan lafal yang jelas.",
+        "Memandang ke arah hadirin.",
+        "Berdiri tegak dan tenang.",
+        "Memakai bahasa yang sopan.",
+        "Berlatih sebelum tampil."
+      ],
+      "salah": [
+        "Berbicara terlalu pelan sampai tidak terdengar.",
+        "Terus menunduk membaca teks tanpa melihat hadirin.",
+        "Bercanda yang menyinggung hadirin.",
+        "Berbicara sambil mengunyah permen.",
+        "Tampil tanpa persiapan sama sekali."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Berbicara dengan lafal yang jelas.",
+          "sikap yang baik"
+        ],
+        [
+          "Memandang ke arah hadirin.",
+          "sikap yang baik"
+        ],
+        [
+          "Berdiri tegak dan tenang.",
+          "sikap yang baik"
+        ],
+        [
+          "Memakai bahasa yang sopan.",
+          "sikap yang baik"
+        ],
+        [
+          "Berlatih sebelum tampil.",
+          "sikap yang baik"
+        ],
+        [
+          "Berbicara terlalu pelan sampai tidak terdengar.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Terus menunduk membaca teks tanpa melihat hadirin.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Bercanda yang menyinggung hadirin.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Berbicara sambil mengunyah permen.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Tampil tanpa persiapan sama sekali.",
+          "sikap yang tidak baik"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" termasuk…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "pidato",
+      "benar": [
+        "Pidato disampaikan di depan orang banyak.",
+        "Pidato diawali dengan salam pembuka.",
+        "Isi pidato memuat gagasan utama.",
+        "Penutup pidato dapat berisi ajakan.",
+        "Lafal dan intonasi yang jelas membuat pidato mudah dipahami."
+      ],
+      "salah": [
+        "Pidato selalu disampaikan dengan berbisik.",
+        "Pidato tidak memerlukan salam.",
+        "Isi pidato berada sebelum salam pembuka.",
+        "Penutup pidato berisi ucapan selamat datang.",
+        "Saat berpidato kita harus membelakangi hadirin."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "salam pembuka",
+          "bagian pertama"
+        ],
+        [
+          "pendahuluan",
+          "bagian kedua"
+        ],
+        [
+          "isi",
+          "bagian ketiga"
+        ],
+        [
+          "penutup",
+          "bagian terakhir"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam struktur pidato, {a} adalah…"
+      ],
+      "tanyaA": [
+        "Dalam struktur pidato, {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Ibu berkata, \"Aku akan pergi ke pasar.\"",
+          "kalimat langsung"
+        ],
+        [
+          "Guru berpesan, \"Kerjakan tugas di rumah.\"",
+          "kalimat langsung"
+        ],
+        [
+          "\"Ayo kita bermain bola,\" ajak Doni.",
+          "kalimat langsung"
+        ],
+        [
+          "Ayah bertanya, \"Siapa yang memakai sepedaku?\"",
+          "kalimat langsung"
+        ],
+        [
+          "Ibu berkata bahwa ia akan pergi ke pasar.",
+          "kalimat tidak langsung"
+        ],
+        [
+          "Guru berpesan agar kami mengerjakan tugas di rumah.",
+          "kalimat tidak langsung"
+        ],
+        [
+          "Doni mengajak kami bermain bola.",
+          "kalimat tidak langsung"
+        ],
+        [
+          "Ayah bertanya siapa yang memakai sepedanya.",
+          "kalimat tidak langsung"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" adalah…"
+      ],
+      "tanyaA": [
+        "Contoh {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Ibu berkata, \"Aku akan pergi ke pasar.\"",
+          "Ibu berkata bahwa ia akan pergi ke pasar."
+        ],
+        [
+          "Guru berpesan, \"Kerjakan tugas di rumah.\"",
+          "Guru berpesan agar kami mengerjakan tugas di rumah."
+        ],
+        [
+          "Rina berkata, \"Saya sudah makan.\"",
+          "Rina berkata bahwa ia sudah makan."
+        ],
+        [
+          "Kakak berkata, \"Aku lulus ujian.\"",
+          "Kakak berkata bahwa ia lulus ujian."
+        ],
+        [
+          "Pak RT berkata, \"Besok ada kerja bakti.\"",
+          "Pak RT berkata bahwa besok ada kerja bakti."
+        ]
+      ],
+      "tanyaB": [
+        "Kalimat tidak langsung dari '{a}' adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "kalimat langsung",
+      "benar": [
+        "Kalimat langsung memakai tanda petik.",
+        "Kalimat tidak langsung tidak memakai tanda petik.",
+        "Kalimat tidak langsung sering memakai kata \"bahwa\".",
+        "Kata ganti \"aku\" berubah menjadi \"ia\" dalam kalimat tidak langsung.",
+        "Huruf pertama petikan langsung ditulis dengan huruf kapital."
+      ],
+      "salah": [
+        "Kalimat tidak langsung selalu memakai tanda petik.",
+        "Kalimat langsung tidak pernah memakai tanda petik.",
+        "Kata \"bahwa\" hanya dipakai dalam kalimat langsung.",
+        "Petikan langsung harus diawali huruf kecil.",
+        "Kalimat tidak langsung menirukan ucapan persis kata demi kata."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Ani berkata, \"Aku suka membaca.\"",
+          "Ani berkata bahwa ia suka membaca."
+        ],
+        [
+          "Ibu berpesan, \"Jangan lupa membawa payung.\"",
+          "Ibu berpesan agar aku tidak lupa membawa payung."
+        ],
+        [
+          "Budi berkata, \"Saya akan datang besok.\"",
+          "Budi berkata bahwa ia akan datang besok."
+        ],
+        [
+          "Dokter berkata, \"Kamu harus banyak istirahat.\"",
+          "Dokter berkata bahwa aku harus banyak istirahat."
+        ]
+      ],
+      "tanyaB": [
+        "Kalimat tidak langsung yang tepat dari '{a}' adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "tanda petik",
+          "kalimat langsung"
+        ],
+        [
+          "kata \"bahwa\"",
+          "kalimat tidak langsung"
+        ],
+        [
+          "kata ganti \"aku\" dari pembicara",
+          "kalimat langsung"
+        ],
+        [
+          "kata \"agar\" untuk menyampaikan pesan",
+          "kalimat tidak langsung"
+        ]
+      ],
+      "tanyaB": [
+        "Ciri {a} biasanya terdapat pada…"
+      ]
+    }
+  ],
+  "jumlahSoal": 15
+}

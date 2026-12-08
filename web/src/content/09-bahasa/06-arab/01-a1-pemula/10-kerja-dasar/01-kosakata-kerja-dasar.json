@@ -1,0 +1,103 @@
+{
+  "judul": "Kata Kerja Dasar",
+  "ikon": "🏃",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨أكل⁩, ⁨شرب⁩, ⁨نام⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"kata kerja dasar\" dalam bahasa Arab",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Arab"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🏃 Kata Kerja Dasar",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "أكل",
+      "baca": "akala",
+      "arti": "makan",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "شرب",
+      "baca": "shariba",
+      "arti": "minum",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "نام",
+      "baca": "nāma",
+      "arti": "tidur",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ذهب",
+      "baca": "dhahaba",
+      "arti": "pergi",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "جاء",
+      "baca": "jāʾa",
+      "arti": "datang",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "رأى",
+      "baca": "raʾā",
+      "arti": "melihat",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "سمع",
+      "baca": "samiʿa",
+      "arti": "mendengar",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "تكلم",
+      "baca": "takallama",
+      "arti": "berbicara",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "قرأ",
+      "baca": "qaraʾa",
+      "arti": "membaca",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "كتب",
+      "baca": "kataba",
+      "arti": "menulis",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Banyak kata Indonesia berasal dari bahasa Arab (kitab, ilmu, waktu) — manfaatkan itu!"
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "kerja-dasar",
+      "nama": "Arab",
+      "lang": "ar-SA"
+    }
+  ],
+  "jumlahSoal": 8
+}

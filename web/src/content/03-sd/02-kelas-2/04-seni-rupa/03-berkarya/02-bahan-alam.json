@@ -1,0 +1,133 @@
+{
+  "judul": "Karya dari Bahan Alam",
+  "ikon": "🍂",
+  "menit": 5,
+  "ringkasan": "Daun, ranting, biji, dan kerang bisa diubah menjadi karya indah.",
+  "tujuan": [
+    "Menyebutkan bahan alam untuk berkarya",
+    "Membuat hiasan dari bahan alam"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Bahan alam dan karyanya",
+      "butir": [
+        "Biji-bijian → mozaik",
+        "Daun kering → kolase",
+        "Ranting → bingkai foto",
+        "Kerang → hiasan dinding",
+        "Tanah liat → patung kecil"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Biji-bijian bisa dibuat menjadi…",
+      "pilihan": [
+        "mozaik",
+        "baju",
+        "sepatu",
+        "kaca"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Daun, ranting, biji, dan kerang bisa diubah menjadi karya indah."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "biji kacang hijau",
+          "mozaik"
+        ],
+        [
+          "daun kering",
+          "kolase"
+        ],
+        [
+          "ranting kayu",
+          "bingkai foto"
+        ],
+        [
+          "kulit kerang",
+          "hiasan dinding"
+        ],
+        [
+          "tanah liat",
+          "patung kecil"
+        ],
+        [
+          "batok kelapa",
+          "mangkuk atau gantungan kunci"
+        ]
+      ],
+      "tanyaB": [
+        "Bahan alam {a} cocok dibuat menjadi…"
+      ],
+      "tanyaA": [
+        "Bahan alam untuk membuat {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "biji kacang hijau",
+          "bahan alam"
+        ],
+        [
+          "daun kering",
+          "bahan alam"
+        ],
+        [
+          "ranting kayu",
+          "bahan alam"
+        ],
+        [
+          "kulit kerang",
+          "bahan alam"
+        ],
+        [
+          "plastik",
+          "bahan buatan"
+        ],
+        [
+          "kertas karton",
+          "bahan buatan"
+        ],
+        [
+          "kain flanel",
+          "bahan buatan"
+        ],
+        [
+          "manik-manik plastik",
+          "bahan buatan"
+        ]
+      ],
+      "tanyaB": [
+        "{a} termasuk…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "bahan alam",
+      "benar": [
+        "Daun kering bisa dibuat kolase.",
+        "Biji-bijian bisa dibuat mozaik.",
+        "Kulit kerang bisa dijadikan hiasan.",
+        "Bahan alam berasal dari alam sekitar.",
+        "Ranting kayu bisa dibuat bingkai."
+      ],
+      "salah": [
+        "Plastik termasuk bahan alam.",
+        "Bahan alam hanya bisa dibeli di toko elektronik.",
+        "Daun kering tidak bisa dipakai untuk berkarya.",
+        "Kerang berasal dari pabrik.",
+        "Kain flanel adalah bahan alam."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

@@ -1,0 +1,55 @@
+{
+  "judul": "Perbandingan: より・いちばん",
+  "ikon": "🧩",
+  "menit": 8,
+  "ringkasan": "A は B より ～ = A lebih ～ daripada B. ～の なかで ～が いちばん ～ = paling ～ di antara….",
+  "tujuan": [
+    "Memahami: Perbandingan: より・いちばん",
+    "Menjawab 2 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "A は B より ～ = A lebih ～ daripada B. ～の なかで ～が いちばん ～ = paling ～ di antara…."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "にほんは インドネシアより さむいです。= Jepang lebih dingin daripada Indonesia.\nくだもので りんごが いちばん すきです。= Di antara buah, paling suka apel."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Kereta lebih cepat daripada bus\" = でんしゃは バス ___ はやいです。",
+      "pilihan": [
+        "より (yori)",
+        "いちばん (ichiban)",
+        "から (kara)",
+        "まで (made)"
+      ],
+      "jawaban": 0,
+      "penjelasan": "A は B より ～ = A lebih ～ daripada B. ～の なかで ～が いちばん ～ = paling ～ di antara….",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Paling\" dalam bahasa Jepang adalah…",
+      "pilihan": [
+        "いちばん (ichiban)",
+        "より (yori)",
+        "もっと (motto)",
+        "あまり (amari)"
+      ],
+      "jawaban": 0,
+      "penjelasan": "A は B より ～ = A lebih ～ daripada B. ～の なかで ～が いちばん ～ = paling ～ di antara….",
+      "tanpaSuara": true
+    }
+  ]
+}

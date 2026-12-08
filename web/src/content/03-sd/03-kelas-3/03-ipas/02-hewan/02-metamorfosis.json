@@ -1,0 +1,117 @@
+{
+  "judul": "Daur Hidup Hewan",
+  "ikon": "🦋",
+  "menit": 6,
+  "ringkasan": "Kupu-kupu dan katak mengalami perubahan bentuk (metamorfosis).",
+  "tujuan": [
+    "Mengurutkan daur hidup kupu-kupu dan katak"
+  ],
+  "langkah": [
+    {
+      "jenis": "contoh",
+      "judul": "Daur hidup kupu-kupu",
+      "isi": "telur → ulat (larva) → kepompong (pupa) → kupu-kupu"
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Daur hidup katak",
+      "isi": "telur → berudu → katak muda (berkaki, masih berekor) → katak dewasa"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Metamorfosis sempurna melewati tahap kepompong; metamorfosis tidak sempurna tidak (misalnya belalang: telur → nimfa → dewasa)."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Setelah ulat, kupu-kupu menjadi…",
+      "pilihan": [
+        "kepompong",
+        "telur",
+        "berudu",
+        "nimfa"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Kupu-kupu dan katak mengalami perubahan bentuk (metamorfosis)."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "telur kupu-kupu",
+          "ulat"
+        ],
+        [
+          "ulat",
+          "kepompong"
+        ],
+        [
+          "kepompong",
+          "kupu-kupu"
+        ],
+        [
+          "telur katak",
+          "berudu"
+        ],
+        [
+          "berudu",
+          "katak muda"
+        ],
+        [
+          "katak muda",
+          "katak dewasa"
+        ],
+        [
+          "telur belalang",
+          "nimfa"
+        ],
+        [
+          "nimfa belalang",
+          "belalang dewasa"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam daur hidupnya, {a} berubah menjadi…"
+      ],
+      "tanyaA": [
+        "Tahap sebelum {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "kupu-kupu",
+          "metamorfosis sempurna"
+        ],
+        [
+          "nyamuk",
+          "metamorfosis sempurna"
+        ],
+        [
+          "lalat",
+          "metamorfosis sempurna"
+        ],
+        [
+          "belalang",
+          "metamorfosis tidak sempurna"
+        ],
+        [
+          "kecoak",
+          "metamorfosis tidak sempurna"
+        ],
+        [
+          "jangkrik",
+          "metamorfosis tidak sempurna"
+        ]
+      ],
+      "tanyaB": [
+        "{a} mengalami…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

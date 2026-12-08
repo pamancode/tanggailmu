@@ -1,0 +1,127 @@
+{
+  "judul": "Telling the Time",
+  "ikon": "⏰",
+  "menit": 9,
+  "ringkasan": "Menyebutkan jam dalam bahasa Inggris.",
+  "tujuan": [
+    "Menanyakan dan menyebutkan jam dalam bahasa Inggris"
+  ],
+  "langkah": [
+    {
+      "jenis": "frasa",
+      "asing": "What time is it?",
+      "baca": "wot taim iz it?",
+      "arti": "Jam berapa sekarang?",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "It is seven o'clock.",
+      "baca": "it iz SÉ-ven e-KLOK",
+      "arti": "Pukul 07.00.",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "It is half past seven.",
+      "baca": "it iz haf past SÉ-ven",
+      "arti": "Pukul 07.30.",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "It is quarter past seven.",
+      "baca": "it iz KWOR-ter past SÉ-ven",
+      "arti": "Pukul 07.15.",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "It is quarter to eight.",
+      "baca": "it iz KWOR-ter tu éit",
+      "arti": "Pukul 07.45.",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "tips",
+      "isi": "\"Past\" = lewat, \"to\" = kurang. \"Quarter\" = seperempat jam (15 menit). \"Half\" = setengah jam (30 menit)."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Half past seven\" adalah pukul…",
+      "pilihan": [
+        "07.30",
+        "06.30",
+        "07.15",
+        "08.30"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Menyebutkan jam dalam bahasa Inggris."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "one o'clock",
+          "01.00"
+        ],
+        [
+          "two o'clock",
+          "02.00"
+        ],
+        [
+          "six o'clock",
+          "06.00"
+        ],
+        [
+          "ten o'clock",
+          "10.00"
+        ],
+        [
+          "half past seven",
+          "07.30"
+        ],
+        [
+          "half past nine",
+          "09.30"
+        ],
+        [
+          "half past three",
+          "03.30"
+        ],
+        [
+          "quarter past seven",
+          "07.15"
+        ],
+        [
+          "quarter past eleven",
+          "11.15"
+        ],
+        [
+          "quarter to eight",
+          "07.45"
+        ],
+        [
+          "quarter to five",
+          "04.45"
+        ],
+        [
+          "quarter to twelve",
+          "11.45"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" artinya pukul…"
+      ],
+      "tanyaA": [
+        "Pukul {b} dalam bahasa Inggris adalah…"
+      ],
+      "tanpaSuara": true
+    }
+  ],
+  "jumlahSoal": 6
+}

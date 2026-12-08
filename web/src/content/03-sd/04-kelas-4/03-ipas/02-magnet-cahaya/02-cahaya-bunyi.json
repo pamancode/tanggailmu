@@ -1,0 +1,113 @@
+{
+  "judul": "Sifat Cahaya dan Bunyi",
+  "ikon": "🔦",
+  "menit": 5,
+  "ringkasan": "Cahaya merambat lurus, dapat dipantulkan dan dibiaskan; bunyi merambat lewat zat.",
+  "tujuan": [
+    "Menyebutkan sifat cahaya beserta contohnya",
+    "Menjelaskan perambatan bunyi"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Sifat cahaya",
+      "butir": [
+        "Merambat lurus: sinar senter lurus, terbentuk bayangan",
+        "Dapat dipantulkan: bercermin",
+        "Dapat dibiaskan: sedotan tampak patah di dalam air",
+        "Dapat menembus benda bening: kaca jendela",
+        "Dapat diuraikan: pelangi"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Bunyi",
+      "butir": [
+        "Bunyi berasal dari benda yang bergetar",
+        "Bunyi merambat melalui zat padat, cair, dan gas",
+        "Bunyi tidak dapat merambat di ruang hampa",
+        "Gema adalah bunyi pantul"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Sedotan tampak patah di dalam gelas berisi air karena cahaya…",
+      "pilihan": [
+        "dibiaskan",
+        "dipantulkan",
+        "merambat lurus",
+        "diserap habis"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Cahaya merambat lurus, dapat dipantulkan dan dibiaskan; bunyi merambat lewat zat."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "bayangan terbentuk di belakang benda",
+          "cahaya merambat lurus"
+        ],
+        [
+          "sinar senter di ruang gelap terlihat lurus",
+          "cahaya merambat lurus"
+        ],
+        [
+          "wajah terlihat di cermin",
+          "cahaya dapat dipantulkan"
+        ],
+        [
+          "spion kendaraan",
+          "cahaya dapat dipantulkan"
+        ],
+        [
+          "sedotan tampak patah di dalam air",
+          "cahaya dapat dibiaskan"
+        ],
+        [
+          "dasar kolam tampak lebih dangkal",
+          "cahaya dapat dibiaskan"
+        ],
+        [
+          "cahaya masuk lewat kaca jendela",
+          "cahaya dapat menembus benda bening"
+        ],
+        [
+          "pelangi setelah hujan",
+          "cahaya dapat diuraikan"
+        ]
+      ],
+      "tanyaB": [
+        "Peristiwa \"{a}\" menunjukkan…"
+      ],
+      "tanyaA": [
+        "Contoh peristiwa yang menunjukkan {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "bunyi",
+      "benar": [
+        "Bunyi berasal dari benda yang bergetar.",
+        "Bunyi dapat merambat melalui air.",
+        "Bunyi dapat merambat melalui benda padat.",
+        "Bunyi tidak dapat merambat di ruang hampa.",
+        "Gema adalah bunyi pantul.",
+        "Telepon kaleng memanfaatkan perambatan bunyi melalui benang."
+      ],
+      "salah": [
+        "Bunyi dapat merambat di ruang hampa.",
+        "Bunyi hanya dapat merambat melalui udara.",
+        "Benda diam yang tidak bergetar menghasilkan bunyi.",
+        "Gema adalah cahaya pantul.",
+        "Ikan tidak mungkin mendengar bunyi di dalam air.",
+        "Bunyi merambat lebih cepat daripada cahaya."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

@@ -1,0 +1,55 @@
+{
+  "judul": "Pasif impersonal: It is said that…",
+  "ikon": "🧩",
+  "menit": 8,
+  "ringkasan": "Bahasa formal/berita memakai It is said/believed/thought that… atau Subjek + …",
+  "tujuan": [
+    "Memahami: Pasif impersonal: It is said that…",
+    "Menjawab 2 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Bahasa formal/berita memakai It is said/believed/thought that… atau Subjek + is said to + verb untuk menyampaikan pendapat umum."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "It is believed that the castle is haunted.\nHe is said to be the richest man in town."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "The painting ___ to be worth millions.",
+      "pilihan": [
+        "is thought",
+        "thinks",
+        "is thinking",
+        "thought"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Bahasa formal/berita memakai It is said/believed/thought that… atau Subjek + is said to + verb untuk menyampaikan pendapat umum.",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "___ that the economy will improve.",
+      "pilihan": [
+        "It is expected",
+        "It expects",
+        "There is expected",
+        "Is expected"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Bahasa formal/berita memakai It is said/believed/thought that… atau Subjek + is said to + verb untuk menyampaikan pendapat umum.",
+      "tanpaSuara": true
+    }
+  ]
+}

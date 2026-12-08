@@ -1,0 +1,103 @@
+{
+  "judul": "Sekolah & Alat Tulis",
+  "ikon": "🎒",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨책⁩, ⁨펜⁩, ⁨연필⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"sekolah & alat tulis\" dalam bahasa Korea",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Korea"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🎒 Sekolah & Alat Tulis",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "책",
+      "baca": "chaek",
+      "arti": "buku",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "펜",
+      "baca": "pen",
+      "arti": "pena",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "연필",
+      "baca": "yeonpil",
+      "arti": "pensil",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "가방",
+      "baca": "gabang",
+      "arti": "tas",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "학교",
+      "baca": "hakgyo",
+      "arti": "sekolah",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "교실",
+      "baca": "gyosil",
+      "arti": "ruang kelas",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "지우개",
+      "baca": "jiugae",
+      "arti": "penghapus",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "수업",
+      "baca": "sueop",
+      "arti": "pelajaran",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "숙제",
+      "baca": "sukje",
+      "arti": "pekerjaan rumah (PR)",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "종이",
+      "baca": "jongi",
+      "arti": "kertas",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Hangeul bisa dikuasai dalam beberapa hari: 14 konsonan dan 10 vokal dasar."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "sekolah",
+      "nama": "Korea",
+      "lang": "ko-KR"
+    }
+  ],
+  "jumlahSoal": 8
+}

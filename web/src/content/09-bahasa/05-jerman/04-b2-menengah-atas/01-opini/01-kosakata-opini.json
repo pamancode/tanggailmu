@@ -1,0 +1,107 @@
+{
+  "judul": "Berpendapat",
+  "ikon": "🗣️",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨meiner Meinung nach⁩, ⁨ich stimme zu⁩, ⁨ich stimme nicht zu⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"berpendapat\" dalam bahasa Jerman",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jerman"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🗣️ Berpendapat",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": é dibaca seperti \"enak\", e seperti \"emas\". kh = h kasar dari tenggorokan (seperti \"akhir\"). sy = \"sy\" seperti \"syarat\". ü = bibir dibulatkan seperti mau bilang \"u\" tetapi lidah bilang \"i\"; ö = bibir bulat sambil bilang \"e\". Huruf ganda (aa, ii, éé) dibaca panjang. r di akhir kata hampir tidak terdengar."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "meiner Meinung nach",
+      "baca": "maina mainung naakh",
+      "arti": "menurut saya",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ich stimme zu",
+      "baca": "ikh syime tsuu",
+      "arti": "saya setuju",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ich stimme nicht zu",
+      "baca": "ikh syime nikht tsuu",
+      "arti": "saya tidak setuju",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "erstens",
+      "baca": "éérstens",
+      "arti": "pertama",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "außerdem",
+      "baca": "ausadém",
+      "arti": "selain itu",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "jedoch",
+      "baca": "yédokh",
+      "arti": "namun",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "deshalb",
+      "baca": "déshalp",
+      "arti": "oleh karena itu",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "zum Beispiel",
+      "baca": "tsum baisypiil",
+      "arti": "misalnya",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "zusammenfassend",
+      "baca": "tsuzamenfasent",
+      "arti": "kesimpulannya",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "einerseits … andererseits",
+      "baca": "ainazaits … andarazaits",
+      "arti": "di satu sisi … di sisi lain",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Setiap kata benda punya artikel: der (maskulin), die (feminin), das (netral). Hafalkan bersama katanya."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "b2",
+      "tema": "opini",
+      "nama": "Jerman",
+      "lang": "de-DE"
+    }
+  ],
+  "jumlahSoal": 8
+}

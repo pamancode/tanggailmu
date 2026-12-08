@@ -1,0 +1,107 @@
+{
+  "judul": "Kegiatan Sehari-hari",
+  "ikon": "⏰",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨wake up⁩, ⁨take a shower⁩, ⁨go to school⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"kegiatan sehari-hari\" dalam bahasa Inggris",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Inggris"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "⏰ Kegiatan Sehari-hari",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": suku kata dipisah tanda \"-\", dan yang ditulis HURUF BESAR diucapkan lebih keras/panjang. é dibaca seperti \"enak\", e seperti \"emas\". th = ujung lidah di antara gigi. Huruf ganda (ii, uu) dibaca panjang."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "wake up",
+      "baca": "wéik ap",
+      "arti": "bangun tidur",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "take a shower",
+      "baca": "téik e SYAU-er",
+      "arti": "mandi",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "go to school",
+      "baca": "gou tu skuul",
+      "arti": "pergi ke sekolah",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "work",
+      "baca": "werk",
+      "arti": "bekerja",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "cook",
+      "baca": "kuk",
+      "arti": "memasak",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "study",
+      "baca": "STA-di",
+      "arti": "belajar",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "watch TV",
+      "baca": "woch tii-VII",
+      "arti": "menonton TV",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "sleep",
+      "baca": "sliip",
+      "arti": "tidur",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "every day",
+      "baca": "ÉV-ri déi",
+      "arti": "setiap hari",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "weekend",
+      "baca": "WIIK-énd",
+      "arti": "akhir pekan",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Pakai kata baru dalam kalimatmu sendiri hari ini juga."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a2",
+      "tema": "kegiatan",
+      "nama": "Inggris",
+      "lang": "en-US"
+    }
+  ],
+  "jumlahSoal": 8
+}

@@ -1,0 +1,32 @@
+{
+  "menit": 7,
+  "latihan": [],
+  "jumlahSoal": 8,
+  "judul": "Turunan Fungsi Aljabar",
+  "ikon": "📉",
+  "ringkasan": "Aturan pangkat.",
+  "langkah": [
+    {
+      "jenis": "teks",
+      "isi": "Turunan mengukur laju perubahan fungsi. Untuk fungsi pangkat, gunakan aturan: turunan axⁿ = n·a·xⁿ⁻¹."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "f(x) = 3x⁴ + 2x − 7",
+      "isi": "f'(x) = 12x³ + 2"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Turunan dari bilangan konstan (tanpa x) selalu 0."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "turunan"
+    }
+  ],
+  "tujuan": [
+    "Menerapkan aturan pangkat turunan",
+    "Menurunkan fungsi polinomial"
+  ]
+}

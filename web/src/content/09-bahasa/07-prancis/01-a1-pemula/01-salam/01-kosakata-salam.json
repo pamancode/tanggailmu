@@ -1,0 +1,107 @@
+{
+  "judul": "Salam & Perkenalan",
+  "ikon": "👋",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨bonjour⁩, ⁨bonsoir⁩, ⁨salut⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"salam & perkenalan\" dalam bahasa Prancis",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Prancis"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "👋 Salam & Perkenalan",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": ang/ong/eng = bunyi sengau lewat hidung (g hampir tidak terdengar). zh = seperti \"s\" pada kata Inggris \"measure\". ü = bibir dibulatkan sambil bilang \"i\"; ö = bibir bulat sambil bilang \"e\". r diucapkan di tenggorokan, seperti berkumur pelan. é seperti \"enak\", e seperti \"emas\". Huruf terakhir kata Prancis sering tidak dibaca."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "bonjour",
+      "baca": "bongzhur",
+      "arti": "halo / selamat pagi",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "bonsoir",
+      "baca": "bongswar",
+      "arti": "selamat sore/malam (sapaan)",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "salut",
+      "baca": "salü",
+      "arti": "hai (akrab)",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "merci",
+      "baca": "mérsi",
+      "arti": "terima kasih",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "de rien",
+      "baca": "de ryeng",
+      "arti": "sama-sama",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "s'il vous plaît",
+      "baca": "sil vu plé",
+      "arti": "tolong",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "pardon",
+      "baca": "pardong",
+      "arti": "maaf/permisi",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "au revoir",
+      "baca": "o revwar",
+      "arti": "sampai jumpa",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "je m'appelle ...",
+      "baca": "zhe mapél ...",
+      "arti": "nama saya ...",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "comment allez-vous ?",
+      "baca": "komang talé vu?",
+      "arti": "apa kabar?",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Huruf terakhir kata Prancis sering tidak dibaca: \"petit\" dibaca \"peti\"."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "salam",
+      "nama": "Prancis",
+      "lang": "fr-FR"
+    }
+  ],
+  "jumlahSoal": 8
+}

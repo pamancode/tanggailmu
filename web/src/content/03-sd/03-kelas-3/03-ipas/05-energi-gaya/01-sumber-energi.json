@@ -1,0 +1,145 @@
+{
+  "judul": "Sumber dan Bentuk Energi",
+  "ikon": "☀️",
+  "menit": 5,
+  "ringkasan": "Energi panas, cahaya, gerak, bunyi, listrik; sumber terbarukan dan tidak terbarukan.",
+  "tujuan": [
+    "Menyebutkan bentuk dan sumber energi",
+    "Membedakan energi terbarukan dan tidak terbarukan",
+    "Menghemat energi"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Sumber energi",
+      "butir": [
+        "Matahari: panas dan cahaya",
+        "Angin: menggerakkan kincir",
+        "Air: pembangkit listrik tenaga air",
+        "Makanan: energi untuk tubuh",
+        "Bahan bakar minyak: kendaraan"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Terbarukan vs tidak",
+      "butir": [
+        "Terbarukan (tidak habis): matahari, angin, air",
+        "Tidak terbarukan (bisa habis): minyak bumi, batu bara, gas alam"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Contoh energi terbarukan adalah…",
+      "pilihan": [
+        "matahari",
+        "minyak bumi",
+        "batu bara",
+        "gas alam"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Energi panas, cahaya, gerak, bunyi, listrik; sumber terbarukan dan tidak terbarukan."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "matahari",
+          "terbarukan"
+        ],
+        [
+          "angin",
+          "terbarukan"
+        ],
+        [
+          "air terjun",
+          "terbarukan"
+        ],
+        [
+          "panas bumi",
+          "terbarukan"
+        ],
+        [
+          "minyak bumi",
+          "tidak terbarukan"
+        ],
+        [
+          "batu bara",
+          "tidak terbarukan"
+        ],
+        [
+          "gas alam",
+          "tidak terbarukan"
+        ],
+        [
+          "bensin",
+          "tidak terbarukan"
+        ]
+      ],
+      "tanyaB": [
+        "Sumber energi {a} termasuk…"
+      ],
+      "tanyaA": [
+        "Contoh sumber energi {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "lampu menyala",
+          "listrik menjadi cahaya"
+        ],
+        [
+          "setrika panas",
+          "listrik menjadi panas"
+        ],
+        [
+          "kipas angin berputar",
+          "listrik menjadi gerak"
+        ],
+        [
+          "radio berbunyi",
+          "listrik menjadi bunyi"
+        ],
+        [
+          "senter dinyalakan",
+          "kimia (baterai) menjadi cahaya"
+        ],
+        [
+          "kompor gas menyala",
+          "kimia menjadi panas"
+        ]
+      ],
+      "tanyaB": [
+        "Perubahan energi pada {a} adalah…"
+      ],
+      "tanyaA": [
+        "Contoh perubahan {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "menghemat energi",
+      "benar": [
+        "Mematikan lampu saat siang hari.",
+        "Mencabut pengisi daya setelah baterai penuh.",
+        "Mematikan TV saat tidak ditonton.",
+        "Berjalan kaki atau bersepeda untuk jarak dekat.",
+        "Menutup pintu kulkas rapat-rapat."
+      ],
+      "salah": [
+        "Membiarkan lampu menyala seharian.",
+        "Membiarkan TV menyala tanpa ditonton.",
+        "Membuka pintu kulkas lama-lama.",
+        "Naik motor untuk jarak sangat dekat setiap hari.",
+        "Membiarkan pengisi daya tercolok terus."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

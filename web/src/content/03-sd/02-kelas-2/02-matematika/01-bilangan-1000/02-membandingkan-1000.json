@@ -1,0 +1,98 @@
+{
+  "judul": "Membandingkan dan Mengurutkan",
+  "ikon": "⚖️",
+  "menit": 5,
+  "ringkasan": "Memakai tanda > (lebih dari), < (kurang dari), dan = (sama dengan).",
+  "tujuan": [
+    "Membandingkan dua bilangan dengan tanda >, <, =",
+    "Mengurutkan bilangan"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Tanda perbandingan",
+      "butir": [
+        "> artinya lebih dari: 8 > 5",
+        "< artinya kurang dari: 3 < 9",
+        "= artinya sama dengan: 4 = 4"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "Bandingkan dulu angka ratusan; jika sama, bandingkan puluhan; jika masih sama, bandingkan satuan."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Tanda yang tepat untuk 456 … 465 adalah…",
+      "pilihan": [
+        "<",
+        ">",
+        "=",
+        "+"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Memakai tanda > (lebih dari), < (kurang dari), dan = (sama dengan)."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "bandingkan",
+      "maks": 999
+    },
+    {
+      "jenis": "urutan",
+      "maks": 999
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "327 … 372",
+          "<"
+        ],
+        [
+          "500 … 499",
+          ">"
+        ],
+        [
+          "618 … 618",
+          "="
+        ],
+        [
+          "909 … 990",
+          "<"
+        ],
+        [
+          "745 … 547",
+          ">"
+        ],
+        [
+          "120 … 102",
+          ">"
+        ],
+        [
+          "333 … 333",
+          "="
+        ],
+        [
+          "281 … 812",
+          "<"
+        ],
+        [
+          "654 … 645",
+          ">"
+        ],
+        [
+          "400 … 404",
+          "<"
+        ]
+      ],
+      "tanyaB": [
+        "Tanda yang tepat untuk {a} adalah…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

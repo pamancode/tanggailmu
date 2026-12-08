@@ -1,0 +1,106 @@
+{
+  "menit": 7,
+  "latihan": [],
+  "jumlahSoal": 10,
+  "judul": "Peta dan Letak Indonesia",
+  "ikon": "🗺️",
+  "ringkasan": "Khatulistiwa, peta, letak strategis.",
+  "langkah": [
+    {
+      "jenis": "teks",
+      "isi": "Indonesia terletak di antara 2 benua (Asia & Australia) dan 2 samudra (Hindia & Pasifik), dilalui garis khatulistiwa."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "geografi"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Sumatra",
+          "Danau Toba"
+        ],
+        [
+          "Jawa",
+          "Gunung Semeru"
+        ],
+        [
+          "Kalimantan",
+          "Sungai Kapuas"
+        ],
+        [
+          "Sulawesi",
+          "Danau Poso"
+        ],
+        [
+          "Papua",
+          "Puncak Jaya"
+        ]
+      ],
+      "tanyaB": [
+        "{b} terletak di pulau…"
+      ],
+      "tanyaA": [
+        "Di pulau {a} terdapat…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "garis lintang",
+          "garis khayal yang sejajar khatulistiwa"
+        ],
+        [
+          "garis bujur",
+          "garis khayal yang menghubungkan kutub utara dan selatan"
+        ],
+        [
+          "skala peta",
+          "perbandingan jarak di peta dengan jarak sebenarnya"
+        ],
+        [
+          "legenda peta",
+          "keterangan simbol-simbol pada peta"
+        ],
+        [
+          "mata angin",
+          "penunjuk arah pada peta"
+        ]
+      ],
+      "tanyaB": [
+        "{a} adalah…"
+      ],
+      "tanyaA": [
+        "Istilah untuk {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "geografi Indonesia",
+      "benar": [
+        "Indonesia dilalui garis khatulistiwa.",
+        "Indonesia memiliki iklim tropis.",
+        "Indonesia memiliki dua musim: hujan dan kemarau.",
+        "Indonesia terletak di antara Benua Asia dan Australia.",
+        "Indonesia terletak di antara Samudra Hindia dan Pasifik.",
+        "Indonesia adalah negara kepulauan."
+      ],
+      "salah": [
+        "Indonesia memiliki empat musim.",
+        "Indonesia terletak di Benua Eropa.",
+        "Indonesia beriklim kutub.",
+        "Indonesia diapit Samudra Atlantik dan Arktik.",
+        "Indonesia tidak dilalui khatulistiwa.",
+        "Indonesia hanya terdiri dari satu pulau."
+      ]
+    }
+  ],
+  "tujuan": [
+    "Menjelaskan letak geografis Indonesia",
+    "Membaca informasi peta"
+  ]
+}

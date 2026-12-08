@@ -1,0 +1,55 @@
+{
+  "judul": "Kata kerja bentuk sopan ～ます",
+  "ikon": "🧩",
+  "menit": 8,
+  "ringkasan": "Kata kerja sopan berakhiran ～ます (masu). Negatif: ～ません (masen). Bentuk ini dip…",
+  "tujuan": [
+    "Memahami: Kata kerja bentuk sopan ～ます",
+    "Menjawab 2 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Kata kerja sopan berakhiran ～ます (masu). Negatif: ～ません (masen). Bentuk ini dipakai dengan orang yang belum akrab."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "たべます (tabemasu) = makan\nたべません (tabemasen) = tidak makan\nいきます (ikimasu) = pergi"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Bentuk negatif \"のみます\" (nomimasu = minum) adalah…",
+      "pilihan": [
+        "のみません (nomimasen)",
+        "のみました (nomimashita)",
+        "のみない (nominai)",
+        "のみますか (nomimasu ka)"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Kata kerja sopan berakhiran ～ます (masu). Negatif: ～ません (masen). Bentuk ini dipakai dengan orang yang belum akrab.",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Saya tidak pergi\" = わたしは ___。",
+      "pilihan": [
+        "いきません (ikimasen)",
+        "いきます (ikimasu)",
+        "いきました (ikimashita)",
+        "いきたい (ikitai)"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Kata kerja sopan berakhiran ～ます (masu). Negatif: ～ません (masen). Bentuk ini dipakai dengan orang yang belum akrab.",
+      "tanpaSuara": true
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "judul": "Volume Prisma dan Tabung",
+  "ikon": "🥫",
+  "menit": 5,
+  "ringkasan": "Volume prisma dan tabung = luas alas × tinggi.",
+  "tujuan": [
+    "Menghitung volume prisma segitiga dan tabung"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Rumus volume",
+      "butir": [
+        "Prisma: luas alas × tinggi prisma",
+        "Prisma segitiga: (½ × alas × tinggi segitiga) × tinggi prisma",
+        "Tabung: π × r × r × t"
+      ]
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "Tabung r = 7 cm, t = 10 cm\nV = 22/7 × 7 × 7 × 10 = 1.540 cm³"
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Volume prisma = luas alas × …",
+      "pilihan": [
+        "tinggi prisma",
+        "keliling alas",
+        "jari-jari",
+        "diameter"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Volume prisma dan tabung = luas alas × tinggi."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "terapan",
+      "mode": [
+        "tabung",
+        "prisma",
+        "volume"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "volume kubus",
+          "s × s × s"
+        ],
+        [
+          "volume balok",
+          "p × l × t"
+        ],
+        [
+          "volume prisma",
+          "luas alas × tinggi"
+        ],
+        [
+          "volume tabung",
+          "π × r × r × t"
+        ],
+        [
+          "luas lingkaran",
+          "π × r × r"
+        ],
+        [
+          "keliling lingkaran",
+          "2 × π × r"
+        ]
+      ],
+      "tanyaB": [
+        "Rumus {a} adalah…"
+      ],
+      "tanyaA": [
+        "Rumus {b} dipakai untuk menghitung…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

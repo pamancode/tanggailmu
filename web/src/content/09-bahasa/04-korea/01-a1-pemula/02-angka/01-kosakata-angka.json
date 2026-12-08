@@ -1,0 +1,103 @@
+{
+  "judul": "Angka (Sino-Korea)",
+  "ikon": "🔢",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨일⁩, ⁨이⁩, ⁨삼⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"angka (sino-korea)\" dalam bahasa Korea",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Korea"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🔢 Angka (Sino-Korea)",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "일",
+      "baca": "il",
+      "arti": "satu",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "이",
+      "baca": "i",
+      "arti": "dua",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "삼",
+      "baca": "sam",
+      "arti": "tiga",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "사",
+      "baca": "sa",
+      "arti": "empat",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "오",
+      "baca": "o",
+      "arti": "lima",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "육",
+      "baca": "yuk",
+      "arti": "enam",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "칠",
+      "baca": "chil",
+      "arti": "tujuh",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "팔",
+      "baca": "pal",
+      "arti": "delapan",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "구",
+      "baca": "gu",
+      "arti": "sembilan",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "십",
+      "baca": "sip",
+      "arti": "sepuluh",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Akhiran -요 membuat kalimat sopan."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "angka",
+      "nama": "Korea",
+      "lang": "ko-KR"
+    }
+  ],
+  "jumlahSoal": 8
+}

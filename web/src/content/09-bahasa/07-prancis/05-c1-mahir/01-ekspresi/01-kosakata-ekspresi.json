@@ -1,0 +1,93 @@
+{
+  "judul": "Ekspresi Idiomatik",
+  "ikon": "💡",
+  "menit": 8,
+  "ringkasan": "8 kata & frasa: ⁨c'est du gâteau⁩, ⁨poireauter⁩, ⁨s'en ficher⁩, …",
+  "tujuan": [
+    "Mengenal 8 kata & frasa bertema \"ekspresi idiomatik\" dalam bahasa Prancis",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Prancis"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "💡 Ekspresi Idiomatik",
+      "isi": "Di pelajaran ini ada 8 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": ang/ong/eng = bunyi sengau lewat hidung (g hampir tidak terdengar). zh = seperti \"s\" pada kata Inggris \"measure\". ü = bibir dibulatkan sambil bilang \"i\"; ö = bibir bulat sambil bilang \"e\". r diucapkan di tenggorokan, seperti berkumur pelan. é seperti \"enak\", e seperti \"emas\". Huruf terakhir kata Prancis sering tidak dibaca."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "c'est du gâteau",
+      "baca": "sé dü gato",
+      "arti": "sangat mudah",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "poireauter",
+      "baca": "pwaroté",
+      "arti": "menunggu lama sekali",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "s'en ficher",
+      "baca": "sang fisyé",
+      "arti": "tidak peduli",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ne pas mâcher ses mots",
+      "baca": "ne pa masyé sé mo",
+      "arti": "berbicara blak-blakan",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ne pas être dans son assiette",
+      "baca": "ne pa étr dang song nasyét",
+      "arti": "sedang tidak enak badan",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "faire d'une pierre deux coups",
+      "baca": "fér dün pyér dö ku",
+      "arti": "sekali dayung dua pulau terlampaui",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "n'importe quoi",
+      "baca": "nengport kwa",
+      "arti": "omong kosong",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "avoir la poisse",
+      "baca": "avwar la pwas",
+      "arti": "sial sekali",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Huruf terakhir kata Prancis sering tidak dibaca: \"petit\" dibaca \"peti\"."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "c1",
+      "tema": "ekspresi",
+      "nama": "Prancis",
+      "lang": "fr-FR"
+    }
+  ],
+  "jumlahSoal": 8
+}

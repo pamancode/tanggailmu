@@ -1,0 +1,103 @@
+{
+  "judul": "Konsep Abstrak",
+  "ikon": "⚖️",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨자유⁩, ⁨정의⁩, ⁨책임⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"konsep abstrak\" dalam bahasa Korea",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Korea"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "⚖️ Konsep Abstrak",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "자유",
+      "baca": "jayu",
+      "arti": "kebebasan",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "정의",
+      "baca": "jeongui",
+      "arti": "keadilan",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "책임",
+      "baca": "chaegim",
+      "arti": "tanggung jawab",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "기회",
+      "baca": "gihoe",
+      "arti": "kesempatan",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "도전",
+      "baca": "dojeon",
+      "arti": "tantangan",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "발전",
+      "baca": "baljeon",
+      "arti": "kemajuan",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "지속 가능성",
+      "baca": "jisok ganeungseong",
+      "arti": "keberlanjutan",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "평등",
+      "baca": "pyeongdeung",
+      "arti": "kesetaraan",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "신뢰",
+      "baca": "sinroe",
+      "arti": "kepercayaan",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "지혜",
+      "baca": "jihye",
+      "arti": "kebijaksanaan",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Akhiran -요 membuat kalimat sopan."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "c1",
+      "tema": "abstrak",
+      "nama": "Korea",
+      "lang": "ko-KR"
+    }
+  ],
+  "jumlahSoal": 8
+}

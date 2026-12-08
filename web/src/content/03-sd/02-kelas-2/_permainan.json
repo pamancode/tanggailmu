@@ -1,0 +1,6749 @@
+{
+  "permainan": [
+    {
+      "id": "auto-hujan",
+      "jenis": "hujan",
+      "judul": "Hujan Jawaban",
+      "ikon": "🌧️",
+      "keterangan": "Tangkap jawaban yang benar sebelum jatuh!",
+      "resep": [
+        {
+          "jenis": "baca-kalimat"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              ".",
+              "nada turun di akhir kalimat"
+            ],
+            [
+              "?",
+              "nada naik di akhir kalimat"
+            ],
+            [
+              "!",
+              "nada tinggi dan tegas"
+            ],
+            [
+              ",",
+              "berhenti sebentar lalu lanjut"
+            ]
+          ],
+          "tanyaB": [
+            "Saat membaca, tanda \"{a}\" berarti…"
+          ],
+          "tanyaA": [
+            "Tanda baca yang berarti {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "membaca nyaring",
+          "benar": [
+            "Membaca nyaring berarti membaca dengan suara keras dan jelas.",
+            "Kalimat tanya dibaca dengan nada naik.",
+            "Duduk tegak saat membaca itu baik.",
+            "Jarak mata dan buku sekitar 30 cm.",
+            "Lafal harus jelas agar pendengar paham."
+          ],
+          "salah": [
+            "Membaca nyaring dilakukan dengan berbisik.",
+            "Kalimat tanya dibaca dengan nada turun.",
+            "Membaca sambil berbaring di tempat gelap itu baik.",
+            "Tanda koma tidak perlu diperhatikan.",
+            "Buku sebaiknya ditempelkan ke mata."
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "meja",
+              "kata benda"
+            ],
+            [
+              "buku",
+              "kata benda"
+            ],
+            [
+              "sepeda",
+              "kata benda"
+            ],
+            [
+              "pohon",
+              "kata benda"
+            ],
+            [
+              "sendok",
+              "kata benda"
+            ],
+            [
+              "jendela",
+              "kata benda"
+            ],
+            [
+              "bola",
+              "kata benda"
+            ],
+            [
+              "makan",
+              "kata kerja"
+            ],
+            [
+              "berlari",
+              "kata kerja"
+            ],
+            [
+              "menulis",
+              "kata kerja"
+            ],
+            [
+              "membaca",
+              "kata kerja"
+            ],
+            [
+              "menyapu",
+              "kata kerja"
+            ],
+            [
+              "bernyanyi",
+              "kata kerja"
+            ],
+            [
+              "melompat",
+              "kata kerja"
+            ],
+            [
+              "merah",
+              "kata sifat"
+            ],
+            [
+              "tinggi",
+              "kata sifat"
+            ],
+            [
+              "manis",
+              "kata sifat"
+            ],
+            [
+              "rajin",
+              "kata sifat"
+            ],
+            [
+              "bersih",
+              "kata sifat"
+            ],
+            [
+              "dingin",
+              "kata sifat"
+            ]
+          ],
+          "tanyaB": [
+            "Kata \"{a}\" termasuk…",
+            "Jenis kata \"{a}\" adalah…"
+          ],
+          "tanyaA": [
+            "Contoh {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "pandai",
+              "pintar"
+            ],
+            [
+              "senang",
+              "gembira"
+            ],
+            [
+              "indah",
+              "cantik"
+            ],
+            [
+              "sulit",
+              "sukar"
+            ],
+            [
+              "cepat",
+              "lekas"
+            ],
+            [
+              "sedih",
+              "duka"
+            ],
+            [
+              "melihat",
+              "memandang"
+            ],
+            [
+              "berbicara",
+              "berkata"
+            ],
+            [
+              "bohong",
+              "dusta"
+            ],
+            [
+              "awal",
+              "mula"
+            ],
+            [
+              "hadiah",
+              "kado"
+            ],
+            [
+              "baju",
+              "pakaian"
+            ],
+            [
+              "rumah",
+              "tempat tinggal"
+            ],
+            [
+              "murid",
+              "siswa"
+            ],
+            [
+              "ibu",
+              "bunda"
+            ],
+            [
+              "ayah",
+              "bapak"
+            ]
+          ],
+          "tanyaB": [
+            "Persamaan kata \"{a}\" adalah…",
+            "Kata yang artinya sama dengan \"{a}\" adalah…"
+          ],
+          "tanyaA": [
+            "Persamaan kata \"{b}\" adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "besar",
+              "kecil"
+            ],
+            [
+              "tinggi",
+              "pendek"
+            ],
+            [
+              "panas",
+              "dingin"
+            ],
+            [
+              "siang",
+              "malam"
+            ],
+            [
+              "naik",
+              "turun"
+            ],
+            [
+              "masuk",
+              "keluar"
+            ],
+            [
+              "buka",
+              "tutup"
+            ],
+            [
+              "senang",
+              "sedih"
+            ],
+            [
+              "cepat",
+              "lambat"
+            ],
+            [
+              "tebal",
+              "tipis"
+            ],
+            [
+              "berat",
+              "ringan"
+            ],
+            [
+              "kaya",
+              "miskin"
+            ],
+            [
+              "atas",
+              "bawah"
+            ],
+            [
+              "datang",
+              "pergi"
+            ],
+            [
+              "bersih",
+              "kotor"
+            ],
+            [
+              "basah",
+              "kering"
+            ],
+            [
+              "terang",
+              "gelap"
+            ]
+          ],
+          "tanyaB": [
+            "Lawan kata \"{a}\" adalah…",
+            "Antonim dari \"{a}\" adalah…"
+          ],
+          "tanyaA": [
+            "Lawan kata \"{b}\" adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Ibu memasak sayur.",
+              "Ibu"
+            ],
+            [
+              "Adik minum susu.",
+              "Adik"
+            ],
+            [
+              "Ayah membaca koran.",
+              "Ayah"
+            ],
+            [
+              "Rina menyiram bunga.",
+              "Rina"
+            ],
+            [
+              "Kakak menulis surat.",
+              "Kakak"
+            ],
+            [
+              "Pak tani menanam padi.",
+              "Pak tani"
+            ],
+            [
+              "Kucing mengejar tikus.",
+              "Kucing"
+            ],
+            [
+              "Budi menendang bola.",
+              "Budi"
+            ],
+            [
+              "Nenek menjahit baju.",
+              "Nenek"
+            ],
+            [
+              "Guru menulis soal.",
+              "Guru"
+            ]
+          ],
+          "tanyaB": [
+            "Dalam kalimat \"{a}\", siapa pelakunya?"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Ibu memasak sayur.",
+              "memasak"
+            ],
+            [
+              "Adik minum susu.",
+              "minum"
+            ],
+            [
+              "Ayah membaca koran.",
+              "membaca"
+            ],
+            [
+              "Rina menyiram bunga.",
+              "menyiram"
+            ],
+            [
+              "Kakak menulis surat.",
+              "menulis"
+            ],
+            [
+              "Pak tani menanam padi.",
+              "menanam"
+            ],
+            [
+              "Kucing mengejar tikus.",
+              "mengejar"
+            ],
+            [
+              "Budi menendang bola.",
+              "menendang"
+            ],
+            [
+              "Nenek menjahit baju.",
+              "menjahit"
+            ],
+            [
+              "Guru menulis soal.",
+              "menulis"
+            ]
+          ],
+          "tanyaB": [
+            "Dalam kalimat \"{a}\", apa kegiatannya?"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Ibu memasak sayur.",
+              "sayur"
+            ],
+            [
+              "Adik minum susu.",
+              "susu"
+            ],
+            [
+              "Ayah membaca koran.",
+              "koran"
+            ],
+            [
+              "Rina menyiram bunga.",
+              "bunga"
+            ],
+            [
+              "Kakak menulis surat.",
+              "surat"
+            ],
+            [
+              "Pak tani menanam padi.",
+              "padi"
+            ],
+            [
+              "Kucing mengejar tikus.",
+              "tikus"
+            ],
+            [
+              "Budi menendang bola.",
+              "bola"
+            ],
+            [
+              "Nenek menjahit baju.",
+              "baju"
+            ],
+            [
+              "Guru menulis soal.",
+              "soal"
+            ]
+          ],
+          "tanyaB": [
+            "Dalam kalimat \"{a}\", benda apa yang dikenai kegiatan?"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Siapa",
+              "orang"
+            ],
+            [
+              "Di mana",
+              "tempat"
+            ],
+            [
+              "Kapan",
+              "waktu"
+            ],
+            [
+              "Mengapa",
+              "alasan"
+            ],
+            [
+              "Bagaimana",
+              "cara atau keadaan"
+            ],
+            [
+              "Berapa",
+              "jumlah"
+            ]
+          ],
+          "tanyaB": [
+            "Kata tanya \"{a}\" dipakai untuk menanyakan…"
+          ],
+          "tanyaA": [
+            "Kata tanya untuk menanyakan {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Di mana rumahmu?",
+              "tempat"
+            ],
+            [
+              "Kapan kamu berulang tahun?",
+              "waktu"
+            ],
+            [
+              "Berapa umurmu?",
+              "jumlah"
+            ],
+            [
+              "Mengapa kamu terlambat?",
+              "alasan"
+            ],
+            [
+              "Bagaimana cara membuat layang-layang?",
+              "cara"
+            ],
+            [
+              "Siapa nama gurumu?",
+              "orang"
+            ],
+            [
+              "Di mana kamu bersekolah?",
+              "tempat"
+            ],
+            [
+              "Kapan kita libur?",
+              "waktu"
+            ],
+            [
+              "Berapa kakimu?",
+              "jumlah"
+            ],
+            [
+              "Mengapa daun berwarna hijau?",
+              "alasan"
+            ]
+          ],
+          "tanyaB": [
+            "Kalimat \"{a}\" menanyakan…"
+          ]
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "bahasa-indonesia-s1"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "siti pergi ke pasar.",
+              "Siti pergi ke pasar."
+            ],
+            [
+              "kami tinggal di bandung.",
+              "Kami tinggal di Bandung."
+            ],
+            [
+              "hari ini hari rabu.",
+              "Hari ini hari Rabu."
+            ],
+            [
+              "aku lahir bulan mei.",
+              "Aku lahir bulan Mei."
+            ],
+            [
+              "paman tinggal di pulau lombok.",
+              "Paman tinggal di Pulau Lombok."
+            ],
+            [
+              "budi dan andi bermain bola.",
+              "Budi dan Andi bermain bola."
+            ],
+            [
+              "sungai musi ada di palembang.",
+              "Sungai Musi ada di Palembang."
+            ],
+            [
+              "kemarin hari jumat.",
+              "Kemarin hari Jumat."
+            ]
+          ],
+          "tanyaB": [
+            "Perbaikan penulisan \"{a}\" yang benar adalah…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "huruf kapital",
+          "benar": [
+            "Nama hari ditulis dengan huruf kapital di awal.",
+            "Nama bulan ditulis dengan huruf kapital di awal.",
+            "Nama kota ditulis dengan huruf kapital di awal.",
+            "Awal kalimat memakai huruf kapital.",
+            "Nama orang memakai huruf kapital di awal.",
+            "Nama pulau memakai huruf kapital di awal."
+          ],
+          "salah": [
+            "Nama bulan ditulis dengan huruf kecil semua.",
+            "Nama kota boleh ditulis huruf kecil.",
+            "Awal kalimat memakai huruf kecil.",
+            "Huruf kapital hanya untuk akhir kalimat.",
+            "Nama orang ditulis huruf kecil semua.",
+            "Nama hari tidak perlu huruf kapital."
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Di tasku ada buku pensil dan penghapus.",
+              "Di tasku ada buku, pensil, dan penghapus."
+            ],
+            [
+              "Rina membeli gula telur dan tepung.",
+              "Rina membeli gula, telur, dan tepung."
+            ],
+            [
+              "Hewan di kebun ada ayam bebek dan kambing.",
+              "Hewan di kebun ada ayam, bebek, dan kambing."
+            ],
+            [
+              "Warna pelangi ada merah kuning dan hijau.",
+              "Warna pelangi ada merah, kuning, dan hijau."
+            ],
+            [
+              "Ayah menanam cabai tomat dan terong.",
+              "Ayah menanam cabai, tomat, dan terong."
+            ],
+            [
+              "Aku punya kakak adik dan sepupu.",
+              "Aku punya kakak, adik, dan sepupu."
+            ]
+          ],
+          "tanyaB": [
+            "Penulisan yang benar untuk \"{a}\" adalah…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "tanda koma",
+          "benar": [
+            "Koma dipakai untuk memisahkan perincian benda.",
+            "Sebelum benda terakhir biasanya ditulis kata \"dan\".",
+            "Saat membaca, berhenti sebentar di tanda koma.",
+            "Koma ditulis menempel pada kata sebelumnya."
+          ],
+          "salah": [
+            "Koma dipakai di akhir kalimat berita.",
+            "Koma ditulis sebelum setiap kata dalam kalimat.",
+            "Saat membaca, tanda koma dilewati tanpa berhenti.",
+            "Koma dipakai untuk mengakhiri kalimat tanya."
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Ibu menjemur baju celana dan selimut.",
+              "Ibu menjemur baju, celana, dan selimut."
+            ],
+            [
+              "Di kebun ada mawar melati dan anggrek.",
+              "Di kebun ada mawar, melati, dan anggrek."
+            ],
+            [
+              "Adik suka susu roti dan keju.",
+              "Adik suka susu, roti, dan keju."
+            ],
+            [
+              "Kami bermain petak umpet lompat tali dan kelereng.",
+              "Kami bermain petak umpet, lompat tali, dan kelereng."
+            ],
+            [
+              "Paman memelihara sapi kerbau dan domba.",
+              "Paman memelihara sapi, kerbau, dan domba."
+            ],
+            [
+              "Budi membawa topi botol minum dan bekal.",
+              "Budi membawa topi, botol minum, dan bekal."
+            ]
+          ],
+          "tanyaB": [
+            "Penulisan yang benar untuk \"{a}\" adalah…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "penulisan kalimat \"Ibu membeli bayam wortel tomat\"",
+          "benar": [
+            "Ibu membeli bayam, wortel, dan tomat."
+          ],
+          "salah": [
+            "Ibu membeli bayam wortel dan tomat.",
+            "Ibu membeli, bayam wortel, dan tomat.",
+            "Ibu membeli bayam, wortel, dan, tomat.",
+            "Ibu membeli bayam, wortel dan tomat,",
+            "Ibu membeli bayam ,wortel , dan tomat.",
+            "Ibu membeli bayam, wortel, dan tomat",
+            "Ibu membeli bayam. wortel. dan tomat."
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "penulisan kalimat \"Di kelas ada meja kursi lemari\"",
+          "benar": [
+            "Di kelas ada meja, kursi, dan lemari."
+          ],
+          "salah": [
+            "Di kelas ada meja kursi dan lemari.",
+            "Di kelas ada, meja kursi, dan lemari.",
+            "Di kelas ada meja, kursi, dan, lemari.",
+            "Di kelas ada meja, kursi dan lemari,",
+            "Di kelas ada meja ,kursi , dan lemari.",
+            "Di kelas ada meja, kursi, dan lemari",
+            "Di kelas ada meja. kursi. dan lemari."
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "penulisan kalimat \"Aku suka apel jeruk pisang\"",
+          "benar": [
+            "Aku suka apel, jeruk, dan pisang."
+          ],
+          "salah": [
+            "Aku suka apel jeruk dan pisang.",
+            "Aku suka, apel jeruk, dan pisang.",
+            "Aku suka apel, jeruk, dan, pisang.",
+            "Aku suka apel, jeruk dan pisang,",
+            "Aku suka apel ,jeruk , dan pisang.",
+            "Aku suka apel, jeruk, dan pisang",
+            "Aku suka apel. jeruk. dan pisang."
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "penulisan kalimat \"Kakek memelihara ayam bebek kambing\"",
+          "benar": [
+            "Kakek memelihara ayam, bebek, dan kambing."
+          ],
+          "salah": [
+            "Kakek memelihara ayam bebek dan kambing.",
+            "Kakek memelihara, ayam bebek, dan kambing.",
+            "Kakek memelihara ayam, bebek, dan, kambing.",
+            "Kakek memelihara ayam, bebek dan kambing,",
+            "Kakek memelihara ayam ,bebek , dan kambing.",
+            "Kakek memelihara ayam, bebek, dan kambing",
+            "Kakek memelihara ayam. bebek. dan kambing."
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "penulisan kalimat \"Rani membawa buku pensil penggaris\"",
+          "benar": [
+            "Rani membawa buku, pensil, dan penggaris."
+          ],
+          "salah": [
+            "Rani membawa buku pensil dan penggaris.",
+            "Rani membawa, buku pensil, dan penggaris.",
+            "Rani membawa buku, pensil, dan, penggaris.",
+            "Rani membawa buku, pensil dan penggaris,",
+            "Rani membawa buku ,pensil , dan penggaris.",
+            "Rani membawa buku, pensil, dan penggaris",
+            "Rani membawa buku. pensil. dan penggaris."
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "penulisan kalimat \"Kami menanam cabai terong kacang\"",
+          "benar": [
+            "Kami menanam cabai, terong, dan kacang."
+          ],
+          "salah": [
+            "Kami menanam cabai terong dan kacang.",
+            "Kami menanam, cabai terong, dan kacang.",
+            "Kami menanam cabai, terong, dan, kacang.",
+            "Kami menanam cabai, terong dan kacang,",
+            "Kami menanam cabai ,terong , dan kacang.",
+            "Kami menanam cabai, terong, dan kacang",
+            "Kami menanam cabai. terong. dan kacang."
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "penulisan kalimat \"Ayah memperbaiki meja pintu jendela\"",
+          "benar": [
+            "Ayah memperbaiki meja, pintu, dan jendela."
+          ],
+          "salah": [
+            "Ayah memperbaiki meja pintu dan jendela.",
+            "Ayah memperbaiki, meja pintu, dan jendela.",
+            "Ayah memperbaiki meja, pintu, dan, jendela.",
+            "Ayah memperbaiki meja, pintu dan jendela,",
+            "Ayah memperbaiki meja ,pintu , dan jendela.",
+            "Ayah memperbaiki meja, pintu, dan jendela",
+            "Ayah memperbaiki meja. pintu. dan jendela."
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "penulisan kalimat \"Nenek memasak sayur asem ikan goreng sambal\"",
+          "benar": [
+            "Nenek memasak sayur asem, ikan goreng, dan sambal."
+          ],
+          "salah": [
+            "Nenek memasak sayur asem ikan goreng dan sambal.",
+            "Nenek memasak, sayur asem ikan goreng, dan sambal.",
+            "Nenek memasak sayur asem, ikan goreng, dan, sambal.",
+            "Nenek memasak sayur asem, ikan goreng dan sambal,",
+            "Nenek memasak sayur asem ,ikan goreng , dan sambal.",
+            "Nenek memasak sayur asem, ikan goreng, dan sambal",
+            "Nenek memasak sayur asem. ikan goreng. dan sambal."
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "penulisan kalimat \"Di pantai ada pasir kerang ombak\"",
+          "benar": [
+            "Di pantai ada pasir, kerang, dan ombak."
+          ],
+          "salah": [
+            "Di pantai ada pasir kerang dan ombak.",
+            "Di pantai ada, pasir kerang, dan ombak.",
+            "Di pantai ada pasir, kerang, dan, ombak.",
+            "Di pantai ada pasir, kerang dan ombak,",
+            "Di pantai ada pasir ,kerang , dan ombak.",
+            "Di pantai ada pasir, kerang, dan ombak",
+            "Di pantai ada pasir. kerang. dan ombak."
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "penulisan kalimat \"Adik menggambar rumah pohon matahari\"",
+          "benar": [
+            "Adik menggambar rumah, pohon, dan matahari."
+          ],
+          "salah": [
+            "Adik menggambar rumah pohon dan matahari.",
+            "Adik menggambar, rumah pohon, dan matahari.",
+            "Adik menggambar rumah, pohon, dan, matahari.",
+            "Adik menggambar rumah, pohon dan matahari,",
+            "Adik menggambar rumah ,pohon , dan matahari.",
+            "Adik menggambar rumah, pohon, dan matahari",
+            "Adik menggambar rumah. pohon. dan matahari."
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Berapa bait puisi \"Pelangi\"?",
+              "2 bait"
+            ],
+            [
+              "Berapa baris dalam satu bait?",
+              "4 baris"
+            ],
+            [
+              "Berapa baris seluruh puisi?",
+              "8 baris"
+            ],
+            [
+              "Kapan pelangi datang menurut puisi?",
+              "setelah hujan reda"
+            ],
+            [
+              "Apa perasaan penulis?",
+              "gembira"
+            ],
+            [
+              "Di mana pelangi berada?",
+              "di langit biru"
+            ],
+            [
+              "Warna apa yang disebut di baris ketiga?",
+              "merah kuning hijau ungu"
+            ]
+          ],
+          "tanyaB": [
+            "Puisi \"Pelangi\": {a}"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "baris",
+              "satu deret kalimat dalam puisi"
+            ],
+            [
+              "bait",
+              "kumpulan beberapa baris puisi"
+            ],
+            [
+              "rima",
+              "persamaan bunyi di akhir baris"
+            ],
+            [
+              "judul",
+              "nama atau kepala puisi"
+            ],
+            [
+              "penyair",
+              "orang yang menulis puisi"
+            ]
+          ],
+          "tanyaB": [
+            "Dalam puisi, \"{a}\" adalah…"
+          ],
+          "tanyaA": [
+            "Dalam puisi, {b} disebut…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "biru",
+              "selalu"
+            ],
+            [
+              "reda",
+              "menyapa"
+            ],
+            [
+              "ungu",
+              "pilu"
+            ],
+            [
+              "gembira",
+              "semua"
+            ]
+          ],
+          "tanyaB": [
+            "Dalam puisi \"Pelangi\", kata yang berima dengan \"{a}\" adalah…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "puisi",
+          "benar": [
+            "Puisi terdiri atas bait dan baris.",
+            "Rima adalah persamaan bunyi di akhir baris.",
+            "Puisi dibaca dengan ekspresi sesuai isinya.",
+            "Satu bait berisi beberapa baris.",
+            "Penulis puisi disebut penyair.",
+            "Judul puisi biasanya menggambarkan isinya."
+          ],
+          "salah": [
+            "Puisi tidak memiliki baris.",
+            "Rima adalah jumlah bait puisi.",
+            "Puisi harus dibaca tanpa ekspresi.",
+            "Satu baris berisi beberapa bait.",
+            "Penulis puisi disebut wasit.",
+            "Puisi selalu terdiri atas satu kata."
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Siapa tokoh yang cerdik?",
+              "kancil"
+            ],
+            [
+              "Apa yang ingin dimakan kancil?",
+              "mentimun"
+            ],
+            [
+              "Di mana cerita terjadi?",
+              "di tepi sungai"
+            ],
+            [
+              "Siapa yang disuruh berbaris?",
+              "para buaya"
+            ],
+            [
+              "Apa alasan palsu kancil?",
+              "disuruh raja menghitung buaya"
+            ],
+            [
+              "Bagaimana kancil sampai di seberang?",
+              "melompati punggung buaya"
+            ],
+            [
+              "Apa jenis cerita ini?",
+              "fabel"
+            ]
+          ],
+          "tanyaB": [
+            "Fabel \"Kancil dan Buaya\": {a}"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "fabel \"Kancil dan Buaya\"",
+          "benar": [
+            "Kancil ingin ke seberang sungai.",
+            "Buaya-buaya sedang lapar.",
+            "Kancil berpura-pura disuruh raja.",
+            "Kancil melompati punggung buaya.",
+            "Tokoh fabel adalah hewan.",
+            "Kancil sampai di seberang dengan selamat."
+          ],
+          "salah": [
+            "Kancil menyeberang dengan perahu.",
+            "Buaya-buaya sedang kenyang dan tidur.",
+            "Kancil dimakan buaya.",
+            "Tokoh fabel ini adalah manusia.",
+            "Kancil ingin makan daging.",
+            "Buaya membantu kancil dengan tulus."
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Semut rajin mengumpulkan makanan sebelum musim hujan.",
+              "rajin dan bersiap sebelum kesulitan"
+            ],
+            [
+              "Kura-kura terus berjalan pelan tanpa berhenti dan menang lomba.",
+              "tekun dan pantang menyerah"
+            ],
+            [
+              "Kelinci tidur saat lomba karena merasa pasti menang.",
+              "jangan sombong"
+            ],
+            [
+              "Anak gembala berbohong ada serigala sampai tidak dipercaya.",
+              "jangan berbohong"
+            ],
+            [
+              "Tikus kecil menolong singa yang terjerat jaring.",
+              "saling menolong walau kecil"
+            ],
+            [
+              "Burung gagak memasukkan batu ke kendi agar airnya naik.",
+              "berpikir cerdas saat ada masalah"
+            ]
+          ],
+          "tanyaB": [
+            "Cerita: \"{a}\" Pesannya adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Tokoh mengembalikan dompet yang ditemukan.",
+              "jujur"
+            ],
+            [
+              "Tokoh membantu nenek menyeberang jalan.",
+              "suka menolong"
+            ],
+            [
+              "Tokoh berlatih setiap hari sampai bisa.",
+              "tekun"
+            ],
+            [
+              "Tokoh membagi bekalnya kepada teman yang lupa membawa bekal.",
+              "suka berbagi"
+            ],
+            [
+              "Tokoh meminta maaf setelah berbuat salah.",
+              "berani mengakui kesalahan"
+            ],
+            [
+              "Tokoh menyelesaikan tugas tepat waktu.",
+              "disiplin"
+            ],
+            [
+              "Tokoh tidak mengejek teman yang kalah.",
+              "menghargai orang lain"
+            ]
+          ],
+          "tanyaB": [
+            "Dalam cerita, \"{a}\" Sifat baik tokoh itu adalah…"
+          ],
+          "tanyaA": [
+            "Contoh perbuatan yang menunjukkan sifat {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "pesan cerita",
+          "benar": [
+            "Pesan cerita adalah pelajaran baik yang bisa kita tiru.",
+            "Sifat baik tokoh cerita patut dicontoh.",
+            "Sifat buruk tokoh cerita sebaiknya dihindari.",
+            "Satu cerita bisa memiliki lebih dari satu pesan."
+          ],
+          "salah": [
+            "Pesan cerita selalu tentang hal buruk.",
+            "Sifat sombong tokoh patut ditiru.",
+            "Berbohong adalah pesan baik dari cerita.",
+            "Cerita tidak pernah memiliki pesan."
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "siapkan gelas",
+              "langkah pertama"
+            ],
+            [
+              "masukkan teh celup dan gula",
+              "langkah kedua"
+            ],
+            [
+              "tuang air panas",
+              "langkah ketiga"
+            ],
+            [
+              "aduk lalu teh siap diminum",
+              "langkah terakhir"
+            ]
+          ],
+          "tanyaB": [
+            "Dalam membuat teh, \"{a}\" adalah…"
+          ],
+          "tanyaA": [
+            "Dalam membuat teh, {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "bangun tidur",
+              "pertama"
+            ],
+            [
+              "mandi",
+              "kedua"
+            ],
+            [
+              "sarapan",
+              "ketiga"
+            ],
+            [
+              "berangkat sekolah",
+              "keempat"
+            ]
+          ],
+          "tanyaB": [
+            "Urutan pagi hari: \"{a}\" adalah kegiatan ke…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "menceritakan pengalaman",
+          "benar": [
+            "Cerita yang baik disampaikan secara urut.",
+            "Kata \"akhirnya\" dipakai untuk kejadian terakhir.",
+            "Kata \"pertama\" dipakai untuk kejadian awal.",
+            "Saat bercerita, suara harus jelas.",
+            "Pengalaman bisa diceritakan dengan kata urutan."
+          ],
+          "salah": [
+            "Kata \"akhirnya\" dipakai untuk kejadian pertama.",
+            "Cerita boleh diacak urutannya agar seru.",
+            "Saat bercerita, kita membelakangi pendengar.",
+            "Kata \"pertama\" dipakai di akhir cerita.",
+            "Bercerita harus dengan berbisik."
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "menyiapkan pot berisi tanah",
+              "langkah pertama"
+            ],
+            [
+              "menanam biji di tanah",
+              "langkah kedua"
+            ],
+            [
+              "menyiram setiap hari",
+              "langkah ketiga"
+            ],
+            [
+              "biji tumbuh menjadi tunas",
+              "kejadian terakhir"
+            ]
+          ],
+          "tanyaB": [
+            "Menanam biji: \"{a}\" adalah…"
+          ],
+          "tanyaA": [
+            "Menanam biji: {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "pertama",
+              "awal cerita"
+            ],
+            [
+              "mula-mula",
+              "awal cerita"
+            ],
+            [
+              "kemudian",
+              "tengah cerita"
+            ],
+            [
+              "lalu",
+              "tengah cerita"
+            ],
+            [
+              "setelah itu",
+              "tengah cerita"
+            ],
+            [
+              "akhirnya",
+              "akhir cerita"
+            ]
+          ],
+          "tanyaB": [
+            "Kata \"{a}\" biasa dipakai di bagian…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "kata urutan",
+          "benar": [
+            "\"Pertama\" dipakai untuk kejadian awal.",
+            "\"Kemudian\" dipakai untuk kejadian berikutnya.",
+            "\"Akhirnya\" dipakai untuk kejadian terakhir.",
+            "\"Setelah itu\" menunjukkan kejadian sesudahnya.",
+            "\"Mula-mula\" sama artinya dengan \"pertama\"."
+          ],
+          "salah": [
+            "\"Akhirnya\" dipakai untuk kejadian awal.",
+            "\"Pertama\" dipakai untuk kejadian terakhir.",
+            "\"Mula-mula\" artinya terakhir.",
+            "\"Kemudian\" dipakai sebelum kejadian pertama.",
+            "Kata urutan tidak berguna dalam cerita."
+          ]
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "bahasa-indonesia-s2"
+        },
+        {
+          "jenis": "nilai-angka",
+          "maks": 999
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "125",
+              "seratus dua puluh lima"
+            ],
+            [
+              "210",
+              "dua ratus sepuluh"
+            ],
+            [
+              "348",
+              "tiga ratus empat puluh delapan"
+            ],
+            [
+              "407",
+              "empat ratus tujuh"
+            ],
+            [
+              "560",
+              "lima ratus enam puluh"
+            ],
+            [
+              "615",
+              "enam ratus lima belas"
+            ],
+            [
+              "789",
+              "tujuh ratus delapan puluh sembilan"
+            ],
+            [
+              "890",
+              "delapan ratus sembilan puluh"
+            ],
+            [
+              "903",
+              "sembilan ratus tiga"
+            ],
+            [
+              "1.000",
+              "seribu"
+            ],
+            [
+              "111",
+              "seratus sebelas"
+            ],
+            [
+              "999",
+              "sembilan ratus sembilan puluh sembilan"
+            ]
+          ],
+          "tanyaB": [
+            "Bilangan {a} dibaca…"
+          ],
+          "tanyaA": [
+            "\"{b}\" ditulis…"
+          ]
+        },
+        {
+          "jenis": "bandingkan",
+          "maks": 999
+        },
+        {
+          "jenis": "urutan",
+          "maks": 999
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "327 … 372",
+              "<"
+            ],
+            [
+              "500 … 499",
+              ">"
+            ],
+            [
+              "618 … 618",
+              "="
+            ],
+            [
+              "909 … 990",
+              "<"
+            ],
+            [
+              "745 … 547",
+              ">"
+            ],
+            [
+              "120 … 102",
+              ">"
+            ],
+            [
+              "333 … 333",
+              "="
+            ],
+            [
+              "281 … 812",
+              "<"
+            ],
+            [
+              "654 … 645",
+              ">"
+            ],
+            [
+              "400 … 404",
+              "<"
+            ]
+          ],
+          "tanyaB": [
+            "Tanda yang tepat untuk {a} adalah…"
+          ]
+        },
+        {
+          "jenis": "loncat",
+          "langkah": [
+            2,
+            5,
+            10
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "12",
+              "genap"
+            ],
+            [
+              "30",
+              "genap"
+            ],
+            [
+              "48",
+              "genap"
+            ],
+            [
+              "64",
+              "genap"
+            ],
+            [
+              "86",
+              "genap"
+            ],
+            [
+              "100",
+              "genap"
+            ],
+            [
+              "222",
+              "genap"
+            ],
+            [
+              "410",
+              "genap"
+            ],
+            [
+              "536",
+              "genap"
+            ],
+            [
+              "778",
+              "genap"
+            ],
+            [
+              "13",
+              "ganjil"
+            ],
+            [
+              "27",
+              "ganjil"
+            ],
+            [
+              "45",
+              "ganjil"
+            ],
+            [
+              "59",
+              "ganjil"
+            ],
+            [
+              "71",
+              "ganjil"
+            ],
+            [
+              "99",
+              "ganjil"
+            ],
+            [
+              "305",
+              "ganjil"
+            ],
+            [
+              "417",
+              "ganjil"
+            ],
+            [
+              "583",
+              "ganjil"
+            ],
+            [
+              "761",
+              "ganjil"
+            ]
+          ],
+          "tanyaB": [
+            "Bilangan {a} termasuk bilangan…"
+          ],
+          "tanyaA": [
+            "Contoh bilangan {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "100, 200, 300, …",
+              "400"
+            ],
+            [
+              "150, 250, 350, …",
+              "450"
+            ],
+            [
+              "900, 800, 700, …",
+              "600"
+            ],
+            [
+              "20, 40, 60, …",
+              "80"
+            ],
+            [
+              "25, 50, 75, …",
+              "100"
+            ],
+            [
+              "3, 6, 9, …",
+              "12"
+            ]
+          ],
+          "tanyaB": [
+            "Lanjutkan polanya: {a}"
+          ]
+        },
+        {
+          "jenis": "tambah",
+          "maks": 100
+        },
+        {
+          "jenis": "cerita",
+          "operasi": "+",
+          "maks": 100
+        },
+        {
+          "jenis": "kurang",
+          "maks": 100
+        },
+        {
+          "jenis": "cerita",
+          "operasi": "-",
+          "maks": 100
+        },
+        {
+          "jenis": "tambah",
+          "maks": 1000
+        },
+        {
+          "jenis": "kurang",
+          "maks": 1000
+        },
+        {
+          "jenis": "konversi",
+          "satuan": [
+            [
+              "m",
+              "cm",
+              100
+            ]
+          ],
+          "maks": 9
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "panjang pensil",
+              "sentimeter (cm)"
+            ],
+            [
+              "lebar buku",
+              "sentimeter (cm)"
+            ],
+            [
+              "panjang penghapus",
+              "sentimeter (cm)"
+            ],
+            [
+              "panjang lapangan",
+              "meter (m)"
+            ],
+            [
+              "tinggi tiang bendera",
+              "meter (m)"
+            ],
+            [
+              "panjang kolam renang",
+              "meter (m)"
+            ]
+          ],
+          "tanyaB": [
+            "Satuan yang paling cocok untuk mengukur {a} adalah…"
+          ]
+        },
+        {
+          "jenis": "konversi",
+          "satuan": [
+            [
+              "m",
+              "cm",
+              100
+            ]
+          ],
+          "maks": 30
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "mengukur panjang",
+          "benar": [
+            "1 meter sama dengan 100 sentimeter.",
+            "Penggaris dipakai untuk mengukur panjang pensil.",
+            "Meteran dipakai untuk mengukur panjang kelas.",
+            "Satuan baku hasilnya sama untuk semua orang.",
+            "Jengkal adalah satuan tidak baku.",
+            "Mengukur dimulai dari angka 0 pada penggaris."
+          ],
+          "salah": [
+            "1 meter sama dengan 10 sentimeter.",
+            "Timbangan dipakai untuk mengukur panjang.",
+            "Jengkal adalah satuan baku.",
+            "Hasil mengukur dengan jengkal selalu sama untuk semua orang.",
+            "Mengukur dimulai dari angka 5 pada penggaris.",
+            "Jam dipakai untuk mengukur panjang meja."
+          ]
+        },
+        {
+          "jenis": "konversi",
+          "satuan": [
+            [
+              "kg",
+              "g",
+              1000
+            ]
+          ],
+          "maks": 5
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "beras 5 kg atau beras 2 kg",
+              "beras 5 kg"
+            ],
+            [
+              "semangka 3 kg atau jeruk 1 kg",
+              "semangka 3 kg"
+            ],
+            [
+              "gula 2 kg atau garam 1 kg",
+              "gula 2 kg"
+            ],
+            [
+              "tepung 4 kg atau tepung 6 kg",
+              "tepung 6 kg"
+            ],
+            [
+              "ikan 1 kg atau daging 3 kg",
+              "daging 3 kg"
+            ],
+            [
+              "kentang 7 kg atau bawang 2 kg",
+              "kentang 7 kg"
+            ]
+          ],
+          "tanyaB": [
+            "Mana yang lebih berat: {a}?"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "mengukur berat",
+          "benar": [
+            "Timbangan dipakai untuk mengukur berat.",
+            "1 kilogram sama dengan 1.000 gram.",
+            "Sekarung beras 10 kg lebih berat dari 1 kg gula.",
+            "Satuan baku berat adalah kilogram."
+          ],
+          "salah": [
+            "Penggaris dipakai untuk mengukur berat.",
+            "1 kilogram sama dengan 10 gram.",
+            "Kilogram adalah satuan panjang.",
+            "Jam dipakai untuk mengukur berat."
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "timbangan badan",
+              "mengukur berat badan"
+            ],
+            [
+              "timbangan kue",
+              "menimbang bahan kue"
+            ],
+            [
+              "timbangan gantung",
+              "menimbang barang di pasar"
+            ],
+            [
+              "penggaris",
+              "mengukur panjang"
+            ],
+            [
+              "meteran",
+              "mengukur panjang"
+            ],
+            [
+              "jam",
+              "mengukur waktu"
+            ]
+          ],
+          "tanyaB": [
+            "Kegunaan {a} adalah…"
+          ],
+          "tanyaA": [
+            "Alat untuk {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "sekarung beras",
+              "kilogram (kg)"
+            ],
+            [
+              "semangka",
+              "kilogram (kg)"
+            ],
+            [
+              "kambing",
+              "kilogram (kg)"
+            ],
+            [
+              "berat badanmu",
+              "kilogram (kg)"
+            ],
+            [
+              "sekeranjang mangga",
+              "kilogram (kg)"
+            ],
+            [
+              "sebuah karet gelang",
+              "gram (g)"
+            ],
+            [
+              "sebutir permen",
+              "gram (g)"
+            ],
+            [
+              "sebuah koin",
+              "gram (g)"
+            ],
+            [
+              "sebatang pensil",
+              "gram (g)"
+            ],
+            [
+              "selembar kertas",
+              "gram (g)"
+            ]
+          ],
+          "tanyaB": [
+            "Satuan yang paling cocok untuk berat {a} adalah…"
+          ],
+          "tanyaA": [
+            "Benda yang beratnya cocok diukur dalam {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "matematika-s1"
+        },
+        {
+          "jenis": "kali",
+          "maks": 5
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "2 + 2 + 2",
+              "3 × 2"
+            ],
+            [
+              "5 + 5",
+              "2 × 5"
+            ],
+            [
+              "3 + 3 + 3 + 3",
+              "4 × 3"
+            ],
+            [
+              "4 + 4 + 4 + 4 + 4",
+              "5 × 4"
+            ],
+            [
+              "1 + 1 + 1",
+              "3 × 1"
+            ],
+            [
+              "5 + 5 + 5",
+              "3 × 5"
+            ],
+            [
+              "2 + 2 + 2 + 2",
+              "4 × 2"
+            ],
+            [
+              "4 + 4",
+              "2 × 4"
+            ]
+          ],
+          "tanyaB": [
+            "{a} sama dengan…"
+          ],
+          "tanyaA": [
+            "{b} sama dengan…"
+          ]
+        },
+        {
+          "jenis": "bagi",
+          "maks": 5
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "8 kue dibagi rata untuk 2 anak",
+              "4 kue"
+            ],
+            [
+              "12 pensil dibagi rata untuk 3 anak",
+              "4 pensil"
+            ],
+            [
+              "10 jeruk dibagi rata untuk 5 anak",
+              "2 jeruk"
+            ],
+            [
+              "15 kelereng dibagi rata untuk 3 anak",
+              "5 kelereng"
+            ],
+            [
+              "20 permen dibagi rata untuk 4 anak",
+              "5 permen"
+            ],
+            [
+              "6 apel dibagi rata untuk 3 anak",
+              "2 apel"
+            ],
+            [
+              "16 buku dibagi rata untuk 4 anak",
+              "4 buku"
+            ]
+          ],
+          "tanyaB": [
+            "{a}. Setiap anak mendapat…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "½",
+              "setengah"
+            ],
+            [
+              "¼",
+              "seperempat"
+            ],
+            [
+              "¾",
+              "tiga perempat"
+            ],
+            [
+              "⅓",
+              "sepertiga"
+            ]
+          ],
+          "tanyaB": [
+            "Pecahan {a} dibaca…"
+          ],
+          "tanyaA": [
+            "\"{b}\" ditulis…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "setengah dari 8",
+              "4"
+            ],
+            [
+              "setengah dari 6",
+              "3"
+            ],
+            [
+              "setengah dari 12",
+              "6"
+            ],
+            [
+              "setengah dari 20",
+              "10"
+            ],
+            [
+              "seperempat dari 8",
+              "2"
+            ],
+            [
+              "seperempat dari 12",
+              "3"
+            ],
+            [
+              "seperempat dari 4",
+              "1"
+            ],
+            [
+              "seperempat dari 20",
+              "5"
+            ],
+            [
+              "setengah dari 14",
+              "7"
+            ],
+            [
+              "seperempat dari 16",
+              "4"
+            ]
+          ],
+          "tanyaB": [
+            "Berapakah {a}?"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "pecahan",
+          "benar": [
+            "Setengah artinya 1 dari 2 bagian sama besar.",
+            "Seperempat artinya 1 dari 4 bagian sama besar.",
+            "Dua bagian seperempat sama dengan setengah.",
+            "Bagian pecahan harus sama besar.",
+            "Setengah lebih besar dari seperempat."
+          ],
+          "salah": [
+            "Setengah artinya 1 dari 4 bagian.",
+            "Seperempat lebih besar dari setengah.",
+            "Bagian pecahan boleh berbeda ukuran.",
+            "Seperempat artinya 4 dari 1 bagian.",
+            "Setengah dari 10 adalah 2."
+          ]
+        },
+        {
+          "jenis": "jam",
+          "menit": 30
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "1 jam",
+              "60 menit"
+            ],
+            [
+              "1 hari",
+              "24 jam"
+            ],
+            [
+              "1 minggu",
+              "7 hari"
+            ],
+            [
+              "1 tahun",
+              "12 bulan"
+            ],
+            [
+              "setengah jam",
+              "30 menit"
+            ],
+            [
+              "2 jam",
+              "120 menit"
+            ]
+          ],
+          "tanyaB": [
+            "{a} sama dengan…"
+          ],
+          "tanyaA": [
+            "… sama dengan {b}"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Januari",
+              "Februari"
+            ],
+            [
+              "Februari",
+              "Maret"
+            ],
+            [
+              "Maret",
+              "April"
+            ],
+            [
+              "April",
+              "Mei"
+            ],
+            [
+              "Mei",
+              "Juni"
+            ],
+            [
+              "Juni",
+              "Juli"
+            ],
+            [
+              "Juli",
+              "Agustus"
+            ],
+            [
+              "Agustus",
+              "September"
+            ],
+            [
+              "September",
+              "Oktober"
+            ],
+            [
+              "Oktober",
+              "November"
+            ],
+            [
+              "November",
+              "Desember"
+            ],
+            [
+              "Desember",
+              "Januari"
+            ]
+          ],
+          "tanyaB": [
+            "Bulan sesudah {a} adalah…"
+          ],
+          "tanyaA": [
+            "Bulan sebelum {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "uang",
+          "maks": 20000
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "membayar Rp10.000 untuk barang Rp7.000",
+              "Rp3.000"
+            ],
+            [
+              "membayar Rp5.000 untuk barang Rp3.500",
+              "Rp1.500"
+            ],
+            [
+              "membayar Rp20.000 untuk barang Rp15.000",
+              "Rp5.000"
+            ],
+            [
+              "membayar Rp2.000 untuk barang Rp1.500",
+              "Rp500"
+            ],
+            [
+              "membayar Rp10.000 untuk barang Rp4.000",
+              "Rp6.000"
+            ],
+            [
+              "membayar Rp50.000 untuk barang Rp45.000",
+              "Rp5.000"
+            ],
+            [
+              "membayar Rp5.000 untuk barang Rp1.000",
+              "Rp4.000"
+            ]
+          ],
+          "tanyaB": [
+            "Kembalian dari {a} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Rp100",
+              "uang koin"
+            ],
+            [
+              "Rp200",
+              "uang koin"
+            ],
+            [
+              "Rp500",
+              "uang koin"
+            ],
+            [
+              "Rp2.000",
+              "uang kertas"
+            ],
+            [
+              "Rp5.000",
+              "uang kertas"
+            ],
+            [
+              "Rp10.000",
+              "uang kertas"
+            ],
+            [
+              "Rp20.000",
+              "uang kertas"
+            ],
+            [
+              "Rp50.000",
+              "uang kertas"
+            ],
+            [
+              "Rp100.000",
+              "uang kertas"
+            ]
+          ],
+          "tanyaB": [
+            "{a} berupa…"
+          ],
+          "tanyaA": [
+            "Contoh {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "segitiga",
+              "3 sisi"
+            ],
+            [
+              "persegi",
+              "4 sisi sama panjang"
+            ],
+            [
+              "segi lima",
+              "5 sisi"
+            ],
+            [
+              "segi enam",
+              "6 sisi"
+            ],
+            [
+              "segi delapan",
+              "8 sisi"
+            ]
+          ],
+          "tanyaB": [
+            "Bangun {a} memiliki…"
+          ],
+          "tanyaA": [
+            "Bangun yang memiliki {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "bangun datar",
+          "benar": [
+            "Persegi memiliki 4 sudut siku-siku.",
+            "Lingkaran tidak memiliki sudut.",
+            "Segitiga memiliki 3 sudut.",
+            "Persegi panjang memiliki 2 pasang sisi sama panjang.",
+            "Banyak sisi segi lima sama dengan banyak sudutnya."
+          ],
+          "salah": [
+            "Lingkaran memiliki 4 sudut.",
+            "Segitiga memiliki 4 sisi.",
+            "Persegi memiliki 5 sudut.",
+            "Segi enam memiliki 5 sisi.",
+            "Persegi panjang semua sisinya sama panjang."
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "segitiga",
+              "3 sudut"
+            ],
+            [
+              "persegi",
+              "4 sudut"
+            ],
+            [
+              "segi lima",
+              "5 sudut"
+            ],
+            [
+              "segi enam",
+              "6 sudut"
+            ],
+            [
+              "segi delapan",
+              "8 sudut"
+            ],
+            [
+              "lingkaran",
+              "tidak bersudut"
+            ]
+          ],
+          "tanyaB": [
+            "Bangun {a} memiliki…"
+          ],
+          "tanyaA": [
+            "Bangun yang memiliki {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "papan tulis",
+              "persegi panjang"
+            ],
+            [
+              "ubin lantai",
+              "persegi"
+            ],
+            [
+              "penggaris segitiga",
+              "segitiga"
+            ],
+            [
+              "jam dinding",
+              "lingkaran"
+            ],
+            [
+              "sarang lebah",
+              "segi enam"
+            ],
+            [
+              "rambu berhenti (STOP)",
+              "segi delapan"
+            ],
+            [
+              "pintu",
+              "persegi panjang"
+            ],
+            [
+              "koin",
+              "lingkaran"
+            ]
+          ],
+          "tanyaB": [
+            "Bentuk {a} adalah…"
+          ]
+        },
+        {
+          "jenis": "data",
+          "maks": 8
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "matematika-s2"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "sila pertama",
+              "Ketuhanan Yang Maha Esa"
+            ],
+            [
+              "sila kedua",
+              "Kemanusiaan yang Adil dan Beradab"
+            ],
+            [
+              "sila ketiga",
+              "Persatuan Indonesia"
+            ],
+            [
+              "sila keempat",
+              "Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan"
+            ],
+            [
+              "sila kelima",
+              "Keadilan Sosial bagi Seluruh Rakyat Indonesia"
+            ]
+          ],
+          "tanyaB": [
+            "Bunyi {a} Pancasila adalah…"
+          ],
+          "tanyaA": [
+            "\"{b}\" adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "bintang",
+              "sila pertama"
+            ],
+            [
+              "rantai",
+              "sila kedua"
+            ],
+            [
+              "pohon beringin",
+              "sila ketiga"
+            ],
+            [
+              "kepala banteng",
+              "sila keempat"
+            ],
+            [
+              "padi dan kapas",
+              "sila kelima"
+            ]
+          ],
+          "tanyaB": [
+            "Simbol {a} melambangkan…"
+          ],
+          "tanyaA": [
+            "Simbol {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "Pancasila",
+          "benar": [
+            "Pancasila adalah dasar negara Indonesia.",
+            "Pancasila memiliki lima sila.",
+            "Bintang adalah simbol sila pertama.",
+            "Sila ketiga berbunyi Persatuan Indonesia.",
+            "Pancasila menjadi pedoman hidup bangsa Indonesia.",
+            "Lambang negara Indonesia adalah Garuda Pancasila."
+          ],
+          "salah": [
+            "Pancasila memiliki tiga sila.",
+            "Rantai adalah simbol sila kelima.",
+            "Sila pertama berbunyi Persatuan Indonesia.",
+            "Pancasila adalah lagu kebangsaan.",
+            "Simbol sila ketiga adalah bintang.",
+            "Pancasila hanya berlaku untuk orang dewasa."
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "berdoa sebelum belajar",
+              "sila pertama"
+            ],
+            [
+              "menghormati teman yang sedang beribadah",
+              "sila pertama"
+            ],
+            [
+              "menolong teman yang jatuh",
+              "sila kedua"
+            ],
+            [
+              "tidak mengejek teman",
+              "sila kedua"
+            ],
+            [
+              "bermain dengan teman dari suku berbeda",
+              "sila ketiga"
+            ],
+            [
+              "memakai produk dalam negeri",
+              "sila ketiga"
+            ],
+            [
+              "musyawarah memilih ketua kelas",
+              "sila keempat"
+            ],
+            [
+              "menerima hasil musyawarah",
+              "sila keempat"
+            ],
+            [
+              "berbagi makanan dengan teman",
+              "sila kelima"
+            ],
+            [
+              "menghargai hasil karya orang lain",
+              "sila kelima"
+            ]
+          ],
+          "tanyaB": [
+            "Sikap \"{a}\" sesuai dengan…"
+          ],
+          "tanyaA": [
+            "Contoh sikap sesuai {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "mendapat kasih sayang orang tua",
+              "hak"
+            ],
+            [
+              "mendapat pendidikan",
+              "hak"
+            ],
+            [
+              "bermain dan beristirahat",
+              "hak"
+            ],
+            [
+              "mendapat makanan bergizi",
+              "hak"
+            ],
+            [
+              "mendapat perlindungan",
+              "hak"
+            ],
+            [
+              "belajar dengan rajin",
+              "kewajiban"
+            ],
+            [
+              "membantu orang tua",
+              "kewajiban"
+            ],
+            [
+              "mematuhi aturan sekolah",
+              "kewajiban"
+            ],
+            [
+              "menjaga kebersihan kelas",
+              "kewajiban"
+            ],
+            [
+              "mengerjakan tugas dari guru",
+              "kewajiban"
+            ]
+          ],
+          "tanyaB": [
+            "\"{a}\" termasuk…"
+          ],
+          "tanyaA": [
+            "Contoh {b} anak adalah…"
+          ]
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "pendidikan-pancasila-s1"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Apuse",
+              "Papua"
+            ],
+            [
+              "Yamko Rambe Yamko",
+              "Papua"
+            ],
+            [
+              "Rasa Sayange",
+              "Maluku"
+            ],
+            [
+              "Ampar-Ampar Pisang",
+              "Kalimantan Selatan"
+            ],
+            [
+              "Manuk Dadali",
+              "Jawa Barat"
+            ],
+            [
+              "Gundul-Gundul Pacul",
+              "Jawa Tengah"
+            ],
+            [
+              "Bungong Jeumpa",
+              "Aceh"
+            ],
+            [
+              "Ayam Den Lapeh",
+              "Sumatra Barat"
+            ],
+            [
+              "Sinanggar Tulo",
+              "Sumatra Utara"
+            ],
+            [
+              "Kicir-Kicir",
+              "DKI Jakarta"
+            ],
+            [
+              "Si Patokaan",
+              "Sulawesi Utara"
+            ],
+            [
+              "Anging Mammiri",
+              "Sulawesi Selatan"
+            ],
+            [
+              "Bolelebo",
+              "Nusa Tenggara Timur"
+            ],
+            [
+              "Janger",
+              "Bali"
+            ]
+          ],
+          "tanyaB": [
+            "Lagu \"{a}\" berasal dari…"
+          ],
+          "tanyaA": [
+            "Lagu daerah dari {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Rumah Gadang",
+              "Sumatra Barat"
+            ],
+            [
+              "Joglo",
+              "Jawa Tengah"
+            ],
+            [
+              "Honai",
+              "Papua"
+            ],
+            [
+              "Tongkonan",
+              "Sulawesi Selatan"
+            ],
+            [
+              "Krong Bade",
+              "Aceh"
+            ],
+            [
+              "Bolon",
+              "Sumatra Utara"
+            ],
+            [
+              "Betang",
+              "Kalimantan Tengah"
+            ]
+          ],
+          "tanyaB": [
+            "Rumah adat {a} berasal dari…"
+          ],
+          "tanyaA": [
+            "Rumah adat dari {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Baju Bodo",
+              "Sulawesi Selatan"
+            ],
+            [
+              "Ulee Balang",
+              "Aceh"
+            ],
+            [
+              "Kain Ulos",
+              "Sumatra Utara"
+            ],
+            [
+              "Payas Agung",
+              "Bali"
+            ],
+            [
+              "Baju Kurung Basiba",
+              "Sumatra Barat"
+            ],
+            [
+              "King Baba dan King Bibinge",
+              "Kalimantan Barat"
+            ]
+          ],
+          "tanyaB": [
+            "Pakaian adat {a} berasal dari…"
+          ],
+          "tanyaA": [
+            "Pakaian adat dari {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "hidup rukun bertetangga",
+          "benar": [
+            "Saling menyapa saat bertemu.",
+            "Menjenguk tetangga yang sakit.",
+            "Ikut kerja bakti membersihkan selokan.",
+            "Menghormati tetangga yang berbeda agama.",
+            "Meminjamkan barang kepada tetangga yang membutuhkan.",
+            "Mengucapkan selamat saat tetangga merayakan hari raya."
+          ],
+          "salah": [
+            "Menyalakan musik keras tengah malam.",
+            "Membuang sampah ke halaman tetangga.",
+            "Mengejek tetangga yang berbeda suku.",
+            "Memetik buah tetangga tanpa izin.",
+            "Tidak mau ikut kerja bakti.",
+            "Bermain bola sampai memecahkan kaca lalu kabur."
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Saling menyapa saat bertemu.",
+              "sikap yang baik"
+            ],
+            [
+              "Menjenguk tetangga yang sakit.",
+              "sikap yang baik"
+            ],
+            [
+              "Ikut kerja bakti membersihkan selokan.",
+              "sikap yang baik"
+            ],
+            [
+              "Menghormati tetangga yang berbeda agama.",
+              "sikap yang baik"
+            ],
+            [
+              "Meminjamkan barang kepada tetangga yang membutuhkan.",
+              "sikap yang baik"
+            ],
+            [
+              "Mengucapkan selamat saat tetangga merayakan hari raya.",
+              "sikap yang baik"
+            ],
+            [
+              "Menyalakan musik keras tengah malam.",
+              "sikap yang tidak baik"
+            ],
+            [
+              "Membuang sampah ke halaman tetangga.",
+              "sikap yang tidak baik"
+            ],
+            [
+              "Mengejek tetangga yang berbeda suku.",
+              "sikap yang tidak baik"
+            ],
+            [
+              "Memetik buah tetangga tanpa izin.",
+              "sikap yang tidak baik"
+            ],
+            [
+              "Tidak mau ikut kerja bakti.",
+              "sikap yang tidak baik"
+            ],
+            [
+              "Bermain bola sampai memecahkan kaca lalu kabur.",
+              "sikap yang tidak baik"
+            ]
+          ],
+          "tanyaB": [
+            "\"{a}\" termasuk…"
+          ]
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "pendidikan-pancasila-s2"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "lingkaran",
+              "geometris"
+            ],
+            [
+              "persegi",
+              "geometris"
+            ],
+            [
+              "segitiga",
+              "geometris"
+            ],
+            [
+              "persegi panjang",
+              "geometris"
+            ],
+            [
+              "jajargenjang",
+              "geometris"
+            ],
+            [
+              "daun",
+              "organik"
+            ],
+            [
+              "awan",
+              "organik"
+            ],
+            [
+              "kelopak bunga",
+              "organik"
+            ],
+            [
+              "genangan air",
+              "organik"
+            ],
+            [
+              "batu kali",
+              "organik"
+            ]
+          ],
+          "tanyaB": [
+            "Bentuk {a} termasuk bentuk…"
+          ],
+          "tanyaA": [
+            "Contoh bentuk {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "kertas amplas",
+              "kasar"
+            ],
+            [
+              "kulit durian",
+              "kasar"
+            ],
+            [
+              "batu bata",
+              "kasar"
+            ],
+            [
+              "kulit kayu pohon",
+              "kasar"
+            ],
+            [
+              "parutan kelapa",
+              "kasar"
+            ],
+            [
+              "kaca jendela",
+              "halus"
+            ],
+            [
+              "kain sutra",
+              "halus"
+            ],
+            [
+              "kulit apel",
+              "halus"
+            ],
+            [
+              "permukaan keramik",
+              "halus"
+            ],
+            [
+              "kertas HVS",
+              "halus"
+            ]
+          ],
+          "tanyaB": [
+            "Tekstur {a} terasa…"
+          ],
+          "tanyaA": [
+            "Benda yang teksturnya {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "seni-rupa-s1"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "mengoleskan cat ke cetakan",
+              "langkah pertama"
+            ],
+            [
+              "menekan cetakan ke kertas",
+              "langkah kedua"
+            ],
+            [
+              "mengangkat cetakan pelan-pelan",
+              "langkah ketiga"
+            ],
+            [
+              "menjemur hasil sampai kering",
+              "langkah keempat"
+            ]
+          ],
+          "tanyaB": [
+            "Dalam mencetak, \"{a}\" adalah…"
+          ],
+          "tanyaA": [
+            "Dalam mencetak, {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "mencetak",
+          "benar": [
+            "Cap jari bisa dibuat dengan cat air.",
+            "Daun bisa dipakai sebagai cetakan.",
+            "Pelepah pisang bisa dipotong untuk dijadikan cap.",
+            "Hasil cetakan perlu dikeringkan.",
+            "Memakai celemek menjaga baju tetap bersih."
+          ],
+          "salah": [
+            "Mencetak harus memakai paku.",
+            "Hasil cetakan langsung dilipat walau masih basah.",
+            "Cat dioleskan ke kertas lalu ditekan dengan pisau.",
+            "Mencetak tidak memerlukan cat atau tinta.",
+            "Cetakan harus dari pecahan kaca."
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "cap jari",
+              "jari tangan"
+            ],
+            [
+              "cap daun",
+              "daun"
+            ],
+            [
+              "cap pelepah pisang",
+              "potongan pelepah pisang"
+            ],
+            [
+              "cap kentang",
+              "potongan kentang"
+            ],
+            [
+              "cap tutup botol",
+              "tutup botol bekas"
+            ]
+          ],
+          "tanyaB": [
+            "Cetakan untuk membuat {a} adalah…"
+          ],
+          "tanyaA": [
+            "Karya cetak dengan cetakan {b} disebut…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "alat dan bahan mencetak",
+          "benar": [
+            "Cat air bisa dipakai untuk mencetak.",
+            "Kentang bisa dipotong menjadi cap.",
+            "Pisau dipakai oleh orang dewasa untuk memotong cetakan.",
+            "Kertas gambar dipakai sebagai alas hasil cetak.",
+            "Tangan dicuci setelah mencetak."
+          ],
+          "salah": [
+            "Anak boleh bermain pisau tanpa pengawasan.",
+            "Cat dioleskan ke mata agar warnanya cerah.",
+            "Hasil cetakan langsung digulung walau basah.",
+            "Mencetak hanya bisa memakai tinta printer.",
+            "Tangan tidak perlu dicuci setelah mencetak."
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "biji kacang hijau",
+              "mozaik"
+            ],
+            [
+              "daun kering",
+              "kolase"
+            ],
+            [
+              "ranting kayu",
+              "bingkai foto"
+            ],
+            [
+              "kulit kerang",
+              "hiasan dinding"
+            ],
+            [
+              "tanah liat",
+              "patung kecil"
+            ],
+            [
+              "batok kelapa",
+              "mangkuk atau gantungan kunci"
+            ]
+          ],
+          "tanyaB": [
+            "Bahan alam {a} cocok dibuat menjadi…"
+          ],
+          "tanyaA": [
+            "Bahan alam untuk membuat {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "biji kacang hijau",
+              "bahan alam"
+            ],
+            [
+              "daun kering",
+              "bahan alam"
+            ],
+            [
+              "ranting kayu",
+              "bahan alam"
+            ],
+            [
+              "kulit kerang",
+              "bahan alam"
+            ],
+            [
+              "plastik",
+              "bahan buatan"
+            ],
+            [
+              "kertas karton",
+              "bahan buatan"
+            ],
+            [
+              "kain flanel",
+              "bahan buatan"
+            ],
+            [
+              "manik-manik plastik",
+              "bahan buatan"
+            ]
+          ],
+          "tanyaB": [
+            "{a} termasuk…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "bahan alam",
+          "benar": [
+            "Daun kering bisa dibuat kolase.",
+            "Biji-bijian bisa dibuat mozaik.",
+            "Kulit kerang bisa dijadikan hiasan.",
+            "Bahan alam berasal dari alam sekitar.",
+            "Ranting kayu bisa dibuat bingkai."
+          ],
+          "salah": [
+            "Plastik termasuk bahan alam.",
+            "Bahan alam hanya bisa dibeli di toko elektronik.",
+            "Daun kering tidak bisa dipakai untuk berkarya.",
+            "Kerang berasal dari pabrik.",
+            "Kain flanel adalah bahan alam."
+          ]
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "seni-rupa-s2"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "berjalan mundur",
+              "lokomotor"
+            ],
+            [
+              "lari zig-zag",
+              "lokomotor"
+            ],
+            [
+              "engklek",
+              "lokomotor"
+            ],
+            [
+              "lompat kangkang",
+              "lokomotor"
+            ],
+            [
+              "merangkak",
+              "lokomotor"
+            ],
+            [
+              "memutar lengan",
+              "non-lokomotor"
+            ],
+            [
+              "membungkuk",
+              "non-lokomotor"
+            ],
+            [
+              "memutar pinggang",
+              "non-lokomotor"
+            ],
+            [
+              "menggiring bola",
+              "manipulatif"
+            ],
+            [
+              "melempar bola",
+              "manipulatif"
+            ],
+            [
+              "menangkap bola",
+              "manipulatif"
+            ]
+          ],
+          "tanyaB": [
+            "Gerak \"{a}\" termasuk gerak…"
+          ],
+          "tanyaA": [
+            "Contoh gerak {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "pemanasan dan pendinginan",
+          "benar": [
+            "Pemanasan dilakukan sebelum olahraga.",
+            "Pendinginan dilakukan setelah olahraga.",
+            "Pemanasan mencegah cedera otot.",
+            "Minum air putih setelah berolahraga itu baik."
+          ],
+          "salah": [
+            "Pemanasan dilakukan setelah olahraga selesai.",
+            "Pendinginan dilakukan sebelum olahraga dimulai.",
+            "Olahraga tanpa pemanasan lebih aman.",
+            "Setelah olahraga tidak boleh minum sama sekali."
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "keseimbangan",
+          "benar": [
+            "Berdiri satu kaki melatih keseimbangan.",
+            "Berjalan di atas garis lurus melatih keseimbangan.",
+            "Pandangan lurus ke depan membantu keseimbangan.",
+            "Tangan yang direntangkan membantu menjaga keseimbangan.",
+            "Sikap pesawat terbang melatih keseimbangan."
+          ],
+          "salah": [
+            "Menutup mata membuat keseimbangan lebih mudah.",
+            "Keseimbangan tidak perlu dilatih.",
+            "Berlari cepat adalah latihan keseimbangan utama.",
+            "Melihat ke belakang terus membuat tubuh lebih seimbang.",
+            "Tangan harus dimasukkan saku agar seimbang."
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "berdiri satu kaki",
+              "keseimbangan"
+            ],
+            [
+              "berjalan di atas garis",
+              "keseimbangan"
+            ],
+            [
+              "sikap pesawat terbang",
+              "keseimbangan"
+            ],
+            [
+              "lari 50 meter",
+              "kecepatan"
+            ],
+            [
+              "lari bolak-balik cepat",
+              "kecepatan"
+            ],
+            [
+              "push-up",
+              "kekuatan otot lengan"
+            ],
+            [
+              "sit-up",
+              "kekuatan otot perut"
+            ],
+            [
+              "lari jarak jauh pelan",
+              "daya tahan"
+            ],
+            [
+              "membungkuk menyentuh ujung kaki",
+              "kelenturan"
+            ]
+          ],
+          "tanyaB": [
+            "Latihan \"{a}\" melatih…"
+          ],
+          "tanyaA": [
+            "Contoh latihan {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "pjok-s1"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "menggiring bola",
+              "mendorong bola pelan-pelan dengan kaki sambil berjalan"
+            ],
+            [
+              "menendang bola",
+              "mengayunkan kaki mengenai bola dengan kuat"
+            ],
+            [
+              "menghentikan bola",
+              "menahan bola dengan telapak kaki"
+            ],
+            [
+              "mengoper bola",
+              "menendang bola pelan ke arah teman"
+            ],
+            [
+              "memantulkan bola",
+              "mendorong bola ke lantai dengan telapak tangan"
+            ]
+          ],
+          "tanyaB": [
+            "Cara {a} adalah…"
+          ],
+          "tanyaA": [
+            "\"{b}\" disebut…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "bermain bola",
+          "benar": [
+            "Mengoper bola kepada teman.",
+            "Bermain sesuai aturan.",
+            "Meminta maaf jika tidak sengaja menabrak teman.",
+            "Menghargai keputusan wasit.",
+            "Bergantian menjadi penjaga gawang."
+          ],
+          "salah": [
+            "Menjegal teman dengan sengaja.",
+            "Marah saat timnya kalah.",
+            "Memegang bola dengan tangan saat sepak bola (bukan kiper).",
+            "Mendorong teman dari belakang.",
+            "Mengejek teman yang salah menendang."
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "aturan sepak bola sederhana",
+          "benar": [
+            "Hanya penjaga gawang yang boleh memegang bola di daerahnya.",
+            "Gol terjadi jika bola masuk gawang lawan.",
+            "Wasit memimpin jalannya pertandingan.",
+            "Pemain tidak boleh menjegal lawan.",
+            "Bola dioper dengan kaki."
+          ],
+          "salah": [
+            "Semua pemain boleh memegang bola dengan tangan.",
+            "Gol terjadi jika bola keluar lapangan.",
+            "Menjegal lawan diperbolehkan.",
+            "Pertandingan tidak memerlukan wasit.",
+            "Bola harus selalu dibawa dengan tangan."
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "nasi",
+              "karbohidrat (sumber tenaga)"
+            ],
+            [
+              "roti",
+              "karbohidrat (sumber tenaga)"
+            ],
+            [
+              "singkong",
+              "karbohidrat (sumber tenaga)"
+            ],
+            [
+              "jagung",
+              "karbohidrat (sumber tenaga)"
+            ],
+            [
+              "ubi",
+              "karbohidrat (sumber tenaga)"
+            ],
+            [
+              "telur",
+              "protein (pembangun tubuh)"
+            ],
+            [
+              "ikan",
+              "protein (pembangun tubuh)"
+            ],
+            [
+              "tahu",
+              "protein (pembangun tubuh)"
+            ],
+            [
+              "tempe",
+              "protein (pembangun tubuh)"
+            ],
+            [
+              "daging ayam",
+              "protein (pembangun tubuh)"
+            ],
+            [
+              "bayam",
+              "vitamin dan mineral (pengatur tubuh)"
+            ],
+            [
+              "wortel",
+              "vitamin dan mineral (pengatur tubuh)"
+            ],
+            [
+              "jeruk",
+              "vitamin dan mineral (pengatur tubuh)"
+            ],
+            [
+              "pepaya",
+              "vitamin dan mineral (pengatur tubuh)"
+            ],
+            [
+              "brokoli",
+              "vitamin dan mineral (pengatur tubuh)"
+            ]
+          ],
+          "tanyaB": [
+            "{a} termasuk sumber…"
+          ],
+          "tanyaA": [
+            "Makanan sumber {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "makanan sehat",
+          "benar": [
+            "Sayur dan buah mengandung vitamin.",
+            "Nasi adalah sumber tenaga.",
+            "Air putih adalah minuman paling sehat.",
+            "Ikan dan telur membantu pertumbuhan.",
+            "Sarapan membuat kita bertenaga saat belajar."
+          ],
+          "salah": [
+            "Minuman bersoda lebih sehat dari air putih.",
+            "Permen adalah sumber protein.",
+            "Makan sayur tidak ada manfaatnya.",
+            "Lebih baik tidak sarapan sebelum sekolah.",
+            "Makan mi instan setiap hari itu sehat."
+          ]
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "pjok-s2"
+        }
+      ]
+    },
+    {
+      "id": "auto-kilat-bahasa-indonesia",
+      "jenis": "kilat",
+      "judul": "Kuis Kilat Bahasa Indonesia",
+      "ikon": "⚡",
+      "keterangan": "60 detik · combo · rekor",
+      "resep": [
+        {
+          "jenis": "baca-kalimat"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              ".",
+              "nada turun di akhir kalimat"
+            ],
+            [
+              "?",
+              "nada naik di akhir kalimat"
+            ],
+            [
+              "!",
+              "nada tinggi dan tegas"
+            ],
+            [
+              ",",
+              "berhenti sebentar lalu lanjut"
+            ]
+          ],
+          "tanyaB": [
+            "Saat membaca, tanda \"{a}\" berarti…"
+          ],
+          "tanyaA": [
+            "Tanda baca yang berarti {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "membaca nyaring",
+          "benar": [
+            "Membaca nyaring berarti membaca dengan suara keras dan jelas.",
+            "Kalimat tanya dibaca dengan nada naik.",
+            "Duduk tegak saat membaca itu baik.",
+            "Jarak mata dan buku sekitar 30 cm.",
+            "Lafal harus jelas agar pendengar paham."
+          ],
+          "salah": [
+            "Membaca nyaring dilakukan dengan berbisik.",
+            "Kalimat tanya dibaca dengan nada turun.",
+            "Membaca sambil berbaring di tempat gelap itu baik.",
+            "Tanda koma tidak perlu diperhatikan.",
+            "Buku sebaiknya ditempelkan ke mata."
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "meja",
+              "kata benda"
+            ],
+            [
+              "buku",
+              "kata benda"
+            ],
+            [
+              "sepeda",
+              "kata benda"
+            ],
+            [
+              "pohon",
+              "kata benda"
+            ],
+            [
+              "sendok",
+              "kata benda"
+            ],
+            [
+              "jendela",
+              "kata benda"
+            ],
+            [
+              "bola",
+              "kata benda"
+            ],
+            [
+              "makan",
+              "kata kerja"
+            ],
+            [
+              "berlari",
+              "kata kerja"
+            ],
+            [
+              "menulis",
+              "kata kerja"
+            ],
+            [
+              "membaca",
+              "kata kerja"
+            ],
+            [
+              "menyapu",
+              "kata kerja"
+            ],
+            [
+              "bernyanyi",
+              "kata kerja"
+            ],
+            [
+              "melompat",
+              "kata kerja"
+            ],
+            [
+              "merah",
+              "kata sifat"
+            ],
+            [
+              "tinggi",
+              "kata sifat"
+            ],
+            [
+              "manis",
+              "kata sifat"
+            ],
+            [
+              "rajin",
+              "kata sifat"
+            ],
+            [
+              "bersih",
+              "kata sifat"
+            ],
+            [
+              "dingin",
+              "kata sifat"
+            ]
+          ],
+          "tanyaB": [
+            "Kata \"{a}\" termasuk…",
+            "Jenis kata \"{a}\" adalah…"
+          ],
+          "tanyaA": [
+            "Contoh {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "pandai",
+              "pintar"
+            ],
+            [
+              "senang",
+              "gembira"
+            ],
+            [
+              "indah",
+              "cantik"
+            ],
+            [
+              "sulit",
+              "sukar"
+            ],
+            [
+              "cepat",
+              "lekas"
+            ],
+            [
+              "sedih",
+              "duka"
+            ],
+            [
+              "melihat",
+              "memandang"
+            ],
+            [
+              "berbicara",
+              "berkata"
+            ],
+            [
+              "bohong",
+              "dusta"
+            ],
+            [
+              "awal",
+              "mula"
+            ],
+            [
+              "hadiah",
+              "kado"
+            ],
+            [
+              "baju",
+              "pakaian"
+            ],
+            [
+              "rumah",
+              "tempat tinggal"
+            ],
+            [
+              "murid",
+              "siswa"
+            ],
+            [
+              "ibu",
+              "bunda"
+            ],
+            [
+              "ayah",
+              "bapak"
+            ]
+          ],
+          "tanyaB": [
+            "Persamaan kata \"{a}\" adalah…",
+            "Kata yang artinya sama dengan \"{a}\" adalah…"
+          ],
+          "tanyaA": [
+            "Persamaan kata \"{b}\" adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "besar",
+              "kecil"
+            ],
+            [
+              "tinggi",
+              "pendek"
+            ],
+            [
+              "panas",
+              "dingin"
+            ],
+            [
+              "siang",
+              "malam"
+            ],
+            [
+              "naik",
+              "turun"
+            ],
+            [
+              "masuk",
+              "keluar"
+            ],
+            [
+              "buka",
+              "tutup"
+            ],
+            [
+              "senang",
+              "sedih"
+            ],
+            [
+              "cepat",
+              "lambat"
+            ],
+            [
+              "tebal",
+              "tipis"
+            ],
+            [
+              "berat",
+              "ringan"
+            ],
+            [
+              "kaya",
+              "miskin"
+            ],
+            [
+              "atas",
+              "bawah"
+            ],
+            [
+              "datang",
+              "pergi"
+            ],
+            [
+              "bersih",
+              "kotor"
+            ],
+            [
+              "basah",
+              "kering"
+            ],
+            [
+              "terang",
+              "gelap"
+            ]
+          ],
+          "tanyaB": [
+            "Lawan kata \"{a}\" adalah…",
+            "Antonim dari \"{a}\" adalah…"
+          ],
+          "tanyaA": [
+            "Lawan kata \"{b}\" adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Ibu memasak sayur.",
+              "Ibu"
+            ],
+            [
+              "Adik minum susu.",
+              "Adik"
+            ],
+            [
+              "Ayah membaca koran.",
+              "Ayah"
+            ],
+            [
+              "Rina menyiram bunga.",
+              "Rina"
+            ],
+            [
+              "Kakak menulis surat.",
+              "Kakak"
+            ],
+            [
+              "Pak tani menanam padi.",
+              "Pak tani"
+            ],
+            [
+              "Kucing mengejar tikus.",
+              "Kucing"
+            ],
+            [
+              "Budi menendang bola.",
+              "Budi"
+            ],
+            [
+              "Nenek menjahit baju.",
+              "Nenek"
+            ],
+            [
+              "Guru menulis soal.",
+              "Guru"
+            ]
+          ],
+          "tanyaB": [
+            "Dalam kalimat \"{a}\", siapa pelakunya?"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Ibu memasak sayur.",
+              "memasak"
+            ],
+            [
+              "Adik minum susu.",
+              "minum"
+            ],
+            [
+              "Ayah membaca koran.",
+              "membaca"
+            ],
+            [
+              "Rina menyiram bunga.",
+              "menyiram"
+            ],
+            [
+              "Kakak menulis surat.",
+              "menulis"
+            ],
+            [
+              "Pak tani menanam padi.",
+              "menanam"
+            ],
+            [
+              "Kucing mengejar tikus.",
+              "mengejar"
+            ],
+            [
+              "Budi menendang bola.",
+              "menendang"
+            ],
+            [
+              "Nenek menjahit baju.",
+              "menjahit"
+            ],
+            [
+              "Guru menulis soal.",
+              "menulis"
+            ]
+          ],
+          "tanyaB": [
+            "Dalam kalimat \"{a}\", apa kegiatannya?"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Ibu memasak sayur.",
+              "sayur"
+            ],
+            [
+              "Adik minum susu.",
+              "susu"
+            ],
+            [
+              "Ayah membaca koran.",
+              "koran"
+            ],
+            [
+              "Rina menyiram bunga.",
+              "bunga"
+            ],
+            [
+              "Kakak menulis surat.",
+              "surat"
+            ],
+            [
+              "Pak tani menanam padi.",
+              "padi"
+            ],
+            [
+              "Kucing mengejar tikus.",
+              "tikus"
+            ],
+            [
+              "Budi menendang bola.",
+              "bola"
+            ],
+            [
+              "Nenek menjahit baju.",
+              "baju"
+            ],
+            [
+              "Guru menulis soal.",
+              "soal"
+            ]
+          ],
+          "tanyaB": [
+            "Dalam kalimat \"{a}\", benda apa yang dikenai kegiatan?"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Siapa",
+              "orang"
+            ],
+            [
+              "Di mana",
+              "tempat"
+            ],
+            [
+              "Kapan",
+              "waktu"
+            ],
+            [
+              "Mengapa",
+              "alasan"
+            ],
+            [
+              "Bagaimana",
+              "cara atau keadaan"
+            ],
+            [
+              "Berapa",
+              "jumlah"
+            ]
+          ],
+          "tanyaB": [
+            "Kata tanya \"{a}\" dipakai untuk menanyakan…"
+          ],
+          "tanyaA": [
+            "Kata tanya untuk menanyakan {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Di mana rumahmu?",
+              "tempat"
+            ],
+            [
+              "Kapan kamu berulang tahun?",
+              "waktu"
+            ],
+            [
+              "Berapa umurmu?",
+              "jumlah"
+            ],
+            [
+              "Mengapa kamu terlambat?",
+              "alasan"
+            ],
+            [
+              "Bagaimana cara membuat layang-layang?",
+              "cara"
+            ],
+            [
+              "Siapa nama gurumu?",
+              "orang"
+            ],
+            [
+              "Di mana kamu bersekolah?",
+              "tempat"
+            ],
+            [
+              "Kapan kita libur?",
+              "waktu"
+            ],
+            [
+              "Berapa kakimu?",
+              "jumlah"
+            ],
+            [
+              "Mengapa daun berwarna hijau?",
+              "alasan"
+            ]
+          ],
+          "tanyaB": [
+            "Kalimat \"{a}\" menanyakan…"
+          ]
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "bahasa-indonesia-s1"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "siti pergi ke pasar.",
+              "Siti pergi ke pasar."
+            ],
+            [
+              "kami tinggal di bandung.",
+              "Kami tinggal di Bandung."
+            ],
+            [
+              "hari ini hari rabu.",
+              "Hari ini hari Rabu."
+            ],
+            [
+              "aku lahir bulan mei.",
+              "Aku lahir bulan Mei."
+            ],
+            [
+              "paman tinggal di pulau lombok.",
+              "Paman tinggal di Pulau Lombok."
+            ],
+            [
+              "budi dan andi bermain bola.",
+              "Budi dan Andi bermain bola."
+            ],
+            [
+              "sungai musi ada di palembang.",
+              "Sungai Musi ada di Palembang."
+            ],
+            [
+              "kemarin hari jumat.",
+              "Kemarin hari Jumat."
+            ]
+          ],
+          "tanyaB": [
+            "Perbaikan penulisan \"{a}\" yang benar adalah…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "huruf kapital",
+          "benar": [
+            "Nama hari ditulis dengan huruf kapital di awal.",
+            "Nama bulan ditulis dengan huruf kapital di awal.",
+            "Nama kota ditulis dengan huruf kapital di awal.",
+            "Awal kalimat memakai huruf kapital.",
+            "Nama orang memakai huruf kapital di awal.",
+            "Nama pulau memakai huruf kapital di awal."
+          ],
+          "salah": [
+            "Nama bulan ditulis dengan huruf kecil semua.",
+            "Nama kota boleh ditulis huruf kecil.",
+            "Awal kalimat memakai huruf kecil.",
+            "Huruf kapital hanya untuk akhir kalimat.",
+            "Nama orang ditulis huruf kecil semua.",
+            "Nama hari tidak perlu huruf kapital."
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Di tasku ada buku pensil dan penghapus.",
+              "Di tasku ada buku, pensil, dan penghapus."
+            ],
+            [
+              "Rina membeli gula telur dan tepung.",
+              "Rina membeli gula, telur, dan tepung."
+            ],
+            [
+              "Hewan di kebun ada ayam bebek dan kambing.",
+              "Hewan di kebun ada ayam, bebek, dan kambing."
+            ],
+            [
+              "Warna pelangi ada merah kuning dan hijau.",
+              "Warna pelangi ada merah, kuning, dan hijau."
+            ],
+            [
+              "Ayah menanam cabai tomat dan terong.",
+              "Ayah menanam cabai, tomat, dan terong."
+            ],
+            [
+              "Aku punya kakak adik dan sepupu.",
+              "Aku punya kakak, adik, dan sepupu."
+            ]
+          ],
+          "tanyaB": [
+            "Penulisan yang benar untuk \"{a}\" adalah…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "tanda koma",
+          "benar": [
+            "Koma dipakai untuk memisahkan perincian benda.",
+            "Sebelum benda terakhir biasanya ditulis kata \"dan\".",
+            "Saat membaca, berhenti sebentar di tanda koma.",
+            "Koma ditulis menempel pada kata sebelumnya."
+          ],
+          "salah": [
+            "Koma dipakai di akhir kalimat berita.",
+            "Koma ditulis sebelum setiap kata dalam kalimat.",
+            "Saat membaca, tanda koma dilewati tanpa berhenti.",
+            "Koma dipakai untuk mengakhiri kalimat tanya."
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Ibu menjemur baju celana dan selimut.",
+              "Ibu menjemur baju, celana, dan selimut."
+            ],
+            [
+              "Di kebun ada mawar melati dan anggrek.",
+              "Di kebun ada mawar, melati, dan anggrek."
+            ],
+            [
+              "Adik suka susu roti dan keju.",
+              "Adik suka susu, roti, dan keju."
+            ],
+            [
+              "Kami bermain petak umpet lompat tali dan kelereng.",
+              "Kami bermain petak umpet, lompat tali, dan kelereng."
+            ],
+            [
+              "Paman memelihara sapi kerbau dan domba.",
+              "Paman memelihara sapi, kerbau, dan domba."
+            ],
+            [
+              "Budi membawa topi botol minum dan bekal.",
+              "Budi membawa topi, botol minum, dan bekal."
+            ]
+          ],
+          "tanyaB": [
+            "Penulisan yang benar untuk \"{a}\" adalah…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "penulisan kalimat \"Ibu membeli bayam wortel tomat\"",
+          "benar": [
+            "Ibu membeli bayam, wortel, dan tomat."
+          ],
+          "salah": [
+            "Ibu membeli bayam wortel dan tomat.",
+            "Ibu membeli, bayam wortel, dan tomat.",
+            "Ibu membeli bayam, wortel, dan, tomat.",
+            "Ibu membeli bayam, wortel dan tomat,",
+            "Ibu membeli bayam ,wortel , dan tomat.",
+            "Ibu membeli bayam, wortel, dan tomat",
+            "Ibu membeli bayam. wortel. dan tomat."
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "penulisan kalimat \"Di kelas ada meja kursi lemari\"",
+          "benar": [
+            "Di kelas ada meja, kursi, dan lemari."
+          ],
+          "salah": [
+            "Di kelas ada meja kursi dan lemari.",
+            "Di kelas ada, meja kursi, dan lemari.",
+            "Di kelas ada meja, kursi, dan, lemari.",
+            "Di kelas ada meja, kursi dan lemari,",
+            "Di kelas ada meja ,kursi , dan lemari.",
+            "Di kelas ada meja, kursi, dan lemari",
+            "Di kelas ada meja. kursi. dan lemari."
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "penulisan kalimat \"Aku suka apel jeruk pisang\"",
+          "benar": [
+            "Aku suka apel, jeruk, dan pisang."
+          ],
+          "salah": [
+            "Aku suka apel jeruk dan pisang.",
+            "Aku suka, apel jeruk, dan pisang.",
+            "Aku suka apel, jeruk, dan, pisang.",
+            "Aku suka apel, jeruk dan pisang,",
+            "Aku suka apel ,jeruk , dan pisang.",
+            "Aku suka apel, jeruk, dan pisang",
+            "Aku suka apel. jeruk. dan pisang."
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "penulisan kalimat \"Kakek memelihara ayam bebek kambing\"",
+          "benar": [
+            "Kakek memelihara ayam, bebek, dan kambing."
+          ],
+          "salah": [
+            "Kakek memelihara ayam bebek dan kambing.",
+            "Kakek memelihara, ayam bebek, dan kambing.",
+            "Kakek memelihara ayam, bebek, dan, kambing.",
+            "Kakek memelihara ayam, bebek dan kambing,",
+            "Kakek memelihara ayam ,bebek , dan kambing.",
+            "Kakek memelihara ayam, bebek, dan kambing",
+            "Kakek memelihara ayam. bebek. dan kambing."
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "penulisan kalimat \"Rani membawa buku pensil penggaris\"",
+          "benar": [
+            "Rani membawa buku, pensil, dan penggaris."
+          ],
+          "salah": [
+            "Rani membawa buku pensil dan penggaris.",
+            "Rani membawa, buku pensil, dan penggaris.",
+            "Rani membawa buku, pensil, dan, penggaris.",
+            "Rani membawa buku, pensil dan penggaris,",
+            "Rani membawa buku ,pensil , dan penggaris.",
+            "Rani membawa buku, pensil, dan penggaris",
+            "Rani membawa buku. pensil. dan penggaris."
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "penulisan kalimat \"Kami menanam cabai terong kacang\"",
+          "benar": [
+            "Kami menanam cabai, terong, dan kacang."
+          ],
+          "salah": [
+            "Kami menanam cabai terong dan kacang.",
+            "Kami menanam, cabai terong, dan kacang.",
+            "Kami menanam cabai, terong, dan, kacang.",
+            "Kami menanam cabai, terong dan kacang,",
+            "Kami menanam cabai ,terong , dan kacang.",
+            "Kami menanam cabai, terong, dan kacang",
+            "Kami menanam cabai. terong. dan kacang."
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "penulisan kalimat \"Ayah memperbaiki meja pintu jendela\"",
+          "benar": [
+            "Ayah memperbaiki meja, pintu, dan jendela."
+          ],
+          "salah": [
+            "Ayah memperbaiki meja pintu dan jendela.",
+            "Ayah memperbaiki, meja pintu, dan jendela.",
+            "Ayah memperbaiki meja, pintu, dan, jendela.",
+            "Ayah memperbaiki meja, pintu dan jendela,",
+            "Ayah memperbaiki meja ,pintu , dan jendela.",
+            "Ayah memperbaiki meja, pintu, dan jendela",
+            "Ayah memperbaiki meja. pintu. dan jendela."
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "penulisan kalimat \"Nenek memasak sayur asem ikan goreng sambal\"",
+          "benar": [
+            "Nenek memasak sayur asem, ikan goreng, dan sambal."
+          ],
+          "salah": [
+            "Nenek memasak sayur asem ikan goreng dan sambal.",
+            "Nenek memasak, sayur asem ikan goreng, dan sambal.",
+            "Nenek memasak sayur asem, ikan goreng, dan, sambal.",
+            "Nenek memasak sayur asem, ikan goreng dan sambal,",
+            "Nenek memasak sayur asem ,ikan goreng , dan sambal.",
+            "Nenek memasak sayur asem, ikan goreng, dan sambal",
+            "Nenek memasak sayur asem. ikan goreng. dan sambal."
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "penulisan kalimat \"Di pantai ada pasir kerang ombak\"",
+          "benar": [
+            "Di pantai ada pasir, kerang, dan ombak."
+          ],
+          "salah": [
+            "Di pantai ada pasir kerang dan ombak.",
+            "Di pantai ada, pasir kerang, dan ombak.",
+            "Di pantai ada pasir, kerang, dan, ombak.",
+            "Di pantai ada pasir, kerang dan ombak,",
+            "Di pantai ada pasir ,kerang , dan ombak.",
+            "Di pantai ada pasir, kerang, dan ombak",
+            "Di pantai ada pasir. kerang. dan ombak."
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "penulisan kalimat \"Adik menggambar rumah pohon matahari\"",
+          "benar": [
+            "Adik menggambar rumah, pohon, dan matahari."
+          ],
+          "salah": [
+            "Adik menggambar rumah pohon dan matahari.",
+            "Adik menggambar, rumah pohon, dan matahari.",
+            "Adik menggambar rumah, pohon, dan, matahari.",
+            "Adik menggambar rumah, pohon dan matahari,",
+            "Adik menggambar rumah ,pohon , dan matahari.",
+            "Adik menggambar rumah, pohon, dan matahari",
+            "Adik menggambar rumah. pohon. dan matahari."
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Berapa bait puisi \"Pelangi\"?",
+              "2 bait"
+            ],
+            [
+              "Berapa baris dalam satu bait?",
+              "4 baris"
+            ],
+            [
+              "Berapa baris seluruh puisi?",
+              "8 baris"
+            ],
+            [
+              "Kapan pelangi datang menurut puisi?",
+              "setelah hujan reda"
+            ],
+            [
+              "Apa perasaan penulis?",
+              "gembira"
+            ],
+            [
+              "Di mana pelangi berada?",
+              "di langit biru"
+            ],
+            [
+              "Warna apa yang disebut di baris ketiga?",
+              "merah kuning hijau ungu"
+            ]
+          ],
+          "tanyaB": [
+            "Puisi \"Pelangi\": {a}"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "baris",
+              "satu deret kalimat dalam puisi"
+            ],
+            [
+              "bait",
+              "kumpulan beberapa baris puisi"
+            ],
+            [
+              "rima",
+              "persamaan bunyi di akhir baris"
+            ],
+            [
+              "judul",
+              "nama atau kepala puisi"
+            ],
+            [
+              "penyair",
+              "orang yang menulis puisi"
+            ]
+          ],
+          "tanyaB": [
+            "Dalam puisi, \"{a}\" adalah…"
+          ],
+          "tanyaA": [
+            "Dalam puisi, {b} disebut…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "biru",
+              "selalu"
+            ],
+            [
+              "reda",
+              "menyapa"
+            ],
+            [
+              "ungu",
+              "pilu"
+            ],
+            [
+              "gembira",
+              "semua"
+            ]
+          ],
+          "tanyaB": [
+            "Dalam puisi \"Pelangi\", kata yang berima dengan \"{a}\" adalah…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "puisi",
+          "benar": [
+            "Puisi terdiri atas bait dan baris.",
+            "Rima adalah persamaan bunyi di akhir baris.",
+            "Puisi dibaca dengan ekspresi sesuai isinya.",
+            "Satu bait berisi beberapa baris.",
+            "Penulis puisi disebut penyair.",
+            "Judul puisi biasanya menggambarkan isinya."
+          ],
+          "salah": [
+            "Puisi tidak memiliki baris.",
+            "Rima adalah jumlah bait puisi.",
+            "Puisi harus dibaca tanpa ekspresi.",
+            "Satu baris berisi beberapa bait.",
+            "Penulis puisi disebut wasit.",
+            "Puisi selalu terdiri atas satu kata."
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Siapa tokoh yang cerdik?",
+              "kancil"
+            ],
+            [
+              "Apa yang ingin dimakan kancil?",
+              "mentimun"
+            ],
+            [
+              "Di mana cerita terjadi?",
+              "di tepi sungai"
+            ],
+            [
+              "Siapa yang disuruh berbaris?",
+              "para buaya"
+            ],
+            [
+              "Apa alasan palsu kancil?",
+              "disuruh raja menghitung buaya"
+            ],
+            [
+              "Bagaimana kancil sampai di seberang?",
+              "melompati punggung buaya"
+            ],
+            [
+              "Apa jenis cerita ini?",
+              "fabel"
+            ]
+          ],
+          "tanyaB": [
+            "Fabel \"Kancil dan Buaya\": {a}"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "fabel \"Kancil dan Buaya\"",
+          "benar": [
+            "Kancil ingin ke seberang sungai.",
+            "Buaya-buaya sedang lapar.",
+            "Kancil berpura-pura disuruh raja.",
+            "Kancil melompati punggung buaya.",
+            "Tokoh fabel adalah hewan.",
+            "Kancil sampai di seberang dengan selamat."
+          ],
+          "salah": [
+            "Kancil menyeberang dengan perahu.",
+            "Buaya-buaya sedang kenyang dan tidur.",
+            "Kancil dimakan buaya.",
+            "Tokoh fabel ini adalah manusia.",
+            "Kancil ingin makan daging.",
+            "Buaya membantu kancil dengan tulus."
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Semut rajin mengumpulkan makanan sebelum musim hujan.",
+              "rajin dan bersiap sebelum kesulitan"
+            ],
+            [
+              "Kura-kura terus berjalan pelan tanpa berhenti dan menang lomba.",
+              "tekun dan pantang menyerah"
+            ],
+            [
+              "Kelinci tidur saat lomba karena merasa pasti menang.",
+              "jangan sombong"
+            ],
+            [
+              "Anak gembala berbohong ada serigala sampai tidak dipercaya.",
+              "jangan berbohong"
+            ],
+            [
+              "Tikus kecil menolong singa yang terjerat jaring.",
+              "saling menolong walau kecil"
+            ],
+            [
+              "Burung gagak memasukkan batu ke kendi agar airnya naik.",
+              "berpikir cerdas saat ada masalah"
+            ]
+          ],
+          "tanyaB": [
+            "Cerita: \"{a}\" Pesannya adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Tokoh mengembalikan dompet yang ditemukan.",
+              "jujur"
+            ],
+            [
+              "Tokoh membantu nenek menyeberang jalan.",
+              "suka menolong"
+            ],
+            [
+              "Tokoh berlatih setiap hari sampai bisa.",
+              "tekun"
+            ],
+            [
+              "Tokoh membagi bekalnya kepada teman yang lupa membawa bekal.",
+              "suka berbagi"
+            ],
+            [
+              "Tokoh meminta maaf setelah berbuat salah.",
+              "berani mengakui kesalahan"
+            ],
+            [
+              "Tokoh menyelesaikan tugas tepat waktu.",
+              "disiplin"
+            ],
+            [
+              "Tokoh tidak mengejek teman yang kalah.",
+              "menghargai orang lain"
+            ]
+          ],
+          "tanyaB": [
+            "Dalam cerita, \"{a}\" Sifat baik tokoh itu adalah…"
+          ],
+          "tanyaA": [
+            "Contoh perbuatan yang menunjukkan sifat {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "pesan cerita",
+          "benar": [
+            "Pesan cerita adalah pelajaran baik yang bisa kita tiru.",
+            "Sifat baik tokoh cerita patut dicontoh.",
+            "Sifat buruk tokoh cerita sebaiknya dihindari.",
+            "Satu cerita bisa memiliki lebih dari satu pesan."
+          ],
+          "salah": [
+            "Pesan cerita selalu tentang hal buruk.",
+            "Sifat sombong tokoh patut ditiru.",
+            "Berbohong adalah pesan baik dari cerita.",
+            "Cerita tidak pernah memiliki pesan."
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "siapkan gelas",
+              "langkah pertama"
+            ],
+            [
+              "masukkan teh celup dan gula",
+              "langkah kedua"
+            ],
+            [
+              "tuang air panas",
+              "langkah ketiga"
+            ],
+            [
+              "aduk lalu teh siap diminum",
+              "langkah terakhir"
+            ]
+          ],
+          "tanyaB": [
+            "Dalam membuat teh, \"{a}\" adalah…"
+          ],
+          "tanyaA": [
+            "Dalam membuat teh, {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "bangun tidur",
+              "pertama"
+            ],
+            [
+              "mandi",
+              "kedua"
+            ],
+            [
+              "sarapan",
+              "ketiga"
+            ],
+            [
+              "berangkat sekolah",
+              "keempat"
+            ]
+          ],
+          "tanyaB": [
+            "Urutan pagi hari: \"{a}\" adalah kegiatan ke…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "menceritakan pengalaman",
+          "benar": [
+            "Cerita yang baik disampaikan secara urut.",
+            "Kata \"akhirnya\" dipakai untuk kejadian terakhir.",
+            "Kata \"pertama\" dipakai untuk kejadian awal.",
+            "Saat bercerita, suara harus jelas.",
+            "Pengalaman bisa diceritakan dengan kata urutan."
+          ],
+          "salah": [
+            "Kata \"akhirnya\" dipakai untuk kejadian pertama.",
+            "Cerita boleh diacak urutannya agar seru.",
+            "Saat bercerita, kita membelakangi pendengar.",
+            "Kata \"pertama\" dipakai di akhir cerita.",
+            "Bercerita harus dengan berbisik."
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "menyiapkan pot berisi tanah",
+              "langkah pertama"
+            ],
+            [
+              "menanam biji di tanah",
+              "langkah kedua"
+            ],
+            [
+              "menyiram setiap hari",
+              "langkah ketiga"
+            ],
+            [
+              "biji tumbuh menjadi tunas",
+              "kejadian terakhir"
+            ]
+          ],
+          "tanyaB": [
+            "Menanam biji: \"{a}\" adalah…"
+          ],
+          "tanyaA": [
+            "Menanam biji: {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "pertama",
+              "awal cerita"
+            ],
+            [
+              "mula-mula",
+              "awal cerita"
+            ],
+            [
+              "kemudian",
+              "tengah cerita"
+            ],
+            [
+              "lalu",
+              "tengah cerita"
+            ],
+            [
+              "setelah itu",
+              "tengah cerita"
+            ],
+            [
+              "akhirnya",
+              "akhir cerita"
+            ]
+          ],
+          "tanyaB": [
+            "Kata \"{a}\" biasa dipakai di bagian…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "kata urutan",
+          "benar": [
+            "\"Pertama\" dipakai untuk kejadian awal.",
+            "\"Kemudian\" dipakai untuk kejadian berikutnya.",
+            "\"Akhirnya\" dipakai untuk kejadian terakhir.",
+            "\"Setelah itu\" menunjukkan kejadian sesudahnya.",
+            "\"Mula-mula\" sama artinya dengan \"pertama\"."
+          ],
+          "salah": [
+            "\"Akhirnya\" dipakai untuk kejadian awal.",
+            "\"Pertama\" dipakai untuk kejadian terakhir.",
+            "\"Mula-mula\" artinya terakhir.",
+            "\"Kemudian\" dipakai sebelum kejadian pertama.",
+            "Kata urutan tidak berguna dalam cerita."
+          ]
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "bahasa-indonesia-s2"
+        }
+      ]
+    },
+    {
+      "id": "auto-kilat-matematika",
+      "jenis": "kilat",
+      "judul": "Kuis Kilat Matematika",
+      "ikon": "⚡",
+      "keterangan": "60 detik · combo · rekor",
+      "resep": [
+        {
+          "jenis": "nilai-angka",
+          "maks": 999
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "125",
+              "seratus dua puluh lima"
+            ],
+            [
+              "210",
+              "dua ratus sepuluh"
+            ],
+            [
+              "348",
+              "tiga ratus empat puluh delapan"
+            ],
+            [
+              "407",
+              "empat ratus tujuh"
+            ],
+            [
+              "560",
+              "lima ratus enam puluh"
+            ],
+            [
+              "615",
+              "enam ratus lima belas"
+            ],
+            [
+              "789",
+              "tujuh ratus delapan puluh sembilan"
+            ],
+            [
+              "890",
+              "delapan ratus sembilan puluh"
+            ],
+            [
+              "903",
+              "sembilan ratus tiga"
+            ],
+            [
+              "1.000",
+              "seribu"
+            ],
+            [
+              "111",
+              "seratus sebelas"
+            ],
+            [
+              "999",
+              "sembilan ratus sembilan puluh sembilan"
+            ]
+          ],
+          "tanyaB": [
+            "Bilangan {a} dibaca…"
+          ],
+          "tanyaA": [
+            "\"{b}\" ditulis…"
+          ]
+        },
+        {
+          "jenis": "bandingkan",
+          "maks": 999
+        },
+        {
+          "jenis": "urutan",
+          "maks": 999
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "327 … 372",
+              "<"
+            ],
+            [
+              "500 … 499",
+              ">"
+            ],
+            [
+              "618 … 618",
+              "="
+            ],
+            [
+              "909 … 990",
+              "<"
+            ],
+            [
+              "745 … 547",
+              ">"
+            ],
+            [
+              "120 … 102",
+              ">"
+            ],
+            [
+              "333 … 333",
+              "="
+            ],
+            [
+              "281 … 812",
+              "<"
+            ],
+            [
+              "654 … 645",
+              ">"
+            ],
+            [
+              "400 … 404",
+              "<"
+            ]
+          ],
+          "tanyaB": [
+            "Tanda yang tepat untuk {a} adalah…"
+          ]
+        },
+        {
+          "jenis": "loncat",
+          "langkah": [
+            2,
+            5,
+            10
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "12",
+              "genap"
+            ],
+            [
+              "30",
+              "genap"
+            ],
+            [
+              "48",
+              "genap"
+            ],
+            [
+              "64",
+              "genap"
+            ],
+            [
+              "86",
+              "genap"
+            ],
+            [
+              "100",
+              "genap"
+            ],
+            [
+              "222",
+              "genap"
+            ],
+            [
+              "410",
+              "genap"
+            ],
+            [
+              "536",
+              "genap"
+            ],
+            [
+              "778",
+              "genap"
+            ],
+            [
+              "13",
+              "ganjil"
+            ],
+            [
+              "27",
+              "ganjil"
+            ],
+            [
+              "45",
+              "ganjil"
+            ],
+            [
+              "59",
+              "ganjil"
+            ],
+            [
+              "71",
+              "ganjil"
+            ],
+            [
+              "99",
+              "ganjil"
+            ],
+            [
+              "305",
+              "ganjil"
+            ],
+            [
+              "417",
+              "ganjil"
+            ],
+            [
+              "583",
+              "ganjil"
+            ],
+            [
+              "761",
+              "ganjil"
+            ]
+          ],
+          "tanyaB": [
+            "Bilangan {a} termasuk bilangan…"
+          ],
+          "tanyaA": [
+            "Contoh bilangan {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "100, 200, 300, …",
+              "400"
+            ],
+            [
+              "150, 250, 350, …",
+              "450"
+            ],
+            [
+              "900, 800, 700, …",
+              "600"
+            ],
+            [
+              "20, 40, 60, …",
+              "80"
+            ],
+            [
+              "25, 50, 75, …",
+              "100"
+            ],
+            [
+              "3, 6, 9, …",
+              "12"
+            ]
+          ],
+          "tanyaB": [
+            "Lanjutkan polanya: {a}"
+          ]
+        },
+        {
+          "jenis": "tambah",
+          "maks": 100
+        },
+        {
+          "jenis": "cerita",
+          "operasi": "+",
+          "maks": 100
+        },
+        {
+          "jenis": "kurang",
+          "maks": 100
+        },
+        {
+          "jenis": "cerita",
+          "operasi": "-",
+          "maks": 100
+        },
+        {
+          "jenis": "tambah",
+          "maks": 1000
+        },
+        {
+          "jenis": "kurang",
+          "maks": 1000
+        },
+        {
+          "jenis": "konversi",
+          "satuan": [
+            [
+              "m",
+              "cm",
+              100
+            ]
+          ],
+          "maks": 9
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "panjang pensil",
+              "sentimeter (cm)"
+            ],
+            [
+              "lebar buku",
+              "sentimeter (cm)"
+            ],
+            [
+              "panjang penghapus",
+              "sentimeter (cm)"
+            ],
+            [
+              "panjang lapangan",
+              "meter (m)"
+            ],
+            [
+              "tinggi tiang bendera",
+              "meter (m)"
+            ],
+            [
+              "panjang kolam renang",
+              "meter (m)"
+            ]
+          ],
+          "tanyaB": [
+            "Satuan yang paling cocok untuk mengukur {a} adalah…"
+          ]
+        },
+        {
+          "jenis": "konversi",
+          "satuan": [
+            [
+              "m",
+              "cm",
+              100
+            ]
+          ],
+          "maks": 30
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "mengukur panjang",
+          "benar": [
+            "1 meter sama dengan 100 sentimeter.",
+            "Penggaris dipakai untuk mengukur panjang pensil.",
+            "Meteran dipakai untuk mengukur panjang kelas.",
+            "Satuan baku hasilnya sama untuk semua orang.",
+            "Jengkal adalah satuan tidak baku.",
+            "Mengukur dimulai dari angka 0 pada penggaris."
+          ],
+          "salah": [
+            "1 meter sama dengan 10 sentimeter.",
+            "Timbangan dipakai untuk mengukur panjang.",
+            "Jengkal adalah satuan baku.",
+            "Hasil mengukur dengan jengkal selalu sama untuk semua orang.",
+            "Mengukur dimulai dari angka 5 pada penggaris.",
+            "Jam dipakai untuk mengukur panjang meja."
+          ]
+        },
+        {
+          "jenis": "konversi",
+          "satuan": [
+            [
+              "kg",
+              "g",
+              1000
+            ]
+          ],
+          "maks": 5
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "beras 5 kg atau beras 2 kg",
+              "beras 5 kg"
+            ],
+            [
+              "semangka 3 kg atau jeruk 1 kg",
+              "semangka 3 kg"
+            ],
+            [
+              "gula 2 kg atau garam 1 kg",
+              "gula 2 kg"
+            ],
+            [
+              "tepung 4 kg atau tepung 6 kg",
+              "tepung 6 kg"
+            ],
+            [
+              "ikan 1 kg atau daging 3 kg",
+              "daging 3 kg"
+            ],
+            [
+              "kentang 7 kg atau bawang 2 kg",
+              "kentang 7 kg"
+            ]
+          ],
+          "tanyaB": [
+            "Mana yang lebih berat: {a}?"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "mengukur berat",
+          "benar": [
+            "Timbangan dipakai untuk mengukur berat.",
+            "1 kilogram sama dengan 1.000 gram.",
+            "Sekarung beras 10 kg lebih berat dari 1 kg gula.",
+            "Satuan baku berat adalah kilogram."
+          ],
+          "salah": [
+            "Penggaris dipakai untuk mengukur berat.",
+            "1 kilogram sama dengan 10 gram.",
+            "Kilogram adalah satuan panjang.",
+            "Jam dipakai untuk mengukur berat."
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "timbangan badan",
+              "mengukur berat badan"
+            ],
+            [
+              "timbangan kue",
+              "menimbang bahan kue"
+            ],
+            [
+              "timbangan gantung",
+              "menimbang barang di pasar"
+            ],
+            [
+              "penggaris",
+              "mengukur panjang"
+            ],
+            [
+              "meteran",
+              "mengukur panjang"
+            ],
+            [
+              "jam",
+              "mengukur waktu"
+            ]
+          ],
+          "tanyaB": [
+            "Kegunaan {a} adalah…"
+          ],
+          "tanyaA": [
+            "Alat untuk {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "sekarung beras",
+              "kilogram (kg)"
+            ],
+            [
+              "semangka",
+              "kilogram (kg)"
+            ],
+            [
+              "kambing",
+              "kilogram (kg)"
+            ],
+            [
+              "berat badanmu",
+              "kilogram (kg)"
+            ],
+            [
+              "sekeranjang mangga",
+              "kilogram (kg)"
+            ],
+            [
+              "sebuah karet gelang",
+              "gram (g)"
+            ],
+            [
+              "sebutir permen",
+              "gram (g)"
+            ],
+            [
+              "sebuah koin",
+              "gram (g)"
+            ],
+            [
+              "sebatang pensil",
+              "gram (g)"
+            ],
+            [
+              "selembar kertas",
+              "gram (g)"
+            ]
+          ],
+          "tanyaB": [
+            "Satuan yang paling cocok untuk berat {a} adalah…"
+          ],
+          "tanyaA": [
+            "Benda yang beratnya cocok diukur dalam {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "matematika-s1"
+        },
+        {
+          "jenis": "kali",
+          "maks": 5
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "2 + 2 + 2",
+              "3 × 2"
+            ],
+            [
+              "5 + 5",
+              "2 × 5"
+            ],
+            [
+              "3 + 3 + 3 + 3",
+              "4 × 3"
+            ],
+            [
+              "4 + 4 + 4 + 4 + 4",
+              "5 × 4"
+            ],
+            [
+              "1 + 1 + 1",
+              "3 × 1"
+            ],
+            [
+              "5 + 5 + 5",
+              "3 × 5"
+            ],
+            [
+              "2 + 2 + 2 + 2",
+              "4 × 2"
+            ],
+            [
+              "4 + 4",
+              "2 × 4"
+            ]
+          ],
+          "tanyaB": [
+            "{a} sama dengan…"
+          ],
+          "tanyaA": [
+            "{b} sama dengan…"
+          ]
+        },
+        {
+          "jenis": "bagi",
+          "maks": 5
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "8 kue dibagi rata untuk 2 anak",
+              "4 kue"
+            ],
+            [
+              "12 pensil dibagi rata untuk 3 anak",
+              "4 pensil"
+            ],
+            [
+              "10 jeruk dibagi rata untuk 5 anak",
+              "2 jeruk"
+            ],
+            [
+              "15 kelereng dibagi rata untuk 3 anak",
+              "5 kelereng"
+            ],
+            [
+              "20 permen dibagi rata untuk 4 anak",
+              "5 permen"
+            ],
+            [
+              "6 apel dibagi rata untuk 3 anak",
+              "2 apel"
+            ],
+            [
+              "16 buku dibagi rata untuk 4 anak",
+              "4 buku"
+            ]
+          ],
+          "tanyaB": [
+            "{a}. Setiap anak mendapat…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "½",
+              "setengah"
+            ],
+            [
+              "¼",
+              "seperempat"
+            ],
+            [
+              "¾",
+              "tiga perempat"
+            ],
+            [
+              "⅓",
+              "sepertiga"
+            ]
+          ],
+          "tanyaB": [
+            "Pecahan {a} dibaca…"
+          ],
+          "tanyaA": [
+            "\"{b}\" ditulis…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "setengah dari 8",
+              "4"
+            ],
+            [
+              "setengah dari 6",
+              "3"
+            ],
+            [
+              "setengah dari 12",
+              "6"
+            ],
+            [
+              "setengah dari 20",
+              "10"
+            ],
+            [
+              "seperempat dari 8",
+              "2"
+            ],
+            [
+              "seperempat dari 12",
+              "3"
+            ],
+            [
+              "seperempat dari 4",
+              "1"
+            ],
+            [
+              "seperempat dari 20",
+              "5"
+            ],
+            [
+              "setengah dari 14",
+              "7"
+            ],
+            [
+              "seperempat dari 16",
+              "4"
+            ]
+          ],
+          "tanyaB": [
+            "Berapakah {a}?"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "pecahan",
+          "benar": [
+            "Setengah artinya 1 dari 2 bagian sama besar.",
+            "Seperempat artinya 1 dari 4 bagian sama besar.",
+            "Dua bagian seperempat sama dengan setengah.",
+            "Bagian pecahan harus sama besar.",
+            "Setengah lebih besar dari seperempat."
+          ],
+          "salah": [
+            "Setengah artinya 1 dari 4 bagian.",
+            "Seperempat lebih besar dari setengah.",
+            "Bagian pecahan boleh berbeda ukuran.",
+            "Seperempat artinya 4 dari 1 bagian.",
+            "Setengah dari 10 adalah 2."
+          ]
+        },
+        {
+          "jenis": "jam",
+          "menit": 30
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "1 jam",
+              "60 menit"
+            ],
+            [
+              "1 hari",
+              "24 jam"
+            ],
+            [
+              "1 minggu",
+              "7 hari"
+            ],
+            [
+              "1 tahun",
+              "12 bulan"
+            ],
+            [
+              "setengah jam",
+              "30 menit"
+            ],
+            [
+              "2 jam",
+              "120 menit"
+            ]
+          ],
+          "tanyaB": [
+            "{a} sama dengan…"
+          ],
+          "tanyaA": [
+            "… sama dengan {b}"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Januari",
+              "Februari"
+            ],
+            [
+              "Februari",
+              "Maret"
+            ],
+            [
+              "Maret",
+              "April"
+            ],
+            [
+              "April",
+              "Mei"
+            ],
+            [
+              "Mei",
+              "Juni"
+            ],
+            [
+              "Juni",
+              "Juli"
+            ],
+            [
+              "Juli",
+              "Agustus"
+            ],
+            [
+              "Agustus",
+              "September"
+            ],
+            [
+              "September",
+              "Oktober"
+            ],
+            [
+              "Oktober",
+              "November"
+            ],
+            [
+              "November",
+              "Desember"
+            ],
+            [
+              "Desember",
+              "Januari"
+            ]
+          ],
+          "tanyaB": [
+            "Bulan sesudah {a} adalah…"
+          ],
+          "tanyaA": [
+            "Bulan sebelum {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "uang",
+          "maks": 20000
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "membayar Rp10.000 untuk barang Rp7.000",
+              "Rp3.000"
+            ],
+            [
+              "membayar Rp5.000 untuk barang Rp3.500",
+              "Rp1.500"
+            ],
+            [
+              "membayar Rp20.000 untuk barang Rp15.000",
+              "Rp5.000"
+            ],
+            [
+              "membayar Rp2.000 untuk barang Rp1.500",
+              "Rp500"
+            ],
+            [
+              "membayar Rp10.000 untuk barang Rp4.000",
+              "Rp6.000"
+            ],
+            [
+              "membayar Rp50.000 untuk barang Rp45.000",
+              "Rp5.000"
+            ],
+            [
+              "membayar Rp5.000 untuk barang Rp1.000",
+              "Rp4.000"
+            ]
+          ],
+          "tanyaB": [
+            "Kembalian dari {a} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Rp100",
+              "uang koin"
+            ],
+            [
+              "Rp200",
+              "uang koin"
+            ],
+            [
+              "Rp500",
+              "uang koin"
+            ],
+            [
+              "Rp2.000",
+              "uang kertas"
+            ],
+            [
+              "Rp5.000",
+              "uang kertas"
+            ],
+            [
+              "Rp10.000",
+              "uang kertas"
+            ],
+            [
+              "Rp20.000",
+              "uang kertas"
+            ],
+            [
+              "Rp50.000",
+              "uang kertas"
+            ],
+            [
+              "Rp100.000",
+              "uang kertas"
+            ]
+          ],
+          "tanyaB": [
+            "{a} berupa…"
+          ],
+          "tanyaA": [
+            "Contoh {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "segitiga",
+              "3 sisi"
+            ],
+            [
+              "persegi",
+              "4 sisi sama panjang"
+            ],
+            [
+              "segi lima",
+              "5 sisi"
+            ],
+            [
+              "segi enam",
+              "6 sisi"
+            ],
+            [
+              "segi delapan",
+              "8 sisi"
+            ]
+          ],
+          "tanyaB": [
+            "Bangun {a} memiliki…"
+          ],
+          "tanyaA": [
+            "Bangun yang memiliki {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "bangun datar",
+          "benar": [
+            "Persegi memiliki 4 sudut siku-siku.",
+            "Lingkaran tidak memiliki sudut.",
+            "Segitiga memiliki 3 sudut.",
+            "Persegi panjang memiliki 2 pasang sisi sama panjang.",
+            "Banyak sisi segi lima sama dengan banyak sudutnya."
+          ],
+          "salah": [
+            "Lingkaran memiliki 4 sudut.",
+            "Segitiga memiliki 4 sisi.",
+            "Persegi memiliki 5 sudut.",
+            "Segi enam memiliki 5 sisi.",
+            "Persegi panjang semua sisinya sama panjang."
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "segitiga",
+              "3 sudut"
+            ],
+            [
+              "persegi",
+              "4 sudut"
+            ],
+            [
+              "segi lima",
+              "5 sudut"
+            ],
+            [
+              "segi enam",
+              "6 sudut"
+            ],
+            [
+              "segi delapan",
+              "8 sudut"
+            ],
+            [
+              "lingkaran",
+              "tidak bersudut"
+            ]
+          ],
+          "tanyaB": [
+            "Bangun {a} memiliki…"
+          ],
+          "tanyaA": [
+            "Bangun yang memiliki {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "papan tulis",
+              "persegi panjang"
+            ],
+            [
+              "ubin lantai",
+              "persegi"
+            ],
+            [
+              "penggaris segitiga",
+              "segitiga"
+            ],
+            [
+              "jam dinding",
+              "lingkaran"
+            ],
+            [
+              "sarang lebah",
+              "segi enam"
+            ],
+            [
+              "rambu berhenti (STOP)",
+              "segi delapan"
+            ],
+            [
+              "pintu",
+              "persegi panjang"
+            ],
+            [
+              "koin",
+              "lingkaran"
+            ]
+          ],
+          "tanyaB": [
+            "Bentuk {a} adalah…"
+          ]
+        },
+        {
+          "jenis": "data",
+          "maks": 8
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "matematika-s2"
+        }
+      ]
+    },
+    {
+      "id": "auto-kilat-pendidikan-pancasila",
+      "jenis": "kilat",
+      "judul": "Kuis Kilat Pendidikan Pancasila",
+      "ikon": "⚡",
+      "keterangan": "60 detik · combo · rekor",
+      "resep": [
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "sila pertama",
+              "Ketuhanan Yang Maha Esa"
+            ],
+            [
+              "sila kedua",
+              "Kemanusiaan yang Adil dan Beradab"
+            ],
+            [
+              "sila ketiga",
+              "Persatuan Indonesia"
+            ],
+            [
+              "sila keempat",
+              "Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan"
+            ],
+            [
+              "sila kelima",
+              "Keadilan Sosial bagi Seluruh Rakyat Indonesia"
+            ]
+          ],
+          "tanyaB": [
+            "Bunyi {a} Pancasila adalah…"
+          ],
+          "tanyaA": [
+            "\"{b}\" adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "bintang",
+              "sila pertama"
+            ],
+            [
+              "rantai",
+              "sila kedua"
+            ],
+            [
+              "pohon beringin",
+              "sila ketiga"
+            ],
+            [
+              "kepala banteng",
+              "sila keempat"
+            ],
+            [
+              "padi dan kapas",
+              "sila kelima"
+            ]
+          ],
+          "tanyaB": [
+            "Simbol {a} melambangkan…"
+          ],
+          "tanyaA": [
+            "Simbol {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "Pancasila",
+          "benar": [
+            "Pancasila adalah dasar negara Indonesia.",
+            "Pancasila memiliki lima sila.",
+            "Bintang adalah simbol sila pertama.",
+            "Sila ketiga berbunyi Persatuan Indonesia.",
+            "Pancasila menjadi pedoman hidup bangsa Indonesia.",
+            "Lambang negara Indonesia adalah Garuda Pancasila."
+          ],
+          "salah": [
+            "Pancasila memiliki tiga sila.",
+            "Rantai adalah simbol sila kelima.",
+            "Sila pertama berbunyi Persatuan Indonesia.",
+            "Pancasila adalah lagu kebangsaan.",
+            "Simbol sila ketiga adalah bintang.",
+            "Pancasila hanya berlaku untuk orang dewasa."
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "berdoa sebelum belajar",
+              "sila pertama"
+            ],
+            [
+              "menghormati teman yang sedang beribadah",
+              "sila pertama"
+            ],
+            [
+              "menolong teman yang jatuh",
+              "sila kedua"
+            ],
+            [
+              "tidak mengejek teman",
+              "sila kedua"
+            ],
+            [
+              "bermain dengan teman dari suku berbeda",
+              "sila ketiga"
+            ],
+            [
+              "memakai produk dalam negeri",
+              "sila ketiga"
+            ],
+            [
+              "musyawarah memilih ketua kelas",
+              "sila keempat"
+            ],
+            [
+              "menerima hasil musyawarah",
+              "sila keempat"
+            ],
+            [
+              "berbagi makanan dengan teman",
+              "sila kelima"
+            ],
+            [
+              "menghargai hasil karya orang lain",
+              "sila kelima"
+            ]
+          ],
+          "tanyaB": [
+            "Sikap \"{a}\" sesuai dengan…"
+          ],
+          "tanyaA": [
+            "Contoh sikap sesuai {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "mendapat kasih sayang orang tua",
+              "hak"
+            ],
+            [
+              "mendapat pendidikan",
+              "hak"
+            ],
+            [
+              "bermain dan beristirahat",
+              "hak"
+            ],
+            [
+              "mendapat makanan bergizi",
+              "hak"
+            ],
+            [
+              "mendapat perlindungan",
+              "hak"
+            ],
+            [
+              "belajar dengan rajin",
+              "kewajiban"
+            ],
+            [
+              "membantu orang tua",
+              "kewajiban"
+            ],
+            [
+              "mematuhi aturan sekolah",
+              "kewajiban"
+            ],
+            [
+              "menjaga kebersihan kelas",
+              "kewajiban"
+            ],
+            [
+              "mengerjakan tugas dari guru",
+              "kewajiban"
+            ]
+          ],
+          "tanyaB": [
+            "\"{a}\" termasuk…"
+          ],
+          "tanyaA": [
+            "Contoh {b} anak adalah…"
+          ]
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "pendidikan-pancasila-s1"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Apuse",
+              "Papua"
+            ],
+            [
+              "Yamko Rambe Yamko",
+              "Papua"
+            ],
+            [
+              "Rasa Sayange",
+              "Maluku"
+            ],
+            [
+              "Ampar-Ampar Pisang",
+              "Kalimantan Selatan"
+            ],
+            [
+              "Manuk Dadali",
+              "Jawa Barat"
+            ],
+            [
+              "Gundul-Gundul Pacul",
+              "Jawa Tengah"
+            ],
+            [
+              "Bungong Jeumpa",
+              "Aceh"
+            ],
+            [
+              "Ayam Den Lapeh",
+              "Sumatra Barat"
+            ],
+            [
+              "Sinanggar Tulo",
+              "Sumatra Utara"
+            ],
+            [
+              "Kicir-Kicir",
+              "DKI Jakarta"
+            ],
+            [
+              "Si Patokaan",
+              "Sulawesi Utara"
+            ],
+            [
+              "Anging Mammiri",
+              "Sulawesi Selatan"
+            ],
+            [
+              "Bolelebo",
+              "Nusa Tenggara Timur"
+            ],
+            [
+              "Janger",
+              "Bali"
+            ]
+          ],
+          "tanyaB": [
+            "Lagu \"{a}\" berasal dari…"
+          ],
+          "tanyaA": [
+            "Lagu daerah dari {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Rumah Gadang",
+              "Sumatra Barat"
+            ],
+            [
+              "Joglo",
+              "Jawa Tengah"
+            ],
+            [
+              "Honai",
+              "Papua"
+            ],
+            [
+              "Tongkonan",
+              "Sulawesi Selatan"
+            ],
+            [
+              "Krong Bade",
+              "Aceh"
+            ],
+            [
+              "Bolon",
+              "Sumatra Utara"
+            ],
+            [
+              "Betang",
+              "Kalimantan Tengah"
+            ]
+          ],
+          "tanyaB": [
+            "Rumah adat {a} berasal dari…"
+          ],
+          "tanyaA": [
+            "Rumah adat dari {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Baju Bodo",
+              "Sulawesi Selatan"
+            ],
+            [
+              "Ulee Balang",
+              "Aceh"
+            ],
+            [
+              "Kain Ulos",
+              "Sumatra Utara"
+            ],
+            [
+              "Payas Agung",
+              "Bali"
+            ],
+            [
+              "Baju Kurung Basiba",
+              "Sumatra Barat"
+            ],
+            [
+              "King Baba dan King Bibinge",
+              "Kalimantan Barat"
+            ]
+          ],
+          "tanyaB": [
+            "Pakaian adat {a} berasal dari…"
+          ],
+          "tanyaA": [
+            "Pakaian adat dari {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "hidup rukun bertetangga",
+          "benar": [
+            "Saling menyapa saat bertemu.",
+            "Menjenguk tetangga yang sakit.",
+            "Ikut kerja bakti membersihkan selokan.",
+            "Menghormati tetangga yang berbeda agama.",
+            "Meminjamkan barang kepada tetangga yang membutuhkan.",
+            "Mengucapkan selamat saat tetangga merayakan hari raya."
+          ],
+          "salah": [
+            "Menyalakan musik keras tengah malam.",
+            "Membuang sampah ke halaman tetangga.",
+            "Mengejek tetangga yang berbeda suku.",
+            "Memetik buah tetangga tanpa izin.",
+            "Tidak mau ikut kerja bakti.",
+            "Bermain bola sampai memecahkan kaca lalu kabur."
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Saling menyapa saat bertemu.",
+              "sikap yang baik"
+            ],
+            [
+              "Menjenguk tetangga yang sakit.",
+              "sikap yang baik"
+            ],
+            [
+              "Ikut kerja bakti membersihkan selokan.",
+              "sikap yang baik"
+            ],
+            [
+              "Menghormati tetangga yang berbeda agama.",
+              "sikap yang baik"
+            ],
+            [
+              "Meminjamkan barang kepada tetangga yang membutuhkan.",
+              "sikap yang baik"
+            ],
+            [
+              "Mengucapkan selamat saat tetangga merayakan hari raya.",
+              "sikap yang baik"
+            ],
+            [
+              "Menyalakan musik keras tengah malam.",
+              "sikap yang tidak baik"
+            ],
+            [
+              "Membuang sampah ke halaman tetangga.",
+              "sikap yang tidak baik"
+            ],
+            [
+              "Mengejek tetangga yang berbeda suku.",
+              "sikap yang tidak baik"
+            ],
+            [
+              "Memetik buah tetangga tanpa izin.",
+              "sikap yang tidak baik"
+            ],
+            [
+              "Tidak mau ikut kerja bakti.",
+              "sikap yang tidak baik"
+            ],
+            [
+              "Bermain bola sampai memecahkan kaca lalu kabur.",
+              "sikap yang tidak baik"
+            ]
+          ],
+          "tanyaB": [
+            "\"{a}\" termasuk…"
+          ]
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "pendidikan-pancasila-s2"
+        }
+      ]
+    },
+    {
+      "id": "auto-kilat-seni-rupa",
+      "jenis": "kilat",
+      "judul": "Kuis Kilat Seni Rupa",
+      "ikon": "⚡",
+      "keterangan": "60 detik · combo · rekor",
+      "resep": [
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "lingkaran",
+              "geometris"
+            ],
+            [
+              "persegi",
+              "geometris"
+            ],
+            [
+              "segitiga",
+              "geometris"
+            ],
+            [
+              "persegi panjang",
+              "geometris"
+            ],
+            [
+              "jajargenjang",
+              "geometris"
+            ],
+            [
+              "daun",
+              "organik"
+            ],
+            [
+              "awan",
+              "organik"
+            ],
+            [
+              "kelopak bunga",
+              "organik"
+            ],
+            [
+              "genangan air",
+              "organik"
+            ],
+            [
+              "batu kali",
+              "organik"
+            ]
+          ],
+          "tanyaB": [
+            "Bentuk {a} termasuk bentuk…"
+          ],
+          "tanyaA": [
+            "Contoh bentuk {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "kertas amplas",
+              "kasar"
+            ],
+            [
+              "kulit durian",
+              "kasar"
+            ],
+            [
+              "batu bata",
+              "kasar"
+            ],
+            [
+              "kulit kayu pohon",
+              "kasar"
+            ],
+            [
+              "parutan kelapa",
+              "kasar"
+            ],
+            [
+              "kaca jendela",
+              "halus"
+            ],
+            [
+              "kain sutra",
+              "halus"
+            ],
+            [
+              "kulit apel",
+              "halus"
+            ],
+            [
+              "permukaan keramik",
+              "halus"
+            ],
+            [
+              "kertas HVS",
+              "halus"
+            ]
+          ],
+          "tanyaB": [
+            "Tekstur {a} terasa…"
+          ],
+          "tanyaA": [
+            "Benda yang teksturnya {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "seni-rupa-s1"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "mengoleskan cat ke cetakan",
+              "langkah pertama"
+            ],
+            [
+              "menekan cetakan ke kertas",
+              "langkah kedua"
+            ],
+            [
+              "mengangkat cetakan pelan-pelan",
+              "langkah ketiga"
+            ],
+            [
+              "menjemur hasil sampai kering",
+              "langkah keempat"
+            ]
+          ],
+          "tanyaB": [
+            "Dalam mencetak, \"{a}\" adalah…"
+          ],
+          "tanyaA": [
+            "Dalam mencetak, {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "mencetak",
+          "benar": [
+            "Cap jari bisa dibuat dengan cat air.",
+            "Daun bisa dipakai sebagai cetakan.",
+            "Pelepah pisang bisa dipotong untuk dijadikan cap.",
+            "Hasil cetakan perlu dikeringkan.",
+            "Memakai celemek menjaga baju tetap bersih."
+          ],
+          "salah": [
+            "Mencetak harus memakai paku.",
+            "Hasil cetakan langsung dilipat walau masih basah.",
+            "Cat dioleskan ke kertas lalu ditekan dengan pisau.",
+            "Mencetak tidak memerlukan cat atau tinta.",
+            "Cetakan harus dari pecahan kaca."
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "cap jari",
+              "jari tangan"
+            ],
+            [
+              "cap daun",
+              "daun"
+            ],
+            [
+              "cap pelepah pisang",
+              "potongan pelepah pisang"
+            ],
+            [
+              "cap kentang",
+              "potongan kentang"
+            ],
+            [
+              "cap tutup botol",
+              "tutup botol bekas"
+            ]
+          ],
+          "tanyaB": [
+            "Cetakan untuk membuat {a} adalah…"
+          ],
+          "tanyaA": [
+            "Karya cetak dengan cetakan {b} disebut…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "alat dan bahan mencetak",
+          "benar": [
+            "Cat air bisa dipakai untuk mencetak.",
+            "Kentang bisa dipotong menjadi cap.",
+            "Pisau dipakai oleh orang dewasa untuk memotong cetakan.",
+            "Kertas gambar dipakai sebagai alas hasil cetak.",
+            "Tangan dicuci setelah mencetak."
+          ],
+          "salah": [
+            "Anak boleh bermain pisau tanpa pengawasan.",
+            "Cat dioleskan ke mata agar warnanya cerah.",
+            "Hasil cetakan langsung digulung walau basah.",
+            "Mencetak hanya bisa memakai tinta printer.",
+            "Tangan tidak perlu dicuci setelah mencetak."
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "biji kacang hijau",
+              "mozaik"
+            ],
+            [
+              "daun kering",
+              "kolase"
+            ],
+            [
+              "ranting kayu",
+              "bingkai foto"
+            ],
+            [
+              "kulit kerang",
+              "hiasan dinding"
+            ],
+            [
+              "tanah liat",
+              "patung kecil"
+            ],
+            [
+              "batok kelapa",
+              "mangkuk atau gantungan kunci"
+            ]
+          ],
+          "tanyaB": [
+            "Bahan alam {a} cocok dibuat menjadi…"
+          ],
+          "tanyaA": [
+            "Bahan alam untuk membuat {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "biji kacang hijau",
+              "bahan alam"
+            ],
+            [
+              "daun kering",
+              "bahan alam"
+            ],
+            [
+              "ranting kayu",
+              "bahan alam"
+            ],
+            [
+              "kulit kerang",
+              "bahan alam"
+            ],
+            [
+              "plastik",
+              "bahan buatan"
+            ],
+            [
+              "kertas karton",
+              "bahan buatan"
+            ],
+            [
+              "kain flanel",
+              "bahan buatan"
+            ],
+            [
+              "manik-manik plastik",
+              "bahan buatan"
+            ]
+          ],
+          "tanyaB": [
+            "{a} termasuk…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "bahan alam",
+          "benar": [
+            "Daun kering bisa dibuat kolase.",
+            "Biji-bijian bisa dibuat mozaik.",
+            "Kulit kerang bisa dijadikan hiasan.",
+            "Bahan alam berasal dari alam sekitar.",
+            "Ranting kayu bisa dibuat bingkai."
+          ],
+          "salah": [
+            "Plastik termasuk bahan alam.",
+            "Bahan alam hanya bisa dibeli di toko elektronik.",
+            "Daun kering tidak bisa dipakai untuk berkarya.",
+            "Kerang berasal dari pabrik.",
+            "Kain flanel adalah bahan alam."
+          ]
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "seni-rupa-s2"
+        }
+      ]
+    },
+    {
+      "id": "auto-kilat-pjok",
+      "jenis": "kilat",
+      "judul": "Kuis Kilat PJOK",
+      "ikon": "⚡",
+      "keterangan": "60 detik · combo · rekor",
+      "resep": [
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "berjalan mundur",
+              "lokomotor"
+            ],
+            [
+              "lari zig-zag",
+              "lokomotor"
+            ],
+            [
+              "engklek",
+              "lokomotor"
+            ],
+            [
+              "lompat kangkang",
+              "lokomotor"
+            ],
+            [
+              "merangkak",
+              "lokomotor"
+            ],
+            [
+              "memutar lengan",
+              "non-lokomotor"
+            ],
+            [
+              "membungkuk",
+              "non-lokomotor"
+            ],
+            [
+              "memutar pinggang",
+              "non-lokomotor"
+            ],
+            [
+              "menggiring bola",
+              "manipulatif"
+            ],
+            [
+              "melempar bola",
+              "manipulatif"
+            ],
+            [
+              "menangkap bola",
+              "manipulatif"
+            ]
+          ],
+          "tanyaB": [
+            "Gerak \"{a}\" termasuk gerak…"
+          ],
+          "tanyaA": [
+            "Contoh gerak {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "pemanasan dan pendinginan",
+          "benar": [
+            "Pemanasan dilakukan sebelum olahraga.",
+            "Pendinginan dilakukan setelah olahraga.",
+            "Pemanasan mencegah cedera otot.",
+            "Minum air putih setelah berolahraga itu baik."
+          ],
+          "salah": [
+            "Pemanasan dilakukan setelah olahraga selesai.",
+            "Pendinginan dilakukan sebelum olahraga dimulai.",
+            "Olahraga tanpa pemanasan lebih aman.",
+            "Setelah olahraga tidak boleh minum sama sekali."
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "keseimbangan",
+          "benar": [
+            "Berdiri satu kaki melatih keseimbangan.",
+            "Berjalan di atas garis lurus melatih keseimbangan.",
+            "Pandangan lurus ke depan membantu keseimbangan.",
+            "Tangan yang direntangkan membantu menjaga keseimbangan.",
+            "Sikap pesawat terbang melatih keseimbangan."
+          ],
+          "salah": [
+            "Menutup mata membuat keseimbangan lebih mudah.",
+            "Keseimbangan tidak perlu dilatih.",
+            "Berlari cepat adalah latihan keseimbangan utama.",
+            "Melihat ke belakang terus membuat tubuh lebih seimbang.",
+            "Tangan harus dimasukkan saku agar seimbang."
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "berdiri satu kaki",
+              "keseimbangan"
+            ],
+            [
+              "berjalan di atas garis",
+              "keseimbangan"
+            ],
+            [
+              "sikap pesawat terbang",
+              "keseimbangan"
+            ],
+            [
+              "lari 50 meter",
+              "kecepatan"
+            ],
+            [
+              "lari bolak-balik cepat",
+              "kecepatan"
+            ],
+            [
+              "push-up",
+              "kekuatan otot lengan"
+            ],
+            [
+              "sit-up",
+              "kekuatan otot perut"
+            ],
+            [
+              "lari jarak jauh pelan",
+              "daya tahan"
+            ],
+            [
+              "membungkuk menyentuh ujung kaki",
+              "kelenturan"
+            ]
+          ],
+          "tanyaB": [
+            "Latihan \"{a}\" melatih…"
+          ],
+          "tanyaA": [
+            "Contoh latihan {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "pjok-s1"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "menggiring bola",
+              "mendorong bola pelan-pelan dengan kaki sambil berjalan"
+            ],
+            [
+              "menendang bola",
+              "mengayunkan kaki mengenai bola dengan kuat"
+            ],
+            [
+              "menghentikan bola",
+              "menahan bola dengan telapak kaki"
+            ],
+            [
+              "mengoper bola",
+              "menendang bola pelan ke arah teman"
+            ],
+            [
+              "memantulkan bola",
+              "mendorong bola ke lantai dengan telapak tangan"
+            ]
+          ],
+          "tanyaB": [
+            "Cara {a} adalah…"
+          ],
+          "tanyaA": [
+            "\"{b}\" disebut…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "bermain bola",
+          "benar": [
+            "Mengoper bola kepada teman.",
+            "Bermain sesuai aturan.",
+            "Meminta maaf jika tidak sengaja menabrak teman.",
+            "Menghargai keputusan wasit.",
+            "Bergantian menjadi penjaga gawang."
+          ],
+          "salah": [
+            "Menjegal teman dengan sengaja.",
+            "Marah saat timnya kalah.",
+            "Memegang bola dengan tangan saat sepak bola (bukan kiper).",
+            "Mendorong teman dari belakang.",
+            "Mengejek teman yang salah menendang."
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "aturan sepak bola sederhana",
+          "benar": [
+            "Hanya penjaga gawang yang boleh memegang bola di daerahnya.",
+            "Gol terjadi jika bola masuk gawang lawan.",
+            "Wasit memimpin jalannya pertandingan.",
+            "Pemain tidak boleh menjegal lawan.",
+            "Bola dioper dengan kaki."
+          ],
+          "salah": [
+            "Semua pemain boleh memegang bola dengan tangan.",
+            "Gol terjadi jika bola keluar lapangan.",
+            "Menjegal lawan diperbolehkan.",
+            "Pertandingan tidak memerlukan wasit.",
+            "Bola harus selalu dibawa dengan tangan."
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "nasi",
+              "karbohidrat (sumber tenaga)"
+            ],
+            [
+              "roti",
+              "karbohidrat (sumber tenaga)"
+            ],
+            [
+              "singkong",
+              "karbohidrat (sumber tenaga)"
+            ],
+            [
+              "jagung",
+              "karbohidrat (sumber tenaga)"
+            ],
+            [
+              "ubi",
+              "karbohidrat (sumber tenaga)"
+            ],
+            [
+              "telur",
+              "protein (pembangun tubuh)"
+            ],
+            [
+              "ikan",
+              "protein (pembangun tubuh)"
+            ],
+            [
+              "tahu",
+              "protein (pembangun tubuh)"
+            ],
+            [
+              "tempe",
+              "protein (pembangun tubuh)"
+            ],
+            [
+              "daging ayam",
+              "protein (pembangun tubuh)"
+            ],
+            [
+              "bayam",
+              "vitamin dan mineral (pengatur tubuh)"
+            ],
+            [
+              "wortel",
+              "vitamin dan mineral (pengatur tubuh)"
+            ],
+            [
+              "jeruk",
+              "vitamin dan mineral (pengatur tubuh)"
+            ],
+            [
+              "pepaya",
+              "vitamin dan mineral (pengatur tubuh)"
+            ],
+            [
+              "brokoli",
+              "vitamin dan mineral (pengatur tubuh)"
+            ]
+          ],
+          "tanyaB": [
+            "{a} termasuk sumber…"
+          ],
+          "tanyaA": [
+            "Makanan sumber {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "makanan sehat",
+          "benar": [
+            "Sayur dan buah mengandung vitamin.",
+            "Nasi adalah sumber tenaga.",
+            "Air putih adalah minuman paling sehat.",
+            "Ikan dan telur membantu pertumbuhan.",
+            "Sarapan membuat kita bertenaga saat belajar."
+          ],
+          "salah": [
+            "Minuman bersoda lebih sehat dari air putih.",
+            "Permen adalah sumber protein.",
+            "Makan sayur tidak ada manfaatnya.",
+            "Lebih baik tidak sarapan sebelum sekolah.",
+            "Makan mi instan setiap hari itu sehat."
+          ]
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "pjok-s2"
+        }
+      ]
+    },
+    {
+      "id": "cocokkan-huruf",
+      "jenis": "cocokkan",
+      "judul": "Cocokkan Huruf",
+      "ikon": "🃏",
+      "keterangan": "Pasangkan huruf dengan gambarnya",
+      "pasangan": [
+        [
+          "A",
+          "🐔"
+        ],
+        [
+          "B",
+          "⚽"
+        ],
+        [
+          "K",
+          "🐱"
+        ],
+        [
+          "S",
+          "🐄"
+        ],
+        [
+          "M",
+          "🚗"
+        ],
+        [
+          "I",
+          "🐟"
+        ]
+      ]
+    },
+    {
+      "id": "cocokkan-angka",
+      "jenis": "cocokkan",
+      "judul": "Cocokkan Angka",
+      "ikon": "🎴",
+      "keterangan": "Pasangkan angka dengan jumlah benda",
+      "pasangan": [
+        [
+          "1",
+          "🐱"
+        ],
+        [
+          "2",
+          "🎈🎈"
+        ],
+        [
+          "3",
+          "🍎🍎🍎"
+        ],
+        [
+          "4",
+          "🚗🚗🚗🚗"
+        ],
+        [
+          "5",
+          "⭐⭐⭐⭐⭐"
+        ],
+        [
+          "6",
+          "🌸🌸🌸🌸🌸🌸"
+        ]
+      ]
+    },
+    {
+      "id": "balon-huruf",
+      "jenis": "balon",
+      "judul": "Balon Huruf",
+      "ikon": "🎈",
+      "keterangan": "Dengarkan, lalu pecahkan balon yang benar",
+      "ronde": [
+        {
+          "suara": "Mana huruf A?",
+          "benar": "A",
+          "salah": [
+            "I",
+            "U"
+          ]
+        },
+        {
+          "suara": "Mana huruf M?",
+          "benar": "M",
+          "salah": [
+            "N",
+            "W"
+          ]
+        },
+        {
+          "suara": "Mana huruf S?",
+          "benar": "S",
+          "salah": [
+            "Z",
+            "C"
+          ]
+        },
+        {
+          "suara": "Mana suku kata bu?",
+          "benar": "bu",
+          "salah": [
+            "ba",
+            "bo"
+          ]
+        },
+        {
+          "suara": "Mana suku kata ki?",
+          "benar": "ki",
+          "salah": [
+            "ka",
+            "ku"
+          ]
+        },
+        {
+          "suara": "Mana kata bola?",
+          "benar": "bola",
+          "salah": [
+            "bolu",
+            "bila"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "balon-angka",
+      "jenis": "balon",
+      "judul": "Balon Angka",
+      "ikon": "🎯",
+      "keterangan": "Pecahkan balon dengan angka yang tepat",
+      "ronde": [
+        {
+          "suara": "Mana angka tujuh?",
+          "benar": "7",
+          "salah": [
+            "1",
+            "9"
+          ]
+        },
+        {
+          "suara": "Mana angka dua belas?",
+          "benar": "12",
+          "salah": [
+            "21",
+            "2"
+          ]
+        },
+        {
+          "suara": "Mana angka lima puluh?",
+          "benar": "50",
+          "salah": [
+            "15",
+            "55"
+          ]
+        },
+        {
+          "suara": "Berapa tiga tambah empat?",
+          "benar": "7",
+          "salah": [
+            "6",
+            "8"
+          ]
+        },
+        {
+          "suara": "Berapa sepuluh kurang tiga?",
+          "benar": "7",
+          "salah": [
+            "13",
+            "6"
+          ]
+        },
+        {
+          "suara": "Berapa lima tambah lima?",
+          "benar": "10",
+          "salah": [
+            "55",
+            "9"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "susun-kata",
+      "jenis": "susun-kata",
+      "judul": "Susun Kata",
+      "ikon": "🧩",
+      "keterangan": "Susun suku kata sesuai gambar",
+      "kata": [
+        {
+          "gambar": "⚽",
+          "suku": [
+            "bo",
+            "la"
+          ]
+        },
+        {
+          "gambar": "🐄",
+          "suku": [
+            "sa",
+            "pi"
+          ]
+        },
+        {
+          "gambar": "🎩",
+          "suku": [
+            "to",
+            "pi"
+          ]
+        },
+        {
+          "gambar": "🐴",
+          "suku": [
+            "ku",
+            "da"
+          ]
+        },
+        {
+          "gambar": "👟",
+          "suku": [
+            "se",
+            "pa",
+            "tu"
+          ]
+        }
+      ]
+    }
+  ]
+}

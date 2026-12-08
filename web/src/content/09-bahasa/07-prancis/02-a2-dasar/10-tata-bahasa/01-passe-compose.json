@@ -1,0 +1,42 @@
+{
+  "judul": "Passé composé",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "avoir/être + participe passé untuk kejadian lampau.",
+  "tujuan": [
+    "Memahami: Passé composé",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "avoir/être + participe passé untuk kejadian lampau."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "J'ai mangé une pomme.\nElle est allée au marché."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Hier, j'___ regardé un film.",
+      "pilihan": [
+        "ai",
+        "suis",
+        "es",
+        "as"
+      ],
+      "jawaban": 0,
+      "penjelasan": "avoir/être + participe passé untuk kejadian lampau.",
+      "tanpaSuara": true
+    }
+  ]
+}

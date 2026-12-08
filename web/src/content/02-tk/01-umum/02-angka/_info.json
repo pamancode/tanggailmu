@@ -1,0 +1,11 @@
+{
+  "jenis": "mapel",
+  "nama": "Angka 1–10",
+  "ikon": "🔢",
+  "warna": "#0ea5e9",
+  "keterangan": "Berhitung dan menambah sedikit",
+  "lencana": {
+    "nama": "Si Pintar Angka",
+    "ikon": "🔢"
+  }
+}

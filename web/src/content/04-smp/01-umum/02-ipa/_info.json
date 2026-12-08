@@ -1,0 +1,11 @@
+{
+  "jenis": "mapel",
+  "nama": "IPA",
+  "ikon": "🧪",
+  "warna": "#10b981",
+  "keterangan": "Fisika, biologi, kimia, bumi",
+  "lencana": {
+    "nama": "Ilmuwan Remaja",
+    "ikon": "🧪"
+  }
+}

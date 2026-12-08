@@ -1,0 +1,107 @@
+{
+  "judul": "Anggota Tubuh",
+  "ikon": "🧍",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨la cabeza⁩, ⁨el ojo⁩, ⁨la oreja⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"anggota tubuh\" dalam bahasa Spanyol",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Spanyol"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🧍 Anggota Tubuh",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": hampir semua huruf dibaca seperti bahasa Indonesia. é dibaca seperti \"enak\". th = ujung lidah di antara gigi (logat Spanyol). kh = h kasar dari tenggorokan (seperti \"akhir\"). c dibaca seperti \"cari\". r di awal kata dan rr digetarkan kuat."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la cabeza",
+      "baca": "la kabétha",
+      "arti": "kepala",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "el ojo",
+      "baca": "él okho",
+      "arti": "mata",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la oreja",
+      "baca": "la orékha",
+      "arti": "telinga",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la nariz",
+      "baca": "la narith",
+      "arti": "hidung",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la boca",
+      "baca": "la boka",
+      "arti": "mulut",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la mano",
+      "baca": "la mano",
+      "arti": "tangan",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "el pie",
+      "baca": "él pié",
+      "arti": "kaki",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "el pelo",
+      "baca": "él pélo",
+      "arti": "rambut",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "el diente",
+      "baca": "él diénté",
+      "arti": "gigi",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "el estómago",
+      "baca": "él éstomago",
+      "arti": "perut",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Tanda tanya dan seru dibuka terbalik: ¿…? ¡…!"
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "tubuh",
+      "nama": "Spanyol",
+      "lang": "es-ES"
+    }
+  ],
+  "jumlahSoal": 8
+}

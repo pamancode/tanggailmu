@@ -1,0 +1,103 @@
+{
+  "judul": "Perasaan",
+  "ikon": "😊",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨기쁘다⁩, ⁨슬프다⁩, ⁨화나다⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"perasaan\" dalam bahasa Korea",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Korea"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "😊 Perasaan",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "기쁘다",
+      "baca": "gippeuda",
+      "arti": "senang",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "슬프다",
+      "baca": "seulpeuda",
+      "arti": "sedih",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "화나다",
+      "baca": "hwanada",
+      "arti": "marah",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "두렵다",
+      "baca": "duryeopda",
+      "arti": "takut",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "피곤하다",
+      "baca": "pigonhada",
+      "arti": "lelah",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "놀라다",
+      "baca": "nollada",
+      "arti": "terkejut",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "긴장하다",
+      "baca": "ginjanghada",
+      "arti": "gugup",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "자랑스럽다",
+      "baca": "jarangseureopda",
+      "arti": "bangga",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "사랑",
+      "baca": "sarang",
+      "arti": "cinta",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "걱정하다",
+      "baca": "geokjeonghada",
+      "arti": "khawatir",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Hangeul bisa dikuasai dalam beberapa hari: 14 konsonan dan 10 vokal dasar."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a2",
+      "tema": "perasaan",
+      "nama": "Korea",
+      "lang": "ko-KR"
+    }
+  ],
+  "jumlahSoal": 8
+}

@@ -1,0 +1,103 @@
+{
+  "judul": "Konsep Abstrak",
+  "ikon": "⚖️",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨自由⁩, ⁨正义⁩, ⁨责任⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"konsep abstrak\" dalam bahasa Mandarin",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Mandarin"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "⚖️ Konsep Abstrak",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "自由",
+      "baca": "zìyóu",
+      "arti": "kebebasan",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "正义",
+      "baca": "zhèngyì",
+      "arti": "keadilan",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "责任",
+      "baca": "zérèn",
+      "arti": "tanggung jawab",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "机会",
+      "baca": "jīhuì",
+      "arti": "kesempatan",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "挑战",
+      "baca": "tiǎozhàn",
+      "arti": "tantangan",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "进步",
+      "baca": "jìnbù",
+      "arti": "kemajuan",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "可持续性",
+      "baca": "kěchíxùxìng",
+      "arti": "keberlanjutan",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "平等",
+      "baca": "píngděng",
+      "arti": "kesetaraan",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "信任",
+      "baca": "xìnrèn",
+      "arti": "kepercayaan",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "智慧",
+      "baca": "zhìhuì",
+      "arti": "kebijaksanaan",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Hafalkan pinyin dan nadanya bersama hanzi-nya."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "c1",
+      "tema": "abstrak",
+      "nama": "Mandarin",
+      "lang": "zh-CN"
+    }
+  ],
+  "jumlahSoal": 8
+}

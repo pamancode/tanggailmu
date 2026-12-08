@@ -1,0 +1,156 @@
+{
+  "judul": "Rumah Adat dan Tarian Daerah",
+  "ikon": "💃",
+  "menit": 5,
+  "ringkasan": "Setiap daerah di Indonesia memiliki rumah adat dan tarian khas.",
+  "tujuan": [
+    "Menyebutkan rumah adat dan tarian dari beberapa daerah",
+    "Menghargai budaya daerah lain"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Rumah adat",
+      "butir": [
+        "Rumah Gadang — Sumatra Barat",
+        "Joglo — Jawa Tengah",
+        "Tongkonan — Sulawesi Selatan (Toraja)",
+        "Honai — Papua",
+        "Lamin — Kalimantan Timur"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Tarian daerah",
+      "butir": [
+        "Tari Saman — Aceh",
+        "Tari Piring — Sumatra Barat",
+        "Tari Jaipong — Jawa Barat",
+        "Tari Kecak — Bali",
+        "Tari Tor-Tor — Sumatra Utara"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Tari Saman berasal dari…",
+      "pilihan": [
+        "Aceh",
+        "Bali",
+        "Jawa Barat",
+        "Papua"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Setiap daerah di Indonesia memiliki rumah adat dan tarian khas."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Rumah Gadang",
+          "Sumatra Barat"
+        ],
+        [
+          "Joglo",
+          "Jawa Tengah"
+        ],
+        [
+          "Tongkonan",
+          "Sulawesi Selatan"
+        ],
+        [
+          "Honai",
+          "Papua"
+        ],
+        [
+          "Lamin",
+          "Kalimantan Timur"
+        ]
+      ],
+      "tanyaB": [
+        "Rumah adat {a} berasal dari…"
+      ],
+      "tanyaA": [
+        "Rumah adat dari {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Tari Saman",
+          "Aceh"
+        ],
+        [
+          "Tari Piring",
+          "Sumatra Barat"
+        ],
+        [
+          "Tari Jaipong",
+          "Jawa Barat"
+        ],
+        [
+          "Tari Kecak",
+          "Bali"
+        ],
+        [
+          "Tari Pendet",
+          "Bali"
+        ],
+        [
+          "Tari Tor-Tor",
+          "Sumatra Utara"
+        ],
+        [
+          "Tari Cakalele",
+          "Maluku"
+        ],
+        [
+          "Tari Gambyong",
+          "Jawa Tengah"
+        ]
+      ],
+      "tanyaB": [
+        "{a} berasal dari…"
+      ],
+      "tanyaA": [
+        "Tarian dari {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "angklung",
+          "Jawa Barat"
+        ],
+        [
+          "sasando",
+          "Nusa Tenggara Timur"
+        ],
+        [
+          "tifa",
+          "Papua"
+        ],
+        [
+          "sape",
+          "Kalimantan Timur"
+        ],
+        [
+          "kolintang",
+          "Sulawesi Utara"
+        ]
+      ],
+      "tanyaB": [
+        "Alat musik {a} berasal dari…"
+      ],
+      "tanyaA": [
+        "Alat musik dari {b} adalah…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

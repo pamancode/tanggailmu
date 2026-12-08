@@ -1,0 +1,107 @@
+{
+  "judul": "Cuaca",
+  "ikon": "🌦️",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨das Wetter⁩, ⁨der Regen⁩, ⁨die Sonne⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"cuaca\" dalam bahasa Jerman",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jerman"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🌦️ Cuaca",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": é dibaca seperti \"enak\", e seperti \"emas\". kh = h kasar dari tenggorokan (seperti \"akhir\"). sy = \"sy\" seperti \"syarat\". ü = bibir dibulatkan seperti mau bilang \"u\" tetapi lidah bilang \"i\"; ö = bibir bulat sambil bilang \"e\". Huruf ganda (aa, ii, éé) dibaca panjang. r di akhir kata hampir tidak terdengar."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "das Wetter",
+      "baca": "das veta",
+      "arti": "cuaca",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "der Regen",
+      "baca": "dér regen",
+      "arti": "hujan",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "die Sonne",
+      "baca": "dii zone",
+      "arti": "matahari",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "die Wolke",
+      "baca": "dii volke",
+      "arti": "awan",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "der Wind",
+      "baca": "dér vint",
+      "arti": "angin",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "der Schnee",
+      "baca": "dér synéé",
+      "arti": "salju",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "sonnig",
+      "baca": "zonikh",
+      "arti": "cerah",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "bewölkt",
+      "baca": "bevölkt",
+      "arti": "berawan",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "der Sturm",
+      "baca": "dér syturm",
+      "arti": "badai",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "die Temperatur",
+      "baca": "dii témperatuur",
+      "arti": "suhu",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Setiap kata benda punya artikel: der (maskulin), die (feminin), das (netral). Hafalkan bersama katanya."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a2",
+      "tema": "cuaca",
+      "nama": "Jerman",
+      "lang": "de-DE"
+    }
+  ],
+  "jumlahSoal": 8
+}

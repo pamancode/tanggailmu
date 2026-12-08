@@ -1,0 +1,130 @@
+{
+  "judul": "Unsur Berita (5W + 1H)",
+  "ikon": "📰",
+  "menit": 5,
+  "ringkasan": "Berita menjawab apa, siapa, kapan, di mana, mengapa, dan bagaimana.",
+  "tujuan": [
+    "Menemukan unsur apa, siapa, kapan, di mana, mengapa, bagaimana dalam berita"
+  ],
+  "langkah": [
+    {
+      "jenis": "contoh",
+      "judul": "Contoh berita",
+      "isi": "Pada hari Sabtu, 12 Oktober 2026, siswa SD Melati menanam 100 pohon di tepi Sungai Ciliwung. Kegiatan ini dilakukan karena tepi sungai mulai longsor. Siswa menanam bibit trembesi dibantu warga dan petugas kebersihan."
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Unsur berita (ADIKSIMBA)",
+      "butir": [
+        "Apa: menanam 100 pohon",
+        "Di mana: tepi Sungai Ciliwung",
+        "Kapan: Sabtu, 12 Oktober 2026",
+        "Siapa: siswa SD Melati",
+        "Mengapa: tepi sungai mulai longsor",
+        "Bagaimana: menanam bibit trembesi dibantu warga"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Pada contoh berita, kegiatan dilakukan karena…",
+      "pilihan": [
+        "tepi sungai mulai longsor",
+        "ada lomba",
+        "hari libur",
+        "sungai banjir besar"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Berita menjawab apa, siapa, kapan, di mana, mengapa, dan bagaimana."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Apa kegiatannya?",
+          "menanam 100 pohon"
+        ],
+        [
+          "Di mana kegiatannya?",
+          "tepi Sungai Ciliwung"
+        ],
+        [
+          "Kapan kegiatannya?",
+          "Sabtu, 12 Oktober 2026"
+        ],
+        [
+          "Siapa yang melakukannya?",
+          "siswa SD Melati"
+        ],
+        [
+          "Mengapa kegiatan dilakukan?",
+          "tepi sungai mulai longsor"
+        ],
+        [
+          "Bagaimana kegiatannya?",
+          "menanam bibit trembesi dibantu warga"
+        ]
+      ],
+      "tanyaB": [
+        "Berita penanaman pohon: {a}"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Kapan",
+          "waktu kejadian"
+        ],
+        [
+          "Di mana",
+          "tempat kejadian"
+        ],
+        [
+          "Siapa",
+          "pelaku atau tokoh"
+        ],
+        [
+          "Mengapa",
+          "sebab atau alasan"
+        ],
+        [
+          "Bagaimana",
+          "cara atau proses kejadian"
+        ],
+        [
+          "Apa",
+          "peristiwa yang terjadi"
+        ]
+      ],
+      "tanyaB": [
+        "Pertanyaan \"{a}\" dalam berita menanyakan…"
+      ],
+      "tanyaA": [
+        "Kata tanya untuk menanyakan {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "teks berita",
+      "benar": [
+        "Berita berisi peristiwa yang benar-benar terjadi.",
+        "Berita menjawab pertanyaan apa, siapa, kapan, di mana, mengapa, dan bagaimana.",
+        "Unsur \"kapan\" menunjukkan waktu kejadian.",
+        "Unsur \"di mana\" menunjukkan tempat kejadian.",
+        "Berita disampaikan secara jelas dan tidak memihak."
+      ],
+      "salah": [
+        "Berita berisi cerita khayalan.",
+        "Unsur \"siapa\" menunjukkan tempat kejadian.",
+        "Unsur \"mengapa\" menunjukkan waktu kejadian.",
+        "Berita harus berbentuk puisi.",
+        "Berita tidak perlu menyebutkan waktu kejadian."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

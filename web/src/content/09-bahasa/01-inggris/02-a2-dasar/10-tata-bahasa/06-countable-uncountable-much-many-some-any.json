@@ -1,0 +1,68 @@
+{
+  "judul": "Countable & uncountable: much, many, some, any",
+  "ikon": "🧩",
+  "menit": 9,
+  "ringkasan": "many untuk benda bisa dihitung, much untuk tidak bisa dihitung (water, money)…",
+  "tujuan": [
+    "Memahami: Countable & uncountable: much, many, some, any",
+    "Menjawab 3 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "many untuk benda bisa dihitung, much untuk tidak bisa dihitung (water, money). some di kalimat positif, any di kalimat negatif/tanya."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "How many eggs? How much sugar?\nI have some friends. I don't have any money."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "How ___ water do you drink every day?",
+      "pilihan": [
+        "much",
+        "many",
+        "a few",
+        "lot"
+      ],
+      "jawaban": 0,
+      "penjelasan": "many untuk benda bisa dihitung, much untuk tidak bisa dihitung (water, money). some di kalimat positif, any di kalimat negatif/tanya.",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "There aren't ___ chairs in the room.",
+      "pilihan": [
+        "any",
+        "some",
+        "much",
+        "a"
+      ],
+      "jawaban": 0,
+      "penjelasan": "many untuk benda bisa dihitung, much untuk tidak bisa dihitung (water, money). some di kalimat positif, any di kalimat negatif/tanya.",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "How ___ students are in your class?",
+      "pilihan": [
+        "many",
+        "much",
+        "any",
+        "lot of"
+      ],
+      "jawaban": 0,
+      "penjelasan": "many untuk benda bisa dihitung, much untuk tidak bisa dihitung (water, money). some di kalimat positif, any di kalimat negatif/tanya.",
+      "tanpaSuara": true
+    }
+  ]
+}

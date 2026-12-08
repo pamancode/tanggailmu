@@ -1,0 +1,26 @@
+{
+  "menit": 7,
+  "latihan": [],
+  "jumlahSoal": 8,
+  "judul": "Belanja Cerdas",
+  "ikon": "🛒",
+  "ringkasan": "Diskon, kenaikan harga, cicilan.",
+  "langkah": [
+    {
+      "jenis": "contoh",
+      "judul": "Diskon 30% + harga Rp400.000",
+      "isi": "Potongan Rp120.000 → bayar Rp280.000"
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "persen"
+    },
+    {
+      "jenis": "anggaran"
+    }
+  ],
+  "tujuan": [
+    "Menghitung diskon dan cicilan dengan cepat"
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "judul": "Salam & Perkenalan",
+  "ikon": "👋",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨Hallo⁩, ⁨Guten Morgen⁩, ⁨Guten Tag⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"salam & perkenalan\" dalam bahasa Jerman",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jerman"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "👋 Salam & Perkenalan",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": é dibaca seperti \"enak\", e seperti \"emas\". kh = h kasar dari tenggorokan (seperti \"akhir\"). sy = \"sy\" seperti \"syarat\". ü = bibir dibulatkan seperti mau bilang \"u\" tetapi lidah bilang \"i\"; ö = bibir bulat sambil bilang \"e\". Huruf ganda (aa, ii, éé) dibaca panjang. r di akhir kata hampir tidak terdengar."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "Hallo",
+      "baca": "halo",
+      "arti": "halo",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "Guten Morgen",
+      "baca": "guuten morgen",
+      "arti": "selamat pagi",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "Guten Tag",
+      "baca": "guuten taak",
+      "arti": "halo / selamat siang (sopan)",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "Guten Abend",
+      "baca": "guuten aabent",
+      "arti": "selamat sore/malam (sapaan)",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "Danke",
+      "baca": "dangke",
+      "arti": "terima kasih",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "Bitte",
+      "baca": "bite",
+      "arti": "sama-sama",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "Entschuldigung",
+      "baca": "éntsyuldigung",
+      "arti": "maaf",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "Auf Wiedersehen",
+      "baca": "auf viidazéén",
+      "arti": "sampai jumpa",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "Ich heiße ...",
+      "baca": "ikh haise ...",
+      "arti": "nama saya ...",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "Wie geht es Ihnen?",
+      "baca": "vii géét és iinen?",
+      "arti": "apa kabar?",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Setiap kata benda punya artikel: der (maskulin), die (feminin), das (netral). Hafalkan bersama katanya."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "salam",
+      "nama": "Jerman",
+      "lang": "de-DE"
+    }
+  ],
+  "jumlahSoal": 8
+}

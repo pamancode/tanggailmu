@@ -1,0 +1,143 @@
+{
+  "menit": 7,
+  "latihan": [],
+  "jumlahSoal": 10,
+  "judul": "Genetika",
+  "ikon": "🧬",
+  "ringkasan": "DNA, gen, pembelahan sel.",
+  "langkah": [
+    {
+      "jenis": "teks",
+      "isi": "Gen adalah bagian DNA yang membawa sifat keturunan. Gen tersusun dalam kromosom."
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Pembelahan sel",
+      "butir": [
+        "Mitosis: menghasilkan 2 sel identik (pertumbuhan)",
+        "Meiosis: menghasilkan 4 sel kelamin dengan setengah kromosom"
+      ]
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "genetika"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "gen",
+          "unit pewarisan sifat yang terletak pada kromosom"
+        ],
+        [
+          "alel",
+          "bentuk alternatif dari satu gen"
+        ],
+        [
+          "genotipe",
+          "susunan gen suatu individu"
+        ],
+        [
+          "fenotipe",
+          "sifat yang tampak dari luar"
+        ],
+        [
+          "homozigot",
+          "pasangan alel yang sama (misal AA atau aa)"
+        ],
+        [
+          "heterozigot",
+          "pasangan alel yang berbeda (misal Aa)"
+        ],
+        [
+          "mutasi",
+          "perubahan materi genetik"
+        ]
+      ],
+      "tanyaB": [
+        "{a} adalah…"
+      ],
+      "tanyaA": [
+        "Istilah untuk {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Perbandingan fenotipe keturunan Aa × Aa (dominan penuh)",
+          "3 : 1"
+        ],
+        [
+          "Perbandingan genotipe keturunan Aa × Aa (AA : Aa : aa)",
+          "1 : 2 : 1"
+        ],
+        [
+          "Perbandingan fenotipe keturunan AaBb × AaBb (dominan penuh)",
+          "9 : 3 : 3 : 1"
+        ],
+        [
+          "Perbandingan fenotipe keturunan Aa × aa",
+          "1 : 1"
+        ]
+      ],
+      "tanyaB": [
+        "{a} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "AA × aa",
+          "semua Aa"
+        ],
+        [
+          "AA × AA",
+          "semua AA"
+        ],
+        [
+          "aa × aa",
+          "semua aa"
+        ],
+        [
+          "Aa × aa",
+          "Aa dan aa"
+        ],
+        [
+          "AA × Aa",
+          "AA dan Aa"
+        ]
+      ],
+      "tanyaB": [
+        "Genotipe keturunan dari persilangan {a} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "genetika",
+      "benar": [
+        "Manusia memiliki 46 kromosom di sel tubuhnya.",
+        "Sel kelamin manusia memiliki 23 kromosom.",
+        "DNA berbentuk heliks ganda.",
+        "Mendel disebut Bapak Genetika.",
+        "Basa adenin berpasangan dengan timin pada DNA.",
+        "Laki-laki memiliki kromosom kelamin XY."
+      ],
+      "salah": [
+        "Manusia memiliki 23 kromosom di sel tubuhnya.",
+        "Adenin berpasangan dengan guanin pada DNA.",
+        "Perempuan memiliki kromosom kelamin XY.",
+        "DNA berbentuk rantai tunggal lurus.",
+        "Darwin disebut Bapak Genetika.",
+        "Sel kelamin manusia memiliki 46 kromosom."
+      ]
+    }
+  ],
+  "tujuan": [
+    "Menjelaskan gen, DNA, kromosom",
+    "Membedakan mitosis dan meiosis"
+  ]
+}

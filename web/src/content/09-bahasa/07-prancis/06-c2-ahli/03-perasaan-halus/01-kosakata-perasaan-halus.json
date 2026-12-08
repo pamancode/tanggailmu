@@ -1,0 +1,107 @@
+{
+  "judul": "Perasaan yang Halus",
+  "ikon": "🎐",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨la nostalgie⁩, ⁨le doute⁩, ⁨l'admiration⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"perasaan yang halus\" dalam bahasa Prancis",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Prancis"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🎐 Perasaan yang Halus",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": ang/ong/eng = bunyi sengau lewat hidung (g hampir tidak terdengar). zh = seperti \"s\" pada kata Inggris \"measure\". ü = bibir dibulatkan sambil bilang \"i\"; ö = bibir bulat sambil bilang \"e\". r diucapkan di tenggorokan, seperti berkumur pelan. é seperti \"enak\", e seperti \"emas\". Huruf terakhir kata Prancis sering tidak dibaca."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la nostalgie",
+      "baca": "la nostalzhi",
+      "arti": "nostalgia",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le doute",
+      "baca": "le dut",
+      "arti": "keraguan",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "l'admiration",
+      "baca": "ladmirasyong",
+      "arti": "kekaguman",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le regret",
+      "baca": "le regré",
+      "arti": "penyesalan",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la gratitude",
+      "baca": "la gratitüd",
+      "arti": "rasa syukur",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la honte",
+      "baca": "la ongt",
+      "arti": "rasa malu",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la jalousie",
+      "baca": "la zhaluzi",
+      "arti": "kecemburuan",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le soulagement",
+      "baca": "le sulazhmang",
+      "arti": "kelegaan",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le désespoir",
+      "baca": "le dézéspwar",
+      "arti": "keputusasaan",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "l'humilité",
+      "baca": "lümilité",
+      "arti": "kerendahan hati",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Huruf terakhir kata Prancis sering tidak dibaca: \"petit\" dibaca \"peti\"."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "c2",
+      "tema": "perasaan-halus",
+      "nama": "Prancis",
+      "lang": "fr-FR"
+    }
+  ],
+  "jumlahSoal": 8
+}

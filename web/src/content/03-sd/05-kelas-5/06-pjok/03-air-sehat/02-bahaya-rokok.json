@@ -1,0 +1,158 @@
+{
+  "judul": "Bahaya Rokok dan Minuman Keras",
+  "ikon": "🚭",
+  "menit": 6,
+  "ringkasan": "Rokok mengandung zat berbahaya seperti nikotin, tar, dan karbon monoksida.",
+  "tujuan": [
+    "Menyebutkan zat berbahaya dalam rokok",
+    "Menolak ajakan merokok"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Zat berbahaya dalam rokok",
+      "butir": [
+        "Nikotin: membuat kecanduan",
+        "Tar: menempel di paru-paru dan dapat memicu kanker",
+        "Karbon monoksida: mengurangi kemampuan darah mengangkut oksigen"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Cara menolak",
+      "butir": [
+        "Katakan \"tidak\" dengan tegas",
+        "Jauhi teman yang mengajak",
+        "Ceritakan kepada orang tua atau guru"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "Perokok pasif (orang yang menghirup asap rokok orang lain) juga terkena bahayanya."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Zat dalam rokok yang membuat kecanduan adalah…",
+      "pilihan": [
+        "nikotin",
+        "tar",
+        "oksigen",
+        "vitamin"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Rokok mengandung zat berbahaya seperti nikotin, tar, dan karbon monoksida."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "nikotin",
+          "membuat kecanduan"
+        ],
+        [
+          "tar",
+          "menempel di paru-paru dan dapat memicu kanker"
+        ],
+        [
+          "karbon monoksida",
+          "mengurangi kemampuan darah mengangkut oksigen"
+        ]
+      ],
+      "tanyaB": [
+        "Zat {a} dalam rokok…"
+      ],
+      "tanyaA": [
+        "Zat dalam rokok yang {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "menolak rokok",
+      "benar": [
+        "Menolak dengan tegas saat ditawari rokok.",
+        "Menjauhi asap rokok.",
+        "Bercerita kepada orang tua jika dipaksa merokok.",
+        "Memilih kegiatan positif seperti olahraga.",
+        "Mengingatkan dengan sopan agar tidak merokok di dekat anak-anak."
+      ],
+      "salah": [
+        "Mencoba rokok karena penasaran.",
+        "Merokok agar dianggap keren.",
+        "Menyimpan rokok milik teman.",
+        "Membeli rokok dengan uang jajan.",
+        "Mengikuti ajakan teman merokok diam-diam."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Menolak dengan tegas saat ditawari rokok.",
+          "sikap yang baik"
+        ],
+        [
+          "Menjauhi asap rokok.",
+          "sikap yang baik"
+        ],
+        [
+          "Bercerita kepada orang tua jika dipaksa merokok.",
+          "sikap yang baik"
+        ],
+        [
+          "Memilih kegiatan positif seperti olahraga.",
+          "sikap yang baik"
+        ],
+        [
+          "Mengingatkan dengan sopan agar tidak merokok di dekat anak-anak.",
+          "sikap yang baik"
+        ],
+        [
+          "Mencoba rokok karena penasaran.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Merokok agar dianggap keren.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Menyimpan rokok milik teman.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Membeli rokok dengan uang jajan.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Mengikuti ajakan teman merokok diam-diam.",
+          "sikap yang tidak baik"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" termasuk…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "bahaya rokok",
+      "benar": [
+        "Rokok mengandung nikotin yang membuat kecanduan.",
+        "Asap rokok membahayakan orang di sekitarnya.",
+        "Perokok pasif ikut terkena bahaya asap rokok.",
+        "Merokok dapat merusak paru-paru.",
+        "Tar dalam rokok dapat memicu kanker."
+      ],
+      "salah": [
+        "Rokok menyehatkan paru-paru.",
+        "Asap rokok tidak berbahaya bagi orang di sekitar.",
+        "Nikotin adalah vitamin untuk tubuh.",
+        "Merokok membuat jantung lebih kuat.",
+        "Anak-anak boleh merokok asal sedikit."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

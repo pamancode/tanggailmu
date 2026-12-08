@@ -1,0 +1,107 @@
+{
+  "judul": "Kegiatan & Waktu",
+  "ikon": "⏰",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨heute⁩, ⁨morgen⁩, ⁨gestern⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"kegiatan & waktu\" dalam bahasa Jerman",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jerman"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "⏰ Kegiatan & Waktu",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": é dibaca seperti \"enak\", e seperti \"emas\". kh = h kasar dari tenggorokan (seperti \"akhir\"). sy = \"sy\" seperti \"syarat\". ü = bibir dibulatkan seperti mau bilang \"u\" tetapi lidah bilang \"i\"; ö = bibir bulat sambil bilang \"e\". Huruf ganda (aa, ii, éé) dibaca panjang. r di akhir kata hampir tidak terdengar."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "heute",
+      "baca": "hoite",
+      "arti": "hari ini",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "morgen",
+      "baca": "morgen",
+      "arti": "besok",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "gestern",
+      "baca": "gestern",
+      "arti": "kemarin",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "arbeiten",
+      "baca": "arbaiten",
+      "arti": "bekerja",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "lernen",
+      "baca": "lernen",
+      "arti": "belajar",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "schlafen",
+      "baca": "sylafen",
+      "arti": "tidur",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "gehen",
+      "baca": "gééen",
+      "arti": "pergi (berjalan kaki)",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "fahren",
+      "baca": "faaren",
+      "arti": "pergi (berkendara)",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "das Wochenende",
+      "baca": "das vokhenende",
+      "arti": "akhir pekan",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "jeden Tag",
+      "baca": "yeden taak",
+      "arti": "setiap hari",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Kata benda dalam bahasa Jerman selalu diawali huruf kapital."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a2",
+      "tema": "kegiatan",
+      "nama": "Jerman",
+      "lang": "de-DE"
+    }
+  ],
+  "jumlahSoal": 8
+}

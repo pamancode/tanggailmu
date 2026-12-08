@@ -1,0 +1,141 @@
+{
+  "judul": "Masa Pubertas",
+  "ikon": "🧒",
+  "menit": 6,
+  "ringkasan": "Pubertas adalah masa peralihan dari anak-anak menuju dewasa.",
+  "tujuan": [
+    "Menyebutkan ciri umum masa pubertas",
+    "Menjaga kebersihan diri saat pubertas"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Pubertas",
+      "isi": "Pubertas biasanya terjadi pada usia sekitar 10–15 tahun. Tubuh mulai berubah karena pengaruh hormon. Waktu mulainya bisa berbeda-beda pada setiap anak, dan itu normal."
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Ciri umum",
+      "butir": [
+        "Tubuh bertambah tinggi dengan cepat",
+        "Kulit lebih berminyak dan mungkin berjerawat",
+        "Keringat bertambah",
+        "Suara anak laki-laki menjadi lebih berat",
+        "Perasaan lebih mudah berubah"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Menjaga diri",
+      "butir": [
+        "Mandi teratur dua kali sehari",
+        "Mengganti pakaian dalam setiap hari",
+        "Makan bergizi dan tidur cukup",
+        "Bercerita kepada orang tua atau guru jika bingung"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Masa peralihan dari anak-anak menuju dewasa disebut…",
+      "pilihan": [
+        "pubertas",
+        "balita",
+        "lansia",
+        "metamorfosis"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Pubertas adalah masa peralihan dari anak-anak menuju dewasa."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "pernyataan",
+      "topik": "masa pubertas",
+      "benar": [
+        "Pubertas adalah masa peralihan dari anak-anak menuju dewasa.",
+        "Waktu pubertas setiap anak bisa berbeda.",
+        "Saat pubertas, tubuh bertambah tinggi dengan cepat.",
+        "Kulit dapat lebih berminyak saat pubertas.",
+        "Menjaga kebersihan diri penting saat pubertas.",
+        "Perubahan saat pubertas dipengaruhi hormon."
+      ],
+      "salah": [
+        "Pubertas hanya dialami orang lanjut usia.",
+        "Semua anak pasti mulai pubertas pada hari yang sama.",
+        "Saat pubertas, tubuh berhenti tumbuh.",
+        "Saat pubertas, tidak perlu mandi.",
+        "Pubertas adalah penyakit menular.",
+        "Merasa bingung saat pubertas tidak boleh diceritakan kepada siapa pun."
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "menjaga diri saat pubertas",
+      "benar": [
+        "Mandi teratur dua kali sehari.",
+        "Mengganti pakaian dalam setiap hari.",
+        "Makan makanan bergizi.",
+        "Tidur cukup.",
+        "Bercerita kepada orang tua jika ada yang membingungkan."
+      ],
+      "salah": [
+        "Jarang mandi.",
+        "Memakai pakaian dalam yang sama berhari-hari.",
+        "Mengejek perubahan tubuh teman.",
+        "Begadang setiap malam.",
+        "Mencari jawaban dari sumber yang tidak jelas tanpa bertanya orang tua."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Mandi teratur dua kali sehari.",
+          "sikap yang baik"
+        ],
+        [
+          "Mengganti pakaian dalam setiap hari.",
+          "sikap yang baik"
+        ],
+        [
+          "Makan makanan bergizi.",
+          "sikap yang baik"
+        ],
+        [
+          "Tidur cukup.",
+          "sikap yang baik"
+        ],
+        [
+          "Bercerita kepada orang tua jika ada yang membingungkan.",
+          "sikap yang baik"
+        ],
+        [
+          "Jarang mandi.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Memakai pakaian dalam yang sama berhari-hari.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Mengejek perubahan tubuh teman.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Begadang setiap malam.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Mencari jawaban dari sumber yang tidak jelas tanpa bertanya orang tua.",
+          "sikap yang tidak baik"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" termasuk…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

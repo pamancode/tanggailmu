@@ -1,0 +1,107 @@
+{
+  "judul": "Cuaca",
+  "ikon": "🌦️",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨le temps⁩, ⁨la pluie⁩, ⁨le soleil⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"cuaca\" dalam bahasa Prancis",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Prancis"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🌦️ Cuaca",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": ang/ong/eng = bunyi sengau lewat hidung (g hampir tidak terdengar). zh = seperti \"s\" pada kata Inggris \"measure\". ü = bibir dibulatkan sambil bilang \"i\"; ö = bibir bulat sambil bilang \"e\". r diucapkan di tenggorokan, seperti berkumur pelan. é seperti \"enak\", e seperti \"emas\". Huruf terakhir kata Prancis sering tidak dibaca."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le temps",
+      "baca": "le tang",
+      "arti": "cuaca",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la pluie",
+      "baca": "la plwi",
+      "arti": "hujan",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le soleil",
+      "baca": "le soléy",
+      "arti": "matahari",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le nuage",
+      "baca": "le nwazh",
+      "arti": "awan",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le vent",
+      "baca": "le vang",
+      "arti": "angin",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la neige",
+      "baca": "la nézh",
+      "arti": "salju",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ensoleillé",
+      "baca": "angsoléyé",
+      "arti": "cerah",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "nuageux",
+      "baca": "nwazhö",
+      "arti": "berawan",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la tempête",
+      "baca": "la tangpét",
+      "arti": "badai",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la température",
+      "baca": "la tangpératür",
+      "arti": "suhu",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Huruf terakhir kata Prancis sering tidak dibaca: \"petit\" dibaca \"peti\"."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a2",
+      "tema": "cuaca",
+      "nama": "Prancis",
+      "lang": "fr-FR"
+    }
+  ],
+  "jumlahSoal": 8
+}

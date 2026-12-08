@@ -1,0 +1,103 @@
+{
+  "judul": "Alam & Lingkungan",
+  "ikon": "🌿",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨산⁩, ⁨바다⁩, ⁨강⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"alam & lingkungan\" dalam bahasa Korea",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Korea"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🌿 Alam & Lingkungan",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "산",
+      "baca": "san",
+      "arti": "gunung",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "바다",
+      "baca": "bada",
+      "arti": "laut",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "강",
+      "baca": "gang",
+      "arti": "sungai",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "숲",
+      "baca": "sup",
+      "arti": "hutan",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "해변",
+      "baca": "haebyeon",
+      "arti": "pantai",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "나무",
+      "baca": "namu",
+      "arti": "pohon",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "꽃",
+      "baca": "kkot",
+      "arti": "bunga",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "쓰레기",
+      "baca": "sseuregi",
+      "arti": "sampah",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "오염",
+      "baca": "oyeom",
+      "arti": "polusi",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "재활용하다",
+      "baca": "jaehwaryonghada",
+      "arti": "mendaur ulang",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Akhiran -요 membuat kalimat sopan."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "b1",
+      "tema": "alam",
+      "nama": "Korea",
+      "lang": "ko-KR"
+    }
+  ],
+  "jumlahSoal": 8
+}

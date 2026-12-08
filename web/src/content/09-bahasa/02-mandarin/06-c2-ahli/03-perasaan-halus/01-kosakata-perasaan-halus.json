@@ -1,0 +1,96 @@
+{
+  "judul": "Perasaan yang Halus",
+  "ikon": "🎐",
+  "menit": 8,
+  "ringkasan": "9 kata & frasa: ⁨怀旧⁩, ⁨怀疑⁩, ⁨钦佩⁩, …",
+  "tujuan": [
+    "Mengenal 9 kata & frasa bertema \"perasaan yang halus\" dalam bahasa Mandarin",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Mandarin"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🎐 Perasaan yang Halus",
+      "isi": "Di pelajaran ini ada 9 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "怀旧",
+      "baca": "huáijiù",
+      "arti": "nostalgia",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "怀疑",
+      "baca": "huáiyí",
+      "arti": "keraguan",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "钦佩",
+      "baca": "qīnpèi",
+      "arti": "kekaguman",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "后悔",
+      "baca": "hòuhuǐ",
+      "arti": "penyesalan",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "感激",
+      "baca": "gǎnjī",
+      "arti": "rasa syukur",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "羞耻",
+      "baca": "xiūchǐ",
+      "arti": "rasa malu",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "嫉妒",
+      "baca": "jídù",
+      "arti": "kecemburuan",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "宽慰",
+      "baca": "kuānwèi",
+      "arti": "kelegaan",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "绝望",
+      "baca": "juéwàng",
+      "arti": "keputusasaan",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Mandarin punya 4 nada. Nada mengubah arti: mā (ibu), mǎ (kuda)."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "c2",
+      "tema": "perasaan-halus",
+      "nama": "Mandarin",
+      "lang": "zh-CN"
+    }
+  ],
+  "jumlahSoal": 8
+}

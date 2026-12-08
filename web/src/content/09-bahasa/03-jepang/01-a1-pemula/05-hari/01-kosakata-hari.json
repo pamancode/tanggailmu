@@ -1,0 +1,110 @@
+{
+  "judul": "Hari & Waktu",
+  "ikon": "📅",
+  "menit": 8,
+  "ringkasan": "11 kata & frasa: ⁨月曜日⁩, ⁨火曜日⁩, ⁨水曜日⁩, …",
+  "tujuan": [
+    "Mengenal 11 kata & frasa bertema \"hari & waktu\" dalam bahasa Jepang",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jepang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "📅 Hari & Waktu",
+      "isi": "Di pelajaran ini ada 11 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "月曜日",
+      "baca": "getsuyōbi",
+      "arti": "Senin",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "火曜日",
+      "baca": "kayōbi",
+      "arti": "Selasa",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "水曜日",
+      "baca": "suiyōbi",
+      "arti": "Rabu",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "木曜日",
+      "baca": "mokuyōbi",
+      "arti": "Kamis",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "金曜日",
+      "baca": "kin'yōbi",
+      "arti": "Jumat",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "土曜日",
+      "baca": "doyōbi",
+      "arti": "Sabtu",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "日曜日",
+      "baca": "nichiyōbi",
+      "arti": "hari Minggu",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "朝",
+      "baca": "asa",
+      "arti": "pagi",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "夜",
+      "baca": "yoru",
+      "arti": "malam",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "週",
+      "baca": "shū",
+      "arti": "minggu (7 hari)",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "時間",
+      "baca": "jikan",
+      "arti": "jam (60 menit)",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Kuasai hiragana dulu (46 huruf), lalu katakana, baru kanji."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "hari",
+      "nama": "Jepang",
+      "lang": "ja-JP"
+    }
+  ],
+  "jumlahSoal": 8
+}

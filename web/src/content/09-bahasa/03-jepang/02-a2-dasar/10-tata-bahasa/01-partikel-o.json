@@ -1,0 +1,42 @@
+{
+  "judul": "Partikel を (o)",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "を menandai objek langsung kata kerja.",
+  "tujuan": [
+    "Memahami: Partikel を (o)",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "を menandai objek langsung kata kerja."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "パンを たべます。= (Saya) makan roti."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Minum teh\" = おちゃ___ のみます。",
+      "pilihan": [
+        "を",
+        "は",
+        "に",
+        "が"
+      ],
+      "jawaban": 0,
+      "penjelasan": "を menandai objek langsung kata kerja.",
+      "tanpaSuara": true
+    }
+  ]
+}

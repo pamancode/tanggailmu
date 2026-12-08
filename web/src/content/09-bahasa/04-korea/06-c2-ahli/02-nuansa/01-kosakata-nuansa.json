@@ -1,0 +1,89 @@
+{
+  "judul": "Nuansa & Budaya Bahasa",
+  "ikon": "🎭",
+  "menit": 8,
+  "ringkasan": "8 kata & frasa: ⁨한⁩, ⁨정⁩, ⁨눈치⁩, …",
+  "tujuan": [
+    "Mengenal 8 kata & frasa bertema \"nuansa & budaya bahasa\" dalam bahasa Korea",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Korea"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🎭 Nuansa & Budaya Bahasa",
+      "isi": "Di pelajaran ini ada 8 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "한",
+      "baca": "han",
+      "arti": "perasaan sedih mendalam (khas Korea)",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "정",
+      "baca": "jeong",
+      "arti": "rasa kebersamaan hangat",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "눈치",
+      "baca": "nunchi",
+      "arti": "peka membaca suasana",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "체면",
+      "baca": "chemyeon",
+      "arti": "harga diri",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "반말",
+      "baca": "banmal",
+      "arti": "bahasa santai",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "존댓말",
+      "baca": "jondaenmal",
+      "arti": "bahasa sopan",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "농담",
+      "baca": "nongdam",
+      "arti": "bercanda",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "비유",
+      "baca": "biyu",
+      "arti": "ungkapan kiasan",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Akhiran -요 membuat kalimat sopan."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "c2",
+      "tema": "nuansa",
+      "nama": "Korea",
+      "lang": "ko-KR"
+    }
+  ],
+  "jumlahSoal": 8
+}

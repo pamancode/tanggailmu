@@ -1,0 +1,103 @@
+{
+  "judul": "Teknologi Sehari-hari",
+  "ikon": "💻",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨حاسوب⁩, ⁨هاتف محمول⁩, ⁨كلمة المرور⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"teknologi sehari-hari\" dalam bahasa Arab",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Arab"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "💻 Teknologi Sehari-hari",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "حاسوب",
+      "baca": "ḥāsūb",
+      "arti": "komputer",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "هاتف محمول",
+      "baca": "hātif maḥmūl",
+      "arti": "ponsel",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "كلمة المرور",
+      "baca": "kalimat al-murūr",
+      "arti": "kata sandi",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "حمّل",
+      "baca": "ḥammala",
+      "arti": "mengunduh",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "شاشة",
+      "baca": "shāshah",
+      "arti": "layar",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "رسالة",
+      "baca": "risālah",
+      "arti": "pesan",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "تطبيق",
+      "baca": "taṭbīq",
+      "arti": "aplikasi",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "أرسل",
+      "baca": "arsala",
+      "arti": "mengirim",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "حفظ",
+      "baca": "ḥafiẓa",
+      "arti": "menyimpan",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "الإنترنت",
+      "baca": "al-intarnit",
+      "arti": "internet",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Bahasa Arab ditulis dari kanan ke kiri."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "b1",
+      "tema": "teknologi",
+      "nama": "Arab",
+      "lang": "ar-SA"
+    }
+  ],
+  "jumlahSoal": 8
+}

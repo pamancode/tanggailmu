@@ -1,0 +1,43 @@
+{
+  "judul": "Membaca Piktogram",
+  "ikon": "📊",
+  "menit": 5,
+  "ringkasan": "Piktogram menyajikan data memakai gambar.",
+  "tujuan": [
+    "Membaca data dari piktogram",
+    "Menentukan yang terbanyak dan tersedikit"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Apa itu piktogram?",
+      "isi": "Piktogram adalah cara menyajikan data dengan gambar. Satu gambar mewakili satu benda (atau jumlah tertentu)."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Buah kesukaan kelas 2",
+      "isi": "Apel: 🍎🍎🍎🍎\nJeruk: 🍊🍊🍊🍊🍊🍊\nPisang: 🍌🍌\nBuah paling disukai: jeruk (6 anak)."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Dari contoh, berapa anak yang suka apel?",
+      "pilihan": [
+        "4",
+        "6",
+        "2",
+        "12"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Piktogram menyajikan data memakai gambar."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "data",
+      "maks": 8
+    }
+  ],
+  "jumlahSoal": 6
+}

@@ -1,0 +1,103 @@
+{
+  "judul": "Berpendapat",
+  "ikon": "🗣️",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨わたしは…とおもいます⁩, ⁨さんせい⁩, ⁨はんたい⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"berpendapat\" dalam bahasa Jepang",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jepang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🗣️ Berpendapat",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "わたしは…とおもいます",
+      "baca": "watashi wa … to omoimasu",
+      "arti": "menurut saya",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "さんせい",
+      "baca": "sansei",
+      "arti": "setuju",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "はんたい",
+      "baca": "hantai",
+      "arti": "tidak setuju",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "まず",
+      "baca": "mazu",
+      "arti": "pertama",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "つぎに",
+      "baca": "tsugi ni",
+      "arti": "selanjutnya",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "しかし",
+      "baca": "shikashi",
+      "arti": "tetapi",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "そのため",
+      "baca": "sono tame",
+      "arti": "oleh karena itu",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "たとえば",
+      "baca": "tatoeba",
+      "arti": "misalnya",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "つまり",
+      "baca": "tsumari",
+      "arti": "singkatnya",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "いけん",
+      "baca": "iken",
+      "arti": "pendapat",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Kuasai hiragana dulu (46 huruf), lalu katakana, baru kanji."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "b2",
+      "tema": "opini",
+      "nama": "Jepang",
+      "lang": "ja-JP"
+    }
+  ],
+  "jumlahSoal": 8
+}

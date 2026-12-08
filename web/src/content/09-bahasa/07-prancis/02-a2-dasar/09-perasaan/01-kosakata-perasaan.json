@@ -1,0 +1,107 @@
+{
+  "judul": "Perasaan",
+  "ikon": "😊",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨heureux⁩, ⁨triste⁩, ⁨fâché⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"perasaan\" dalam bahasa Prancis",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Prancis"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "😊 Perasaan",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": ang/ong/eng = bunyi sengau lewat hidung (g hampir tidak terdengar). zh = seperti \"s\" pada kata Inggris \"measure\". ü = bibir dibulatkan sambil bilang \"i\"; ö = bibir bulat sambil bilang \"e\". r diucapkan di tenggorokan, seperti berkumur pelan. é seperti \"enak\", e seperti \"emas\". Huruf terakhir kata Prancis sering tidak dibaca."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "heureux",
+      "baca": "örö",
+      "arti": "senang",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "triste",
+      "baca": "trist",
+      "arti": "sedih",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "fâché",
+      "baca": "fasyé",
+      "arti": "marah",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "effrayé",
+      "baca": "éfréyé",
+      "arti": "takut",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "fatigué",
+      "baca": "fatigé",
+      "arti": "lelah",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "surpris",
+      "baca": "sürpri",
+      "arti": "terkejut",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "nerveux",
+      "baca": "nérvö",
+      "arti": "gugup",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "fier",
+      "baca": "fyér",
+      "arti": "bangga",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "l'amour",
+      "baca": "lamur",
+      "arti": "cinta",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "inquiet",
+      "baca": "engkyé",
+      "arti": "khawatir",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Huruf terakhir kata Prancis sering tidak dibaca: \"petit\" dibaca \"peti\"."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a2",
+      "tema": "perasaan",
+      "nama": "Prancis",
+      "lang": "fr-FR"
+    }
+  ],
+  "jumlahSoal": 8
+}

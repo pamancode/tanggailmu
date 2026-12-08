@@ -1,0 +1,103 @@
+{
+  "judul": "Kesehatan",
+  "ikon": "🩺",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨مريض⁩, ⁨طبيب⁩, ⁨دواء⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"kesehatan\" dalam bahasa Arab",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Arab"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🩺 Kesehatan",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "مريض",
+      "baca": "marīḍ",
+      "arti": "sakit",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "طبيب",
+      "baca": "ṭabīb",
+      "arti": "dokter",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "دواء",
+      "baca": "dawāʾ",
+      "arti": "obat",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "حمى",
+      "baca": "ḥummā",
+      "arti": "demam",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "صداع",
+      "baca": "ṣudāʿ",
+      "arti": "sakit kepala",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "سعال",
+      "baca": "suʿāl",
+      "arti": "batuk",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "استراح",
+      "baca": "istarāḥa",
+      "arti": "beristirahat",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "صحي",
+      "baca": "ṣiḥḥī",
+      "arti": "sehat",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "صيدلية",
+      "baca": "ṣaydaliyyah",
+      "arti": "apotek",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "جرح",
+      "baca": "jurḥ",
+      "arti": "luka",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Bahasa Arab ditulis dari kanan ke kiri."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a2",
+      "tema": "kesehatan",
+      "nama": "Arab",
+      "lang": "ar-SA"
+    }
+  ],
+  "jumlahSoal": 8
+}

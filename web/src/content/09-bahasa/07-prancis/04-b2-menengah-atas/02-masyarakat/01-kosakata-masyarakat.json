@@ -1,0 +1,107 @@
+{
+  "judul": "Masyarakat & Berita",
+  "ikon": "📰",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨le gouvernement⁩, ⁨l'économie⁩, ⁨l'environnement⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"masyarakat & berita\" dalam bahasa Prancis",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Prancis"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "📰 Masyarakat & Berita",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": ang/ong/eng = bunyi sengau lewat hidung (g hampir tidak terdengar). zh = seperti \"s\" pada kata Inggris \"measure\". ü = bibir dibulatkan sambil bilang \"i\"; ö = bibir bulat sambil bilang \"e\". r diucapkan di tenggorokan, seperti berkumur pelan. é seperti \"enak\", e seperti \"emas\". Huruf terakhir kata Prancis sering tidak dibaca."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le gouvernement",
+      "baca": "le guvérnemang",
+      "arti": "pemerintah",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "l'économie",
+      "baca": "lékonomi",
+      "arti": "ekonomi",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "l'environnement",
+      "baca": "langvironmang",
+      "arti": "lingkungan",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "l'éducation",
+      "baca": "lédükasyong",
+      "arti": "pendidikan",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le changement climatique",
+      "baca": "le syangzhmang klimatik",
+      "arti": "perubahan iklim",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le chômage",
+      "baca": "le syomazh",
+      "arti": "pengangguran",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "les élections",
+      "baca": "lé zéléksyong",
+      "arti": "pemilihan umum",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la société",
+      "baca": "la sosyété",
+      "arti": "masyarakat",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la technologie",
+      "baca": "la téknolozhi",
+      "arti": "teknologi",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la santé",
+      "baca": "la sangté",
+      "arti": "kesehatan",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Kata benda punya jenis: le (maskulin), la (feminin)."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "b2",
+      "tema": "masyarakat",
+      "nama": "Prancis",
+      "lang": "fr-FR"
+    }
+  ],
+  "jumlahSoal": 8
+}

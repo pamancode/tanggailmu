@@ -1,0 +1,149 @@
+{
+  "judul": "Pertolongan Pertama pada Kecelakaan (P3K)",
+  "ikon": "🩹",
+  "menit": 6,
+  "ringkasan": "Pertolongan pertama pada luka ringan, mimisan, dan luka bakar ringan.",
+  "tujuan": [
+    "Menyebutkan isi kotak P3K",
+    "Melakukan pertolongan pertama sederhana"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Isi kotak P3K",
+      "butir": [
+        "Kain kasa dan plester",
+        "Cairan antiseptik",
+        "Perban",
+        "Kapas",
+        "Gunting kecil",
+        "Sarung tangan sekali pakai"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Pertolongan pertama",
+      "butir": [
+        "Luka gores: cuci dengan air bersih mengalir, beri antiseptik, tutup dengan plester",
+        "Mimisan: duduk dan condongkan badan ke depan, pencet bagian hidung yang lunak ±10 menit",
+        "Luka bakar ringan: aliri air bersih (bukan air es) selama ±20 menit; jangan dioles pasta gigi atau mentega",
+        "Terkilir: istirahatkan, kompres dingin, dan tinggikan bagian yang terkilir"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "Untuk luka berat, segera panggil orang dewasa atau petugas kesehatan."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Saat mimisan, posisi tubuh yang tepat adalah…",
+      "pilihan": [
+        "duduk dan condong ke depan",
+        "berbaring telentang",
+        "menengadah ke atas",
+        "berdiri sambil melompat"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Pertolongan pertama pada luka ringan, mimisan, dan luka bakar ringan."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "luka gores",
+          "cuci dengan air bersih, beri antiseptik, lalu tutup dengan plester"
+        ],
+        [
+          "mimisan",
+          "duduk condong ke depan dan pencet bagian hidung yang lunak"
+        ],
+        [
+          "luka bakar ringan",
+          "aliri air bersih mengalir selama sekitar 20 menit"
+        ],
+        [
+          "terkilir",
+          "istirahatkan dan kompres dingin"
+        ]
+      ],
+      "tanyaB": [
+        "Pertolongan pertama untuk {a} adalah…"
+      ],
+      "tanyaA": [
+        "Langkah \"{b}\" adalah pertolongan pertama untuk…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "kain kasa",
+          "menutup luka"
+        ],
+        [
+          "cairan antiseptik",
+          "membersihkan luka dari kuman"
+        ],
+        [
+          "perban",
+          "membalut luka"
+        ],
+        [
+          "plester",
+          "merekatkan penutup luka"
+        ],
+        [
+          "sarung tangan",
+          "melindungi penolong dari darah dan kuman"
+        ]
+      ],
+      "tanyaB": [
+        "Di kotak P3K, {a} berguna untuk…"
+      ],
+      "tanyaA": [
+        "Isi kotak P3K yang berguna untuk {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "pertolongan pertama",
+      "benar": [
+        "Luka sebaiknya dicuci dengan air bersih mengalir.",
+        "Saat mimisan, badan dicondongkan ke depan.",
+        "Luka bakar ringan didinginkan dengan air mengalir.",
+        "Kotak P3K sebaiknya ada di rumah dan sekolah.",
+        "Luka berat harus segera ditangani petugas kesehatan."
+      ],
+      "salah": [
+        "Luka bakar sebaiknya dioles pasta gigi.",
+        "Saat mimisan, kepala harus ditengadahkan ke belakang.",
+        "Luka gores dibersihkan dengan air kotor.",
+        "Luka bakar ringan dikompres dengan mentega.",
+        "Luka berat cukup didiamkan saja tanpa bantuan."
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "saat menolong orang yang terluka",
+      "benar": [
+        "Memanggil orang dewasa jika lukanya berat.",
+        "Mencuci tangan sebelum merawat luka.",
+        "Memakai sarung tangan jika ada darah.",
+        "Menenangkan teman yang terluka.",
+        "Menyimpan kotak P3K di tempat yang mudah dijangkau."
+      ],
+      "salah": [
+        "Mengoles pasta gigi pada luka bakar.",
+        "Menengadahkan kepala orang yang mimisan.",
+        "Membersihkan luka dengan air kotor.",
+        "Menertawakan teman yang terluka.",
+        "Memindahkan orang yang jatuh dari ketinggian secara sembarangan."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

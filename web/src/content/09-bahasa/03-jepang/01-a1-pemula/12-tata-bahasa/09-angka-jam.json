@@ -1,0 +1,55 @@
+{
+  "judul": "Angka & jam: ～じ, ～ふん",
+  "ikon": "🧩",
+  "menit": 8,
+  "ringkasan": "Jam = angka + じ (ji). Menit = ふん/ぷん (fun/pun). Beberapa bacaan khusus: 4じ = よ…",
+  "tujuan": [
+    "Memahami: Angka & jam: ～じ, ～ふん",
+    "Menjawab 2 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Jam = angka + じ (ji). Menit = ふん/ぷん (fun/pun). Beberapa bacaan khusus: 4じ = よじ (yoji), 7じ = しちじ (shichiji), 9じ = くじ (kuji)."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "いま 3じです。(Ima san-ji desu.) = Sekarang jam 3.\n9じ はん (ku-ji han) = jam setengah sepuluh (9.30)"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Jam 4 dibaca…",
+      "pilihan": [
+        "よじ (yoji)",
+        "しじ (shiji)",
+        "よんじ (yonji)",
+        "しちじ (shichiji)"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Jam = angka + じ (ji). Menit = ふん/ぷん (fun/pun). Beberapa bacaan khusus: 4じ = よじ (yoji), 7じ = しちじ (shichiji), 9じ = くじ (kuji).",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"はん\" (han) setelah jam artinya…",
+      "pilihan": [
+        "setengah (lewat 30 menit)",
+        "tepat",
+        "kurang 15 menit",
+        "pagi"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Jam = angka + じ (ji). Menit = ふん/ぷん (fun/pun). Beberapa bacaan khusus: 4じ = よじ (yoji), 7じ = しちじ (shichiji), 9じ = くじ (kuji).",
+      "tanpaSuara": true
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "judul": "Warna",
+  "ikon": "🎨",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨빨간색⁩, ⁨파란색⁩, ⁨노란색⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"warna\" dalam bahasa Korea",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Korea"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🎨 Warna",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "빨간색",
+      "baca": "ppalgansaek",
+      "arti": "merah",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "파란색",
+      "baca": "paransaek",
+      "arti": "biru",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "노란색",
+      "baca": "noransaek",
+      "arti": "kuning",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "초록색",
+      "baca": "choroksaek",
+      "arti": "hijau",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "흰색",
+      "baca": "huinsaek",
+      "arti": "putih",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "검은색",
+      "baca": "geomeunsaek",
+      "arti": "hitam",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "주황색",
+      "baca": "juhwangsaek",
+      "arti": "oranye",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "보라색",
+      "baca": "borasaek",
+      "arti": "ungu",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "갈색",
+      "baca": "galsaek",
+      "arti": "cokelat",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "회색",
+      "baca": "hoesaek",
+      "arti": "abu-abu",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Akhiran -요 membuat kalimat sopan."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "warna",
+      "nama": "Korea",
+      "lang": "ko-KR"
+    }
+  ],
+  "jumlahSoal": 8
+}

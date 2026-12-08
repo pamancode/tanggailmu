@@ -1,0 +1,104 @@
+{
+  "fakta": [
+    {
+      "kelompok": "otomotif",
+      "tanya": "Urutan langkah mesin 4 tak adalah…",
+      "jawab": "Hisap – kompresi – usaha – buang",
+      "salah": [
+        "Kompresi – hisap – buang – usaha",
+        "Usaha – buang – hisap – kompresi",
+        "Hisap – buang – kompresi – usaha"
+      ]
+    },
+    {
+      "kelompok": "otomotif",
+      "tanya": "Komponen yang memercikkan api di mesin bensin adalah…",
+      "jawab": "Busi",
+      "salah": [
+        "Karburator",
+        "Piston",
+        "Radiator"
+      ]
+    },
+    {
+      "kelompok": "otomotif",
+      "tanya": "Fungsi radiator adalah…",
+      "jawab": "Mendinginkan mesin",
+      "salah": [
+        "Mengisi aki",
+        "Menyalakan busi",
+        "Mengatur rem"
+      ]
+    },
+    {
+      "kelompok": "otomotif",
+      "tanya": "Fungsi oli mesin adalah…",
+      "jawab": "Melumasi dan mengurangi gesekan",
+      "salah": [
+        "Menambah bahan bakar",
+        "Mengisi angin ban",
+        "Menyalakan lampu"
+      ]
+    },
+    {
+      "kelompok": "otomotif",
+      "tanya": "Alat untuk mengukur celah busi adalah…",
+      "jawab": "Feeler gauge",
+      "salah": [
+        "Multimeter",
+        "Kunci roda",
+        "Obeng"
+      ]
+    },
+    {
+      "kelompok": "otomotif",
+      "tanya": "Alat untuk mengukur tegangan aki adalah…",
+      "jawab": "Multimeter (voltmeter)",
+      "salah": [
+        "Jangka sorong",
+        "Kunci momen",
+        "Kompresor"
+      ]
+    },
+    {
+      "kelompok": "otomotif",
+      "tanya": "Tegangan aki mobil pada umumnya…",
+      "jawab": "12 V",
+      "salah": [
+        "220 V",
+        "5 V",
+        "48 V"
+      ]
+    },
+    {
+      "kelompok": "otomotif",
+      "tanya": "Mesin diesel menyalakan bahan bakar dengan…",
+      "jawab": "Kompresi tinggi",
+      "salah": [
+        "Busi",
+        "Magnet",
+        "Aki langsung"
+      ]
+    },
+    {
+      "kelompok": "otomotif",
+      "tanya": "Sistem ABS pada rem berfungsi untuk…",
+      "jawab": "Mencegah roda terkunci",
+      "salah": [
+        "Menambah kecepatan",
+        "Mendinginkan mesin",
+        "Menghemat oli"
+      ]
+    },
+    {
+      "kelompok": "otomotif",
+      "tanya": "APD yang wajib saat menggerinda adalah…",
+      "jawab": "Kacamata pelindung",
+      "salah": [
+        "Sandal",
+        "Jam tangan",
+        "Kalung"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "judul": "Kegiatan & Waktu",
+  "ikon": "⏰",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨きょう⁩, ⁨あした⁩, ⁨きのう⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"kegiatan & waktu\" dalam bahasa Jepang",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jepang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "⏰ Kegiatan & Waktu",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "きょう",
+      "baca": "kyō",
+      "arti": "hari ini",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "あした",
+      "baca": "ashita",
+      "arti": "besok",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "きのう",
+      "baca": "kinō",
+      "arti": "kemarin",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "いきます",
+      "baca": "ikimasu",
+      "arti": "pergi",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "きます",
+      "baca": "kimasu",
+      "arti": "datang",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "かえります",
+      "baca": "kaerimasu",
+      "arti": "pulang",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "べんきょうします",
+      "baca": "benkyō shimasu",
+      "arti": "belajar",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "はたらきます",
+      "baca": "hatarakimasu",
+      "arti": "bekerja",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ねます",
+      "baca": "nemasu",
+      "arti": "tidur",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "おきます",
+      "baca": "okimasu",
+      "arti": "bangun",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Partikel (wa, ga, o, ni) adalah kunci tata bahasa Jepang."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a2",
+      "tema": "kegiatan",
+      "nama": "Jepang",
+      "lang": "ja-JP"
+    }
+  ],
+  "jumlahSoal": 8
+}

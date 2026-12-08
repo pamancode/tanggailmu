@@ -1,0 +1,135 @@
+{
+  "judul": "Arah Mata Angin dan Denah",
+  "ikon": "🧭",
+  "menit": 6,
+  "ringkasan": "Utara, timur, selatan, barat; membaca denah sederhana.",
+  "tujuan": [
+    "Menyebutkan arah mata angin",
+    "Membaca denah sederhana"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Arah mata angin utama",
+      "butir": [
+        "Utara (U)",
+        "Timur (T): arah matahari terbit",
+        "Selatan (S)",
+        "Barat (B): arah matahari terbenam"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Arah antara",
+      "butir": [
+        "Timur laut: antara utara dan timur",
+        "Tenggara: antara timur dan selatan",
+        "Barat daya: antara selatan dan barat",
+        "Barat laut: antara barat dan utara"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "Denah adalah gambar sederhana letak suatu tempat dilihat dari atas."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Matahari terbit dari arah…",
+      "pilihan": [
+        "timur",
+        "barat",
+        "utara",
+        "selatan"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Utara, timur, selatan, barat; membaca denah sederhana."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "utara",
+          "selatan"
+        ],
+        [
+          "timur",
+          "barat"
+        ],
+        [
+          "timur laut",
+          "barat daya"
+        ],
+        [
+          "tenggara",
+          "barat laut"
+        ]
+      ],
+      "tanyaB": [
+        "Lawan arah {a} adalah…"
+      ],
+      "tanyaA": [
+        "Lawan arah {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "antara utara dan timur",
+          "timur laut"
+        ],
+        [
+          "antara timur dan selatan",
+          "tenggara"
+        ],
+        [
+          "antara selatan dan barat",
+          "barat daya"
+        ],
+        [
+          "antara barat dan utara",
+          "barat laut"
+        ],
+        [
+          "arah matahari terbit",
+          "timur"
+        ],
+        [
+          "arah matahari terbenam",
+          "barat"
+        ]
+      ],
+      "tanyaB": [
+        "Arah {a} disebut…"
+      ],
+      "tanyaA": [
+        "Arah {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "arah mata angin",
+      "benar": [
+        "Matahari terbit di timur.",
+        "Matahari terbenam di barat.",
+        "Kompas dipakai untuk menunjukkan arah.",
+        "Jarum kompas menunjuk ke arah utara.",
+        "Tenggara terletak di antara timur dan selatan.",
+        "Denah menggambarkan letak tempat dilihat dari atas."
+      ],
+      "salah": [
+        "Matahari terbit di barat.",
+        "Jarum kompas selalu menunjuk ke barat.",
+        "Tenggara terletak di antara barat dan utara.",
+        "Denah digambar dari samping.",
+        "Kompas dipakai untuk mengukur suhu.",
+        "Matahari terbenam di timur."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

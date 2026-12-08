@@ -1,0 +1,42 @@
+{
+  "judul": "Merendah (谦辞)",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "Dalam situasi formal orang Tiongkok merendahkan diri, mis. 过奖了 (Anda terlalu …",
+  "tujuan": [
+    "Memahami: Merendah (谦辞)",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Dalam situasi formal orang Tiongkok merendahkan diri, mis. 过奖了 (Anda terlalu memuji)."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "A: 你的中文真好!B: 过奖了。"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Jawaban sopan saat dipuji adalah…",
+      "pilihan": [
+        "过奖了",
+        "当然",
+        "我知道",
+        "没关系"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Dalam situasi formal orang Tiongkok merendahkan diri, mis. 过奖了 (Anda terlalu memuji).",
+      "tanpaSuara": true
+    }
+  ]
+}

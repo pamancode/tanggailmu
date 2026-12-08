@@ -1,0 +1,107 @@
+{
+  "judul": "Hewan",
+  "ikon": "🐾",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨le chat⁩, ⁨le chien⁩, ⁨l'oiseau⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"hewan\" dalam bahasa Prancis",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Prancis"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🐾 Hewan",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": ang/ong/eng = bunyi sengau lewat hidung (g hampir tidak terdengar). zh = seperti \"s\" pada kata Inggris \"measure\". ü = bibir dibulatkan sambil bilang \"i\"; ö = bibir bulat sambil bilang \"e\". r diucapkan di tenggorokan, seperti berkumur pelan. é seperti \"enak\", e seperti \"emas\". Huruf terakhir kata Prancis sering tidak dibaca."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le chat",
+      "baca": "le sya",
+      "arti": "kucing",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le chien",
+      "baca": "le syieng",
+      "arti": "anjing",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "l'oiseau",
+      "baca": "lwazo",
+      "arti": "burung",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le poisson",
+      "baca": "le pwasong",
+      "arti": "ikan",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la vache",
+      "baca": "la vasy",
+      "arti": "sapi",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le cheval",
+      "baca": "le syeval",
+      "arti": "kuda",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la poule",
+      "baca": "la pul",
+      "arti": "ayam",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "l'éléphant",
+      "baca": "léléfang",
+      "arti": "gajah",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le singe",
+      "baca": "le sengzh",
+      "arti": "monyet",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le tigre",
+      "baca": "le tigr",
+      "arti": "harimau",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Huruf terakhir kata Prancis sering tidak dibaca: \"petit\" dibaca \"peti\"."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "hewan",
+      "nama": "Prancis",
+      "lang": "fr-FR"
+    }
+  ],
+  "jumlahSoal": 8
+}

@@ -1,0 +1,42 @@
+{
+  "judul": "Artikel der, die, das",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "Artikel menunjukkan jenis kata benda dan harus dihafal bersama katanya.",
+  "tujuan": [
+    "Memahami: Artikel der, die, das",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Artikel menunjukkan jenis kata benda dan harus dihafal bersama katanya."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "der Tisch (meja), die Lampe (lampu), das Buch (buku)"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Artikel untuk \"Kind\" (anak) adalah…",
+      "pilihan": [
+        "das",
+        "der",
+        "die",
+        "den"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Artikel menunjukkan jenis kata benda dan harus dihafal bersama katanya.",
+      "tanpaSuara": true
+    }
+  ]
+}

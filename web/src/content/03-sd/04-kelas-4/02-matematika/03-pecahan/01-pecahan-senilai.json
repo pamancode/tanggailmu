@@ -1,0 +1,53 @@
+{
+  "judul": "Pecahan Senilai dan Menyederhanakan",
+  "ikon": "🍰",
+  "menit": 6,
+  "ringkasan": "Pecahan senilai nilainya sama walau angkanya berbeda: 1/2 = 2/4 = 3/6.",
+  "tujuan": [
+    "Menentukan pecahan senilai",
+    "Menyederhanakan pecahan",
+    "Membandingkan pecahan"
+  ],
+  "langkah": [
+    {
+      "jenis": "contoh",
+      "judul": "Pecahan senilai",
+      "isi": "1/2 = 2/4 = 3/6 = 4/8\nKalikan (atau bagi) pembilang dan penyebut dengan bilangan yang sama."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Menyederhanakan",
+      "isi": "6/8 → bagi dengan FPB 2 → 3/4"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Untuk membandingkan 2/3 dan 3/5, samakan penyebutnya: 10/15 dan 9/15, jadi 2/3 lebih besar."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Pecahan yang senilai dengan 1/2 adalah…",
+      "pilihan": [
+        "3/6",
+        "2/6",
+        "1/4",
+        "2/3"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Pecahan senilai nilainya sama walau angkanya berbeda: 1/2 = 2/4 = 3/6."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "pecahan",
+      "mode": [
+        "senilai",
+        "sederhana",
+        "banding",
+        "tambah"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

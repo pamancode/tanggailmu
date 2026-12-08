@@ -1,0 +1,42 @@
+{
+  "judul": "Bahasa tulis ～である",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "Gaya tulisan resmi/akademik memakai である sebagai ganti です.",
+  "tujuan": [
+    "Memahami: Bahasa tulis ～である",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Gaya tulisan resmi/akademik memakai である sebagai ganti です."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "これは重要な問題である。= Ini adalah masalah penting."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Gaya formal tulisan untuk です adalah…",
+      "pilihan": [
+        "である",
+        "だよ",
+        "でございます",
+        "じゃん"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Gaya tulisan resmi/akademik memakai である sebagai ganti です.",
+      "tanpaSuara": true
+    }
+  ]
+}

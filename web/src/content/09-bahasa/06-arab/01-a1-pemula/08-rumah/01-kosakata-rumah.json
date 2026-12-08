@@ -1,0 +1,103 @@
+{
+  "judul": "Rumah & Perabot",
+  "ikon": "🏠",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨بيت⁩, ⁨غرفة⁩, ⁨باب⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"rumah & perabot\" dalam bahasa Arab",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Arab"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🏠 Rumah & Perabot",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "بيت",
+      "baca": "bayt",
+      "arti": "rumah",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "غرفة",
+      "baca": "ghurfah",
+      "arti": "kamar",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "باب",
+      "baca": "bāb",
+      "arti": "pintu",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "نافذة",
+      "baca": "nāfidhah",
+      "arti": "jendela",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "طاولة",
+      "baca": "ṭāwilah",
+      "arti": "meja",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "كرسي",
+      "baca": "kursī",
+      "arti": "kursi",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "سرير",
+      "baca": "sarīr",
+      "arti": "tempat tidur",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "مطبخ",
+      "baca": "maṭbakh",
+      "arti": "dapur",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "حمام",
+      "baca": "ḥammām",
+      "arti": "kamar mandi",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "مصباح",
+      "baca": "miṣbāḥ",
+      "arti": "lampu",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Banyak kata Indonesia berasal dari bahasa Arab (kitab, ilmu, waktu) — manfaatkan itu!"
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "rumah",
+      "nama": "Arab",
+      "lang": "ar-SA"
+    }
+  ],
+  "jumlahSoal": 8
+}

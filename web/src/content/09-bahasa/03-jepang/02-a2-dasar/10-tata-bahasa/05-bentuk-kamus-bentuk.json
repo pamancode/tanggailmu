@@ -1,0 +1,68 @@
+{
+  "judul": "Bentuk kamus & bentuk ない",
+  "ikon": "🧩",
+  "menit": 9,
+  "ringkasan": "Bentuk kamus (たべる, いく) = bentuk biasa dari ～ます. Bentuk ない = negatif biasa. Go…",
+  "tujuan": [
+    "Memahami: Bentuk kamus & bentuk ない",
+    "Menjawab 3 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Bentuk kamus (たべる, いく) = bentuk biasa dari ～ます. Bentuk ない = negatif biasa. Golongan 1 (u-verb): い→あ + ない (かく→かかない). Golongan 2 (ru-verb): る→ない (たべる→たべない). Tak beraturan: する→しない, くる→こない."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "のむ → のまない (tidak minum)\nみる → みない (tidak melihat)\nかう → かわない (tidak membeli; う→わ)"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Bentuk ない dari \"いく\" (iku = pergi) adalah…",
+      "pilihan": [
+        "いかない (ikanai)",
+        "いきない (ikinai)",
+        "いくない (ikunai)",
+        "いけない (ikenai)"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Bentuk kamus (たべる, いく) = bentuk biasa dari ～ます. Bentuk ない = negatif biasa. Golongan 1 (u-verb): い→あ + ない (かく→かかない). Golongan 2 (ru-verb): る→ない (たべる→たべない). Tak beraturan: する→しない, くる→こない.",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Bentuk ない dari \"する\" (suru = melakukan) adalah…",
+      "pilihan": [
+        "しない (shinai)",
+        "すらない (suranai)",
+        "さない (sanai)",
+        "するない (surunai)"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Bentuk kamus (たべる, いく) = bentuk biasa dari ～ます. Bentuk ない = negatif biasa. Golongan 1 (u-verb): い→あ + ない (かく→かかない). Golongan 2 (ru-verb): る→ない (たべる→たべない). Tak beraturan: する→しない, くる→こない.",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Bentuk ない dari \"かう\" (kau = membeli) adalah…",
+      "pilihan": [
+        "かわない (kawanai)",
+        "かあない (kaanai)",
+        "かない (kanai)",
+        "かいない (kainai)"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Bentuk kamus (たべる, いく) = bentuk biasa dari ～ます. Bentuk ない = negatif biasa. Golongan 1 (u-verb): い→あ + ない (かく→かかない). Golongan 2 (ru-verb): る→ない (たべる→たべない). Tak beraturan: する→しない, くる→こない.",
+      "tanpaSuara": true
+    }
+  ]
+}

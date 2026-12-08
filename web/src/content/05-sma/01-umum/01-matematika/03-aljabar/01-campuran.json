@@ -1,0 +1,31 @@
+{
+  "menit": 7,
+  "latihan": [],
+  "jumlahSoal": 8,
+  "judul": "Campuran Aljabar",
+  "ikon": "🧮",
+  "ringkasan": "Persamaan linear, bilangan bulat, kuadrat.",
+  "langkah": [
+    {
+      "jenis": "teks",
+      "isi": "Pemanasan aljabar dasar sebelum materi lanjutan."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "plsv",
+      "maks": 20
+    },
+    {
+      "jenis": "bilangan-bulat",
+      "maks": 50
+    },
+    {
+      "jenis": "akar-kuadrat",
+      "maks": 30
+    }
+  ],
+  "tujuan": [
+    "Mengasah aljabar dasar dengan cepat dan tepat"
+  ]
+}

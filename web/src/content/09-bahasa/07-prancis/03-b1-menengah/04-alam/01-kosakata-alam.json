@@ -1,0 +1,107 @@
+{
+  "judul": "Alam & Lingkungan",
+  "ikon": "🌿",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨la montagne⁩, ⁨la mer⁩, ⁨la rivière⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"alam & lingkungan\" dalam bahasa Prancis",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Prancis"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🌿 Alam & Lingkungan",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": ang/ong/eng = bunyi sengau lewat hidung (g hampir tidak terdengar). zh = seperti \"s\" pada kata Inggris \"measure\". ü = bibir dibulatkan sambil bilang \"i\"; ö = bibir bulat sambil bilang \"e\". r diucapkan di tenggorokan, seperti berkumur pelan. é seperti \"enak\", e seperti \"emas\". Huruf terakhir kata Prancis sering tidak dibaca."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la montagne",
+      "baca": "la mongtany",
+      "arti": "gunung",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la mer",
+      "baca": "la mér",
+      "arti": "laut",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la rivière",
+      "baca": "la rivyér",
+      "arti": "sungai",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la forêt",
+      "baca": "la foré",
+      "arti": "hutan",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la plage",
+      "baca": "la plazh",
+      "arti": "pantai",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "l'arbre",
+      "baca": "larbr",
+      "arti": "pohon",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la fleur",
+      "baca": "la flör",
+      "arti": "bunga",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "les déchets",
+      "baca": "lé désyé",
+      "arti": "sampah",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la pollution",
+      "baca": "la polüsyong",
+      "arti": "polusi",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "recycler",
+      "baca": "resiklé",
+      "arti": "mendaur ulang",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Kata benda punya jenis: le (maskulin), la (feminin)."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "b1",
+      "tema": "alam",
+      "nama": "Prancis",
+      "lang": "fr-FR"
+    }
+  ],
+  "jumlahSoal": 8
+}

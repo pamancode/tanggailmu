@@ -1,0 +1,55 @@
+{
+  "judul": "Present Continuous (sedang)",
+  "ikon": "🧩",
+  "menit": 8,
+  "ringkasan": "am/is/are + kata kerja-ing untuk kegiatan yang sedang terjadi sekarang.",
+  "tujuan": [
+    "Memahami: Present Continuous (sedang)",
+    "Menjawab 2 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "am/is/are + kata kerja-ing untuk kegiatan yang sedang terjadi sekarang."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "I am reading a book now.\nThey are playing football."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Look! The baby ___.",
+      "pilihan": [
+        "is sleeping",
+        "sleeps",
+        "sleeping",
+        "are sleeping"
+      ],
+      "jawaban": 0,
+      "penjelasan": "am/is/are + kata kerja-ing untuk kegiatan yang sedang terjadi sekarang.",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "We ___ dinner right now.",
+      "pilihan": [
+        "are having",
+        "have",
+        "is having",
+        "having"
+      ],
+      "jawaban": 0,
+      "penjelasan": "am/is/are + kata kerja-ing untuk kegiatan yang sedang terjadi sekarang.",
+      "tanpaSuara": true
+    }
+  ]
+}

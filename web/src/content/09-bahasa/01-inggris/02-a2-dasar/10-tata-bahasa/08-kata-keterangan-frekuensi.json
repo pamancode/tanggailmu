@@ -1,0 +1,55 @@
+{
+  "judul": "Kata keterangan frekuensi",
+  "ikon": "🧩",
+  "menit": 8,
+  "ringkasan": "always (selalu), usually (biasanya), often (sering), sometimes (kadang), rare…",
+  "tujuan": [
+    "Memahami: Kata keterangan frekuensi",
+    "Menjawab 2 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "always (selalu), usually (biasanya), often (sering), sometimes (kadang), rarely (jarang), never (tidak pernah). Letak: sebelum kata kerja utama, tetapi sesudah \"be\"."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "I always brush my teeth.\nShe is never late."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Susunan yang benar adalah…",
+      "pilihan": [
+        "He is always happy.",
+        "He always is happy.",
+        "Always he is happy.",
+        "He is happy always is."
+      ],
+      "jawaban": 0,
+      "penjelasan": "always (selalu), usually (biasanya), often (sering), sometimes (kadang), rarely (jarang), never (tidak pernah). Letak: sebelum kata kerja utama, tetapi sesudah \"be\".",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Susunan yang benar adalah…",
+      "pilihan": [
+        "We sometimes eat out.",
+        "We eat sometimes out.",
+        "Sometimes we out eat.",
+        "We eat out sometimes we."
+      ],
+      "jawaban": 0,
+      "penjelasan": "always (selalu), usually (biasanya), often (sering), sometimes (kadang), rarely (jarang), never (tidak pernah). Letak: sebelum kata kerja utama, tetapi sesudah \"be\".",
+      "tanpaSuara": true
+    }
+  ]
+}

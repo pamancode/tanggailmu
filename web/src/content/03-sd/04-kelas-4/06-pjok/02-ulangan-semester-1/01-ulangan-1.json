@@ -1,0 +1,269 @@
+{
+  "judul": "Penilaian Akhir Semester 1",
+  "ikon": "📝",
+  "menit": 5,
+  "ringkasan": "Soal campuran dari semua bab PJOK semester 1. Kerjakan dengan tenang ya!",
+  "tujuan": [
+    "Mengerjakan soal campuran PJOK semester 1",
+    "Mengetahui bab mana yang perlu diulang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Siap ulangan?",
+      "isi": "Ulangan ini berisi soal dari semua bab PJOK semester 1: Permainan Bola Besar."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Baca soal pelan-pelan. Kalau ragu, buka lagi bab yang berhubungan, lalu coba ulangi ulangan ini."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "pjok-s1"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "sepak bola",
+          "11 pemain"
+        ],
+        [
+          "futsal",
+          "5 pemain"
+        ],
+        [
+          "bola voli",
+          "6 pemain"
+        ],
+        [
+          "bola basket",
+          "5 pemain"
+        ],
+        [
+          "kasti",
+          "12 pemain"
+        ]
+      ],
+      "tanyaB": [
+        "Satu regu {a} terdiri atas…"
+      ],
+      "tanyaA": [
+        "Permainan dengan satu regu {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "mengoper bola jarak pendek",
+          "kaki bagian dalam"
+        ],
+        [
+          "menendang bola jarak jauh",
+          "punggung kaki"
+        ],
+        [
+          "menyundul bola",
+          "dahi"
+        ],
+        [
+          "menghentikan bola melambung",
+          "dada atau paha"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam sepak bola, {a} biasanya memakai…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "aturan sepak bola",
+      "benar": [
+        "Satu regu sepak bola terdiri atas 11 pemain.",
+        "Waktu normal sepak bola adalah 2 × 45 menit.",
+        "Penjaga gawang boleh memegang bola di daerah penaltinya.",
+        "Wasit memimpin pertandingan.",
+        "Gol terjadi jika bola melewati garis gawang sepenuhnya."
+      ],
+      "salah": [
+        "Semua pemain sepak bola boleh memegang bola.",
+        "Satu regu sepak bola terdiri atas 6 pemain.",
+        "Waktu normal sepak bola adalah 2 × 10 menit.",
+        "Gol terjadi jika bola mengenai tiang saja.",
+        "Pertandingan sepak bola tidak memakai wasit."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "menggiring bola",
+          "dribbling"
+        ],
+        [
+          "mengoper bola",
+          "passing"
+        ],
+        [
+          "menghentikan bola",
+          "stopping"
+        ],
+        [
+          "menyundul bola",
+          "heading"
+        ],
+        [
+          "menendang ke gawang",
+          "shooting"
+        ]
+      ],
+      "tanyaB": [
+        "Istilah untuk {a} adalah…"
+      ],
+      "tanyaA": [
+        "Dalam sepak bola, {b} artinya…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "teknik sepak bola",
+      "benar": [
+        "Mengoper jarak pendek paling tepat memakai kaki bagian dalam.",
+        "Menyundul bola memakai dahi.",
+        "Menggiring bola dilakukan dengan sentuhan kaki yang terkendali.",
+        "Pandangan diarahkan ke bola dan sekitar saat menggiring.",
+        "Penjaga gawang menjaga gawang dari serangan lawan."
+      ],
+      "salah": [
+        "Menyundul bola memakai ubun-ubun belakang kepala.",
+        "Mengoper bola dilakukan dengan tangan oleh semua pemain.",
+        "Menggiring bola dilakukan dengan menendangnya sejauh mungkin.",
+        "Penjaga gawang tidak boleh menyentuh bola sama sekali.",
+        "Saat menggiring, mata harus terpejam."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "servis",
+          "pukulan pertama untuk memulai permainan"
+        ],
+        [
+          "passing bawah",
+          "menerima bola rendah dengan lengan bawah"
+        ],
+        [
+          "passing atas",
+          "memantulkan bola dengan jari-jari di atas dahi"
+        ],
+        [
+          "smes",
+          "pukulan keras menukik ke daerah lawan"
+        ],
+        [
+          "blok",
+          "menghalangi smes lawan di dekat net"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam bola voli, {a} adalah…"
+      ],
+      "tanyaA": [
+        "Dalam bola voli, {b} disebut…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "bola voli",
+      "benar": [
+        "Satu regu bola voli terdiri atas 6 pemain.",
+        "Bola voli dimainkan melewati net.",
+        "Passing bawah memakai lengan bawah.",
+        "Servis adalah pukulan pembuka.",
+        "Smes adalah pukulan menyerang."
+      ],
+      "salah": [
+        "Bola voli dimainkan dengan menendang bola.",
+        "Satu regu bola voli terdiri atas 11 pemain.",
+        "Passing atas memakai kaki.",
+        "Smes adalah pukulan pertama untuk memulai permainan.",
+        "Bola voli tidak memakai net."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "servis",
+          "serve"
+        ],
+        [
+          "passing bawah",
+          "forearm pass"
+        ],
+        [
+          "smes",
+          "spike"
+        ],
+        [
+          "blok",
+          "block"
+        ]
+      ],
+      "tanyaB": [
+        "Istilah bahasa Inggris untuk {a} dalam bola voli adalah…"
+      ],
+      "tanyaA": [
+        "Dalam bola voli, \"{b}\" disebut juga…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "bola voli",
+          "net"
+        ],
+        [
+          "sepak bola",
+          "gawang"
+        ],
+        [
+          "bola basket",
+          "ring (keranjang)"
+        ],
+        [
+          "bulu tangkis",
+          "net dan raket"
+        ]
+      ],
+      "tanyaB": [
+        "Perlengkapan khas lapangan atau permainan {a} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "teknik bola voli",
+      "benar": [
+        "Saat passing bawah, kedua lengan dirapatkan dan diluruskan.",
+        "Passing atas memakai jari-jari kedua tangan.",
+        "Servis dilakukan dari belakang garis lapangan.",
+        "Smes dilakukan sambil melompat di dekat net.",
+        "Blok dilakukan di depan net."
+      ],
+      "salah": [
+        "Saat passing bawah, bola ditendang dengan kaki.",
+        "Passing atas memakai siku.",
+        "Servis dilakukan dari bawah net.",
+        "Blok dilakukan di garis belakang lapangan.",
+        "Smes dilakukan sambil duduk."
+      ]
+    }
+  ],
+  "jumlahSoal": 15
+}

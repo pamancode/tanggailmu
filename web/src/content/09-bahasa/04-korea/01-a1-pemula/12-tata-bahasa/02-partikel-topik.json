@@ -1,0 +1,42 @@
+{
+  "judul": "Partikel topik 은/는",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "는 setelah vokal, 은 setelah konsonan.",
+  "tujuan": [
+    "Memahami: Partikel topik 은/는",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "는 setelah vokal, 은 setelah konsonan."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "저는 (jeo-neun), 선생님은 (seonsaengnim-eun)"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Partikel topik setelah 저 (vokal) adalah…",
+      "pilihan": [
+        "는",
+        "은",
+        "을",
+        "이"
+      ],
+      "jawaban": 0,
+      "penjelasan": "는 setelah vokal, 은 setelah konsonan.",
+      "tanpaSuara": true
+    }
+  ]
+}

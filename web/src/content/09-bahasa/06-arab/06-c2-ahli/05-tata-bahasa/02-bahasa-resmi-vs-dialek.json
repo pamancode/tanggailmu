@@ -1,0 +1,42 @@
+{
+  "judul": "Bahasa resmi vs dialek",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "Fusha dipakai di berita, buku, dan pidato; dialek ʿāmmiyyah dipakai sehari-ha…",
+  "tujuan": [
+    "Memahami: Bahasa resmi vs dialek",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Fusha dipakai di berita, buku, dan pidato; dialek ʿāmmiyyah dipakai sehari-hari dan berbeda tiap negara."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "Fusha: ماذا تريد؟ — Mesir: عايز إيه؟ (mau apa?)"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Bahasa Arab baku untuk berita dan buku disebut…",
+      "pilihan": [
+        "fusha",
+        "ʿāmmiyyah",
+        "dialek Mesir",
+        "bahasa gaul"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Fusha dipakai di berita, buku, dan pidato; dialek ʿāmmiyyah dipakai sehari-hari dan berbeda tiap negara.",
+      "tanpaSuara": true
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "judul": "Soal Cerita Penjumlahan",
+  "ikon": "📖",
+  "menit": 5,
+  "ringkasan": "Menyelesaikan cerita sehari-hari dengan penjumlahan.",
+  "tujuan": [
+    "Mengubah cerita menjadi kalimat penjumlahan",
+    "Menyelesaikan soal cerita sampai 10"
+  ],
+  "langkah": [
+    {
+      "jenis": "contoh",
+      "judul": "Cerita",
+      "isi": "Ani punya 4 permen. Ibu memberi 3 permen lagi.\nBerapa permen Ani sekarang?\n4 + 3 = 7 permen"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Kata \"diberi\", \"ditambah\", \"semuanya\" biasanya berarti penjumlahan."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Budi punya 5 kelereng, lalu diberi 2. Kelereng Budi sekarang…",
+      "pilihan": [
+        "7",
+        "3",
+        "6",
+        "8"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Menyelesaikan cerita sehari-hari dengan penjumlahan."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "cerita",
+      "operasi": "+",
+      "maks": 10
+    },
+    {
+      "jenis": "tambah",
+      "maks": 10
+    }
+  ],
+  "jumlahSoal": 6
+}

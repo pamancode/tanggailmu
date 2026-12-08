@@ -1,0 +1,89 @@
+{
+  "judul": "Nuansa & Gaya",
+  "ikon": "🎭",
+  "menit": 8,
+  "ringkasan": "8 kata & frasa: ⁨比喻⁩, ⁨讽刺⁩, ⁨言外之意⁩, …",
+  "tujuan": [
+    "Mengenal 8 kata & frasa bertema \"nuansa & gaya\" dalam bahasa Mandarin",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Mandarin"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🎭 Nuansa & Gaya",
+      "isi": "Di pelajaran ini ada 8 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "比喻",
+      "baca": "bǐyù",
+      "arti": "bahasa kiasan",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "讽刺",
+      "baca": "fěngcì",
+      "arti": "sindiran",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "言外之意",
+      "baca": "yán wài zhī yì",
+      "arti": "makna tersirat",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "谦虚",
+      "baca": "qiānxū",
+      "arti": "rendah hati",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "礼貌",
+      "baca": "lǐmào",
+      "arti": "sopan santun",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "书面语",
+      "baca": "shūmiànyǔ",
+      "arti": "bahasa tulis (resmi)",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "口语",
+      "baca": "kǒuyǔ",
+      "arti": "bahasa lisan",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "流利",
+      "baca": "liúlì",
+      "arti": "fasih",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Hafalkan pinyin dan nadanya bersama hanzi-nya."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "c2",
+      "tema": "nuansa",
+      "nama": "Mandarin",
+      "lang": "zh-CN"
+    }
+  ],
+  "jumlahSoal": 8
+}

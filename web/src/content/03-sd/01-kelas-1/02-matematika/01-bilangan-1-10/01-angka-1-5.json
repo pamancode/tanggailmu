@@ -1,0 +1,154 @@
+{
+  "judul": "Angka 1 sampai 5",
+  "ikon": "✋",
+  "menit": 10,
+  "ringkasan": "Membilang benda dan mengenal lambang bilangan 1–5.",
+  "tujuan": [
+    "Membilang benda sampai 5",
+    "Menulis lambang bilangan 1–5"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Membilang",
+      "isi": "Ayo menghitung! Tunjuk setiap benda sambil menyebut angkanya."
+    },
+    {
+      "jenis": "kartu-angka",
+      "angka": 1,
+      "benda": "🍎"
+    },
+    {
+      "jenis": "kartu-angka",
+      "angka": 2,
+      "benda": "🍌"
+    },
+    {
+      "jenis": "kartu-angka",
+      "angka": 3,
+      "benda": "🍊"
+    },
+    {
+      "jenis": "kartu-angka",
+      "angka": 4,
+      "benda": "🍓"
+    },
+    {
+      "jenis": "kartu-angka",
+      "angka": 5,
+      "benda": "🍇"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Hitung jarimu: satu tangan ada 5 jari!"
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Satu tangan punya berapa jari?",
+      "pilihan": [
+        "5",
+        "4",
+        "10",
+        "3"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Membilang benda dan mengenal lambang bilangan 1–5."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "hitung-benda",
+      "min": 1,
+      "maks": 5
+    },
+    {
+      "jenis": "dengar-angka",
+      "maks": 5
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "1",
+          "satu"
+        ],
+        [
+          "2",
+          "dua"
+        ],
+        [
+          "3",
+          "tiga"
+        ],
+        [
+          "4",
+          "empat"
+        ],
+        [
+          "5",
+          "lima"
+        ]
+      ],
+      "tanyaB": [
+        "Angka {a} dibaca…",
+        "Lambang {a} dibaca…"
+      ],
+      "tanyaA": [
+        "Angka \"{b}\" ditulis…",
+        "Lambang bilangan \"{b}\" adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "🍎",
+          "1"
+        ],
+        [
+          "🍎🍎",
+          "2"
+        ],
+        [
+          "🍎🍎🍎",
+          "3"
+        ],
+        [
+          "🍎🍎🍎🍎",
+          "4"
+        ],
+        [
+          "🍎🍎🍎🍎🍎",
+          "5"
+        ],
+        [
+          "⭐",
+          "1"
+        ],
+        [
+          "⭐⭐",
+          "2"
+        ],
+        [
+          "⭐⭐⭐",
+          "3"
+        ],
+        [
+          "⭐⭐⭐⭐",
+          "4"
+        ],
+        [
+          "⭐⭐⭐⭐⭐",
+          "5"
+        ]
+      ],
+      "tanyaB": [
+        "Ada berapa? {a}",
+        "Hitung: {a}"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

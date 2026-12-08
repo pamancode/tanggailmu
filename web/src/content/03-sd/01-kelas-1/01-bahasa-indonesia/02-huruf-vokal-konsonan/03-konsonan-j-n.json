@@ -1,0 +1,78 @@
+{
+  "judul": "Huruf J sampai N",
+  "ikon": "🔠",
+  "menit": 9,
+  "ringkasan": "Huruf j, k, l, m, n dan bunyinya.",
+  "tujuan": [
+    "Mengenal bentuk dan bunyi huruf j, k, l, m, n"
+  ],
+  "langkah": [
+    {
+      "jenis": "kartu-huruf",
+      "huruf": "J",
+      "gambar": "🍊",
+      "kata": "Jeruk"
+    },
+    {
+      "jenis": "kartu-huruf",
+      "huruf": "K",
+      "gambar": "🐱",
+      "kata": "Kucing"
+    },
+    {
+      "jenis": "kartu-huruf",
+      "huruf": "L",
+      "gambar": "🍋",
+      "kata": "Lemon"
+    },
+    {
+      "jenis": "kartu-huruf",
+      "huruf": "M",
+      "gambar": "🚗",
+      "kata": "Mobil"
+    },
+    {
+      "jenis": "kartu-huruf",
+      "huruf": "N",
+      "gambar": "🍍",
+      "kata": "Nanas"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Huruf m punya dua bukit, huruf n punya satu bukit."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "dengar-pilih",
+      "suara": "Mana huruf M?",
+      "pilihan": [
+        "N",
+        "M",
+        "W"
+      ],
+      "jawaban": 1
+    },
+    {
+      "jenis": "dengar-pilih",
+      "suara": "Mana huruf K?",
+      "pilihan": [
+        "K",
+        "X",
+        "R"
+      ],
+      "jawaban": 0
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "dengar-huruf",
+      "huruf": "JKLMN"
+    },
+    {
+      "jenis": "huruf-awal",
+      "huruf": "JKLMN"
+    }
+  ],
+  "jumlahSoal": 6
+}

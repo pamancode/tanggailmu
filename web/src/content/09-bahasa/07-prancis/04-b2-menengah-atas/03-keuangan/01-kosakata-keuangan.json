@@ -1,0 +1,107 @@
+{
+  "judul": "Keuangan",
+  "ikon": "💰",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨l'argent⁩, ⁨l'épargne⁩, ⁨le prêt⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"keuangan\" dalam bahasa Prancis",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Prancis"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "💰 Keuangan",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": ang/ong/eng = bunyi sengau lewat hidung (g hampir tidak terdengar). zh = seperti \"s\" pada kata Inggris \"measure\". ü = bibir dibulatkan sambil bilang \"i\"; ö = bibir bulat sambil bilang \"e\". r diucapkan di tenggorokan, seperti berkumur pelan. é seperti \"enak\", e seperti \"emas\". Huruf terakhir kata Prancis sering tidak dibaca."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "l'argent",
+      "baca": "larzhang",
+      "arti": "uang",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "l'épargne",
+      "baca": "léparny",
+      "arti": "tabungan",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le prêt",
+      "baca": "le pré",
+      "arti": "pinjaman",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "les intérêts",
+      "baca": "lé zengtéré",
+      "arti": "bunga (bank)",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "l'impôt",
+      "baca": "lengpo",
+      "arti": "pajak",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le budget",
+      "baca": "le büdzhé",
+      "arti": "anggaran",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "l'investissement",
+      "baca": "lengvéstismang",
+      "arti": "investasi",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la dette",
+      "baca": "la dét",
+      "arti": "utang",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "l'assurance",
+      "baca": "lasürangs",
+      "arti": "asuransi",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le bénéfice",
+      "baca": "le bénéfis",
+      "arti": "keuntungan",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Huruf terakhir kata Prancis sering tidak dibaca: \"petit\" dibaca \"peti\"."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "b2",
+      "tema": "keuangan",
+      "nama": "Prancis",
+      "lang": "fr-FR"
+    }
+  ],
+  "jumlahSoal": 8
+}

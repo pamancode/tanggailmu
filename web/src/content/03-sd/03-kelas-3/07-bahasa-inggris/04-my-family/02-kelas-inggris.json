@@ -1,0 +1,180 @@
+{
+  "judul": "In the Classroom",
+  "ikon": "🏫",
+  "menit": 16,
+  "ringkasan": "Benda-benda di kelas dalam bahasa Inggris.",
+  "tujuan": [
+    "Menyebutkan benda di kelas dalam bahasa Inggris"
+  ],
+  "langkah": [
+    {
+      "jenis": "frasa",
+      "asing": "book",
+      "baca": "buk",
+      "arti": "buku",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "pen",
+      "baca": "pén",
+      "arti": "pulpen",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "pencil",
+      "baca": "PÉN-sel",
+      "arti": "pensil",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "eraser",
+      "baca": "i-RÉI-ser",
+      "arti": "penghapus",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ruler",
+      "baca": "RUU-ler",
+      "arti": "penggaris",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "bag",
+      "baca": "bég",
+      "arti": "tas",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "chair",
+      "baca": "chér",
+      "arti": "kursi",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "table",
+      "baca": "TÉI-bel",
+      "arti": "meja",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "board",
+      "baca": "bord",
+      "arti": "papan tulis",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "door",
+      "baca": "dor",
+      "arti": "pintu",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "teacher",
+      "baca": "TII-cher",
+      "arti": "guru",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "student",
+      "baca": "STYU-dent",
+      "arti": "murid",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "This is a book.",
+      "baca": "dhis iz e buk",
+      "arti": "Ini sebuah buku.",
+      "lang": "en-US"
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Eraser\" artinya…",
+      "pilihan": [
+        "penghapus",
+        "penggaris",
+        "pensil",
+        "tas"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Benda-benda di kelas dalam bahasa Inggris."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "book",
+          "buku"
+        ],
+        [
+          "pen",
+          "pulpen"
+        ],
+        [
+          "pencil",
+          "pensil"
+        ],
+        [
+          "eraser",
+          "penghapus"
+        ],
+        [
+          "ruler",
+          "penggaris"
+        ],
+        [
+          "bag",
+          "tas"
+        ],
+        [
+          "chair",
+          "kursi"
+        ],
+        [
+          "table",
+          "meja"
+        ],
+        [
+          "board",
+          "papan tulis"
+        ],
+        [
+          "door",
+          "pintu"
+        ],
+        [
+          "teacher",
+          "guru"
+        ],
+        [
+          "student",
+          "murid"
+        ]
+      ],
+      "tanyaB": [
+        "Arti kata \"{a}\" adalah…",
+        "\"{a}\" dalam bahasa Indonesia adalah…"
+      ],
+      "tanyaA": [
+        "Bahasa Inggris dari \"{b}\" adalah…"
+      ],
+      "tanpaSuara": true
+    }
+  ],
+  "jumlahSoal": 6
+}

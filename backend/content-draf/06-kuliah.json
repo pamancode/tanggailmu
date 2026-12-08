@@ -1,0 +1,87 @@
+{
+  "id": "kuliah",
+  "name": "Kuliah",
+  "tagline": "Ilmu tingkat lanjut",
+  "description": "Materi dasar perguruan tinggi: statistika, pemrograman, dan metodologi penelitian.",
+  "icon": "🏛️",
+  "color": "#0ea5e9",
+  "order": 6,
+  "subjects": [
+    {
+      "id": "kuliah-statistika",
+      "name": "Statistika Dasar",
+      "icon": "📊",
+      "lessons": [
+        {
+          "id": "kuliah-stat-tendensi",
+          "title": "Ukuran Pemusatan dan Sebaran",
+          "summary": "Rata-rata, median, modus, dan simpangan baku.",
+          "minutes": 15,
+          "blocks": [
+            { "type": "paragraph", "text": "Ukuran pemusatan menggambarkan nilai \"tengah\" dari data, sedangkan ukuran sebaran menggambarkan seberapa menyebar data tersebut." },
+            { "type": "example", "title": "Data: 4, 8, 6, 5, 3, 8, 7", "text": "Urutkan: 3, 4, 5, 6, 7, 8, 8\nRata-rata (mean) = 41 / 7 ≈ 5,86\nMedian (nilai tengah) = 6\nModus (paling sering) = 8" },
+            { "type": "list", "items": ["Mean peka terhadap pencilan (outlier). Contoh: rata-rata gaji bisa naik tajam karena satu orang bergaji sangat tinggi.", "Median lebih tahan terhadap pencilan, cocok untuk data pendapatan atau harga rumah.", "Modus cocok untuk data kategori, misalnya warna favorit."] },
+            { "type": "heading", "text": "Simpangan baku" },
+            { "type": "paragraph", "text": "Simpangan baku (standar deviasi) mengukur rata-rata jarak data dari mean. Makin besar nilainya, makin menyebar data. Untuk sampel: s = √( Σ(xᵢ − x̄)² / (n − 1) )." }
+          ],
+          "quiz": [
+            { "question": "Median dari 2, 9, 4, 7, 5 adalah…", "options": ["4", "5", "5,4"], "answer": 1, "explanation": "Urutkan: 2, 4, 5, 7, 9. Nilai tengahnya 5." },
+            { "question": "Ukuran yang paling tahan terhadap pencilan adalah…", "options": ["Mean", "Median", "Jangkauan"], "answer": 1 },
+            { "question": "Simpangan baku yang besar menunjukkan data…", "options": ["Sangat menyebar", "Hampir sama semua", "Pasti normal"], "answer": 0 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kuliah-pemrograman",
+      "name": "Dasar Pemrograman",
+      "icon": "💻",
+      "lessons": [
+        {
+          "id": "kuliah-prog-algoritma",
+          "title": "Algoritma, Variabel, dan Percabangan",
+          "summary": "Cara berpikir komputasional dan konsep dasar pemrograman.",
+          "minutes": 15,
+          "blocks": [
+            { "type": "paragraph", "text": "Algoritma adalah urutan langkah logis dan jelas untuk menyelesaikan masalah. Resep masakan adalah contoh algoritma dalam kehidupan sehari-hari." },
+            { "type": "heading", "text": "Variabel" },
+            { "type": "paragraph", "text": "Variabel adalah wadah bernama untuk menyimpan data, misalnya umur = 20 atau nama = \"Sari\". Setiap data punya tipe: bilangan bulat, desimal, teks (string), atau benar/salah (boolean)." },
+            { "type": "heading", "text": "Percabangan dan perulangan" },
+            { "type": "example", "title": "Pseudocode", "text": "nilai ← 78\nJIKA nilai >= 75 MAKA\n    tampilkan \"Lulus\"\nSELAIN ITU\n    tampilkan \"Belum lulus\"\n\nUNTUK i DARI 1 SAMPAI 5\n    tampilkan i" },
+            { "type": "tip", "text": "Sebelum menulis kode, tulis dulu langkah-langkahnya dengan bahasa sendiri. Kode hanyalah terjemahan dari algoritma." }
+          ],
+          "quiz": [
+            { "question": "Urutan langkah logis untuk menyelesaikan masalah disebut…", "options": ["Variabel", "Algoritma", "Compiler"], "answer": 1 },
+            { "question": "Tipe data yang cocok untuk nilai benar/salah adalah…", "options": ["String", "Integer", "Boolean"], "answer": 2 },
+            { "question": "Jika nilai = 60 pada contoh pseudocode, yang tampil adalah…", "options": ["Lulus", "Belum lulus", "Tidak ada"], "answer": 1 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kuliah-metopen",
+      "name": "Metodologi Penelitian",
+      "icon": "🔎",
+      "lessons": [
+        {
+          "id": "kuliah-metopen-rumusan",
+          "title": "Rumusan Masalah dan Hipotesis",
+          "summary": "Menyusun pertanyaan penelitian yang tajam dan dapat diuji.",
+          "minutes": 12,
+          "blocks": [
+            { "type": "paragraph", "text": "Penelitian berangkat dari masalah: kesenjangan antara yang seharusnya dan yang terjadi. Rumusan masalah menerjemahkan masalah itu menjadi pertanyaan yang dapat dijawab dengan data." },
+            { "type": "list", "items": ["Spesifik: jelas variabel dan subjeknya.", "Dapat diukur: datanya mungkin dikumpulkan.", "Relevan dan bermanfaat.", "Ditulis dalam kalimat tanya."] },
+            { "type": "example", "title": "Contoh", "text": "Kurang baik: Bagaimana pendidikan di Indonesia?\nLebih baik: Apakah terdapat pengaruh durasi belajar mandiri terhadap nilai ujian matematika siswa kelas 8 di Kabupaten X?" },
+            { "type": "heading", "text": "Hipotesis" },
+            { "type": "paragraph", "text": "Hipotesis adalah jawaban sementara atas rumusan masalah yang akan diuji. H₀ (hipotesis nol) menyatakan tidak ada pengaruh/perbedaan; H₁ (hipotesis alternatif) menyatakan ada pengaruh/perbedaan." }
+          ],
+          "quiz": [
+            { "question": "Rumusan masalah sebaiknya ditulis dalam bentuk…", "options": ["Kalimat perintah", "Kalimat tanya", "Kalimat seru"], "answer": 1 },
+            { "question": "Hipotesis yang menyatakan tidak ada pengaruh disebut…", "options": ["H₀", "H₁", "Hipotesis kerja"], "answer": 0 },
+            { "question": "Mana rumusan masalah yang paling spesifik?", "options": ["Bagaimana kondisi ekonomi?", "Apakah harga cabai naik?", "Apakah ada hubungan harga cabai dengan inflasi bulanan di Jawa Timur tahun 2025?"], "answer": 2 }
+          ]
+        }
+      ]
+    }
+  ]
+}

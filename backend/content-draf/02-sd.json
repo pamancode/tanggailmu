@@ -1,0 +1,104 @@
+{
+  "id": "sd",
+  "name": "SD",
+  "tagline": "Dasar yang kuat",
+  "description": "Materi Sekolah Dasar kelas 1–6: berhitung, membaca, menulis, dan mengenal alam.",
+  "icon": "🎒",
+  "color": "#ef4444",
+  "order": 2,
+  "subjects": [
+    {
+      "id": "sd-matematika",
+      "name": "Matematika",
+      "icon": "➕",
+      "lessons": [
+        {
+          "id": "sd-mtk-penjumlahan",
+          "title": "Penjumlahan dan Pengurangan",
+          "summary": "Menjumlah dan mengurangi bilangan sampai 100, termasuk teknik menyimpan dan meminjam.",
+          "minutes": 10,
+          "blocks": [
+            { "type": "heading", "text": "Penjumlahan" },
+            { "type": "paragraph", "text": "Penjumlahan artinya menggabungkan. Tandanya +. Jika kamu punya 3 kelereng lalu diberi 4 lagi, sekarang kamu punya 3 + 4 = 7 kelereng." },
+            { "type": "example", "title": "Penjumlahan bersusun (menyimpan)", "text": "27 + 15\nSatuan: 7 + 5 = 12 → tulis 2, simpan 1 ke puluhan.\nPuluhan: 2 + 1 + 1 (simpanan) = 4.\nHasilnya 42." },
+            { "type": "heading", "text": "Pengurangan" },
+            { "type": "paragraph", "text": "Pengurangan artinya mengambil. Tandanya −. Jika ada 9 permen lalu dimakan 3, sisanya 9 − 3 = 6 permen." },
+            { "type": "example", "title": "Pengurangan bersusun (meminjam)", "text": "52 − 18\nSatuan: 2 tidak cukup dikurangi 8, pinjam 1 puluhan → 12 − 8 = 4.\nPuluhan: 5 − 1 (dipinjam) = 4, lalu 4 − 1 = 3.\nHasilnya 34." },
+            { "type": "tip", "text": "Cek jawaban pengurangan dengan penjumlahan: 34 + 18 = 52. Cocok!" }
+          ],
+          "quiz": [
+            { "question": "Berapa 27 + 15?", "options": ["32", "42", "312"], "answer": 1 },
+            { "question": "Berapa 52 − 18?", "options": ["34", "44", "36"], "answer": 0 },
+            { "question": "Ani punya 20 buku, lalu memberikan 7 buku ke adiknya. Berapa sisa buku Ani?", "options": ["27", "13", "17"], "answer": 1, "explanation": "20 − 7 = 13." }
+          ]
+        },
+        {
+          "id": "sd-mtk-perkalian",
+          "title": "Mengenal Perkalian",
+          "summary": "Perkalian sebagai penjumlahan berulang.",
+          "minutes": 10,
+          "blocks": [
+            { "type": "paragraph", "text": "Perkalian adalah penjumlahan berulang. Tandanya × (kali)." },
+            { "type": "example", "title": "Contoh", "text": "Ada 4 piring, setiap piring berisi 3 kue.\nJumlah kue = 3 + 3 + 3 + 3 = 12.\nDitulis: 4 × 3 = 12." },
+            { "type": "list", "items": ["Bilangan apa pun dikali 1 hasilnya bilangan itu sendiri: 7 × 1 = 7", "Bilangan apa pun dikali 0 hasilnya 0: 9 × 0 = 0", "Urutan boleh ditukar: 2 × 5 = 5 × 2 = 10"] },
+            { "type": "tip", "text": "Hafalkan perkalian sedikit demi sedikit, mulai dari perkalian 2, 5, dan 10 yang paling mudah." }
+          ],
+          "quiz": [
+            { "question": "3 + 3 + 3 + 3 + 3 sama dengan…", "options": ["5 × 3", "3 × 3", "5 + 3"], "answer": 0 },
+            { "question": "Berapa 6 × 0?", "options": ["6", "0", "1"], "answer": 1 },
+            { "question": "Ada 5 kotak, setiap kotak berisi 4 pensil. Berapa jumlah pensil?", "options": ["9", "20", "25"], "answer": 1, "explanation": "5 × 4 = 20." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sd-bahasa",
+      "name": "Bahasa Indonesia",
+      "icon": "📖",
+      "lessons": [
+        {
+          "id": "sd-bindo-kapital",
+          "title": "Huruf Kapital dan Tanda Titik",
+          "summary": "Kapan memakai huruf besar dan cara mengakhiri kalimat.",
+          "minutes": 8,
+          "blocks": [
+            { "type": "paragraph", "text": "Huruf kapital adalah huruf besar, misalnya A, B, C. Kita memakainya di tempat-tempat tertentu." },
+            { "type": "heading", "text": "Huruf kapital dipakai untuk:" },
+            { "type": "list", "items": ["Huruf pertama di awal kalimat: Saya suka membaca.", "Nama orang: Budi, Siti, Made.", "Nama tempat: Jakarta, Sungai Kapuas, Pulau Flores.", "Nama hari dan bulan: Senin, Agustus.", "Nama Tuhan dan kitab suci."] },
+            { "type": "heading", "text": "Tanda titik (.)" },
+            { "type": "paragraph", "text": "Tanda titik dipakai di akhir kalimat berita (kalimat yang memberi tahu sesuatu)." },
+            { "type": "example", "title": "Perbaiki kalimat ini", "text": "Salah: budi pergi ke bandung hari minggu\nBenar: Budi pergi ke Bandung hari Minggu." }
+          ],
+          "quiz": [
+            { "question": "Mana penulisan yang benar?", "options": ["saya tinggal di medan.", "Saya tinggal di Medan.", "Saya tinggal di medan"], "answer": 1 },
+            { "question": "Nama hari ditulis dengan…", "options": ["Huruf kapital di awal", "Huruf kecil semua", "Huruf kapital semua"], "answer": 0 },
+            { "question": "Kalimat berita diakhiri dengan tanda…", "options": ["Tanya (?)", "Titik (.)", "Koma (,)"], "answer": 1 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sd-ipas",
+      "name": "IPAS",
+      "icon": "🌱",
+      "lessons": [
+        {
+          "id": "sd-ipas-tumbuhan",
+          "title": "Bagian-Bagian Tumbuhan",
+          "summary": "Akar, batang, daun, bunga, dan buah beserta fungsinya.",
+          "minutes": 10,
+          "blocks": [
+            { "type": "paragraph", "text": "Tumbuhan adalah makhluk hidup. Setiap bagian tumbuhan punya tugas masing-masing." },
+            { "type": "list", "items": ["Akar: menyerap air dan zat hara dari tanah, serta menguatkan tumbuhan agar tidak roboh.", "Batang: menyalurkan air dari akar ke daun, dan menopang tumbuhan.", "Daun: tempat memasak makanan (fotosintesis) dengan bantuan sinar matahari.", "Bunga: alat perkembangbiakan.", "Buah dan biji: biji bisa tumbuh menjadi tumbuhan baru."] },
+            { "type": "tip", "text": "Daun berwarna hijau karena mengandung zat hijau daun yang disebut klorofil." }
+          ],
+          "quiz": [
+            { "question": "Bagian tumbuhan yang menyerap air dari tanah adalah…", "options": ["Daun", "Akar", "Bunga"], "answer": 1 },
+            { "question": "Tempat tumbuhan memasak makanan adalah…", "options": ["Daun", "Batang", "Akar"], "answer": 0 },
+            { "question": "Zat hijau daun disebut…", "options": ["Klorofil", "Oksigen", "Nektar"], "answer": 0 }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "judul": "Rumah & Perabot",
+  "ikon": "🏠",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨집⁩, ⁨방⁩, ⁨문⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"rumah & perabot\" dalam bahasa Korea",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Korea"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🏠 Rumah & Perabot",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "집",
+      "baca": "jip",
+      "arti": "rumah",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "방",
+      "baca": "bang",
+      "arti": "kamar",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "문",
+      "baca": "mun",
+      "arti": "pintu",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "창문",
+      "baca": "changmun",
+      "arti": "jendela",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "책상",
+      "baca": "chaeksang",
+      "arti": "meja",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "의자",
+      "baca": "uija",
+      "arti": "kursi",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "침대",
+      "baca": "chimdae",
+      "arti": "tempat tidur",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "부엌",
+      "baca": "bueok",
+      "arti": "dapur",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "욕실",
+      "baca": "yoksil",
+      "arti": "kamar mandi",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "전등",
+      "baca": "jeondeung",
+      "arti": "lampu",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Akhiran -요 membuat kalimat sopan."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "rumah",
+      "nama": "Korea",
+      "lang": "ko-KR"
+    }
+  ],
+  "jumlahSoal": 8
+}

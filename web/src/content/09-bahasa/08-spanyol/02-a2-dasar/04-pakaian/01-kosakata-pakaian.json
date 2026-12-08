@@ -1,0 +1,107 @@
+{
+  "judul": "Pakaian",
+  "ikon": "👕",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨la camisa⁩, ⁨los pantalones⁩, ⁨los zapatos⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"pakaian\" dalam bahasa Spanyol",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Spanyol"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "👕 Pakaian",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": hampir semua huruf dibaca seperti bahasa Indonesia. é dibaca seperti \"enak\". th = ujung lidah di antara gigi (logat Spanyol). kh = h kasar dari tenggorokan (seperti \"akhir\"). c dibaca seperti \"cari\". r di awal kata dan rr digetarkan kuat."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la camisa",
+      "baca": "la kamisa",
+      "arti": "kemeja",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "los pantalones",
+      "baca": "los pantalonés",
+      "arti": "celana",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "los zapatos",
+      "baca": "los thapatos",
+      "arti": "sepatu",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "el sombrero",
+      "baca": "él sombréro",
+      "arti": "topi",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la falda",
+      "baca": "la falda",
+      "arti": "rok",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la chaqueta",
+      "baca": "la cakéta",
+      "arti": "jaket",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "los calcetines",
+      "baca": "los kalthétinés",
+      "arti": "kaus kaki",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "el vestido",
+      "baca": "él béstido",
+      "arti": "gaun",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "llevar",
+      "baca": "yébar",
+      "arti": "memakai (pakaian)",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la talla",
+      "baca": "la taya",
+      "arti": "ukuran",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Tanda tanya dan seru dibuka terbalik: ¿…? ¡…!"
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a2",
+      "tema": "pakaian",
+      "nama": "Spanyol",
+      "lang": "es-ES"
+    }
+  ],
+  "jumlahSoal": 8
+}

@@ -1,0 +1,103 @@
+{
+  "judul": "Alam & Lingkungan",
+  "ikon": "🌿",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨山⁩, ⁨海⁩, ⁨川⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"alam & lingkungan\" dalam bahasa Jepang",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jepang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🌿 Alam & Lingkungan",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "山",
+      "baca": "yama",
+      "arti": "gunung",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "海",
+      "baca": "umi",
+      "arti": "laut",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "川",
+      "baca": "kawa",
+      "arti": "sungai",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "森",
+      "baca": "mori",
+      "arti": "hutan",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "浜辺",
+      "baca": "hamabe",
+      "arti": "pantai",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "木",
+      "baca": "ki",
+      "arti": "pohon",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "花",
+      "baca": "hana",
+      "arti": "bunga",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ゴミ",
+      "baca": "gomi",
+      "arti": "sampah",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "汚染",
+      "baca": "osen",
+      "arti": "polusi",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "リサイクルする",
+      "baca": "risaikuru suru",
+      "arti": "mendaur ulang",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Partikel (wa, ga, o, ni) adalah kunci tata bahasa Jepang."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "b1",
+      "tema": "alam",
+      "nama": "Jepang",
+      "lang": "ja-JP"
+    }
+  ],
+  "jumlahSoal": 8
+}

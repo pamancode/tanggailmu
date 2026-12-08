@@ -1,0 +1,126 @@
+{
+  "judul": "Bunyi Sila Pancasila",
+  "ikon": "📜",
+  "menit": 5,
+  "ringkasan": "Lima sila Pancasila dan simbolnya.",
+  "tujuan": [
+    "Menyebutkan bunyi sila Pancasila secara urut",
+    "Mencocokkan sila dengan simbolnya"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Pancasila",
+      "butir": [
+        "1. Ketuhanan Yang Maha Esa ⭐",
+        "2. Kemanusiaan yang Adil dan Beradab ⛓️",
+        "3. Persatuan Indonesia 🌳",
+        "4. Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan 🐂",
+        "5. Keadilan Sosial bagi Seluruh Rakyat Indonesia 🌾"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "Pancasila adalah dasar negara Indonesia."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Sila ketiga Pancasila berbunyi…",
+      "pilihan": [
+        "Persatuan Indonesia",
+        "Ketuhanan Yang Maha Esa",
+        "Kemanusiaan yang Adil dan Beradab",
+        "Keadilan Sosial bagi Seluruh Rakyat Indonesia"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Lima sila Pancasila dan simbolnya."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "sila pertama",
+          "Ketuhanan Yang Maha Esa"
+        ],
+        [
+          "sila kedua",
+          "Kemanusiaan yang Adil dan Beradab"
+        ],
+        [
+          "sila ketiga",
+          "Persatuan Indonesia"
+        ],
+        [
+          "sila keempat",
+          "Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan"
+        ],
+        [
+          "sila kelima",
+          "Keadilan Sosial bagi Seluruh Rakyat Indonesia"
+        ]
+      ],
+      "tanyaB": [
+        "Bunyi {a} Pancasila adalah…"
+      ],
+      "tanyaA": [
+        "\"{b}\" adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "bintang",
+          "sila pertama"
+        ],
+        [
+          "rantai",
+          "sila kedua"
+        ],
+        [
+          "pohon beringin",
+          "sila ketiga"
+        ],
+        [
+          "kepala banteng",
+          "sila keempat"
+        ],
+        [
+          "padi dan kapas",
+          "sila kelima"
+        ]
+      ],
+      "tanyaB": [
+        "Simbol {a} melambangkan…"
+      ],
+      "tanyaA": [
+        "Simbol {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "Pancasila",
+      "benar": [
+        "Pancasila adalah dasar negara Indonesia.",
+        "Pancasila memiliki lima sila.",
+        "Bintang adalah simbol sila pertama.",
+        "Sila ketiga berbunyi Persatuan Indonesia.",
+        "Pancasila menjadi pedoman hidup bangsa Indonesia.",
+        "Lambang negara Indonesia adalah Garuda Pancasila."
+      ],
+      "salah": [
+        "Pancasila memiliki tiga sila.",
+        "Rantai adalah simbol sila kelima.",
+        "Sila pertama berbunyi Persatuan Indonesia.",
+        "Pancasila adalah lagu kebangsaan.",
+        "Simbol sila ketiga adalah bintang.",
+        "Pancasila hanya berlaku untuk orang dewasa."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

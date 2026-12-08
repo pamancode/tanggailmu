@@ -1,0 +1,107 @@
+{
+  "judul": "Hobi & Waktu Luang",
+  "ikon": "⚽",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨la musique⁩, ⁨le sport⁩, ⁨chanter⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"hobi & waktu luang\" dalam bahasa Prancis",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Prancis"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "⚽ Hobi & Waktu Luang",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": ang/ong/eng = bunyi sengau lewat hidung (g hampir tidak terdengar). zh = seperti \"s\" pada kata Inggris \"measure\". ü = bibir dibulatkan sambil bilang \"i\"; ö = bibir bulat sambil bilang \"e\". r diucapkan di tenggorokan, seperti berkumur pelan. é seperti \"enak\", e seperti \"emas\". Huruf terakhir kata Prancis sering tidak dibaca."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la musique",
+      "baca": "la müzik",
+      "arti": "musik",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le sport",
+      "baca": "le spor",
+      "arti": "olahraga",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "chanter",
+      "baca": "syangté",
+      "arti": "menyanyi",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "danser",
+      "baca": "dangsé",
+      "arti": "menari",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "nager",
+      "baca": "nazhé",
+      "arti": "berenang",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "cuisiner",
+      "baca": "kwiziné",
+      "arti": "memasak",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le film",
+      "baca": "le film",
+      "arti": "film",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "dessiner",
+      "baca": "désiné",
+      "arti": "menggambar",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le football",
+      "baca": "le futbol",
+      "arti": "sepak bola",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "jouer",
+      "baca": "zhwé",
+      "arti": "bermain",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Kata benda punya jenis: le (maskulin), la (feminin)."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a2",
+      "tema": "hobi",
+      "nama": "Prancis",
+      "lang": "fr-FR"
+    }
+  ],
+  "jumlahSoal": 8
+}

@@ -1,0 +1,175 @@
+{
+  "judul": "Penilaian Akhir Tahun",
+  "ikon": "📝",
+  "menit": 5,
+  "ringkasan": "Soal campuran dari semua bab Bahasa Inggris semester 2. Kerjakan dengan tenang ya!",
+  "tujuan": [
+    "Mengerjakan soal campuran Bahasa Inggris semester 2",
+    "Mengetahui bab mana yang perlu diulang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Siap ulangan?",
+      "isi": "Ulangan ini berisi soal dari semua bab Bahasa Inggris semester 2: Weather and Transportation."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Baca soal pelan-pelan. Kalau ragu, buka lagi bab yang berhubungan, lalu coba ulangi ulangan ini."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "bahasa-inggris-s2"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "sunny",
+          "cerah"
+        ],
+        [
+          "rainy",
+          "hujan"
+        ],
+        [
+          "cloudy",
+          "berawan"
+        ],
+        [
+          "windy",
+          "berangin"
+        ],
+        [
+          "stormy",
+          "badai"
+        ],
+        [
+          "hot",
+          "panas"
+        ],
+        [
+          "cold",
+          "dingin"
+        ],
+        [
+          "foggy",
+          "berkabut"
+        ]
+      ],
+      "tanyaB": [
+        "Arti \"{a}\" adalah…",
+        "\"{a}\" dalam bahasa Indonesia adalah…"
+      ],
+      "tanyaA": [
+        "Bahasa Inggris dari \"{b}\" adalah…"
+      ],
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "umbrella",
+          "rainy"
+        ],
+        [
+          "sunglasses",
+          "sunny"
+        ],
+        [
+          "jacket",
+          "cold"
+        ],
+        [
+          "kite",
+          "windy"
+        ]
+      ],
+      "tanyaB": [
+        "We use a/an {a} when it is…"
+      ],
+      "tanyaA": [
+        "When it is {b}, we usually use a/an…"
+      ],
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "car",
+          "mobil"
+        ],
+        [
+          "bus",
+          "bus"
+        ],
+        [
+          "train",
+          "kereta api"
+        ],
+        [
+          "plane",
+          "pesawat"
+        ],
+        [
+          "ship",
+          "kapal"
+        ],
+        [
+          "bicycle",
+          "sepeda"
+        ],
+        [
+          "motorcycle",
+          "sepeda motor"
+        ],
+        [
+          "truck",
+          "truk"
+        ]
+      ],
+      "tanyaB": [
+        "Arti \"{a}\" adalah…",
+        "\"{a}\" dalam bahasa Indonesia adalah…"
+      ],
+      "tanyaA": [
+        "Bahasa Inggris dari \"{b}\" adalah…"
+      ],
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "plane",
+          "in the air"
+        ],
+        [
+          "ship",
+          "on the sea"
+        ],
+        [
+          "train",
+          "on the railway"
+        ],
+        [
+          "car",
+          "on the road"
+        ]
+      ],
+      "tanyaB": [
+        "A {a} moves…"
+      ],
+      "tanyaA": [
+        "What moves {b}?"
+      ],
+      "tanpaSuara": true
+    }
+  ],
+  "jumlahSoal": 15
+}

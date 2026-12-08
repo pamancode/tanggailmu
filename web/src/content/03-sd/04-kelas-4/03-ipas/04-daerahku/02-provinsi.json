@@ -1,0 +1,192 @@
+{
+  "judul": "Provinsi dan Ibu Kotanya",
+  "ikon": "🏙️",
+  "menit": 6,
+  "ringkasan": "Indonesia terdiri atas banyak provinsi; setiap provinsi memiliki ibu kota.",
+  "tujuan": [
+    "Menyebutkan ibu kota provinsi di Indonesia"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Provinsi",
+      "isi": "Indonesia memiliki 38 provinsi. Setiap provinsi dipimpin gubernur dan memiliki ibu kota provinsi."
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Beberapa contoh",
+      "butir": [
+        "Jawa Barat — Bandung",
+        "Jawa Tengah — Semarang",
+        "Daerah Istimewa Yogyakarta — Yogyakarta",
+        "Jawa Timur — Surabaya",
+        "Bali — Denpasar",
+        "Nusa Tenggara Barat — Mataram"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "Ibu kota Kalimantan Selatan sejak 2022 adalah Banjarbaru (sebelumnya Banjarmasin)."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Ibu kota Provinsi Jawa Tengah adalah…",
+      "pilihan": [
+        "Semarang",
+        "Surabaya",
+        "Bandung",
+        "Yogyakarta"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Indonesia terdiri atas banyak provinsi; setiap provinsi memiliki ibu kota."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Aceh",
+          "Banda Aceh"
+        ],
+        [
+          "Sumatra Utara",
+          "Medan"
+        ],
+        [
+          "Sumatra Barat",
+          "Padang"
+        ],
+        [
+          "Riau",
+          "Pekanbaru"
+        ],
+        [
+          "Jambi",
+          "Jambi"
+        ],
+        [
+          "Sumatra Selatan",
+          "Palembang"
+        ],
+        [
+          "Bengkulu",
+          "Bengkulu"
+        ],
+        [
+          "Lampung",
+          "Bandar Lampung"
+        ],
+        [
+          "Kepulauan Bangka Belitung",
+          "Pangkalpinang"
+        ],
+        [
+          "Kepulauan Riau",
+          "Tanjungpinang"
+        ],
+        [
+          "Banten",
+          "Serang"
+        ],
+        [
+          "Jawa Barat",
+          "Bandung"
+        ],
+        [
+          "Jawa Tengah",
+          "Semarang"
+        ],
+        [
+          "Daerah Istimewa Yogyakarta",
+          "Yogyakarta"
+        ],
+        [
+          "Jawa Timur",
+          "Surabaya"
+        ],
+        [
+          "Bali",
+          "Denpasar"
+        ],
+        [
+          "Nusa Tenggara Barat",
+          "Mataram"
+        ],
+        [
+          "Nusa Tenggara Timur",
+          "Kupang"
+        ],
+        [
+          "Kalimantan Barat",
+          "Pontianak"
+        ],
+        [
+          "Kalimantan Tengah",
+          "Palangka Raya"
+        ],
+        [
+          "Kalimantan Selatan",
+          "Banjarbaru"
+        ],
+        [
+          "Kalimantan Timur",
+          "Samarinda"
+        ],
+        [
+          "Kalimantan Utara",
+          "Tanjung Selor"
+        ],
+        [
+          "Sulawesi Utara",
+          "Manado"
+        ],
+        [
+          "Gorontalo",
+          "Gorontalo"
+        ],
+        [
+          "Sulawesi Tengah",
+          "Palu"
+        ],
+        [
+          "Sulawesi Barat",
+          "Mamuju"
+        ],
+        [
+          "Sulawesi Selatan",
+          "Makassar"
+        ],
+        [
+          "Sulawesi Tenggara",
+          "Kendari"
+        ],
+        [
+          "Maluku",
+          "Ambon"
+        ],
+        [
+          "Maluku Utara",
+          "Sofifi"
+        ],
+        [
+          "Papua",
+          "Jayapura"
+        ],
+        [
+          "Papua Barat",
+          "Manokwari"
+        ]
+      ],
+      "tanyaB": [
+        "Ibu kota Provinsi {a} adalah…"
+      ],
+      "tanyaA": [
+        "{b} adalah ibu kota Provinsi…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

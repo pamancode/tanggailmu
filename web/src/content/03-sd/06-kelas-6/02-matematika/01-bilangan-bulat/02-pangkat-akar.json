@@ -1,0 +1,144 @@
+{
+  "judul": "Pangkat dan Akar",
+  "ikon": "√",
+  "menit": 5,
+  "ringkasan": "Pangkat dua, pangkat tiga, akar kuadrat, dan akar pangkat tiga.",
+  "tujuan": [
+    "Menghitung pangkat dua dan tiga",
+    "Menghitung akar kuadrat dan akar pangkat tiga"
+  ],
+  "langkah": [
+    {
+      "jenis": "contoh",
+      "judul": "Pangkat",
+      "isi": "5² = 5 × 5 = 25\n3³ = 3 × 3 × 3 = 27"
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Akar",
+      "isi": "√49 = 7 karena 7² = 49\n∛64 = 4 karena 4³ = 64"
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "∛27 = …",
+      "pilihan": [
+        "3",
+        "9",
+        "6",
+        "27"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Pangkat dua, pangkat tiga, akar kuadrat, dan akar pangkat tiga."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "akar-kuadrat",
+      "maks": 20
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "1³",
+          "1"
+        ],
+        [
+          "2³",
+          "8"
+        ],
+        [
+          "3³",
+          "27"
+        ],
+        [
+          "4³",
+          "64"
+        ],
+        [
+          "5³",
+          "125"
+        ],
+        [
+          "6³",
+          "216"
+        ],
+        [
+          "7³",
+          "343"
+        ],
+        [
+          "8³",
+          "512"
+        ],
+        [
+          "9³",
+          "729"
+        ],
+        [
+          "10³",
+          "1.000"
+        ]
+      ],
+      "tanyaB": [
+        "{a} = …"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "∛8",
+          "2"
+        ],
+        [
+          "∛27",
+          "3"
+        ],
+        [
+          "∛64",
+          "4"
+        ],
+        [
+          "∛125",
+          "5"
+        ],
+        [
+          "∛216",
+          "6"
+        ],
+        [
+          "∛343",
+          "7"
+        ],
+        [
+          "∛512",
+          "8"
+        ],
+        [
+          "∛729",
+          "9"
+        ],
+        [
+          "∛1.000",
+          "10"
+        ]
+      ],
+      "tanyaB": [
+        "{a} = …"
+      ]
+    },
+    {
+      "jenis": "faktor-kelipatan",
+      "maks": 60,
+      "mode": [
+        "kpk",
+        "fpb",
+        "prima"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

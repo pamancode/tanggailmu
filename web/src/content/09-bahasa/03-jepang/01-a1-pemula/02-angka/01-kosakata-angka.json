@@ -1,0 +1,103 @@
+{
+  "judul": "Angka",
+  "ikon": "🔢",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨いち⁩, ⁨に⁩, ⁨さん⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"angka\" dalam bahasa Jepang",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jepang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🔢 Angka",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "いち",
+      "baca": "ichi",
+      "arti": "satu",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "に",
+      "baca": "ni",
+      "arti": "dua",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "さん",
+      "baca": "san",
+      "arti": "tiga",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "よん",
+      "baca": "yon",
+      "arti": "empat",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ご",
+      "baca": "go",
+      "arti": "lima",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ろく",
+      "baca": "roku",
+      "arti": "enam",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "なな",
+      "baca": "nana",
+      "arti": "tujuh",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "はち",
+      "baca": "hachi",
+      "arti": "delapan",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "きゅう",
+      "baca": "kyū",
+      "arti": "sembilan",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "じゅう",
+      "baca": "jū",
+      "arti": "sepuluh",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Partikel (wa, ga, o, ni) adalah kunci tata bahasa Jepang."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "angka",
+      "nama": "Jepang",
+      "lang": "ja-JP"
+    }
+  ],
+  "jumlahSoal": 8
+}

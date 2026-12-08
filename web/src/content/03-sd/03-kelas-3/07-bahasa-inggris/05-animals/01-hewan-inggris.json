@@ -1,0 +1,235 @@
+{
+  "judul": "Animals Around Us",
+  "ikon": "🐘",
+  "menit": 21,
+  "ringkasan": "Nama-nama hewan dalam bahasa Inggris.",
+  "tujuan": [
+    "Menyebutkan nama hewan dalam bahasa Inggris"
+  ],
+  "langkah": [
+    {
+      "jenis": "frasa",
+      "asing": "cat",
+      "baca": "két",
+      "arti": "kucing",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "dog",
+      "baca": "dog",
+      "arti": "anjing",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "bird",
+      "baca": "berd",
+      "arti": "burung",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "fish",
+      "baca": "fisy",
+      "arti": "ikan",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "cow",
+      "baca": "kau",
+      "arti": "sapi",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "chicken",
+      "baca": "CHI-ken",
+      "arti": "ayam",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "duck",
+      "baca": "dak",
+      "arti": "bebek",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "rabbit",
+      "baca": "RÉ-bit",
+      "arti": "kelinci",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "goat",
+      "baca": "gout",
+      "arti": "kambing",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "horse",
+      "baca": "hors",
+      "arti": "kuda",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "elephant",
+      "baca": "É-le-fent",
+      "arti": "gajah",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "tiger",
+      "baca": "TAI-ger",
+      "arti": "harimau",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "lion",
+      "baca": "LAI-en",
+      "arti": "singa",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "bear",
+      "baca": "bér",
+      "arti": "beruang",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "snake",
+      "baca": "snéik",
+      "arti": "ular",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "frog",
+      "baca": "frog",
+      "arti": "katak",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "butterfly",
+      "baca": "BA-ter-flai",
+      "arti": "kupu-kupu",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "It is a cat.",
+      "baca": "it iz e két",
+      "arti": "Itu seekor kucing.",
+      "lang": "en-US"
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Rabbit\" artinya…",
+      "pilihan": [
+        "kelinci",
+        "kambing",
+        "katak",
+        "kuda"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Nama-nama hewan dalam bahasa Inggris."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "cat",
+          "kucing"
+        ],
+        [
+          "dog",
+          "anjing"
+        ],
+        [
+          "bird",
+          "burung"
+        ],
+        [
+          "fish",
+          "ikan"
+        ],
+        [
+          "cow",
+          "sapi"
+        ],
+        [
+          "chicken",
+          "ayam"
+        ],
+        [
+          "duck",
+          "bebek"
+        ],
+        [
+          "rabbit",
+          "kelinci"
+        ],
+        [
+          "goat",
+          "kambing"
+        ],
+        [
+          "horse",
+          "kuda"
+        ],
+        [
+          "elephant",
+          "gajah"
+        ],
+        [
+          "tiger",
+          "harimau"
+        ],
+        [
+          "lion",
+          "singa"
+        ],
+        [
+          "bear",
+          "beruang"
+        ],
+        [
+          "snake",
+          "ular"
+        ],
+        [
+          "frog",
+          "katak"
+        ],
+        [
+          "butterfly",
+          "kupu-kupu"
+        ]
+      ],
+      "tanyaB": [
+        "Arti kata \"{a}\" adalah…",
+        "\"{a}\" dalam bahasa Indonesia adalah…"
+      ],
+      "tanyaA": [
+        "Bahasa Inggris dari \"{b}\" adalah…"
+      ],
+      "tanpaSuara": true
+    }
+  ],
+  "jumlahSoal": 6
+}

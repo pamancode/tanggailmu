@@ -1,0 +1,79 @@
+{
+  "judul": "Pembagian sampai 100",
+  "ikon": "➗",
+  "menit": 5,
+  "ringkasan": "Pembagian adalah kebalikan perkalian.",
+  "tujuan": [
+    "Menyelesaikan pembagian dengan hasil 1–10",
+    "Menyelesaikan soal cerita pembagian"
+  ],
+  "langkah": [
+    {
+      "jenis": "contoh",
+      "judul": "Kebalikan perkalian",
+      "isi": "6 × 7 = 42, maka 42 : 6 = 7 dan 42 : 7 = 6"
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Soal cerita",
+      "isi": "36 kue dibagi rata ke 4 piring → 36 : 4 = 9 kue per piring"
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "56 : 8 = …",
+      "pilihan": [
+        "7",
+        "6",
+        "8",
+        "9"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Pembagian adalah kebalikan perkalian."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "bagi",
+      "maks": 10
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "24 buku dibagi rata ke 6 rak",
+          "4 buku per rak"
+        ],
+        [
+          "45 siswa dibagi menjadi 5 kelompok sama banyak",
+          "9 siswa per kelompok"
+        ],
+        [
+          "32 kelereng dibagi rata untuk 8 anak",
+          "4 kelereng per anak"
+        ],
+        [
+          "63 telur dimasukkan ke 7 wadah sama banyak",
+          "9 telur per wadah"
+        ],
+        [
+          "28 pensil dibagi rata ke 4 kotak",
+          "7 pensil per kotak"
+        ],
+        [
+          "50 permen dibagi rata untuk 10 anak",
+          "5 permen per anak"
+        ],
+        [
+          "18 kursi disusun menjadi 3 baris sama panjang",
+          "6 kursi per baris"
+        ]
+      ],
+      "tanyaB": [
+        "{a}. Hasilnya…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

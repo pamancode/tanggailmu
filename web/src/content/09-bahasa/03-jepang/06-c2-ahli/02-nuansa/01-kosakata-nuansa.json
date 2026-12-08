@@ -1,0 +1,89 @@
+{
+  "judul": "Nuansa & Budaya Bahasa",
+  "ikon": "🎭",
+  "menit": 8,
+  "ringkasan": "8 kata & frasa: ⁨くうきをよむ⁩, ⁨ほんね⁩, ⁨たてまえ⁩, …",
+  "tujuan": [
+    "Mengenal 8 kata & frasa bertema \"nuansa & budaya bahasa\" dalam bahasa Jepang",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jepang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🎭 Nuansa & Budaya Bahasa",
+      "isi": "Di pelajaran ini ada 8 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "くうきをよむ",
+      "baca": "kūki o yomu",
+      "arti": "membaca suasana",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ほんね",
+      "baca": "honne",
+      "arti": "isi hati sebenarnya",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "たてまえ",
+      "baca": "tatemae",
+      "arti": "sikap di depan umum",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ちょっと…",
+      "baca": "chotto …",
+      "arti": "penolakan halus",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "わびさび",
+      "baca": "wabi-sabi",
+      "arti": "keindahan yang tidak sempurna",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "もののあはれ",
+      "baca": "mono no aware",
+      "arti": "perasaan haru akan hal yang fana",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "おそれいります",
+      "baca": "osoreirimasu",
+      "arti": "maaf merepotkan",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ごりょうしょうください",
+      "baca": "goryōshō kudasai",
+      "arti": "mohon dimaklumi",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Partikel (wa, ga, o, ni) adalah kunci tata bahasa Jepang."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "c2",
+      "tema": "nuansa",
+      "nama": "Jepang",
+      "lang": "ja-JP"
+    }
+  ],
+  "jumlahSoal": 8
+}

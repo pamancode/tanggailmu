@@ -1,0 +1,68 @@
+{
+  "judul": "Huruf Jepang: hiragana, katakana, kanji",
+  "ikon": "🧩",
+  "menit": 9,
+  "ringkasan": "Bahasa Jepang memakai 3 jenis huruf. Hiragana untuk kata asli & partikel, kat…",
+  "tujuan": [
+    "Memahami: Huruf Jepang: hiragana, katakana, kanji",
+    "Menjawab 3 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Bahasa Jepang memakai 3 jenis huruf. Hiragana untuk kata asli & partikel, katakana untuk kata serapan asing, kanji (huruf Tiongkok) untuk makna. Mulailah dari hiragana (46 huruf dasar)."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "ひらがな: あ (a) い (i) う (u) え (e) お (o)\nカタカナ: コーヒー (kōhī) = kopi\n漢字: 山 (yama) = gunung"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Pelajari hiragana per baris: あいうえお, かきくけこ, さしすせそ, … Ucapkan sambil menulis."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Kata serapan asing seperti \"テレビ\" (terebi = TV) ditulis dengan…",
+      "pilihan": [
+        "katakana",
+        "hiragana",
+        "kanji",
+        "romaji"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Bahasa Jepang memakai 3 jenis huruf. Hiragana untuk kata asli & partikel, katakana untuk kata serapan asing, kanji (huruf Tiongkok) untuk makna. Mulailah dari hiragana (46 huruf dasar).",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Huruf \"あ\" dibaca…",
+      "pilihan": [
+        "a",
+        "o",
+        "i",
+        "e"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Bahasa Jepang memakai 3 jenis huruf. Hiragana untuk kata asli & partikel, katakana untuk kata serapan asing, kanji (huruf Tiongkok) untuk makna. Mulailah dari hiragana (46 huruf dasar).",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Partikel seperti は dan を ditulis dengan…",
+      "pilihan": [
+        "hiragana",
+        "katakana",
+        "kanji",
+        "huruf Latin"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Bahasa Jepang memakai 3 jenis huruf. Hiragana untuk kata asli & partikel, katakana untuk kata serapan asing, kanji (huruf Tiongkok) untuk makna. Mulailah dari hiragana (46 huruf dasar).",
+      "tanpaSuara": true
+    }
+  ]
+}

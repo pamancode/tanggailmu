@@ -1,0 +1,103 @@
+{
+  "judul": "Keuangan",
+  "ikon": "💰",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨مال⁩, ⁨مدخرات⁩, ⁨قرض⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"keuangan\" dalam bahasa Arab",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Arab"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "💰 Keuangan",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "مال",
+      "baca": "māl",
+      "arti": "uang",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "مدخرات",
+      "baca": "muddakharāt",
+      "arti": "tabungan",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "قرض",
+      "baca": "qarḍ",
+      "arti": "pinjaman",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "فائدة",
+      "baca": "fāʾidah",
+      "arti": "bunga (bank)",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ضريبة",
+      "baca": "ḍarībah",
+      "arti": "pajak",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ميزانية",
+      "baca": "mīzāniyyah",
+      "arti": "anggaran",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "استثمار",
+      "baca": "istithmār",
+      "arti": "investasi",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "دين",
+      "baca": "dayn",
+      "arti": "utang",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "تأمين",
+      "baca": "taʾmīn",
+      "arti": "asuransi",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ربح",
+      "baca": "ribḥ",
+      "arti": "keuntungan",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Bahasa Arab ditulis dari kanan ke kiri."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "b2",
+      "tema": "keuangan",
+      "nama": "Arab",
+      "lang": "ar-SA"
+    }
+  ],
+  "jumlahSoal": 8
+}

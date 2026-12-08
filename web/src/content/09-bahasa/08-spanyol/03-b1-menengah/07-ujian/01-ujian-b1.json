@@ -1,0 +1,37 @@
+{
+  "judul": "Ujian Tingkat B1",
+  "ikon": "🏁",
+  "menit": 10,
+  "ringkasan": "Campuran semua kosakata & tata bahasa di tingkat ini.",
+  "tujuan": [
+    "Mengukur penguasaan tingkat B1 · Menengah",
+    "Dapat 4–5 bintang? Kamu siap naik ke tingkat berikutnya!"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🏁 Siap ujian?",
+      "isi": "Ujian ini berisi 10 soal acak dari semua tema dan tata bahasa tingkat B1. Santai saja, kamu bisa mengulang kapan pun."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "b1",
+      "nama": "Spanyol",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "kamus",
+      "level": "b1",
+      "nama": "Spanyol",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "fakta",
+      "kelompok": "b1"
+    }
+  ],
+  "jumlahSoal": 10
+}

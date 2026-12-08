@@ -1,0 +1,28 @@
+{
+  "menit": 7,
+  "latihan": [],
+  "jumlahSoal": 8,
+  "judul": "Titik Impas (BEP)",
+  "ikon": "⚖️",
+  "ringkasan": "Kapan usaha mulai untung?",
+  "langkah": [
+    {
+      "jenis": "teks",
+      "isi": "BEP (Break Even Point) adalah jumlah penjualan saat usaha tidak untung dan tidak rugi."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Rumus",
+      "isi": "BEP (unit) = Biaya tetap : (Harga jual − Biaya variabel per unit)"
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "bep"
+    }
+  ],
+  "tujuan": [
+    "Memahami titik impas",
+    "Menghitung BEP dalam unit"
+  ]
+}

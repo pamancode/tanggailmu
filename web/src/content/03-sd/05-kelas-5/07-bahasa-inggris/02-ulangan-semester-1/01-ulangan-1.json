@@ -1,0 +1,138 @@
+{
+  "judul": "Penilaian Akhir Semester 1",
+  "ikon": "📝",
+  "menit": 5,
+  "ringkasan": "Soal campuran dari semua bab Bahasa Inggris semester 1. Kerjakan dengan tenang ya!",
+  "tujuan": [
+    "Mengerjakan soal campuran Bahasa Inggris semester 1",
+    "Mengetahui bab mana yang perlu diulang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Siap ulangan?",
+      "isi": "Ulangan ini berisi soal dari semua bab Bahasa Inggris semester 1: What Time Is It?."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Baca soal pelan-pelan. Kalau ragu, buka lagi bab yang berhubungan, lalu coba ulangi ulangan ini."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "bahasa-inggris-s1"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "one o'clock",
+          "01.00"
+        ],
+        [
+          "two o'clock",
+          "02.00"
+        ],
+        [
+          "six o'clock",
+          "06.00"
+        ],
+        [
+          "ten o'clock",
+          "10.00"
+        ],
+        [
+          "half past seven",
+          "07.30"
+        ],
+        [
+          "half past nine",
+          "09.30"
+        ],
+        [
+          "half past three",
+          "03.30"
+        ],
+        [
+          "quarter past seven",
+          "07.15"
+        ],
+        [
+          "quarter past eleven",
+          "11.15"
+        ],
+        [
+          "quarter to eight",
+          "07.45"
+        ],
+        [
+          "quarter to five",
+          "04.45"
+        ],
+        [
+          "quarter to twelve",
+          "11.45"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" artinya pukul…"
+      ],
+      "tanyaA": [
+        "Pukul {b} dalam bahasa Inggris adalah…"
+      ],
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "wake up",
+          "bangun tidur"
+        ],
+        [
+          "take a bath",
+          "mandi"
+        ],
+        [
+          "brush my teeth",
+          "menggosok gigi"
+        ],
+        [
+          "have breakfast",
+          "sarapan"
+        ],
+        [
+          "go to school",
+          "pergi ke sekolah"
+        ],
+        [
+          "study",
+          "belajar"
+        ],
+        [
+          "play",
+          "bermain"
+        ],
+        [
+          "have dinner",
+          "makan malam"
+        ],
+        [
+          "go to bed",
+          "pergi tidur"
+        ]
+      ],
+      "tanyaB": [
+        "Arti \"{a}\" adalah…",
+        "\"{a}\" dalam bahasa Indonesia adalah…"
+      ],
+      "tanyaA": [
+        "Bahasa Inggris dari \"{b}\" adalah…"
+      ],
+      "tanpaSuara": true
+    }
+  ],
+  "jumlahSoal": 15
+}

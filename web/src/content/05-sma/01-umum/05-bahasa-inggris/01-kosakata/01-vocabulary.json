@@ -1,0 +1,22 @@
+{
+  "menit": 7,
+  "latihan": [],
+  "jumlahSoal": 8,
+  "judul": "General & Academic Vocabulary",
+  "ikon": "💬",
+  "ringkasan": "±200 kata.",
+  "langkah": [
+    {
+      "jenis": "teks",
+      "isi": "Kosakata akademik akan sangat berguna saat membaca jurnal dan kuliah nanti."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "kosakata"
+    }
+  ],
+  "tujuan": [
+    "Menguasai kosakata umum dan akademik"
+  ]
+}

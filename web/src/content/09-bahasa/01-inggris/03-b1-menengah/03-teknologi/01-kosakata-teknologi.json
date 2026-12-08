@@ -1,0 +1,107 @@
+{
+  "judul": "Teknologi Sehari-hari",
+  "ikon": "💻",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨computer⁩, ⁨mobile phone⁩, ⁨password⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"teknologi sehari-hari\" dalam bahasa Inggris",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Inggris"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "💻 Teknologi Sehari-hari",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": suku kata dipisah tanda \"-\", dan yang ditulis HURUF BESAR diucapkan lebih keras/panjang. é dibaca seperti \"enak\", e seperti \"emas\". th = ujung lidah di antara gigi. Huruf ganda (ii, uu) dibaca panjang."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "computer",
+      "baca": "kem-PYU-ter",
+      "arti": "komputer",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "mobile phone",
+      "baca": "MOU-bail foun",
+      "arti": "ponsel",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "password",
+      "baca": "PÉS-werd",
+      "arti": "kata sandi",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "to download",
+      "baca": "tu DAUN-loud",
+      "arti": "mengunduh",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "screen",
+      "baca": "skriin",
+      "arti": "layar",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "message",
+      "baca": "MÉ-sij",
+      "arti": "pesan",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "app",
+      "baca": "ép",
+      "arti": "aplikasi",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "to send",
+      "baca": "tu sénd",
+      "arti": "mengirim",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "to save",
+      "baca": "tu séiv",
+      "arti": "menyimpan",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "internet",
+      "baca": "IN-ter-nét",
+      "arti": "internet",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Dengarkan pengucapan lalu tirukan keras-keras."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "b1",
+      "tema": "teknologi",
+      "nama": "Inggris",
+      "lang": "en-US"
+    }
+  ],
+  "jumlahSoal": 8
+}

@@ -1,0 +1,42 @@
+{
+  "judul": "Subjonctif",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "Setelah il faut que, je veux que, bien que.",
+  "tujuan": [
+    "Memahami: Subjonctif",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Setelah il faut que, je veux que, bien que."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "Il faut que tu viennes.\nBien qu'il soit tard, je travaille."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Il faut que nous ___ (partir).",
+      "pilihan": [
+        "partions",
+        "partons",
+        "partirons",
+        "partis"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Setelah il faut que, je veux que, bien que.",
+      "tanpaSuara": true
+    }
+  ]
+}

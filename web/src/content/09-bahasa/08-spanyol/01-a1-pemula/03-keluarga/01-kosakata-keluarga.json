@@ -1,0 +1,107 @@
+{
+  "judul": "Keluarga",
+  "ikon": "👨‍👩‍👧",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨el padre⁩, ⁨la madre⁩, ⁨el hermano⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"keluarga\" dalam bahasa Spanyol",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Spanyol"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "👨‍👩‍👧 Keluarga",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": hampir semua huruf dibaca seperti bahasa Indonesia. é dibaca seperti \"enak\". th = ujung lidah di antara gigi (logat Spanyol). kh = h kasar dari tenggorokan (seperti \"akhir\"). c dibaca seperti \"cari\". r di awal kata dan rr digetarkan kuat."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "el padre",
+      "baca": "él padré",
+      "arti": "ayah",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la madre",
+      "baca": "la madré",
+      "arti": "ibu",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "el hermano",
+      "baca": "él érmano",
+      "arti": "saudara laki-laki",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la hermana",
+      "baca": "la érmana",
+      "arti": "saudara perempuan",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "el abuelo",
+      "baca": "él abuélo",
+      "arti": "kakek",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la abuela",
+      "baca": "la abuéla",
+      "arti": "nenek",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "el hijo",
+      "baca": "él ikho",
+      "arti": "anak laki-laki",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la hija",
+      "baca": "la ikha",
+      "arti": "anak perempuan",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "el amigo",
+      "baca": "él amigo",
+      "arti": "teman",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "el profesor",
+      "baca": "él profésor",
+      "arti": "guru",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Bahasa Spanyol dibaca hampir persis seperti tulisannya — mirip bahasa Indonesia!"
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "keluarga",
+      "nama": "Spanyol",
+      "lang": "es-ES"
+    }
+  ],
+  "jumlahSoal": 8
+}

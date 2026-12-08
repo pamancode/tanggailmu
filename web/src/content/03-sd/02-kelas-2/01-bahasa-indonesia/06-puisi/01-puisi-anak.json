@@ -1,0 +1,171 @@
+{
+  "judul": "Membaca Puisi",
+  "ikon": "📜",
+  "menit": 6,
+  "ringkasan": "Puisi terdiri atas bait dan baris; kata di akhir baris sering berbunyi sama (rima).",
+  "tujuan": [
+    "Menyebutkan bait dan baris puisi",
+    "Menemukan rima",
+    "Membaca puisi dengan ekspresi"
+  ],
+  "langkah": [
+    {
+      "jenis": "contoh",
+      "judul": "Puisi \"Pelangi\"",
+      "isi": "Pelangi di langit biru,\nwarnamu indah selalu.\nMerah kuning hijau ungu,\nmembuat hatiku tak pilu.\n\nSetelah hujan reda,\nkau datang menyapa.\nAku tersenyum gembira,\nbersama teman semua."
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Bagian puisi",
+      "butir": [
+        "Baris: satu deret kalimat dalam puisi",
+        "Bait: kumpulan beberapa baris",
+        "Rima: persamaan bunyi di akhir baris (biru – selalu – ungu – pilu)"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "Baca puisi dengan perasaan: suara jelas, ekspresi wajah sesuai isi."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Puisi \"Pelangi\" terdiri atas berapa bait?",
+      "pilihan": [
+        "2",
+        "4",
+        "8",
+        "1"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Puisi terdiri atas bait dan baris; kata di akhir baris sering berbunyi sama (rima)."
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Satu bait puisi \"Pelangi\" terdiri atas berapa baris?",
+      "pilihan": [
+        "4",
+        "2",
+        "8",
+        "6"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Puisi terdiri atas bait dan baris; kata di akhir baris sering berbunyi sama (rima)."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Berapa bait puisi \"Pelangi\"?",
+          "2 bait"
+        ],
+        [
+          "Berapa baris dalam satu bait?",
+          "4 baris"
+        ],
+        [
+          "Berapa baris seluruh puisi?",
+          "8 baris"
+        ],
+        [
+          "Kapan pelangi datang menurut puisi?",
+          "setelah hujan reda"
+        ],
+        [
+          "Apa perasaan penulis?",
+          "gembira"
+        ],
+        [
+          "Di mana pelangi berada?",
+          "di langit biru"
+        ],
+        [
+          "Warna apa yang disebut di baris ketiga?",
+          "merah kuning hijau ungu"
+        ]
+      ],
+      "tanyaB": [
+        "Puisi \"Pelangi\": {a}"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "baris",
+          "satu deret kalimat dalam puisi"
+        ],
+        [
+          "bait",
+          "kumpulan beberapa baris puisi"
+        ],
+        [
+          "rima",
+          "persamaan bunyi di akhir baris"
+        ],
+        [
+          "judul",
+          "nama atau kepala puisi"
+        ],
+        [
+          "penyair",
+          "orang yang menulis puisi"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam puisi, \"{a}\" adalah…"
+      ],
+      "tanyaA": [
+        "Dalam puisi, {b} disebut…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "biru",
+          "selalu"
+        ],
+        [
+          "reda",
+          "menyapa"
+        ],
+        [
+          "ungu",
+          "pilu"
+        ],
+        [
+          "gembira",
+          "semua"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam puisi \"Pelangi\", kata yang berima dengan \"{a}\" adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "puisi",
+      "benar": [
+        "Puisi terdiri atas bait dan baris.",
+        "Rima adalah persamaan bunyi di akhir baris.",
+        "Puisi dibaca dengan ekspresi sesuai isinya.",
+        "Satu bait berisi beberapa baris.",
+        "Penulis puisi disebut penyair.",
+        "Judul puisi biasanya menggambarkan isinya."
+      ],
+      "salah": [
+        "Puisi tidak memiliki baris.",
+        "Rima adalah jumlah bait puisi.",
+        "Puisi harus dibaca tanpa ekspresi.",
+        "Satu baris berisi beberapa bait.",
+        "Penulis puisi disebut wasit.",
+        "Puisi selalu terdiri atas satu kata."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

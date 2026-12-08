@@ -1,0 +1,11 @@
+{
+  "jenis": "mapel",
+  "nama": "Kalkulus",
+  "ikon": "∫",
+  "warna": "#0ea5e9",
+  "keterangan": "Turunan fungsi",
+  "lencana": {
+    "nama": "Kalkulus I",
+    "ikon": "∫"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "menit": 7,
+  "latihan": [],
+  "jumlahSoal": 8,
+  "judul": "Persen, Diskon, dan Kenaikan Harga",
+  "ikon": "🏷️",
+  "ringkasan": "Hitung diskon saat belanja online.",
+  "langkah": [
+    {
+      "jenis": "teks",
+      "isi": "Persen artinya \"per seratus\". 25% = 25/100."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Diskon 20% dari Rp150.000",
+      "isi": "Potongan = 20/100 × 150.000 = Rp30.000\nDibayar = 150.000 − 30.000 = Rp120.000"
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "persen"
+    }
+  ],
+  "tujuan": [
+    "Menghitung persen dari suatu harga",
+    "Menghitung harga setelah diskon atau kenaikan"
+  ]
+}

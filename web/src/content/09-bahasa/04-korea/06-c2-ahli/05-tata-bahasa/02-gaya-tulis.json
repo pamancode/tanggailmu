@@ -1,0 +1,42 @@
+{
+  "judul": "Gaya tulis -다",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "Tulisan resmi/berita memakai akhiran -다 (한다체).",
+  "tujuan": [
+    "Memahami: Gaya tulis -다",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Tulisan resmi/berita memakai akhiran -다 (한다체)."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "정부는 새 정책을 발표했다."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Akhiran gaya tulis berita adalah…",
+      "pilihan": [
+        "-다",
+        "-요",
+        "-니",
+        "-자"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Tulisan resmi/berita memakai akhiran -다 (한다체).",
+      "tanpaSuara": true
+    }
+  ]
+}

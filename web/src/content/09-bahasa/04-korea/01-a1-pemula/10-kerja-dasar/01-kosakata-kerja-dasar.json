@@ -1,0 +1,103 @@
+{
+  "judul": "Kata Kerja Dasar",
+  "ikon": "🏃",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨먹다⁩, ⁨마시다⁩, ⁨자다⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"kata kerja dasar\" dalam bahasa Korea",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Korea"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🏃 Kata Kerja Dasar",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "먹다",
+      "baca": "meokda",
+      "arti": "makan",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "마시다",
+      "baca": "masida",
+      "arti": "minum",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "자다",
+      "baca": "jada",
+      "arti": "tidur",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "가다",
+      "baca": "gada",
+      "arti": "pergi",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "오다",
+      "baca": "oda",
+      "arti": "datang",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "보다",
+      "baca": "boda",
+      "arti": "melihat",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "듣다",
+      "baca": "deutda",
+      "arti": "mendengar",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "말하다",
+      "baca": "malhada",
+      "arti": "berbicara",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "읽다",
+      "baca": "ikda",
+      "arti": "membaca",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "쓰다",
+      "baca": "sseuda",
+      "arti": "menulis",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Akhiran -요 membuat kalimat sopan."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "kerja-dasar",
+      "nama": "Korea",
+      "lang": "ko-KR"
+    }
+  ],
+  "jumlahSoal": 8
+}

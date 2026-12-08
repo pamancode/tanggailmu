@@ -1,0 +1,11 @@
+{
+  "jenis": "mapel",
+  "nama": "IPAS",
+  "ikon": "🔬",
+  "warna": "#22c55e",
+  "keterangan": "Ilmu Pengetahuan Alam dan Sosial",
+  "lencana": {
+    "nama": "Ilmuwan Muda",
+    "ikon": "🔬"
+  }
+}

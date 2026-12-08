@@ -1,0 +1,103 @@
+{
+  "judul": "Masyarakat & Berita",
+  "ikon": "📰",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨حكومة⁩, ⁨اقتصاد⁩, ⁨تعليم⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"masyarakat & berita\" dalam bahasa Arab",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Arab"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "📰 Masyarakat & Berita",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "حكومة",
+      "baca": "ḥukūmah",
+      "arti": "pemerintah",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "اقتصاد",
+      "baca": "iqtiṣād",
+      "arti": "ekonomi",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "تعليم",
+      "baca": "taʿlīm",
+      "arti": "pendidikan",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "صحة",
+      "baca": "ṣiḥḥah",
+      "arti": "kesehatan",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "بيئة",
+      "baca": "bīʾah",
+      "arti": "lingkungan",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "تكنولوجيا",
+      "baca": "tiknūlūjiyā",
+      "arti": "teknologi",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "أخبار",
+      "baca": "akhbār",
+      "arti": "berita",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "مجتمع",
+      "baca": "mujtamaʿ",
+      "arti": "masyarakat",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "سلام",
+      "baca": "salām",
+      "arti": "perdamaian",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "مشكلة",
+      "baca": "mushkilah",
+      "arti": "masalah",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Banyak kata Indonesia berasal dari bahasa Arab (kitab, ilmu, waktu) — manfaatkan itu!"
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "b2",
+      "tema": "masyarakat",
+      "nama": "Arab",
+      "lang": "ar-SA"
+    }
+  ],
+  "jumlahSoal": 8
+}

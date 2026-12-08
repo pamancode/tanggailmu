@@ -1,0 +1,774 @@
+{
+  "kosakata": [
+    {
+      "id": "rapat",
+      "en": "meeting"
+    },
+    {
+      "id": "jadwal",
+      "en": "schedule"
+    },
+    {
+      "id": "tenggat waktu",
+      "en": "deadline"
+    },
+    {
+      "id": "laporan",
+      "en": "report"
+    },
+    {
+      "id": "gaji",
+      "en": "salary"
+    },
+    {
+      "id": "wawancara",
+      "en": "interview"
+    },
+    {
+      "id": "lamaran kerja",
+      "en": "job application"
+    },
+    {
+      "id": "riwayat hidup",
+      "en": "curriculum vitae (CV)"
+    },
+    {
+      "id": "pelanggan",
+      "en": "customer"
+    },
+    {
+      "id": "pemasok",
+      "en": "supplier"
+    },
+    {
+      "id": "karyawan",
+      "en": "employee"
+    },
+    {
+      "id": "atasan",
+      "en": "supervisor"
+    },
+    {
+      "id": "rekan kerja",
+      "en": "colleague"
+    },
+    {
+      "id": "tugas",
+      "en": "task"
+    },
+    {
+      "id": "proyek",
+      "en": "project"
+    },
+    {
+      "id": "anggaran",
+      "en": "budget"
+    },
+    {
+      "id": "faktur",
+      "en": "invoice"
+    },
+    {
+      "id": "tanda terima",
+      "en": "receipt"
+    },
+    {
+      "id": "keuntungan",
+      "en": "profit"
+    },
+    {
+      "id": "kerugian",
+      "en": "loss"
+    },
+    {
+      "id": "penjualan",
+      "en": "sales"
+    },
+    {
+      "id": "harga",
+      "en": "price"
+    },
+    {
+      "id": "diskon",
+      "en": "discount"
+    },
+    {
+      "id": "pajak",
+      "en": "tax"
+    },
+    {
+      "id": "kontrak",
+      "en": "contract"
+    },
+    {
+      "id": "persetujuan",
+      "en": "approval"
+    },
+    {
+      "id": "keluhan",
+      "en": "complaint"
+    },
+    {
+      "id": "pengiriman",
+      "en": "delivery"
+    },
+    {
+      "id": "gudang",
+      "en": "warehouse"
+    },
+    {
+      "id": "pesanan",
+      "en": "order"
+    },
+    {
+      "id": "stok",
+      "en": "stock"
+    },
+    {
+      "id": "pelatihan",
+      "en": "training"
+    },
+    {
+      "id": "keterampilan",
+      "en": "skill"
+    },
+    {
+      "id": "pengalaman",
+      "en": "experience"
+    },
+    {
+      "id": "tanggung jawab",
+      "en": "responsibility"
+    },
+    {
+      "id": "tujuan",
+      "en": "goal"
+    },
+    {
+      "id": "kemajuan",
+      "en": "progress"
+    },
+    {
+      "id": "masalah",
+      "en": "issue"
+    },
+    {
+      "id": "solusi",
+      "en": "solution"
+    },
+    {
+      "id": "saran",
+      "en": "suggestion"
+    },
+    {
+      "id": "izin cuti",
+      "en": "leave permit"
+    },
+    {
+      "id": "lembur",
+      "en": "overtime"
+    },
+    {
+      "id": "shift malam",
+      "en": "night shift"
+    },
+    {
+      "id": "kantor",
+      "en": "office"
+    },
+    {
+      "id": "pabrik",
+      "en": "factory"
+    },
+    {
+      "id": "bengkel",
+      "en": "workshop"
+    },
+    {
+      "id": "peralatan",
+      "en": "equipment"
+    },
+    {
+      "id": "keselamatan kerja",
+      "en": "work safety"
+    },
+    {
+      "id": "surel",
+      "en": "email"
+    },
+    {
+      "id": "lampiran",
+      "en": "attachment"
+    },
+    {
+      "id": "kata sandi",
+      "en": "password"
+    },
+    {
+      "id": "akun",
+      "en": "account"
+    },
+    {
+      "id": "jaringan",
+      "en": "network"
+    },
+    {
+      "id": "perangkat lunak",
+      "en": "software"
+    },
+    {
+      "id": "perangkat keras",
+      "en": "hardware"
+    },
+    {
+      "id": "pembaruan",
+      "en": "update"
+    },
+    {
+      "id": "membeli",
+      "en": "buy"
+    },
+    {
+      "id": "menjual",
+      "en": "sell"
+    },
+    {
+      "id": "membayar",
+      "en": "pay"
+    },
+    {
+      "id": "meminjam",
+      "en": "borrow"
+    },
+    {
+      "id": "menyimpan",
+      "en": "save"
+    },
+    {
+      "id": "mengirim",
+      "en": "send"
+    },
+    {
+      "id": "menerima",
+      "en": "receive"
+    },
+    {
+      "id": "memeriksa",
+      "en": "check"
+    },
+    {
+      "id": "memperbaiki",
+      "en": "repair"
+    },
+    {
+      "id": "mengganti",
+      "en": "replace"
+    },
+    {
+      "id": "memasang",
+      "en": "install"
+    },
+    {
+      "id": "membersihkan",
+      "en": "clean"
+    },
+    {
+      "id": "mengukur",
+      "en": "measure"
+    },
+    {
+      "id": "menghitung",
+      "en": "calculate"
+    },
+    {
+      "id": "mencatat",
+      "en": "record"
+    },
+    {
+      "id": "menjelaskan",
+      "en": "explain"
+    },
+    {
+      "id": "sembilan",
+      "en": "nine"
+    },
+    {
+      "id": "sepuluh",
+      "en": "ten"
+    },
+    {
+      "id": "makan",
+      "en": "eat"
+    },
+    {
+      "id": "minum",
+      "en": "drink"
+    },
+    {
+      "id": "tidur",
+      "en": "sleep"
+    },
+    {
+      "id": "berlari",
+      "en": "run"
+    },
+    {
+      "id": "berjalan",
+      "en": "walk"
+    },
+    {
+      "id": "membaca",
+      "en": "read"
+    },
+    {
+      "id": "menulis",
+      "en": "write"
+    },
+    {
+      "id": "bermain",
+      "en": "play"
+    },
+    {
+      "id": "berenang",
+      "en": "swim"
+    },
+    {
+      "id": "bernyanyi",
+      "en": "sing"
+    },
+    {
+      "id": "menari",
+      "en": "dance"
+    },
+    {
+      "id": "memasak",
+      "en": "cook"
+    },
+    {
+      "id": "besar",
+      "en": "big"
+    },
+    {
+      "id": "kecil",
+      "en": "small"
+    },
+    {
+      "id": "panas",
+      "en": "hot"
+    },
+    {
+      "id": "dingin",
+      "en": "cold"
+    },
+    {
+      "id": "senang",
+      "en": "happy"
+    },
+    {
+      "id": "sedih",
+      "en": "sad"
+    },
+    {
+      "id": "lapar",
+      "en": "hungry"
+    },
+    {
+      "id": "haus",
+      "en": "thirsty"
+    },
+    {
+      "id": "lelah",
+      "en": "tired"
+    },
+    {
+      "id": "cantik",
+      "en": "beautiful"
+    },
+    {
+      "id": "cepat",
+      "en": "fast"
+    },
+    {
+      "id": "lambat",
+      "en": "slow"
+    },
+    {
+      "id": "air",
+      "en": "water"
+    },
+    {
+      "id": "nasi",
+      "en": "rice"
+    },
+    {
+      "id": "roti",
+      "en": "bread"
+    },
+    {
+      "id": "susu",
+      "en": "milk"
+    },
+    {
+      "id": "telur",
+      "en": "egg"
+    },
+    {
+      "id": "buah",
+      "en": "fruit"
+    },
+    {
+      "id": "sayur",
+      "en": "vegetable"
+    },
+    {
+      "id": "apel",
+      "en": "apple"
+    },
+    {
+      "id": "pisang",
+      "en": "banana"
+    },
+    {
+      "id": "jeruk",
+      "en": "orange"
+    },
+    {
+      "id": "matahari",
+      "en": "sun"
+    },
+    {
+      "id": "bulan",
+      "en": "moon"
+    },
+    {
+      "id": "bintang",
+      "en": "star"
+    },
+    {
+      "id": "hujan",
+      "en": "rain"
+    },
+    {
+      "id": "langit",
+      "en": "sky"
+    },
+    {
+      "id": "laut",
+      "en": "sea"
+    },
+    {
+      "id": "gunung",
+      "en": "mountain"
+    },
+    {
+      "id": "sungai",
+      "en": "river"
+    },
+    {
+      "id": "pohon",
+      "en": "tree"
+    },
+    {
+      "id": "bunga",
+      "en": "flower"
+    },
+    {
+      "id": "mata",
+      "en": "eye"
+    },
+    {
+      "id": "telinga",
+      "en": "ear"
+    },
+    {
+      "id": "hidung",
+      "en": "nose"
+    },
+    {
+      "id": "mulut",
+      "en": "mouth"
+    },
+    {
+      "id": "tangan",
+      "en": "hand"
+    },
+    {
+      "id": "kaki",
+      "en": "foot"
+    },
+    {
+      "id": "kepala",
+      "en": "head"
+    },
+    {
+      "id": "rambut",
+      "en": "hair"
+    },
+    {
+      "id": "baju",
+      "en": "shirt"
+    },
+    {
+      "id": "sepatu",
+      "en": "shoes"
+    },
+    {
+      "id": "topi",
+      "en": "hat"
+    },
+    {
+      "id": "tas",
+      "en": "bag"
+    },
+    {
+      "id": "mobil",
+      "en": "car"
+    },
+    {
+      "id": "sepeda",
+      "en": "bicycle"
+    },
+    {
+      "id": "kereta",
+      "en": "train"
+    },
+    {
+      "id": "pesawat",
+      "en": "airplane"
+    },
+    {
+      "id": "kapal",
+      "en": "ship"
+    },
+    {
+      "id": "jalan",
+      "en": "road"
+    },
+    {
+      "id": "kota",
+      "en": "city"
+    },
+    {
+      "id": "desa",
+      "en": "village"
+    },
+    {
+      "id": "pagi",
+      "en": "morning"
+    },
+    {
+      "id": "siang",
+      "en": "afternoon"
+    },
+    {
+      "id": "malam",
+      "en": "night"
+    },
+    {
+      "id": "hari",
+      "en": "day"
+    },
+    {
+      "id": "minggu",
+      "en": "week"
+    },
+    {
+      "id": "tahun",
+      "en": "year"
+    },
+    {
+      "id": "hari ini",
+      "en": "today"
+    },
+    {
+      "id": "besok",
+      "en": "tomorrow"
+    },
+    {
+      "id": "kemarin",
+      "en": "yesterday"
+    },
+    {
+      "id": "dapur",
+      "en": "kitchen"
+    },
+    {
+      "id": "kamar tidur",
+      "en": "bedroom"
+    },
+    {
+      "id": "kamar mandi",
+      "en": "bathroom"
+    },
+    {
+      "id": "taman",
+      "en": "garden"
+    },
+    {
+      "id": "pasar",
+      "en": "market"
+    }
+  ],
+  "fakta": [
+    {
+      "kelompok": "digital",
+      "tanya": "Kode OTP sebaiknya…",
+      "jawab": "Tidak dibagikan ke siapa pun",
+      "salah": [
+        "Dikirim ke petugas bank",
+        "Diunggah ke media sosial",
+        "Ditulis di status WhatsApp"
+      ]
+    },
+    {
+      "kelompok": "digital",
+      "tanya": "Ciri pesan penipuan (phishing) adalah…",
+      "jawab": "Mendesak dan meminta data pribadi",
+      "salah": [
+        "Dari kontak keluarga yang jelas",
+        "Tanpa tautan apa pun",
+        "Berisi ucapan selamat pagi"
+      ]
+    },
+    {
+      "kelompok": "digital",
+      "tanya": "Kata sandi yang kuat adalah…",
+      "jawab": "Panjang, campuran huruf, angka, dan simbol",
+      "salah": [
+        "Tanggal lahir",
+        "123456",
+        "Nama sendiri"
+      ]
+    },
+    {
+      "kelompok": "digital",
+      "tanya": "Verifikasi dua langkah (2FA) berguna untuk…",
+      "jawab": "Menambah keamanan akun",
+      "salah": [
+        "Mempercepat internet",
+        "Menghemat baterai",
+        "Menghapus iklan"
+      ]
+    },
+    {
+      "kelompok": "digital",
+      "tanya": "Sebelum menyebarkan berita, sebaiknya…",
+      "jawab": "Cek kebenarannya di sumber terpercaya",
+      "salah": [
+        "Langsung bagikan agar cepat",
+        "Tambahkan judul heboh",
+        "Kirim ke semua grup"
+      ]
+    },
+    {
+      "kelompok": "digital",
+      "tanya": "Wi-Fi publik sebaiknya tidak dipakai untuk…",
+      "jawab": "Transaksi perbankan",
+      "salah": [
+        "Membaca berita",
+        "Melihat peta",
+        "Memutar musik"
+      ]
+    },
+    {
+      "kelompok": "digital",
+      "tanya": "Tautan aman di browser biasanya diawali…",
+      "jawab": "https://",
+      "salah": [
+        "http://",
+        "ftp://",
+        "file://"
+      ]
+    },
+    {
+      "kelompok": "uang",
+      "tanya": "Dana darurat idealnya sebesar…",
+      "jawab": "3–6 kali pengeluaran bulanan",
+      "salah": [
+        "1 hari pengeluaran",
+        "Seluruh gaji setahun dihabiskan",
+        "Tidak perlu"
+      ]
+    },
+    {
+      "kelompok": "uang",
+      "tanya": "Pinjaman online yang aman adalah yang…",
+      "jawab": "Terdaftar dan diawasi OJK",
+      "salah": [
+        "Tanpa alamat kantor",
+        "Meminta akses semua kontak",
+        "Bunga tidak dijelaskan"
+      ]
+    },
+    {
+      "kelompok": "uang",
+      "tanya": "Investasi yang menjanjikan untung pasti dan sangat tinggi biasanya…",
+      "jawab": "Patut dicurigai sebagai penipuan",
+      "salah": [
+        "Pasti aman",
+        "Dijamin pemerintah",
+        "Bebas risiko"
+      ]
+    },
+    {
+      "kelompok": "uang",
+      "tanya": "Lembaga yang menjamin simpanan di bank adalah…",
+      "jawab": "LPS",
+      "salah": [
+        "BPJS",
+        "KPK",
+        "BPS"
+      ]
+    },
+    {
+      "kelompok": "uang",
+      "tanya": "Kebutuhan berbeda dengan keinginan karena kebutuhan…",
+      "jawab": "Harus dipenuhi untuk hidup",
+      "salah": [
+        "Selalu mahal",
+        "Hanya untuk hiburan",
+        "Bisa ditunda selamanya"
+      ]
+    },
+    {
+      "kelompok": "kerja",
+      "tanya": "Bagian CV yang paling penting untuk pemberi kerja adalah…",
+      "jawab": "Pengalaman & keterampilan yang relevan",
+      "salah": [
+        "Hobi",
+        "Warna favorit",
+        "Golongan darah"
+      ]
+    },
+    {
+      "kelompok": "kerja",
+      "tanya": "Saat wawancara kerja sebaiknya datang…",
+      "jawab": "10–15 menit lebih awal",
+      "salah": [
+        "Tepat saat mulai",
+        "30 menit terlambat",
+        "Kapan saja"
+      ]
+    },
+    {
+      "kelompok": "kerja",
+      "tanya": "Metode STAR untuk menjawab wawancara adalah…",
+      "jawab": "Situation, Task, Action, Result",
+      "salah": [
+        "Start, Talk, Ask, Repeat",
+        "Smile, Thank, Agree, Run",
+        "Sales, Target, Award, Rank"
+      ]
+    },
+    {
+      "kelompok": "kerja",
+      "tanya": "Surel lamaran kerja sebaiknya memakai alamat email yang…",
+      "jawab": "Profesional (nama jelas)",
+      "salah": [
+        "Lucu dan unik",
+        "Milik teman",
+        "Berisi tahun lahir saja"
+      ]
+    }
+  ]
+}

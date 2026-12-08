@@ -1,0 +1,42 @@
+{
+  "judul": "Kata ganti orang",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "I (saya), you (kamu), he (dia laki-laki), she (dia perempuan), it (benda/hewa…",
+  "tujuan": [
+    "Memahami: Kata ganti orang",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "I (saya), you (kamu), he (dia laki-laki), she (dia perempuan), it (benda/hewan), we (kami/kita), they (mereka)."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "He is a doctor.\nWe are ready."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Kata ganti untuk \"mereka\" adalah…",
+      "pilihan": [
+        "they",
+        "we",
+        "he",
+        "it"
+      ],
+      "jawaban": 0,
+      "penjelasan": "I (saya), you (kamu), he (dia laki-laki), she (dia perempuan), it (benda/hewan), we (kami/kita), they (mereka).",
+      "tanpaSuara": true
+    }
+  ]
+}

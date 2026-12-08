@@ -1,0 +1,378 @@
+{
+  "judul": "Penilaian Akhir Semester 1",
+  "ikon": "📝",
+  "menit": 5,
+  "ringkasan": "Soal campuran dari semua bab Bahasa Indonesia semester 1. Kerjakan dengan tenang ya!",
+  "tujuan": [
+    "Mengerjakan soal campuran Bahasa Indonesia semester 1",
+    "Mengetahui bab mana yang perlu diulang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Siap ulangan?",
+      "isi": "Ulangan ini berisi soal dari semua bab Bahasa Indonesia semester 1: Kalimat Utama dan Penjelas, Sinonim dan Antonim, Teks Berita Sederhana."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Baca soal pelan-pelan. Kalau ragu, buka lagi bab yang berhubungan, lalu coba ulangi ulangan ini."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "bahasa-indonesia-s1"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Lingkungan sekolah kami asri.",
+          "kalimat utama"
+        ],
+        [
+          "Banyak pohon rindang di halaman.",
+          "kalimat penjelas"
+        ],
+        [
+          "Taman bunga tertata rapi.",
+          "kalimat penjelas"
+        ],
+        [
+          "Udaranya sejuk.",
+          "kalimat penjelas"
+        ]
+      ],
+      "tanyaB": [
+        "Pada paragraf \"Lingkungan sekolah kami asri. Banyak pohon rindang di halaman. Taman bunga tertata rapi. Udaranya sejuk.\", kalimat \"{a}\" adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Kebun Paman ditanami cabai, tomat, dan terong. Ada juga pohon mangga di sudut kebun. Jadi, kebun Paman ditanami berbagai tanaman.",
+          "paragraf induktif (kalimat utama di akhir)"
+        ],
+        [
+          "Kucingku sangat manja. Ia suka tidur di pangkuanku. Ia selalu mengeong minta dielus.",
+          "paragraf deduktif (kalimat utama di awal)"
+        ],
+        [
+          "Membaca itu penting. Membaca menambah pengetahuan. Membaca juga melatih daya pikir. Karena itu, membaca sangat penting.",
+          "paragraf campuran (kalimat utama di awal dan akhir)"
+        ],
+        [
+          "Pasar itu selalu ramai. Pedagang berjualan sejak subuh. Pembeli datang silih berganti.",
+          "paragraf deduktif (kalimat utama di awal)"
+        ],
+        [
+          "Andi bangun pagi. Ia membersihkan kamar. Ia membantu ibu menyapu. Andi memang anak yang rajin.",
+          "paragraf induktif (kalimat utama di akhir)"
+        ]
+      ],
+      "tanyaB": [
+        "Paragraf \"{a}\" termasuk…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "kalimat utama dan penjelas",
+      "benar": [
+        "Kalimat utama memuat ide pokok.",
+        "Satu paragraf memiliki satu kalimat utama.",
+        "Kalimat penjelas mendukung kalimat utama.",
+        "Paragraf deduktif diawali kalimat utama.",
+        "Paragraf induktif diakhiri kalimat utama."
+      ],
+      "salah": [
+        "Kalimat penjelas memuat ide pokok.",
+        "Satu paragraf harus memiliki tiga kalimat utama.",
+        "Paragraf induktif diawali kalimat utama.",
+        "Kalimat penjelas tidak berhubungan dengan kalimat utama.",
+        "Paragraf deduktif diakhiri kalimat utama."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Lingkungan sekolah kami asri. Banyak pohon rindang di halaman. Udaranya sejuk.",
+          "Lingkungan sekolah kami asri."
+        ],
+        [
+          "Kucingku sangat manja. Ia suka tidur di pangkuanku. Ia selalu minta dielus.",
+          "Kucingku sangat manja."
+        ],
+        [
+          "Pasar itu selalu ramai. Pedagang berjualan sejak subuh. Pembeli datang silih berganti.",
+          "Pasar itu selalu ramai."
+        ],
+        [
+          "Andi bangun pagi. Ia membersihkan kamar. Ia membantu ibu menyapu. Andi memang anak yang rajin.",
+          "Andi memang anak yang rajin."
+        ],
+        [
+          "Bayam mengandung zat besi. Wortel kaya vitamin A. Tomat kaya vitamin C. Jadi, sayuran sangat bermanfaat bagi tubuh.",
+          "Jadi, sayuran sangat bermanfaat bagi tubuh."
+        ],
+        [
+          "Desa Sukamaju sangat subur. Sawahnya hijau membentang. Hasil panennya selalu melimpah.",
+          "Desa Sukamaju sangat subur."
+        ]
+      ],
+      "tanyaB": [
+        "Kalimat utama paragraf \"{a}\" adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "paragraf",
+      "benar": [
+        "Paragraf terdiri atas kalimat utama dan kalimat penjelas.",
+        "Baris pertama paragraf biasanya ditulis menjorok ke dalam.",
+        "Semua kalimat dalam satu paragraf membahas hal yang sama.",
+        "Kalimat utama bersifat umum.",
+        "Kalimat penjelas bersifat lebih khusus atau rinci."
+      ],
+      "salah": [
+        "Satu paragraf boleh membahas banyak hal yang tidak berhubungan.",
+        "Kalimat utama bersifat paling rinci.",
+        "Paragraf tidak memerlukan kalimat utama.",
+        "Kalimat penjelas selalu berupa pertanyaan.",
+        "Paragraf hanya boleh terdiri atas satu kata."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "pandai",
+          "pintar"
+        ],
+        [
+          "indah",
+          "elok"
+        ],
+        [
+          "gembira",
+          "senang"
+        ],
+        [
+          "cepat",
+          "lekas"
+        ],
+        [
+          "sedih",
+          "pilu"
+        ],
+        [
+          "hadiah",
+          "kado"
+        ],
+        [
+          "rumah",
+          "kediaman"
+        ],
+        [
+          "bohong",
+          "dusta"
+        ],
+        [
+          "wanita",
+          "perempuan"
+        ],
+        [
+          "marah",
+          "murka"
+        ],
+        [
+          "ibu",
+          "bunda"
+        ],
+        [
+          "sunyi",
+          "sepi"
+        ],
+        [
+          "benar",
+          "betul"
+        ],
+        [
+          "pria",
+          "laki-laki"
+        ]
+      ],
+      "tanyaB": [
+        "Sinonim kata \"{a}\" adalah…",
+        "Persamaan kata \"{a}\" adalah…"
+      ],
+      "tanyaA": [
+        "Sinonim kata \"{b}\" adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "tinggi",
+          "rendah"
+        ],
+        [
+          "panas",
+          "dingin"
+        ],
+        [
+          "siang",
+          "malam"
+        ],
+        [
+          "kaya",
+          "miskin"
+        ],
+        [
+          "rajin",
+          "malas"
+        ],
+        [
+          "maju",
+          "mundur"
+        ],
+        [
+          "buka",
+          "tutup"
+        ],
+        [
+          "naik",
+          "turun"
+        ],
+        [
+          "kuat",
+          "lemah"
+        ],
+        [
+          "jujur",
+          "curang"
+        ],
+        [
+          "terang",
+          "gelap"
+        ],
+        [
+          "masuk",
+          "keluar"
+        ],
+        [
+          "lama",
+          "baru"
+        ],
+        [
+          "ramai",
+          "sepi"
+        ],
+        [
+          "pandai",
+          "bodoh"
+        ],
+        [
+          "tebal",
+          "tipis"
+        ]
+      ],
+      "tanyaB": [
+        "Antonim kata \"{a}\" adalah…",
+        "Lawan kata \"{a}\" adalah…"
+      ],
+      "tanyaA": [
+        "Antonim kata \"{b}\" adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Apa kegiatannya?",
+          "menanam 100 pohon"
+        ],
+        [
+          "Di mana kegiatannya?",
+          "tepi Sungai Ciliwung"
+        ],
+        [
+          "Kapan kegiatannya?",
+          "Sabtu, 12 Oktober 2026"
+        ],
+        [
+          "Siapa yang melakukannya?",
+          "siswa SD Melati"
+        ],
+        [
+          "Mengapa kegiatan dilakukan?",
+          "tepi sungai mulai longsor"
+        ],
+        [
+          "Bagaimana kegiatannya?",
+          "menanam bibit trembesi dibantu warga"
+        ]
+      ],
+      "tanyaB": [
+        "Berita penanaman pohon: {a}"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Kapan",
+          "waktu kejadian"
+        ],
+        [
+          "Di mana",
+          "tempat kejadian"
+        ],
+        [
+          "Siapa",
+          "pelaku atau tokoh"
+        ],
+        [
+          "Mengapa",
+          "sebab atau alasan"
+        ],
+        [
+          "Bagaimana",
+          "cara atau proses kejadian"
+        ],
+        [
+          "Apa",
+          "peristiwa yang terjadi"
+        ]
+      ],
+      "tanyaB": [
+        "Pertanyaan \"{a}\" dalam berita menanyakan…"
+      ],
+      "tanyaA": [
+        "Kata tanya untuk menanyakan {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "teks berita",
+      "benar": [
+        "Berita berisi peristiwa yang benar-benar terjadi.",
+        "Berita menjawab pertanyaan apa, siapa, kapan, di mana, mengapa, dan bagaimana.",
+        "Unsur \"kapan\" menunjukkan waktu kejadian.",
+        "Unsur \"di mana\" menunjukkan tempat kejadian.",
+        "Berita disampaikan secara jelas dan tidak memihak."
+      ],
+      "salah": [
+        "Berita berisi cerita khayalan.",
+        "Unsur \"siapa\" menunjukkan tempat kejadian.",
+        "Unsur \"mengapa\" menunjukkan waktu kejadian.",
+        "Berita harus berbentuk puisi.",
+        "Berita tidak perlu menyebutkan waktu kejadian."
+      ]
+    }
+  ],
+  "jumlahSoal": 15
+}

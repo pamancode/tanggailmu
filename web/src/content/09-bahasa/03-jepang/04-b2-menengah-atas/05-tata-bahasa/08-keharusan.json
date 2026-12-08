@@ -1,0 +1,55 @@
+{
+  "judul": "Keharusan: ～なければならない・～べき",
+  "ikon": "🧩",
+  "menit": 8,
+  "ringkasan": "～なければなりません = harus (kewajiban). ～べきだ = sepatutnya (moral/saran kuat). ～なくてもいい…",
+  "tujuan": [
+    "Memahami: Keharusan: ～なければならない・～べき",
+    "Menjawab 2 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "～なければなりません = harus (kewajiban). ～べきだ = sepatutnya (moral/saran kuat). ～なくてもいい = tidak perlu."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "あした はやく おきなければ なりません。= Besok harus bangun pagi.\nやくそくは まもる べきだ。= Janji sepatutnya ditepati."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Tidak perlu datang\" = こなくても ___。",
+      "pilihan": [
+        "いいです",
+        "いけません",
+        "なりません",
+        "べきです"
+      ],
+      "jawaban": 0,
+      "penjelasan": "～なければなりません = harus (kewajiban). ～べきだ = sepatutnya (moral/saran kuat). ～なくてもいい = tidak perlu.",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Harus membayar pajak\" = ぜいきんを はらわなければ ___。",
+      "pilihan": [
+        "なりません",
+        "いいです",
+        "ください",
+        "あります"
+      ],
+      "jawaban": 0,
+      "penjelasan": "～なければなりません = harus (kewajiban). ～べきだ = sepatutnya (moral/saran kuat). ～なくてもいい = tidak perlu.",
+      "tanpaSuara": true
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "menit": 7,
+  "latihan": [],
+  "jumlahSoal": 10,
+  "judul": "Sel & Sistem Tubuh",
+  "ikon": "🔬",
+  "ringkasan": "Organel sel, pencernaan, peredaran darah.",
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Ringkasan",
+      "butir": [
+        "Inti sel: pengatur kegiatan sel",
+        "Mitokondria: penghasil energi",
+        "Arteri: membawa darah dari jantung",
+        "Enzim amilase: mencerna karbohidrat di mulut"
+      ]
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "biologi"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "membran sel",
+          "mengatur keluar-masuknya zat"
+        ],
+        [
+          "inti sel (nukleus)",
+          "mengatur seluruh kegiatan sel dan menyimpan DNA"
+        ],
+        [
+          "mitokondria",
+          "tempat respirasi sel penghasil energi"
+        ],
+        [
+          "ribosom",
+          "tempat sintesis protein"
+        ],
+        [
+          "kloroplas",
+          "tempat fotosintesis"
+        ],
+        [
+          "dinding sel",
+          "memberi bentuk tetap dan melindungi sel tumbuhan"
+        ],
+        [
+          "vakuola",
+          "menyimpan air dan zat makanan"
+        ]
+      ],
+      "tanyaB": [
+        "Fungsi {a} adalah…"
+      ],
+      "tanyaA": [
+        "Bagian sel yang berfungsi {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "sel",
+          "satuan terkecil makhluk hidup"
+        ],
+        [
+          "jaringan",
+          "kumpulan sel yang bentuk dan fungsinya sama"
+        ],
+        [
+          "organ",
+          "kumpulan jaringan yang bekerja sama"
+        ],
+        [
+          "sistem organ",
+          "kumpulan organ yang bekerja sama"
+        ],
+        [
+          "organisme",
+          "makhluk hidup utuh"
+        ]
+      ],
+      "tanyaB": [
+        "{a} adalah…"
+      ],
+      "tanyaA": [
+        "Tingkat organisasi kehidupan yang merupakan {b} disebut…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "sel",
+      "benar": [
+        "Sel tumbuhan memiliki dinding sel.",
+        "Sel hewan tidak memiliki kloroplas.",
+        "Sel tumbuhan memiliki kloroplas.",
+        "Mitokondria menghasilkan energi.",
+        "Semua makhluk hidup tersusun atas sel.",
+        "Sel dapat diamati dengan mikroskop."
+      ],
+      "salah": [
+        "Sel hewan memiliki dinding sel.",
+        "Sel tumbuhan tidak memiliki membran sel.",
+        "Ribosom adalah tempat fotosintesis.",
+        "Sel hewan memiliki kloroplas.",
+        "Benda mati tersusun atas sel hidup.",
+        "Organ adalah satuan terkecil makhluk hidup."
+      ]
+    }
+  ],
+  "tujuan": [
+    "Menyebut fungsi organel sel",
+    "Memahami sistem pencernaan dan peredaran darah"
+  ]
+}

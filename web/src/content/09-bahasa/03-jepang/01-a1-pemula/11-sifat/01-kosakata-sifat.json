@@ -1,0 +1,110 @@
+{
+  "judul": "Kata Sifat",
+  "ikon": "✨",
+  "menit": 8,
+  "ringkasan": "11 kata & frasa: ⁨大きい⁩, ⁨小さい⁩, ⁨長い⁩, …",
+  "tujuan": [
+    "Mengenal 11 kata & frasa bertema \"kata sifat\" dalam bahasa Jepang",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jepang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "✨ Kata Sifat",
+      "isi": "Di pelajaran ini ada 11 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "大きい",
+      "baca": "ōkii",
+      "arti": "besar",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "小さい",
+      "baca": "chiisai",
+      "arti": "kecil",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "長い",
+      "baca": "nagai",
+      "arti": "panjang",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "短い",
+      "baca": "mijikai",
+      "arti": "pendek",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "暑い",
+      "baca": "atsui",
+      "arti": "panas (cuaca)",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "寒い",
+      "baca": "samui",
+      "arti": "dingin (cuaca)",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "新しい",
+      "baca": "atarashii",
+      "arti": "baru",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "古い",
+      "baca": "furui",
+      "arti": "lama, tua (barang)",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "美しい",
+      "baca": "utsukushii",
+      "arti": "cantik",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "簡単",
+      "baca": "kantan",
+      "arti": "mudah",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "難しい",
+      "baca": "muzukashii",
+      "arti": "sulit",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Kuasai hiragana dulu (46 huruf), lalu katakana, baru kanji."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "sifat",
+      "nama": "Jepang",
+      "lang": "ja-JP"
+    }
+  ],
+  "jumlahSoal": 8
+}

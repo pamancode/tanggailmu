@@ -1,0 +1,42 @@
+{
+  "judul": "Present Perfect",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "have/has + verb 3. Untuk pengalaman atau hal yang masih berhubungan dengan se…",
+  "tujuan": [
+    "Memahami: Present Perfect",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "have/has + verb 3. Untuk pengalaman atau hal yang masih berhubungan dengan sekarang."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "I have visited Bali three times.\nShe has finished her homework."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "I ___ never ___ snow.",
+      "pilihan": [
+        "have … seen",
+        "has … seen",
+        "have … saw",
+        "am … seeing"
+      ],
+      "jawaban": 0,
+      "penjelasan": "have/has + verb 3. Untuk pengalaman atau hal yang masih berhubungan dengan sekarang.",
+      "tanpaSuara": true
+    }
+  ]
+}

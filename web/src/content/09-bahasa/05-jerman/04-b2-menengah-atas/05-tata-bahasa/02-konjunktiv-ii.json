@@ -1,0 +1,42 @@
+{
+  "judul": "Konjunktiv II",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "würde + infinitif untuk pengandaian dan permintaan sopan.",
+  "tujuan": [
+    "Memahami: Konjunktiv II",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "würde + infinitif untuk pengandaian dan permintaan sopan."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "Ich würde gern reisen.\nKönnten Sie mir helfen?"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Bentuk sopan \"Bisakah Anda membantu saya?\" adalah…",
+      "pilihan": [
+        "Könnten Sie mir helfen?",
+        "Kannst du helfen!",
+        "Hilf mir!",
+        "Du hilfst mir."
+      ],
+      "jawaban": 0,
+      "penjelasan": "würde + infinitif untuk pengandaian dan permintaan sopan.",
+      "tanpaSuara": true
+    }
+  ]
+}

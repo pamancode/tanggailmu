@@ -1,0 +1,134 @@
+{
+  "judul": "Membandingkan dan Membulatkan",
+  "ikon": "⚖️",
+  "menit": 5,
+  "ringkasan": "Membandingkan bilangan dan membulatkan ke puluhan atau ratusan terdekat.",
+  "tujuan": [
+    "Membandingkan bilangan sampai 10.000",
+    "Membulatkan ke puluhan dan ratusan terdekat"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Aturan membulatkan",
+      "butir": [
+        "Angka 5 ke atas → dibulatkan ke atas",
+        "Angka 4 ke bawah → dibulatkan ke bawah"
+      ]
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "47 → 50 (puluhan terdekat)\n342 → 300 (ratusan terdekat)\n1.650 → 1.700 (ratusan terdekat)"
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "368 dibulatkan ke ratusan terdekat menjadi…",
+      "pilihan": [
+        "400",
+        "300",
+        "370",
+        "360"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Membandingkan bilangan dan membulatkan ke puluhan atau ratusan terdekat."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "bandingkan",
+      "maks": 9999
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "23",
+          "20"
+        ],
+        [
+          "47",
+          "50"
+        ],
+        [
+          "65",
+          "70"
+        ],
+        [
+          "81",
+          "80"
+        ],
+        [
+          "134",
+          "130"
+        ],
+        [
+          "258",
+          "260"
+        ],
+        [
+          "995",
+          "1.000"
+        ],
+        [
+          "72",
+          "70"
+        ],
+        [
+          "36",
+          "40"
+        ],
+        [
+          "415",
+          "420"
+        ]
+      ],
+      "tanyaB": [
+        "{a} dibulatkan ke puluhan terdekat menjadi…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "342",
+          "300"
+        ],
+        [
+          "368",
+          "400"
+        ],
+        [
+          "750",
+          "800"
+        ],
+        [
+          "1.249",
+          "1.200"
+        ],
+        [
+          "1.650",
+          "1.700"
+        ],
+        [
+          "2.480",
+          "2.500"
+        ],
+        [
+          "5.050",
+          "5.100"
+        ],
+        [
+          "8.320",
+          "8.300"
+        ]
+      ],
+      "tanyaB": [
+        "{a} dibulatkan ke ratusan terdekat menjadi…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

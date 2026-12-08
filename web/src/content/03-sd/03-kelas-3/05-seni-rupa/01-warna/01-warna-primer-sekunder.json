@@ -1,0 +1,202 @@
+{
+  "judul": "Warna Primer, Sekunder, Panas, dan Dingin",
+  "ikon": "🎨",
+  "menit": 6,
+  "ringkasan": "Warna primer, warna sekunder, serta kesan warna panas dan dingin.",
+  "tujuan": [
+    "Mencampur warna primer menjadi sekunder",
+    "Membedakan warna panas dan dingin"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Warna primer",
+      "butir": [
+        "Merah",
+        "Kuning",
+        "Biru"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Warna sekunder",
+      "butir": [
+        "Oranye = merah + kuning",
+        "Hijau = kuning + biru",
+        "Ungu = merah + biru"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Kesan warna",
+      "butir": [
+        "Warna panas: merah, oranye, kuning (kesan hangat, semangat)",
+        "Warna dingin: biru, hijau, ungu (kesan sejuk, tenang)"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Warna sekunder hasil merah + biru adalah…",
+      "pilihan": [
+        "ungu",
+        "hijau",
+        "oranye",
+        "cokelat"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Warna primer, warna sekunder, serta kesan warna panas dan dingin."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "merah + kuning",
+          "oranye"
+        ],
+        [
+          "kuning + biru",
+          "hijau"
+        ],
+        [
+          "merah + biru",
+          "ungu"
+        ]
+      ],
+      "tanyaB": [
+        "{a} menghasilkan warna…"
+      ],
+      "tanyaA": [
+        "Warna {b} dibuat dari campuran…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "merah",
+          "warna panas"
+        ],
+        [
+          "oranye",
+          "warna panas"
+        ],
+        [
+          "kuning",
+          "warna panas"
+        ],
+        [
+          "biru",
+          "warna dingin"
+        ],
+        [
+          "hijau",
+          "warna dingin"
+        ],
+        [
+          "ungu",
+          "warna dingin"
+        ]
+      ],
+      "tanyaB": [
+        "Warna {a} termasuk…"
+      ],
+      "tanyaA": [
+        "Contoh {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "merah",
+          "warna primer"
+        ],
+        [
+          "kuning",
+          "warna primer"
+        ],
+        [
+          "biru",
+          "warna primer"
+        ],
+        [
+          "oranye",
+          "warna sekunder"
+        ],
+        [
+          "hijau",
+          "warna sekunder"
+        ],
+        [
+          "ungu",
+          "warna sekunder"
+        ]
+      ],
+      "tanyaB": [
+        "Warna {a} termasuk…"
+      ],
+      "tanyaA": [
+        "Contoh {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "warna",
+      "benar": [
+        "Merah, kuning, dan biru adalah warna primer.",
+        "Hijau dibuat dari kuning dan biru.",
+        "Oranye dibuat dari merah dan kuning.",
+        "Ungu dibuat dari merah dan biru.",
+        "Merah memberi kesan panas atau semangat.",
+        "Biru memberi kesan sejuk dan tenang.",
+        "Warna sekunder adalah hasil campuran dua warna primer."
+      ],
+      "salah": [
+        "Hijau adalah warna primer.",
+        "Oranye dibuat dari biru dan hijau.",
+        "Ungu dibuat dari kuning dan hijau.",
+        "Biru termasuk warna panas.",
+        "Merah memberi kesan dingin.",
+        "Warna primer dibuat dari campuran warna sekunder.",
+        "Kuning dan biru menghasilkan merah."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "api unggun",
+          "warna panas"
+        ],
+        [
+          "matahari terbenam",
+          "warna panas"
+        ],
+        [
+          "laut dalam",
+          "warna dingin"
+        ],
+        [
+          "hutan lebat",
+          "warna dingin"
+        ],
+        [
+          "langit malam",
+          "warna dingin"
+        ],
+        [
+          "buah jeruk",
+          "warna panas"
+        ]
+      ],
+      "tanyaB": [
+        "Untuk melukis {a}, warna yang cocok adalah…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

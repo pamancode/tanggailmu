@@ -1,0 +1,178 @@
+{
+  "judul": "Matahari, Planet, dan Gerak Bumi",
+  "ikon": "🪐",
+  "menit": 6,
+  "ringkasan": "Delapan planet mengelilingi Matahari; rotasi Bumi menyebabkan siang dan malam.",
+  "tujuan": [
+    "Mengurutkan planet dari Matahari",
+    "Menjelaskan akibat rotasi dan revolusi Bumi"
+  ],
+  "langkah": [
+    {
+      "jenis": "contoh",
+      "judul": "Urutan planet dari Matahari",
+      "isi": "1. Merkurius\n2. Venus\n3. Bumi\n4. Mars\n5. Jupiter\n6. Saturnus\n7. Uranus\n8. Neptunus"
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Fakta planet",
+      "butir": [
+        "Planet terbesar: Jupiter",
+        "Planet terdekat dengan Matahari: Merkurius",
+        "Planet terpanas: Venus",
+        "Planet dengan cincin paling terkenal: Saturnus",
+        "Mars dijuluki planet merah"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Gerak Bumi",
+      "butir": [
+        "Rotasi: Bumi berputar pada porosnya ±24 jam → siang dan malam",
+        "Revolusi: Bumi mengelilingi Matahari ±365¼ hari → pergantian tahun dan musim",
+        "Bulan adalah satelit alami Bumi"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Planet terbesar dalam tata surya adalah…",
+      "pilihan": [
+        "Jupiter",
+        "Saturnus",
+        "Bumi",
+        "Neptunus"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Delapan planet mengelilingi Matahari; rotasi Bumi menyebabkan siang dan malam."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Merkurius",
+          "urutan ke-1 dari Matahari"
+        ],
+        [
+          "Venus",
+          "urutan ke-2 dari Matahari"
+        ],
+        [
+          "Bumi",
+          "urutan ke-3 dari Matahari"
+        ],
+        [
+          "Mars",
+          "urutan ke-4 dari Matahari"
+        ],
+        [
+          "Jupiter",
+          "urutan ke-5 dari Matahari"
+        ],
+        [
+          "Saturnus",
+          "urutan ke-6 dari Matahari"
+        ],
+        [
+          "Uranus",
+          "urutan ke-7 dari Matahari"
+        ],
+        [
+          "Neptunus",
+          "urutan ke-8 dari Matahari"
+        ]
+      ],
+      "tanyaB": [
+        "Planet {a} berada pada…"
+      ],
+      "tanyaA": [
+        "Planet pada {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "planet terbesar",
+          "Jupiter"
+        ],
+        [
+          "planet terdekat dengan Matahari",
+          "Merkurius"
+        ],
+        [
+          "planet terpanas",
+          "Venus"
+        ],
+        [
+          "planet yang dijuluki planet merah",
+          "Mars"
+        ],
+        [
+          "planet dengan cincin paling terkenal",
+          "Saturnus"
+        ],
+        [
+          "planet terjauh dari Matahari",
+          "Neptunus"
+        ],
+        [
+          "satu-satunya planet yang diketahui dihuni makhluk hidup",
+          "Bumi"
+        ]
+      ],
+      "tanyaB": [
+        "{a} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "rotasi Bumi",
+          "terjadinya siang dan malam"
+        ],
+        [
+          "revolusi Bumi",
+          "pergantian tahun dan musim"
+        ],
+        [
+          "gerhana matahari",
+          "Bulan berada di antara Matahari dan Bumi"
+        ],
+        [
+          "gerhana bulan",
+          "Bumi berada di antara Matahari dan Bulan"
+        ]
+      ],
+      "tanyaB": [
+        "{a} menyebabkan atau terjadi karena…"
+      ],
+      "tanyaA": [
+        "Peristiwa yang berkaitan dengan \"{b}\" adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "tata surya",
+      "benar": [
+        "Matahari adalah pusat tata surya.",
+        "Tata surya memiliki delapan planet.",
+        "Bulan adalah satelit alami Bumi.",
+        "Bumi berotasi sekitar 24 jam sekali.",
+        "Bumi mengelilingi Matahari sekitar 365¼ hari."
+      ],
+      "salah": [
+        "Bumi adalah pusat tata surya.",
+        "Tata surya memiliki dua belas planet.",
+        "Bulan adalah sebuah bintang.",
+        "Bumi berotasi sekali dalam satu tahun.",
+        "Matahari mengelilingi Bumi setiap hari."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

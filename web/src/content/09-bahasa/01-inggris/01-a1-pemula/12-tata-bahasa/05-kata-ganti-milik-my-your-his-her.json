@@ -1,0 +1,68 @@
+{
+  "judul": "Kata ganti milik: my, your, his, her",
+  "ikon": "🧩",
+  "menit": 9,
+  "ringkasan": "my (milikku), your (milikmu), his (miliknya-lk), her (miliknya-pr), its, our,…",
+  "tujuan": [
+    "Memahami: Kata ganti milik: my, your, his, her",
+    "Menjawab 3 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "my (milikku), your (milikmu), his (miliknya-lk), her (miliknya-pr), its, our, their. Diletakkan sebelum kata benda."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "This is my bag.\nThat is her car.\nThey love their teacher."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Rina loves ___ cat. (Rina perempuan)",
+      "pilihan": [
+        "her",
+        "his",
+        "their",
+        "its"
+      ],
+      "jawaban": 0,
+      "penjelasan": "my (milikku), your (milikmu), his (miliknya-lk), her (miliknya-pr), its, our, their. Diletakkan sebelum kata benda.",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "We clean ___ classroom every day.",
+      "pilihan": [
+        "our",
+        "we",
+        "us",
+        "ours"
+      ],
+      "jawaban": 0,
+      "penjelasan": "my (milikku), your (milikmu), his (miliknya-lk), her (miliknya-pr), its, our, their. Diletakkan sebelum kata benda.",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Budi and Ani visit ___ grandmother.",
+      "pilihan": [
+        "their",
+        "his",
+        "her",
+        "them"
+      ],
+      "jawaban": 0,
+      "penjelasan": "my (milikku), your (milikmu), his (miliknya-lk), her (miliknya-pr), its, our, their. Diletakkan sebelum kata benda.",
+      "tanpaSuara": true
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "judul": "Pakaian",
+  "ikon": "👕",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨la chemise⁩, ⁨le pantalon⁩, ⁨les chaussures⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"pakaian\" dalam bahasa Prancis",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Prancis"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "👕 Pakaian",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": ang/ong/eng = bunyi sengau lewat hidung (g hampir tidak terdengar). zh = seperti \"s\" pada kata Inggris \"measure\". ü = bibir dibulatkan sambil bilang \"i\"; ö = bibir bulat sambil bilang \"e\". r diucapkan di tenggorokan, seperti berkumur pelan. é seperti \"enak\", e seperti \"emas\". Huruf terakhir kata Prancis sering tidak dibaca."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la chemise",
+      "baca": "la syemiz",
+      "arti": "kemeja",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le pantalon",
+      "baca": "le pangtalong",
+      "arti": "celana",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "les chaussures",
+      "baca": "lé syosür",
+      "arti": "sepatu",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le chapeau",
+      "baca": "le syapo",
+      "arti": "topi",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la jupe",
+      "baca": "la zhüp",
+      "arti": "rok",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la veste",
+      "baca": "la vést",
+      "arti": "jaket",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "les chaussettes",
+      "baca": "lé syosét",
+      "arti": "kaus kaki",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la robe",
+      "baca": "la rob",
+      "arti": "gaun",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "porter",
+      "baca": "porté",
+      "arti": "memakai (pakaian)",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la taille",
+      "baca": "la tay",
+      "arti": "ukuran",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Kata benda punya jenis: le (maskulin), la (feminin)."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a2",
+      "tema": "pakaian",
+      "nama": "Prancis",
+      "lang": "fr-FR"
+    }
+  ],
+  "jumlahSoal": 8
+}

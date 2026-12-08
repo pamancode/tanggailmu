@@ -1,0 +1,42 @@
+{
+  "judul": "Pengandaian -(으)면",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "Jika/kalau: 가다 → 가면, 먹다 → 먹으면.",
+  "tujuan": [
+    "Memahami: Pengandaian -(으)면",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Jika/kalau: 가다 → 가면, 먹다 → 먹으면."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "시간이 있으면 만나요. = Kalau ada waktu, ayo bertemu."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Bentuk \"jika makan\" adalah…",
+      "pilihan": [
+        "먹으면",
+        "먹면",
+        "먹어면",
+        "먹고면"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Jika/kalau: 가다 → 가면, 먹다 → 먹으면.",
+      "tanpaSuara": true
+    }
+  ]
+}

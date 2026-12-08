@@ -1,0 +1,42 @@
+{
+  "judul": "Subjuntivo presente",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "Setelah quiero que, espero que, es importante que.",
+  "tujuan": [
+    "Memahami: Subjuntivo presente",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Setelah quiero que, espero que, es importante que."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "Espero que tengas un buen día."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Quiero que tú ___ (venir).",
+      "pilihan": [
+        "vengas",
+        "vienes",
+        "vendrás",
+        "viniste"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Setelah quiero que, espero que, es importante que.",
+      "tanpaSuara": true
+    }
+  ]
+}

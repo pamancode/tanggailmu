@@ -1,0 +1,2346 @@
+{
+  "permainan": [
+    {
+      "id": "auto-hujan",
+      "jenis": "hujan",
+      "judul": "Hujan Jawaban",
+      "ikon": "🌧️",
+      "keterangan": "Tangkap jawaban yang benar sebelum jatuh!",
+      "resep": [
+        {
+          "jenis": "kali",
+          "maks": 10
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "1 × 1",
+              "1"
+            ],
+            [
+              "1 × 2",
+              "2"
+            ],
+            [
+              "1 × 3",
+              "3"
+            ],
+            [
+              "1 × 4",
+              "4"
+            ],
+            [
+              "1 × 5",
+              "5"
+            ],
+            [
+              "1 × 6",
+              "6"
+            ],
+            [
+              "1 × 7",
+              "7"
+            ],
+            [
+              "1 × 8",
+              "8"
+            ],
+            [
+              "1 × 9",
+              "9"
+            ],
+            [
+              "1 × 10",
+              "10"
+            ],
+            [
+              "2 × 1",
+              "2"
+            ],
+            [
+              "2 × 2",
+              "4"
+            ],
+            [
+              "2 × 3",
+              "6"
+            ],
+            [
+              "2 × 4",
+              "8"
+            ],
+            [
+              "2 × 5",
+              "10"
+            ],
+            [
+              "2 × 6",
+              "12"
+            ],
+            [
+              "2 × 7",
+              "14"
+            ],
+            [
+              "2 × 8",
+              "16"
+            ],
+            [
+              "2 × 9",
+              "18"
+            ],
+            [
+              "2 × 10",
+              "20"
+            ],
+            [
+              "3 × 1",
+              "3"
+            ],
+            [
+              "3 × 2",
+              "6"
+            ],
+            [
+              "3 × 3",
+              "9"
+            ],
+            [
+              "3 × 4",
+              "12"
+            ],
+            [
+              "3 × 5",
+              "15"
+            ],
+            [
+              "3 × 6",
+              "18"
+            ],
+            [
+              "3 × 7",
+              "21"
+            ],
+            [
+              "3 × 8",
+              "24"
+            ],
+            [
+              "3 × 9",
+              "27"
+            ],
+            [
+              "3 × 10",
+              "30"
+            ],
+            [
+              "4 × 1",
+              "4"
+            ],
+            [
+              "4 × 2",
+              "8"
+            ],
+            [
+              "4 × 3",
+              "12"
+            ],
+            [
+              "4 × 4",
+              "16"
+            ],
+            [
+              "4 × 5",
+              "20"
+            ],
+            [
+              "4 × 6",
+              "24"
+            ],
+            [
+              "4 × 7",
+              "28"
+            ],
+            [
+              "4 × 8",
+              "32"
+            ],
+            [
+              "4 × 9",
+              "36"
+            ],
+            [
+              "4 × 10",
+              "40"
+            ],
+            [
+              "5 × 1",
+              "5"
+            ],
+            [
+              "5 × 2",
+              "10"
+            ],
+            [
+              "5 × 3",
+              "15"
+            ],
+            [
+              "5 × 4",
+              "20"
+            ],
+            [
+              "5 × 5",
+              "25"
+            ],
+            [
+              "5 × 6",
+              "30"
+            ],
+            [
+              "5 × 7",
+              "35"
+            ],
+            [
+              "5 × 8",
+              "40"
+            ],
+            [
+              "5 × 9",
+              "45"
+            ],
+            [
+              "5 × 10",
+              "50"
+            ],
+            [
+              "6 × 1",
+              "6"
+            ],
+            [
+              "6 × 2",
+              "12"
+            ],
+            [
+              "6 × 3",
+              "18"
+            ],
+            [
+              "6 × 4",
+              "24"
+            ],
+            [
+              "6 × 5",
+              "30"
+            ],
+            [
+              "6 × 6",
+              "36"
+            ],
+            [
+              "6 × 7",
+              "42"
+            ],
+            [
+              "6 × 8",
+              "48"
+            ],
+            [
+              "6 × 9",
+              "54"
+            ],
+            [
+              "6 × 10",
+              "60"
+            ],
+            [
+              "7 × 1",
+              "7"
+            ],
+            [
+              "7 × 2",
+              "14"
+            ],
+            [
+              "7 × 3",
+              "21"
+            ],
+            [
+              "7 × 4",
+              "28"
+            ],
+            [
+              "7 × 5",
+              "35"
+            ],
+            [
+              "7 × 6",
+              "42"
+            ],
+            [
+              "7 × 7",
+              "49"
+            ],
+            [
+              "7 × 8",
+              "56"
+            ],
+            [
+              "7 × 9",
+              "63"
+            ],
+            [
+              "7 × 10",
+              "70"
+            ],
+            [
+              "8 × 1",
+              "8"
+            ],
+            [
+              "8 × 2",
+              "16"
+            ],
+            [
+              "8 × 3",
+              "24"
+            ],
+            [
+              "8 × 4",
+              "32"
+            ],
+            [
+              "8 × 5",
+              "40"
+            ],
+            [
+              "8 × 6",
+              "48"
+            ],
+            [
+              "8 × 7",
+              "56"
+            ],
+            [
+              "8 × 8",
+              "64"
+            ],
+            [
+              "8 × 9",
+              "72"
+            ],
+            [
+              "8 × 10",
+              "80"
+            ],
+            [
+              "9 × 1",
+              "9"
+            ],
+            [
+              "9 × 2",
+              "18"
+            ],
+            [
+              "9 × 3",
+              "27"
+            ],
+            [
+              "9 × 4",
+              "36"
+            ],
+            [
+              "9 × 5",
+              "45"
+            ],
+            [
+              "9 × 6",
+              "54"
+            ],
+            [
+              "9 × 7",
+              "63"
+            ],
+            [
+              "9 × 8",
+              "72"
+            ],
+            [
+              "9 × 9",
+              "81"
+            ],
+            [
+              "9 × 10",
+              "90"
+            ],
+            [
+              "10 × 1",
+              "10"
+            ],
+            [
+              "10 × 2",
+              "20"
+            ],
+            [
+              "10 × 3",
+              "30"
+            ],
+            [
+              "10 × 4",
+              "40"
+            ],
+            [
+              "10 × 5",
+              "50"
+            ],
+            [
+              "10 × 6",
+              "60"
+            ],
+            [
+              "10 × 7",
+              "70"
+            ],
+            [
+              "10 × 8",
+              "80"
+            ],
+            [
+              "10 × 9",
+              "90"
+            ],
+            [
+              "10 × 10",
+              "100"
+            ]
+          ],
+          "tanyaB": [
+            "{a} = …",
+            "Hasil {a} adalah…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "perkalian",
+          "benar": [
+            "Perkalian adalah penjumlahan berulang.",
+            "3 × 4 sama dengan 4 + 4 + 4.",
+            "Bilangan apa pun dikali 1 hasilnya bilangan itu sendiri.",
+            "Bilangan apa pun dikali 0 hasilnya 0.",
+            "5 × 6 sama dengan 6 × 5.",
+            "10 × 7 = 70."
+          ],
+          "salah": [
+            "3 × 4 sama dengan 3 + 4.",
+            "Bilangan apa pun dikali 0 hasilnya bilangan itu sendiri.",
+            "5 × 6 lebih besar daripada 6 × 5.",
+            "10 × 7 = 17.",
+            "Bilangan dikali 1 hasilnya selalu 1.",
+            "Perkalian adalah pengurangan berulang."
+          ]
+        },
+        {
+          "jenis": "bagi",
+          "maks": 10
+        },
+        {
+          "jenis": "cerita",
+          "operasi": "+",
+          "maks": 100
+        },
+        {
+          "jenis": "cerita",
+          "operasi": "-",
+          "maks": 100
+        },
+        {
+          "jenis": "tambah",
+          "maks": 100
+        },
+        {
+          "jenis": "kurang",
+          "maks": 100
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "makhluk"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "sapi",
+              "herbivora"
+            ],
+            [
+              "kambing",
+              "herbivora"
+            ],
+            [
+              "kelinci",
+              "herbivora"
+            ],
+            [
+              "kuda",
+              "herbivora"
+            ],
+            [
+              "jerapah",
+              "herbivora"
+            ],
+            [
+              "harimau",
+              "karnivora"
+            ],
+            [
+              "singa",
+              "karnivora"
+            ],
+            [
+              "elang",
+              "karnivora"
+            ],
+            [
+              "buaya",
+              "karnivora"
+            ],
+            [
+              "serigala",
+              "karnivora"
+            ],
+            [
+              "ayam",
+              "omnivora"
+            ],
+            [
+              "beruang",
+              "omnivora"
+            ],
+            [
+              "tikus",
+              "omnivora"
+            ],
+            [
+              "manusia",
+              "omnivora"
+            ]
+          ],
+          "tanyaB": [
+            "Menurut jenis makanannya, {a} termasuk…"
+          ],
+          "tanyaA": [
+            "Hewan yang termasuk {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "akar",
+              "menyerap air dan zat hara dari tanah"
+            ],
+            [
+              "batang",
+              "mengangkut air dan makanan ke seluruh tumbuhan"
+            ],
+            [
+              "daun",
+              "tempat fotosintesis"
+            ],
+            [
+              "bunga",
+              "alat perkembangbiakan generatif"
+            ],
+            [
+              "stomata",
+              "tempat keluar-masuknya udara pada daun"
+            ]
+          ],
+          "tanyaB": [
+            "Fungsi {a} pada tumbuhan adalah…"
+          ],
+          "tanyaA": [
+            "Bagian tumbuhan yang berfungsi {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "fotosintesis",
+          "benar": [
+            "Fotosintesis membutuhkan cahaya matahari.",
+            "Fotosintesis menghasilkan oksigen.",
+            "Fotosintesis terjadi di daun.",
+            "Klorofil memberi warna hijau pada daun.",
+            "Tumbuhan membutuhkan karbon dioksida untuk fotosintesis.",
+            "Hasil fotosintesis berupa zat gula (glukosa)."
+          ],
+          "salah": [
+            "Fotosintesis menghasilkan karbon dioksida sebagai bahan utama.",
+            "Fotosintesis terjadi di akar.",
+            "Fotosintesis tidak memerlukan cahaya.",
+            "Hewan melakukan fotosintesis.",
+            "Fotosintesis menghasilkan garam.",
+            "Klorofil berwarna merah."
+          ]
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "tubuh"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "jantung",
+              "memompa darah ke seluruh tubuh"
+            ],
+            [
+              "paru-paru",
+              "tempat pertukaran oksigen dan karbon dioksida"
+            ],
+            [
+              "lambung",
+              "mencerna makanan dengan bantuan asam"
+            ],
+            [
+              "ginjal",
+              "menyaring darah dan membentuk urine"
+            ],
+            [
+              "otak",
+              "pusat pengendali tubuh"
+            ],
+            [
+              "usus halus",
+              "menyerap sari-sari makanan"
+            ],
+            [
+              "usus besar",
+              "menyerap air dari sisa makanan"
+            ],
+            [
+              "hati",
+              "menetralkan racun dan menghasilkan empedu"
+            ],
+            [
+              "kulit",
+              "melindungi tubuh dan mengeluarkan keringat"
+            ]
+          ],
+          "tanyaB": [
+            "Fungsi {a} adalah…"
+          ],
+          "tanyaA": [
+            "Organ yang berfungsi {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "organ tubuh manusia",
+          "benar": [
+            "Jantung terus berdenyut walaupun kita tidur.",
+            "Oksigen masuk ke darah melalui paru-paru.",
+            "Ginjal menghasilkan urine.",
+            "Sari makanan diserap di usus halus.",
+            "Olahraga teratur menyehatkan jantung.",
+            "Merokok merusak paru-paru."
+          ],
+          "salah": [
+            "Jantung berhenti berdenyut saat kita tidur.",
+            "Ginjal berfungsi untuk bernapas.",
+            "Sari makanan diserap di paru-paru.",
+            "Merokok menyehatkan paru-paru.",
+            "Otak berfungsi mencerna makanan.",
+            "Lambung berfungsi memompa darah."
+          ]
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "antariksa"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Merkurius",
+              "planet pertama (paling dekat dengan Matahari)"
+            ],
+            [
+              "Venus",
+              "planet kedua"
+            ],
+            [
+              "Bumi",
+              "planet ketiga"
+            ],
+            [
+              "Mars",
+              "planet keempat"
+            ],
+            [
+              "Jupiter",
+              "planet kelima"
+            ],
+            [
+              "Saturnus",
+              "planet keenam"
+            ],
+            [
+              "Uranus",
+              "planet ketujuh"
+            ],
+            [
+              "Neptunus",
+              "planet kedelapan (paling jauh dari Matahari)"
+            ]
+          ],
+          "tanyaB": [
+            "Urutan {a} dari Matahari adalah…"
+          ],
+          "tanyaA": [
+            "Nama {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Jupiter",
+              "planet terbesar"
+            ],
+            [
+              "Merkurius",
+              "planet terkecil"
+            ],
+            [
+              "Mars",
+              "dijuluki planet merah"
+            ],
+            [
+              "Saturnus",
+              "terkenal dengan cincinnya yang besar dan terang"
+            ],
+            [
+              "Bumi",
+              "satu-satunya planet yang diketahui memiliki kehidupan"
+            ],
+            [
+              "Venus",
+              "planet terpanas"
+            ]
+          ],
+          "tanyaB": [
+            "{a} dikenal sebagai…"
+          ],
+          "tanyaA": [
+            "Planet yang {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "Bumi dan tata surya",
+          "benar": [
+            "Bumi berotasi sekali dalam sekitar 24 jam.",
+            "Rotasi Bumi menyebabkan siang dan malam.",
+            "Bumi mengelilingi Matahari sekitar 365 hari sekali.",
+            "Bulan adalah satelit alami Bumi.",
+            "Matahari adalah sebuah bintang.",
+            "Tata surya memiliki 8 planet."
+          ],
+          "salah": [
+            "Matahari mengelilingi Bumi.",
+            "Bulan adalah sebuah planet.",
+            "Rotasi Bumi berlangsung satu tahun.",
+            "Tata surya memiliki 12 planet.",
+            "Matahari adalah sebuah planet.",
+            "Revolusi Bumi menyebabkan siang dan malam."
+          ]
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "energi"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "mencair",
+              "padat → cair"
+            ],
+            [
+              "membeku",
+              "cair → padat"
+            ],
+            [
+              "menguap",
+              "cair → gas"
+            ],
+            [
+              "mengembun",
+              "gas → cair"
+            ],
+            [
+              "menyublim",
+              "padat → gas"
+            ],
+            [
+              "mengkristal (deposisi)",
+              "gas → padat"
+            ]
+          ],
+          "tanyaB": [
+            "Perubahan wujud \"{a}\" adalah…"
+          ],
+          "tanyaA": [
+            "Perubahan wujud {b} disebut…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "es batu berubah menjadi air",
+              "mencair"
+            ],
+            [
+              "air dimasukkan ke freezer menjadi es",
+              "membeku"
+            ],
+            [
+              "air mendidih berkurang",
+              "menguap"
+            ],
+            [
+              "bagian luar gelas es menjadi basah",
+              "mengembun"
+            ],
+            [
+              "kapur barus lama-lama habis",
+              "menyublim"
+            ],
+            [
+              "lilin dipanaskan meleleh",
+              "mencair"
+            ],
+            [
+              "pakaian basah dijemur menjadi kering",
+              "menguap"
+            ],
+            [
+              "embun di daun pada pagi hari",
+              "mengembun"
+            ]
+          ],
+          "tanyaB": [
+            "Peristiwa \"{a}\" adalah contoh…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "matahari",
+              "sumber energi cahaya dan panas"
+            ],
+            [
+              "baterai",
+              "energi kimia menjadi listrik"
+            ],
+            [
+              "kipas angin",
+              "listrik menjadi gerak"
+            ],
+            [
+              "lampu",
+              "listrik menjadi cahaya"
+            ],
+            [
+              "setrika",
+              "listrik menjadi panas"
+            ],
+            [
+              "radio",
+              "listrik menjadi bunyi"
+            ]
+          ],
+          "tanyaB": [
+            "Perubahan atau sumber energi pada {a} adalah…"
+          ]
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "kebangsaan"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Proklamasi Kemerdekaan",
+              "17 Agustus 1945"
+            ],
+            [
+              "Hari Sumpah Pemuda",
+              "28 Oktober 1928"
+            ],
+            [
+              "Hari Kebangkitan Nasional",
+              "20 Mei"
+            ],
+            [
+              "Hari Pahlawan",
+              "10 November"
+            ],
+            [
+              "Hari Lahir Pancasila",
+              "1 Juni"
+            ],
+            [
+              "Hari Pendidikan Nasional",
+              "2 Mei"
+            ],
+            [
+              "Hari Kartini",
+              "21 April"
+            ]
+          ],
+          "tanyaB": [
+            "{a} diperingati pada tanggal…"
+          ],
+          "tanyaA": [
+            "Tanggal {b} diperingati sebagai…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Ir. Soekarno",
+              "presiden pertama Republik Indonesia"
+            ],
+            [
+              "Mohammad Hatta",
+              "wakil presiden pertama Republik Indonesia"
+            ],
+            [
+              "Ki Hajar Dewantara",
+              "Bapak Pendidikan Nasional"
+            ],
+            [
+              "R.A. Kartini",
+              "pelopor emansipasi perempuan"
+            ],
+            [
+              "W.R. Supratman",
+              "pencipta lagu Indonesia Raya"
+            ],
+            [
+              "Fatmawati",
+              "penjahit bendera pusaka Merah Putih"
+            ]
+          ],
+          "tanyaB": [
+            "{a} dikenal sebagai…"
+          ],
+          "tanyaA": [
+            "Tokoh yang dikenal sebagai {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "kebangsaan Indonesia",
+          "benar": [
+            "Dasar negara Indonesia adalah Pancasila.",
+            "Lagu kebangsaan Indonesia adalah Indonesia Raya.",
+            "Bendera Indonesia berwarna merah dan putih.",
+            "Teks proklamasi dibacakan oleh Ir. Soekarno.",
+            "Bhinneka Tunggal Ika artinya berbeda-beda tetapi tetap satu."
+          ],
+          "salah": [
+            "Dasar negara Indonesia adalah UUD Hindia Belanda.",
+            "Indonesia merdeka pada tahun 1928.",
+            "Bendera Indonesia berwarna merah dan biru.",
+            "Lagu kebangsaan Indonesia adalah Garuda Pancasila.",
+            "Pancasila memiliki tujuh sila.",
+            "Bhinneka Tunggal Ika artinya semua harus sama."
+          ]
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "budaya"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Rumah Gadang",
+              "Sumatra Barat"
+            ],
+            [
+              "Tongkonan",
+              "Sulawesi Selatan (Toraja)"
+            ],
+            [
+              "Honai",
+              "Papua"
+            ],
+            [
+              "Joglo",
+              "Jawa Tengah"
+            ],
+            [
+              "Rumah Panjang (Betang)",
+              "Kalimantan Barat"
+            ],
+            [
+              "Bolon",
+              "Sumatra Utara (Batak)"
+            ],
+            [
+              "Krong Bade",
+              "Aceh"
+            ]
+          ],
+          "tanyaB": [
+            "Rumah adat {a} berasal dari…"
+          ],
+          "tanyaA": [
+            "Rumah adat dari {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Tari Saman",
+              "Aceh"
+            ],
+            [
+              "Tari Kecak",
+              "Bali"
+            ],
+            [
+              "Tari Piring",
+              "Sumatra Barat"
+            ],
+            [
+              "Tari Jaipong",
+              "Jawa Barat"
+            ],
+            [
+              "Tari Pendet",
+              "Bali"
+            ],
+            [
+              "Tari Reog",
+              "Jawa Timur (Ponorogo)"
+            ],
+            [
+              "Tari Tor-Tor",
+              "Sumatra Utara"
+            ]
+          ],
+          "tanyaB": [
+            "{a} berasal dari…"
+          ],
+          "tanyaA": [
+            "Tarian dari {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "komodo",
+              "Nusa Tenggara Timur"
+            ],
+            [
+              "orangutan",
+              "Kalimantan dan Sumatra"
+            ],
+            [
+              "badak bercula satu",
+              "Ujung Kulon, Banten"
+            ],
+            [
+              "burung cendrawasih",
+              "Papua"
+            ],
+            [
+              "anoa",
+              "Sulawesi"
+            ]
+          ],
+          "tanyaB": [
+            "Habitat asli {a} ada di…"
+          ],
+          "tanyaA": [
+            "Satwa khas {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "ekonomi"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "pangan, sandang, papan",
+              "kebutuhan primer"
+            ],
+            [
+              "televisi dan kulkas",
+              "kebutuhan sekunder"
+            ],
+            [
+              "mobil mewah dan perhiasan",
+              "kebutuhan tersier"
+            ]
+          ],
+          "tanyaB": [
+            "\"{a}\" termasuk…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "produsen",
+              "orang yang membuat barang atau jasa"
+            ],
+            [
+              "konsumen",
+              "orang yang memakai barang atau jasa"
+            ],
+            [
+              "distributor",
+              "orang yang menyalurkan barang dari produsen ke konsumen"
+            ],
+            [
+              "koperasi",
+              "badan usaha berasas kekeluargaan"
+            ],
+            [
+              "pasar",
+              "tempat bertemunya penjual dan pembeli"
+            ],
+            [
+              "barter",
+              "tukar-menukar barang dengan barang"
+            ]
+          ],
+          "tanyaB": [
+            "{a} adalah…"
+          ],
+          "tanyaA": [
+            "Istilah untuk {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "kegiatan ekonomi",
+          "benar": [
+            "Menabung adalah menyisihkan uang untuk masa depan.",
+            "Petani termasuk produsen.",
+            "Uang adalah alat tukar yang sah.",
+            "Kebutuhan primer harus dipenuhi lebih dulu.",
+            "Bank Indonesia adalah bank sentral Indonesia.",
+            "Pembeli di pasar adalah konsumen."
+          ],
+          "salah": [
+            "Mobil mewah termasuk kebutuhan primer.",
+            "Barter adalah jual beli memakai uang.",
+            "Konsumen adalah orang yang membuat barang.",
+            "Menabung berarti menghabiskan uang.",
+            "Kebutuhan tersier harus dipenuhi paling dulu.",
+            "Distributor adalah pemakai akhir barang."
+          ]
+        },
+        {
+          "jenis": "kosakata"
+        }
+      ]
+    },
+    {
+      "id": "auto-kilat-matematika",
+      "jenis": "kilat",
+      "judul": "Kuis Kilat Matematika",
+      "ikon": "⚡",
+      "keterangan": "60 detik · combo · rekor",
+      "resep": [
+        {
+          "jenis": "kali",
+          "maks": 10
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "1 × 1",
+              "1"
+            ],
+            [
+              "1 × 2",
+              "2"
+            ],
+            [
+              "1 × 3",
+              "3"
+            ],
+            [
+              "1 × 4",
+              "4"
+            ],
+            [
+              "1 × 5",
+              "5"
+            ],
+            [
+              "1 × 6",
+              "6"
+            ],
+            [
+              "1 × 7",
+              "7"
+            ],
+            [
+              "1 × 8",
+              "8"
+            ],
+            [
+              "1 × 9",
+              "9"
+            ],
+            [
+              "1 × 10",
+              "10"
+            ],
+            [
+              "2 × 1",
+              "2"
+            ],
+            [
+              "2 × 2",
+              "4"
+            ],
+            [
+              "2 × 3",
+              "6"
+            ],
+            [
+              "2 × 4",
+              "8"
+            ],
+            [
+              "2 × 5",
+              "10"
+            ],
+            [
+              "2 × 6",
+              "12"
+            ],
+            [
+              "2 × 7",
+              "14"
+            ],
+            [
+              "2 × 8",
+              "16"
+            ],
+            [
+              "2 × 9",
+              "18"
+            ],
+            [
+              "2 × 10",
+              "20"
+            ],
+            [
+              "3 × 1",
+              "3"
+            ],
+            [
+              "3 × 2",
+              "6"
+            ],
+            [
+              "3 × 3",
+              "9"
+            ],
+            [
+              "3 × 4",
+              "12"
+            ],
+            [
+              "3 × 5",
+              "15"
+            ],
+            [
+              "3 × 6",
+              "18"
+            ],
+            [
+              "3 × 7",
+              "21"
+            ],
+            [
+              "3 × 8",
+              "24"
+            ],
+            [
+              "3 × 9",
+              "27"
+            ],
+            [
+              "3 × 10",
+              "30"
+            ],
+            [
+              "4 × 1",
+              "4"
+            ],
+            [
+              "4 × 2",
+              "8"
+            ],
+            [
+              "4 × 3",
+              "12"
+            ],
+            [
+              "4 × 4",
+              "16"
+            ],
+            [
+              "4 × 5",
+              "20"
+            ],
+            [
+              "4 × 6",
+              "24"
+            ],
+            [
+              "4 × 7",
+              "28"
+            ],
+            [
+              "4 × 8",
+              "32"
+            ],
+            [
+              "4 × 9",
+              "36"
+            ],
+            [
+              "4 × 10",
+              "40"
+            ],
+            [
+              "5 × 1",
+              "5"
+            ],
+            [
+              "5 × 2",
+              "10"
+            ],
+            [
+              "5 × 3",
+              "15"
+            ],
+            [
+              "5 × 4",
+              "20"
+            ],
+            [
+              "5 × 5",
+              "25"
+            ],
+            [
+              "5 × 6",
+              "30"
+            ],
+            [
+              "5 × 7",
+              "35"
+            ],
+            [
+              "5 × 8",
+              "40"
+            ],
+            [
+              "5 × 9",
+              "45"
+            ],
+            [
+              "5 × 10",
+              "50"
+            ],
+            [
+              "6 × 1",
+              "6"
+            ],
+            [
+              "6 × 2",
+              "12"
+            ],
+            [
+              "6 × 3",
+              "18"
+            ],
+            [
+              "6 × 4",
+              "24"
+            ],
+            [
+              "6 × 5",
+              "30"
+            ],
+            [
+              "6 × 6",
+              "36"
+            ],
+            [
+              "6 × 7",
+              "42"
+            ],
+            [
+              "6 × 8",
+              "48"
+            ],
+            [
+              "6 × 9",
+              "54"
+            ],
+            [
+              "6 × 10",
+              "60"
+            ],
+            [
+              "7 × 1",
+              "7"
+            ],
+            [
+              "7 × 2",
+              "14"
+            ],
+            [
+              "7 × 3",
+              "21"
+            ],
+            [
+              "7 × 4",
+              "28"
+            ],
+            [
+              "7 × 5",
+              "35"
+            ],
+            [
+              "7 × 6",
+              "42"
+            ],
+            [
+              "7 × 7",
+              "49"
+            ],
+            [
+              "7 × 8",
+              "56"
+            ],
+            [
+              "7 × 9",
+              "63"
+            ],
+            [
+              "7 × 10",
+              "70"
+            ],
+            [
+              "8 × 1",
+              "8"
+            ],
+            [
+              "8 × 2",
+              "16"
+            ],
+            [
+              "8 × 3",
+              "24"
+            ],
+            [
+              "8 × 4",
+              "32"
+            ],
+            [
+              "8 × 5",
+              "40"
+            ],
+            [
+              "8 × 6",
+              "48"
+            ],
+            [
+              "8 × 7",
+              "56"
+            ],
+            [
+              "8 × 8",
+              "64"
+            ],
+            [
+              "8 × 9",
+              "72"
+            ],
+            [
+              "8 × 10",
+              "80"
+            ],
+            [
+              "9 × 1",
+              "9"
+            ],
+            [
+              "9 × 2",
+              "18"
+            ],
+            [
+              "9 × 3",
+              "27"
+            ],
+            [
+              "9 × 4",
+              "36"
+            ],
+            [
+              "9 × 5",
+              "45"
+            ],
+            [
+              "9 × 6",
+              "54"
+            ],
+            [
+              "9 × 7",
+              "63"
+            ],
+            [
+              "9 × 8",
+              "72"
+            ],
+            [
+              "9 × 9",
+              "81"
+            ],
+            [
+              "9 × 10",
+              "90"
+            ],
+            [
+              "10 × 1",
+              "10"
+            ],
+            [
+              "10 × 2",
+              "20"
+            ],
+            [
+              "10 × 3",
+              "30"
+            ],
+            [
+              "10 × 4",
+              "40"
+            ],
+            [
+              "10 × 5",
+              "50"
+            ],
+            [
+              "10 × 6",
+              "60"
+            ],
+            [
+              "10 × 7",
+              "70"
+            ],
+            [
+              "10 × 8",
+              "80"
+            ],
+            [
+              "10 × 9",
+              "90"
+            ],
+            [
+              "10 × 10",
+              "100"
+            ]
+          ],
+          "tanyaB": [
+            "{a} = …",
+            "Hasil {a} adalah…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "perkalian",
+          "benar": [
+            "Perkalian adalah penjumlahan berulang.",
+            "3 × 4 sama dengan 4 + 4 + 4.",
+            "Bilangan apa pun dikali 1 hasilnya bilangan itu sendiri.",
+            "Bilangan apa pun dikali 0 hasilnya 0.",
+            "5 × 6 sama dengan 6 × 5.",
+            "10 × 7 = 70."
+          ],
+          "salah": [
+            "3 × 4 sama dengan 3 + 4.",
+            "Bilangan apa pun dikali 0 hasilnya bilangan itu sendiri.",
+            "5 × 6 lebih besar daripada 6 × 5.",
+            "10 × 7 = 17.",
+            "Bilangan dikali 1 hasilnya selalu 1.",
+            "Perkalian adalah pengurangan berulang."
+          ]
+        },
+        {
+          "jenis": "bagi",
+          "maks": 10
+        },
+        {
+          "jenis": "cerita",
+          "operasi": "+",
+          "maks": 100
+        },
+        {
+          "jenis": "cerita",
+          "operasi": "-",
+          "maks": 100
+        },
+        {
+          "jenis": "tambah",
+          "maks": 100
+        },
+        {
+          "jenis": "kurang",
+          "maks": 100
+        }
+      ]
+    },
+    {
+      "id": "auto-kilat-ipas",
+      "jenis": "kilat",
+      "judul": "Kuis Kilat IPAS",
+      "ikon": "⚡",
+      "keterangan": "60 detik · combo · rekor",
+      "resep": [
+        {
+          "jenis": "fakta",
+          "kelompok": "makhluk"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "sapi",
+              "herbivora"
+            ],
+            [
+              "kambing",
+              "herbivora"
+            ],
+            [
+              "kelinci",
+              "herbivora"
+            ],
+            [
+              "kuda",
+              "herbivora"
+            ],
+            [
+              "jerapah",
+              "herbivora"
+            ],
+            [
+              "harimau",
+              "karnivora"
+            ],
+            [
+              "singa",
+              "karnivora"
+            ],
+            [
+              "elang",
+              "karnivora"
+            ],
+            [
+              "buaya",
+              "karnivora"
+            ],
+            [
+              "serigala",
+              "karnivora"
+            ],
+            [
+              "ayam",
+              "omnivora"
+            ],
+            [
+              "beruang",
+              "omnivora"
+            ],
+            [
+              "tikus",
+              "omnivora"
+            ],
+            [
+              "manusia",
+              "omnivora"
+            ]
+          ],
+          "tanyaB": [
+            "Menurut jenis makanannya, {a} termasuk…"
+          ],
+          "tanyaA": [
+            "Hewan yang termasuk {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "akar",
+              "menyerap air dan zat hara dari tanah"
+            ],
+            [
+              "batang",
+              "mengangkut air dan makanan ke seluruh tumbuhan"
+            ],
+            [
+              "daun",
+              "tempat fotosintesis"
+            ],
+            [
+              "bunga",
+              "alat perkembangbiakan generatif"
+            ],
+            [
+              "stomata",
+              "tempat keluar-masuknya udara pada daun"
+            ]
+          ],
+          "tanyaB": [
+            "Fungsi {a} pada tumbuhan adalah…"
+          ],
+          "tanyaA": [
+            "Bagian tumbuhan yang berfungsi {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "fotosintesis",
+          "benar": [
+            "Fotosintesis membutuhkan cahaya matahari.",
+            "Fotosintesis menghasilkan oksigen.",
+            "Fotosintesis terjadi di daun.",
+            "Klorofil memberi warna hijau pada daun.",
+            "Tumbuhan membutuhkan karbon dioksida untuk fotosintesis.",
+            "Hasil fotosintesis berupa zat gula (glukosa)."
+          ],
+          "salah": [
+            "Fotosintesis menghasilkan karbon dioksida sebagai bahan utama.",
+            "Fotosintesis terjadi di akar.",
+            "Fotosintesis tidak memerlukan cahaya.",
+            "Hewan melakukan fotosintesis.",
+            "Fotosintesis menghasilkan garam.",
+            "Klorofil berwarna merah."
+          ]
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "tubuh"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "jantung",
+              "memompa darah ke seluruh tubuh"
+            ],
+            [
+              "paru-paru",
+              "tempat pertukaran oksigen dan karbon dioksida"
+            ],
+            [
+              "lambung",
+              "mencerna makanan dengan bantuan asam"
+            ],
+            [
+              "ginjal",
+              "menyaring darah dan membentuk urine"
+            ],
+            [
+              "otak",
+              "pusat pengendali tubuh"
+            ],
+            [
+              "usus halus",
+              "menyerap sari-sari makanan"
+            ],
+            [
+              "usus besar",
+              "menyerap air dari sisa makanan"
+            ],
+            [
+              "hati",
+              "menetralkan racun dan menghasilkan empedu"
+            ],
+            [
+              "kulit",
+              "melindungi tubuh dan mengeluarkan keringat"
+            ]
+          ],
+          "tanyaB": [
+            "Fungsi {a} adalah…"
+          ],
+          "tanyaA": [
+            "Organ yang berfungsi {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "organ tubuh manusia",
+          "benar": [
+            "Jantung terus berdenyut walaupun kita tidur.",
+            "Oksigen masuk ke darah melalui paru-paru.",
+            "Ginjal menghasilkan urine.",
+            "Sari makanan diserap di usus halus.",
+            "Olahraga teratur menyehatkan jantung.",
+            "Merokok merusak paru-paru."
+          ],
+          "salah": [
+            "Jantung berhenti berdenyut saat kita tidur.",
+            "Ginjal berfungsi untuk bernapas.",
+            "Sari makanan diserap di paru-paru.",
+            "Merokok menyehatkan paru-paru.",
+            "Otak berfungsi mencerna makanan.",
+            "Lambung berfungsi memompa darah."
+          ]
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "antariksa"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Merkurius",
+              "planet pertama (paling dekat dengan Matahari)"
+            ],
+            [
+              "Venus",
+              "planet kedua"
+            ],
+            [
+              "Bumi",
+              "planet ketiga"
+            ],
+            [
+              "Mars",
+              "planet keempat"
+            ],
+            [
+              "Jupiter",
+              "planet kelima"
+            ],
+            [
+              "Saturnus",
+              "planet keenam"
+            ],
+            [
+              "Uranus",
+              "planet ketujuh"
+            ],
+            [
+              "Neptunus",
+              "planet kedelapan (paling jauh dari Matahari)"
+            ]
+          ],
+          "tanyaB": [
+            "Urutan {a} dari Matahari adalah…"
+          ],
+          "tanyaA": [
+            "Nama {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Jupiter",
+              "planet terbesar"
+            ],
+            [
+              "Merkurius",
+              "planet terkecil"
+            ],
+            [
+              "Mars",
+              "dijuluki planet merah"
+            ],
+            [
+              "Saturnus",
+              "terkenal dengan cincinnya yang besar dan terang"
+            ],
+            [
+              "Bumi",
+              "satu-satunya planet yang diketahui memiliki kehidupan"
+            ],
+            [
+              "Venus",
+              "planet terpanas"
+            ]
+          ],
+          "tanyaB": [
+            "{a} dikenal sebagai…"
+          ],
+          "tanyaA": [
+            "Planet yang {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "Bumi dan tata surya",
+          "benar": [
+            "Bumi berotasi sekali dalam sekitar 24 jam.",
+            "Rotasi Bumi menyebabkan siang dan malam.",
+            "Bumi mengelilingi Matahari sekitar 365 hari sekali.",
+            "Bulan adalah satelit alami Bumi.",
+            "Matahari adalah sebuah bintang.",
+            "Tata surya memiliki 8 planet."
+          ],
+          "salah": [
+            "Matahari mengelilingi Bumi.",
+            "Bulan adalah sebuah planet.",
+            "Rotasi Bumi berlangsung satu tahun.",
+            "Tata surya memiliki 12 planet.",
+            "Matahari adalah sebuah planet.",
+            "Revolusi Bumi menyebabkan siang dan malam."
+          ]
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "energi"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "mencair",
+              "padat → cair"
+            ],
+            [
+              "membeku",
+              "cair → padat"
+            ],
+            [
+              "menguap",
+              "cair → gas"
+            ],
+            [
+              "mengembun",
+              "gas → cair"
+            ],
+            [
+              "menyublim",
+              "padat → gas"
+            ],
+            [
+              "mengkristal (deposisi)",
+              "gas → padat"
+            ]
+          ],
+          "tanyaB": [
+            "Perubahan wujud \"{a}\" adalah…"
+          ],
+          "tanyaA": [
+            "Perubahan wujud {b} disebut…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "es batu berubah menjadi air",
+              "mencair"
+            ],
+            [
+              "air dimasukkan ke freezer menjadi es",
+              "membeku"
+            ],
+            [
+              "air mendidih berkurang",
+              "menguap"
+            ],
+            [
+              "bagian luar gelas es menjadi basah",
+              "mengembun"
+            ],
+            [
+              "kapur barus lama-lama habis",
+              "menyublim"
+            ],
+            [
+              "lilin dipanaskan meleleh",
+              "mencair"
+            ],
+            [
+              "pakaian basah dijemur menjadi kering",
+              "menguap"
+            ],
+            [
+              "embun di daun pada pagi hari",
+              "mengembun"
+            ]
+          ],
+          "tanyaB": [
+            "Peristiwa \"{a}\" adalah contoh…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "matahari",
+              "sumber energi cahaya dan panas"
+            ],
+            [
+              "baterai",
+              "energi kimia menjadi listrik"
+            ],
+            [
+              "kipas angin",
+              "listrik menjadi gerak"
+            ],
+            [
+              "lampu",
+              "listrik menjadi cahaya"
+            ],
+            [
+              "setrika",
+              "listrik menjadi panas"
+            ],
+            [
+              "radio",
+              "listrik menjadi bunyi"
+            ]
+          ],
+          "tanyaB": [
+            "Perubahan atau sumber energi pada {a} adalah…"
+          ]
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "kebangsaan"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Proklamasi Kemerdekaan",
+              "17 Agustus 1945"
+            ],
+            [
+              "Hari Sumpah Pemuda",
+              "28 Oktober 1928"
+            ],
+            [
+              "Hari Kebangkitan Nasional",
+              "20 Mei"
+            ],
+            [
+              "Hari Pahlawan",
+              "10 November"
+            ],
+            [
+              "Hari Lahir Pancasila",
+              "1 Juni"
+            ],
+            [
+              "Hari Pendidikan Nasional",
+              "2 Mei"
+            ],
+            [
+              "Hari Kartini",
+              "21 April"
+            ]
+          ],
+          "tanyaB": [
+            "{a} diperingati pada tanggal…"
+          ],
+          "tanyaA": [
+            "Tanggal {b} diperingati sebagai…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Ir. Soekarno",
+              "presiden pertama Republik Indonesia"
+            ],
+            [
+              "Mohammad Hatta",
+              "wakil presiden pertama Republik Indonesia"
+            ],
+            [
+              "Ki Hajar Dewantara",
+              "Bapak Pendidikan Nasional"
+            ],
+            [
+              "R.A. Kartini",
+              "pelopor emansipasi perempuan"
+            ],
+            [
+              "W.R. Supratman",
+              "pencipta lagu Indonesia Raya"
+            ],
+            [
+              "Fatmawati",
+              "penjahit bendera pusaka Merah Putih"
+            ]
+          ],
+          "tanyaB": [
+            "{a} dikenal sebagai…"
+          ],
+          "tanyaA": [
+            "Tokoh yang dikenal sebagai {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "kebangsaan Indonesia",
+          "benar": [
+            "Dasar negara Indonesia adalah Pancasila.",
+            "Lagu kebangsaan Indonesia adalah Indonesia Raya.",
+            "Bendera Indonesia berwarna merah dan putih.",
+            "Teks proklamasi dibacakan oleh Ir. Soekarno.",
+            "Bhinneka Tunggal Ika artinya berbeda-beda tetapi tetap satu."
+          ],
+          "salah": [
+            "Dasar negara Indonesia adalah UUD Hindia Belanda.",
+            "Indonesia merdeka pada tahun 1928.",
+            "Bendera Indonesia berwarna merah dan biru.",
+            "Lagu kebangsaan Indonesia adalah Garuda Pancasila.",
+            "Pancasila memiliki tujuh sila.",
+            "Bhinneka Tunggal Ika artinya semua harus sama."
+          ]
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "budaya"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Rumah Gadang",
+              "Sumatra Barat"
+            ],
+            [
+              "Tongkonan",
+              "Sulawesi Selatan (Toraja)"
+            ],
+            [
+              "Honai",
+              "Papua"
+            ],
+            [
+              "Joglo",
+              "Jawa Tengah"
+            ],
+            [
+              "Rumah Panjang (Betang)",
+              "Kalimantan Barat"
+            ],
+            [
+              "Bolon",
+              "Sumatra Utara (Batak)"
+            ],
+            [
+              "Krong Bade",
+              "Aceh"
+            ]
+          ],
+          "tanyaB": [
+            "Rumah adat {a} berasal dari…"
+          ],
+          "tanyaA": [
+            "Rumah adat dari {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Tari Saman",
+              "Aceh"
+            ],
+            [
+              "Tari Kecak",
+              "Bali"
+            ],
+            [
+              "Tari Piring",
+              "Sumatra Barat"
+            ],
+            [
+              "Tari Jaipong",
+              "Jawa Barat"
+            ],
+            [
+              "Tari Pendet",
+              "Bali"
+            ],
+            [
+              "Tari Reog",
+              "Jawa Timur (Ponorogo)"
+            ],
+            [
+              "Tari Tor-Tor",
+              "Sumatra Utara"
+            ]
+          ],
+          "tanyaB": [
+            "{a} berasal dari…"
+          ],
+          "tanyaA": [
+            "Tarian dari {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "komodo",
+              "Nusa Tenggara Timur"
+            ],
+            [
+              "orangutan",
+              "Kalimantan dan Sumatra"
+            ],
+            [
+              "badak bercula satu",
+              "Ujung Kulon, Banten"
+            ],
+            [
+              "burung cendrawasih",
+              "Papua"
+            ],
+            [
+              "anoa",
+              "Sulawesi"
+            ]
+          ],
+          "tanyaB": [
+            "Habitat asli {a} ada di…"
+          ],
+          "tanyaA": [
+            "Satwa khas {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "ekonomi"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "pangan, sandang, papan",
+              "kebutuhan primer"
+            ],
+            [
+              "televisi dan kulkas",
+              "kebutuhan sekunder"
+            ],
+            [
+              "mobil mewah dan perhiasan",
+              "kebutuhan tersier"
+            ]
+          ],
+          "tanyaB": [
+            "\"{a}\" termasuk…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "produsen",
+              "orang yang membuat barang atau jasa"
+            ],
+            [
+              "konsumen",
+              "orang yang memakai barang atau jasa"
+            ],
+            [
+              "distributor",
+              "orang yang menyalurkan barang dari produsen ke konsumen"
+            ],
+            [
+              "koperasi",
+              "badan usaha berasas kekeluargaan"
+            ],
+            [
+              "pasar",
+              "tempat bertemunya penjual dan pembeli"
+            ],
+            [
+              "barter",
+              "tukar-menukar barang dengan barang"
+            ]
+          ],
+          "tanyaB": [
+            "{a} adalah…"
+          ],
+          "tanyaA": [
+            "Istilah untuk {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "kegiatan ekonomi",
+          "benar": [
+            "Menabung adalah menyisihkan uang untuk masa depan.",
+            "Petani termasuk produsen.",
+            "Uang adalah alat tukar yang sah.",
+            "Kebutuhan primer harus dipenuhi lebih dulu.",
+            "Bank Indonesia adalah bank sentral Indonesia.",
+            "Pembeli di pasar adalah konsumen."
+          ],
+          "salah": [
+            "Mobil mewah termasuk kebutuhan primer.",
+            "Barter adalah jual beli memakai uang.",
+            "Konsumen adalah orang yang membuat barang.",
+            "Menabung berarti menghabiskan uang.",
+            "Kebutuhan tersier harus dipenuhi paling dulu.",
+            "Distributor adalah pemakai akhir barang."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "auto-kilat-bahasa-inggris",
+      "jenis": "kilat",
+      "judul": "Kuis Kilat Bahasa Inggris",
+      "ikon": "⚡",
+      "keterangan": "60 detik · combo · rekor",
+      "resep": [
+        {
+          "jenis": "kosakata"
+        }
+      ]
+    }
+  ]
+}

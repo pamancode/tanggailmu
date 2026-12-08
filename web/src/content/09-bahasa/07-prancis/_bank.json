@@ -1,0 +1,2691 @@
+{
+  "kamus": [
+    {
+      "id": "halo / selamat pagi",
+      "asing": "bonjour",
+      "baca": "bongzhur",
+      "tema": "salam",
+      "level": "a1"
+    },
+    {
+      "id": "selamat sore/malam (sapaan)",
+      "asing": "bonsoir",
+      "baca": "bongswar",
+      "tema": "salam",
+      "level": "a1"
+    },
+    {
+      "id": "hai (akrab)",
+      "asing": "salut",
+      "baca": "salü",
+      "tema": "salam",
+      "level": "a1"
+    },
+    {
+      "id": "terima kasih",
+      "asing": "merci",
+      "baca": "mérsi",
+      "tema": "salam",
+      "level": "a1"
+    },
+    {
+      "id": "sama-sama",
+      "asing": "de rien",
+      "baca": "de ryeng",
+      "tema": "salam",
+      "level": "a1"
+    },
+    {
+      "id": "tolong",
+      "asing": "s'il vous plaît",
+      "baca": "sil vu plé",
+      "tema": "salam",
+      "level": "a1"
+    },
+    {
+      "id": "maaf/permisi",
+      "asing": "pardon",
+      "baca": "pardong",
+      "tema": "salam",
+      "level": "a1"
+    },
+    {
+      "id": "sampai jumpa",
+      "asing": "au revoir",
+      "baca": "o revwar",
+      "tema": "salam",
+      "level": "a1"
+    },
+    {
+      "id": "nama saya ...",
+      "asing": "je m'appelle ...",
+      "baca": "zhe mapél ...",
+      "tema": "salam",
+      "level": "a1"
+    },
+    {
+      "id": "apa kabar?",
+      "asing": "comment allez-vous ?",
+      "baca": "komang talé vu?",
+      "tema": "salam",
+      "level": "a1"
+    },
+    {
+      "id": "satu",
+      "asing": "un",
+      "baca": "eng",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "dua",
+      "asing": "deux",
+      "baca": "dö",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "tiga",
+      "asing": "trois",
+      "baca": "trwa",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "empat",
+      "asing": "quatre",
+      "baca": "katr",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "lima",
+      "asing": "cinq",
+      "baca": "sengk",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "enam",
+      "asing": "six",
+      "baca": "sis",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "tujuh",
+      "asing": "sept",
+      "baca": "sét",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "delapan",
+      "asing": "huit",
+      "baca": "wit",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "sembilan",
+      "asing": "neuf",
+      "baca": "nöf",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "sepuluh",
+      "asing": "dix",
+      "baca": "dis",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "ayah",
+      "asing": "le père",
+      "baca": "le pér",
+      "tema": "keluarga",
+      "level": "a1"
+    },
+    {
+      "id": "ibu",
+      "asing": "la mère",
+      "baca": "la mér",
+      "tema": "keluarga",
+      "level": "a1"
+    },
+    {
+      "id": "saudara laki-laki",
+      "asing": "le frère",
+      "baca": "le frér",
+      "tema": "keluarga",
+      "level": "a1"
+    },
+    {
+      "id": "saudara perempuan",
+      "asing": "la sœur",
+      "baca": "la sör",
+      "tema": "keluarga",
+      "level": "a1"
+    },
+    {
+      "id": "kakek",
+      "asing": "le grand-père",
+      "baca": "le grang pér",
+      "tema": "keluarga",
+      "level": "a1"
+    },
+    {
+      "id": "nenek",
+      "asing": "la grand-mère",
+      "baca": "la grang mér",
+      "tema": "keluarga",
+      "level": "a1"
+    },
+    {
+      "id": "anak laki-laki",
+      "asing": "le fils",
+      "baca": "le fis",
+      "tema": "keluarga",
+      "level": "a1"
+    },
+    {
+      "id": "anak perempuan",
+      "asing": "la fille",
+      "baca": "la fiy",
+      "tema": "keluarga",
+      "level": "a1"
+    },
+    {
+      "id": "teman",
+      "asing": "l'ami",
+      "baca": "lami",
+      "tema": "keluarga",
+      "level": "a1"
+    },
+    {
+      "id": "guru",
+      "asing": "le professeur",
+      "baca": "le profésör",
+      "tema": "keluarga",
+      "level": "a1"
+    },
+    {
+      "id": "merah",
+      "asing": "rouge",
+      "baca": "ruzh",
+      "tema": "warna",
+      "level": "a1"
+    },
+    {
+      "id": "biru",
+      "asing": "bleu",
+      "baca": "blö",
+      "tema": "warna",
+      "level": "a1"
+    },
+    {
+      "id": "kuning",
+      "asing": "jaune",
+      "baca": "zhon",
+      "tema": "warna",
+      "level": "a1"
+    },
+    {
+      "id": "hijau",
+      "asing": "vert",
+      "baca": "vér",
+      "tema": "warna",
+      "level": "a1"
+    },
+    {
+      "id": "putih",
+      "asing": "blanc",
+      "baca": "blang",
+      "tema": "warna",
+      "level": "a1"
+    },
+    {
+      "id": "hitam",
+      "asing": "noir",
+      "baca": "nwar",
+      "tema": "warna",
+      "level": "a1"
+    },
+    {
+      "id": "oranye",
+      "asing": "orange",
+      "baca": "orangzh",
+      "tema": "warna",
+      "level": "a1"
+    },
+    {
+      "id": "ungu",
+      "asing": "violet",
+      "baca": "vyolé",
+      "tema": "warna",
+      "level": "a1"
+    },
+    {
+      "id": "cokelat",
+      "asing": "marron",
+      "baca": "marong",
+      "tema": "warna",
+      "level": "a1"
+    },
+    {
+      "id": "abu-abu",
+      "asing": "gris",
+      "baca": "gri",
+      "tema": "warna",
+      "level": "a1"
+    },
+    {
+      "id": "Senin",
+      "asing": "lundi",
+      "baca": "lengdi",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "Selasa",
+      "asing": "mardi",
+      "baca": "mardi",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "Rabu",
+      "asing": "mercredi",
+      "baca": "mérkredi",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "Kamis",
+      "asing": "jeudi",
+      "baca": "zhödi",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "Jumat",
+      "asing": "vendredi",
+      "baca": "vangdredi",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "Sabtu",
+      "asing": "samedi",
+      "baca": "samdi",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "hari Minggu",
+      "asing": "dimanche",
+      "baca": "dimangsy",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "pagi",
+      "asing": "le matin",
+      "baca": "le mateng",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "malam",
+      "asing": "la nuit",
+      "baca": "la nwi",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "minggu (7 hari)",
+      "asing": "la semaine",
+      "baca": "la semén",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "jam (60 menit)",
+      "asing": "l'heure",
+      "baca": "lör",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "kepala",
+      "asing": "la tête",
+      "baca": "la tét",
+      "tema": "tubuh",
+      "level": "a1"
+    },
+    {
+      "id": "mata",
+      "asing": "l'œil",
+      "baca": "löy",
+      "tema": "tubuh",
+      "level": "a1"
+    },
+    {
+      "id": "telinga",
+      "asing": "l'oreille",
+      "baca": "loréy",
+      "tema": "tubuh",
+      "level": "a1"
+    },
+    {
+      "id": "hidung",
+      "asing": "le nez",
+      "baca": "le né",
+      "tema": "tubuh",
+      "level": "a1"
+    },
+    {
+      "id": "mulut",
+      "asing": "la bouche",
+      "baca": "la busy",
+      "tema": "tubuh",
+      "level": "a1"
+    },
+    {
+      "id": "tangan",
+      "asing": "la main",
+      "baca": "la meng",
+      "tema": "tubuh",
+      "level": "a1"
+    },
+    {
+      "id": "kaki",
+      "asing": "le pied",
+      "baca": "le pyé",
+      "tema": "tubuh",
+      "level": "a1"
+    },
+    {
+      "id": "rambut",
+      "asing": "les cheveux",
+      "baca": "lé syevö",
+      "tema": "tubuh",
+      "level": "a1"
+    },
+    {
+      "id": "gigi",
+      "asing": "la dent",
+      "baca": "la dang",
+      "tema": "tubuh",
+      "level": "a1"
+    },
+    {
+      "id": "perut",
+      "asing": "le ventre",
+      "baca": "le vangtr",
+      "tema": "tubuh",
+      "level": "a1"
+    },
+    {
+      "id": "kucing",
+      "asing": "le chat",
+      "baca": "le sya",
+      "tema": "hewan",
+      "level": "a1"
+    },
+    {
+      "id": "anjing",
+      "asing": "le chien",
+      "baca": "le syieng",
+      "tema": "hewan",
+      "level": "a1"
+    },
+    {
+      "id": "burung",
+      "asing": "l'oiseau",
+      "baca": "lwazo",
+      "tema": "hewan",
+      "level": "a1"
+    },
+    {
+      "id": "ikan",
+      "asing": "le poisson",
+      "baca": "le pwasong",
+      "tema": "hewan",
+      "level": "a1"
+    },
+    {
+      "id": "sapi",
+      "asing": "la vache",
+      "baca": "la vasy",
+      "tema": "hewan",
+      "level": "a1"
+    },
+    {
+      "id": "kuda",
+      "asing": "le cheval",
+      "baca": "le syeval",
+      "tema": "hewan",
+      "level": "a1"
+    },
+    {
+      "id": "ayam",
+      "asing": "la poule",
+      "baca": "la pul",
+      "tema": "hewan",
+      "level": "a1"
+    },
+    {
+      "id": "gajah",
+      "asing": "l'éléphant",
+      "baca": "léléfang",
+      "tema": "hewan",
+      "level": "a1"
+    },
+    {
+      "id": "monyet",
+      "asing": "le singe",
+      "baca": "le sengzh",
+      "tema": "hewan",
+      "level": "a1"
+    },
+    {
+      "id": "harimau",
+      "asing": "le tigre",
+      "baca": "le tigr",
+      "tema": "hewan",
+      "level": "a1"
+    },
+    {
+      "id": "rumah",
+      "asing": "la maison",
+      "baca": "la mézong",
+      "tema": "rumah",
+      "level": "a1"
+    },
+    {
+      "id": "kamar",
+      "asing": "la chambre",
+      "baca": "la syangbr",
+      "tema": "rumah",
+      "level": "a1"
+    },
+    {
+      "id": "pintu",
+      "asing": "la porte",
+      "baca": "la port",
+      "tema": "rumah",
+      "level": "a1"
+    },
+    {
+      "id": "jendela",
+      "asing": "la fenêtre",
+      "baca": "la fenétr",
+      "tema": "rumah",
+      "level": "a1"
+    },
+    {
+      "id": "meja",
+      "asing": "la table",
+      "baca": "la tabl",
+      "tema": "rumah",
+      "level": "a1"
+    },
+    {
+      "id": "kursi",
+      "asing": "la chaise",
+      "baca": "la syéz",
+      "tema": "rumah",
+      "level": "a1"
+    },
+    {
+      "id": "tempat tidur",
+      "asing": "le lit",
+      "baca": "le li",
+      "tema": "rumah",
+      "level": "a1"
+    },
+    {
+      "id": "dapur",
+      "asing": "la cuisine",
+      "baca": "la kwizin",
+      "tema": "rumah",
+      "level": "a1"
+    },
+    {
+      "id": "kamar mandi",
+      "asing": "la salle de bain",
+      "baca": "la sal de beng",
+      "tema": "rumah",
+      "level": "a1"
+    },
+    {
+      "id": "lampu",
+      "asing": "la lampe",
+      "baca": "la langp",
+      "tema": "rumah",
+      "level": "a1"
+    },
+    {
+      "id": "buku",
+      "asing": "le livre",
+      "baca": "le livr",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "pena",
+      "asing": "le stylo",
+      "baca": "le stilo",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "pensil",
+      "asing": "le crayon",
+      "baca": "le kréyong",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "tas",
+      "asing": "le sac",
+      "baca": "le sak",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "sekolah",
+      "asing": "l'école",
+      "baca": "lékol",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "murid",
+      "asing": "l'élève",
+      "baca": "lélév",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "ruang kelas",
+      "asing": "la salle de classe",
+      "baca": "la sal de klas",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "penghapus",
+      "asing": "la gomme",
+      "baca": "la gom",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "pelajaran",
+      "asing": "le cours",
+      "baca": "le kur",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "pekerjaan rumah (PR)",
+      "asing": "les devoirs",
+      "baca": "lé devwar",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "kertas",
+      "asing": "le papier",
+      "baca": "le papyé",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "makan",
+      "asing": "manger",
+      "baca": "mangzhé",
+      "tema": "kerja-dasar",
+      "level": "a1"
+    },
+    {
+      "id": "minum",
+      "asing": "boire",
+      "baca": "bwar",
+      "tema": "kerja-dasar",
+      "level": "a1"
+    },
+    {
+      "id": "tidur",
+      "asing": "dormir",
+      "baca": "dormir",
+      "tema": "kerja-dasar",
+      "level": "a1"
+    },
+    {
+      "id": "pergi",
+      "asing": "aller",
+      "baca": "alé",
+      "tema": "kerja-dasar",
+      "level": "a1"
+    },
+    {
+      "id": "datang",
+      "asing": "venir",
+      "baca": "venir",
+      "tema": "kerja-dasar",
+      "level": "a1"
+    },
+    {
+      "id": "melihat",
+      "asing": "voir",
+      "baca": "vwar",
+      "tema": "kerja-dasar",
+      "level": "a1"
+    },
+    {
+      "id": "mendengar",
+      "asing": "entendre",
+      "baca": "angtangdr",
+      "tema": "kerja-dasar",
+      "level": "a1"
+    },
+    {
+      "id": "berbicara",
+      "asing": "parler",
+      "baca": "parlé",
+      "tema": "kerja-dasar",
+      "level": "a1"
+    },
+    {
+      "id": "membaca",
+      "asing": "lire",
+      "baca": "lir",
+      "tema": "kerja-dasar",
+      "level": "a1"
+    },
+    {
+      "id": "menulis",
+      "asing": "écrire",
+      "baca": "ékrir",
+      "tema": "kerja-dasar",
+      "level": "a1"
+    },
+    {
+      "id": "besar",
+      "asing": "grand",
+      "baca": "grang",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "kecil",
+      "asing": "petit",
+      "baca": "peti",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "panjang",
+      "asing": "long",
+      "baca": "long",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "pendek",
+      "asing": "court",
+      "baca": "kur",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "panas (cuaca)",
+      "asing": "chaud",
+      "baca": "syo",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "dingin (cuaca)",
+      "asing": "froid",
+      "baca": "frwa",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "baru",
+      "asing": "nouveau",
+      "baca": "nuvo",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "lama, tua (barang)",
+      "asing": "vieux",
+      "baca": "vyö",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "cantik",
+      "asing": "beau",
+      "baca": "bo",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "mudah",
+      "asing": "facile",
+      "baca": "fasil",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "sulit",
+      "asing": "difficile",
+      "baca": "difisil",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "roti",
+      "asing": "le pain",
+      "baca": "le peng",
+      "tema": "makanan",
+      "level": "a2"
+    },
+    {
+      "id": "air",
+      "asing": "l'eau",
+      "baca": "lo",
+      "tema": "makanan",
+      "level": "a2"
+    },
+    {
+      "id": "kopi",
+      "asing": "le café",
+      "baca": "le kafé",
+      "tema": "makanan",
+      "level": "a2"
+    },
+    {
+      "id": "keju",
+      "asing": "le fromage",
+      "baca": "le fromazh",
+      "tema": "makanan",
+      "level": "a2"
+    },
+    {
+      "id": "daging",
+      "asing": "la viande",
+      "baca": "la vyangd",
+      "tema": "makanan",
+      "level": "a2"
+    },
+    {
+      "id": "makan",
+      "asing": "manger",
+      "baca": "mangzhé",
+      "tema": "makanan",
+      "level": "a2"
+    },
+    {
+      "id": "minum",
+      "asing": "boire",
+      "baca": "bwar",
+      "tema": "makanan",
+      "level": "a2"
+    },
+    {
+      "id": "enak",
+      "asing": "délicieux",
+      "baca": "délisyö",
+      "tema": "makanan",
+      "level": "a2"
+    },
+    {
+      "id": "sarapan",
+      "asing": "le petit-déjeuner",
+      "baca": "le peti dézhöné",
+      "tema": "makanan",
+      "level": "a2"
+    },
+    {
+      "id": "tagihan, tolong",
+      "asing": "l'addition, s'il vous plaît",
+      "baca": "ladisyong, sil vu plé",
+      "tema": "makanan",
+      "level": "a2"
+    },
+    {
+      "id": "hari ini",
+      "asing": "aujourd'hui",
+      "baca": "ozhurdwi",
+      "tema": "kegiatan",
+      "level": "a2"
+    },
+    {
+      "id": "besok",
+      "asing": "demain",
+      "baca": "demeng",
+      "tema": "kegiatan",
+      "level": "a2"
+    },
+    {
+      "id": "kemarin",
+      "asing": "hier",
+      "baca": "iyér",
+      "tema": "kegiatan",
+      "level": "a2"
+    },
+    {
+      "id": "bekerja",
+      "asing": "travailler",
+      "baca": "travayé",
+      "tema": "kegiatan",
+      "level": "a2"
+    },
+    {
+      "id": "belajar",
+      "asing": "étudier",
+      "baca": "étüdyé",
+      "tema": "kegiatan",
+      "level": "a2"
+    },
+    {
+      "id": "tidur",
+      "asing": "dormir",
+      "baca": "dormir",
+      "tema": "kegiatan",
+      "level": "a2"
+    },
+    {
+      "id": "pergi",
+      "asing": "aller",
+      "baca": "alé",
+      "tema": "kegiatan",
+      "level": "a2"
+    },
+    {
+      "id": "akhir pekan",
+      "asing": "le week-end",
+      "baca": "le wikénd",
+      "tema": "kegiatan",
+      "level": "a2"
+    },
+    {
+      "id": "setiap hari",
+      "asing": "tous les jours",
+      "baca": "tu lé zhur",
+      "tema": "kegiatan",
+      "level": "a2"
+    },
+    {
+      "id": "sekarang",
+      "asing": "maintenant",
+      "baca": "mengtnang",
+      "tema": "kegiatan",
+      "level": "a2"
+    },
+    {
+      "id": "berapa harganya?",
+      "asing": "combien ça coûte ?",
+      "baca": "kongbyeng sa kut?",
+      "tema": "belanja",
+      "level": "a2"
+    },
+    {
+      "id": "mahal",
+      "asing": "cher",
+      "baca": "syér",
+      "tema": "belanja",
+      "level": "a2"
+    },
+    {
+      "id": "murah",
+      "asing": "pas cher",
+      "baca": "pa syér",
+      "tema": "belanja",
+      "level": "a2"
+    },
+    {
+      "id": "saya mau ...",
+      "asing": "je voudrais ...",
+      "baca": "zhe vudré ...",
+      "tema": "belanja",
+      "level": "a2"
+    },
+    {
+      "id": "toko",
+      "asing": "le magasin",
+      "baca": "le magazeng",
+      "tema": "belanja",
+      "level": "a2"
+    },
+    {
+      "id": "stasiun",
+      "asing": "la gare",
+      "baca": "la gar",
+      "tema": "belanja",
+      "level": "a2"
+    },
+    {
+      "id": "kiri",
+      "asing": "à gauche",
+      "baca": "a gosy",
+      "tema": "belanja",
+      "level": "a2"
+    },
+    {
+      "id": "kanan",
+      "asing": "à droite",
+      "baca": "a drwat",
+      "tema": "belanja",
+      "level": "a2"
+    },
+    {
+      "id": "lurus",
+      "asing": "tout droit",
+      "baca": "tu drwa",
+      "tema": "belanja",
+      "level": "a2"
+    },
+    {
+      "id": "di mana ...?",
+      "asing": "où est ... ?",
+      "baca": "u é ...?",
+      "tema": "belanja",
+      "level": "a2"
+    },
+    {
+      "id": "kemeja",
+      "asing": "la chemise",
+      "baca": "la syemiz",
+      "tema": "pakaian",
+      "level": "a2"
+    },
+    {
+      "id": "celana",
+      "asing": "le pantalon",
+      "baca": "le pangtalong",
+      "tema": "pakaian",
+      "level": "a2"
+    },
+    {
+      "id": "sepatu",
+      "asing": "les chaussures",
+      "baca": "lé syosür",
+      "tema": "pakaian",
+      "level": "a2"
+    },
+    {
+      "id": "topi",
+      "asing": "le chapeau",
+      "baca": "le syapo",
+      "tema": "pakaian",
+      "level": "a2"
+    },
+    {
+      "id": "rok",
+      "asing": "la jupe",
+      "baca": "la zhüp",
+      "tema": "pakaian",
+      "level": "a2"
+    },
+    {
+      "id": "jaket",
+      "asing": "la veste",
+      "baca": "la vést",
+      "tema": "pakaian",
+      "level": "a2"
+    },
+    {
+      "id": "kaus kaki",
+      "asing": "les chaussettes",
+      "baca": "lé syosét",
+      "tema": "pakaian",
+      "level": "a2"
+    },
+    {
+      "id": "gaun",
+      "asing": "la robe",
+      "baca": "la rob",
+      "tema": "pakaian",
+      "level": "a2"
+    },
+    {
+      "id": "memakai (pakaian)",
+      "asing": "porter",
+      "baca": "porté",
+      "tema": "pakaian",
+      "level": "a2"
+    },
+    {
+      "id": "ukuran",
+      "asing": "la taille",
+      "baca": "la tay",
+      "tema": "pakaian",
+      "level": "a2"
+    },
+    {
+      "id": "cuaca",
+      "asing": "le temps",
+      "baca": "le tang",
+      "tema": "cuaca",
+      "level": "a2"
+    },
+    {
+      "id": "hujan",
+      "asing": "la pluie",
+      "baca": "la plwi",
+      "tema": "cuaca",
+      "level": "a2"
+    },
+    {
+      "id": "matahari",
+      "asing": "le soleil",
+      "baca": "le soléy",
+      "tema": "cuaca",
+      "level": "a2"
+    },
+    {
+      "id": "awan",
+      "asing": "le nuage",
+      "baca": "le nwazh",
+      "tema": "cuaca",
+      "level": "a2"
+    },
+    {
+      "id": "angin",
+      "asing": "le vent",
+      "baca": "le vang",
+      "tema": "cuaca",
+      "level": "a2"
+    },
+    {
+      "id": "salju",
+      "asing": "la neige",
+      "baca": "la nézh",
+      "tema": "cuaca",
+      "level": "a2"
+    },
+    {
+      "id": "cerah",
+      "asing": "ensoleillé",
+      "baca": "angsoléyé",
+      "tema": "cuaca",
+      "level": "a2"
+    },
+    {
+      "id": "berawan",
+      "asing": "nuageux",
+      "baca": "nwazhö",
+      "tema": "cuaca",
+      "level": "a2"
+    },
+    {
+      "id": "badai",
+      "asing": "la tempête",
+      "baca": "la tangpét",
+      "tema": "cuaca",
+      "level": "a2"
+    },
+    {
+      "id": "suhu",
+      "asing": "la température",
+      "baca": "la tangpératür",
+      "tema": "cuaca",
+      "level": "a2"
+    },
+    {
+      "id": "bus",
+      "asing": "le bus",
+      "baca": "le büs",
+      "tema": "kota",
+      "level": "a2"
+    },
+    {
+      "id": "kereta",
+      "asing": "le train",
+      "baca": "le treng",
+      "tema": "kota",
+      "level": "a2"
+    },
+    {
+      "id": "mobil",
+      "asing": "la voiture",
+      "baca": "la vwatür",
+      "tema": "kota",
+      "level": "a2"
+    },
+    {
+      "id": "sepeda",
+      "asing": "le vélo",
+      "baca": "le vélo",
+      "tema": "kota",
+      "level": "a2"
+    },
+    {
+      "id": "rumah sakit",
+      "asing": "l'hôpital",
+      "baca": "lopital",
+      "tema": "kota",
+      "level": "a2"
+    },
+    {
+      "id": "bank",
+      "asing": "la banque",
+      "baca": "la bangk",
+      "tema": "kota",
+      "level": "a2"
+    },
+    {
+      "id": "restoran",
+      "asing": "le restaurant",
+      "baca": "le réstorang",
+      "tema": "kota",
+      "level": "a2"
+    },
+    {
+      "id": "taman",
+      "asing": "le parc",
+      "baca": "le park",
+      "tema": "kota",
+      "level": "a2"
+    },
+    {
+      "id": "jalan raya",
+      "asing": "la rue",
+      "baca": "la rü",
+      "tema": "kota",
+      "level": "a2"
+    },
+    {
+      "id": "jembatan",
+      "asing": "le pont",
+      "baca": "le pong",
+      "tema": "kota",
+      "level": "a2"
+    },
+    {
+      "id": "sakit",
+      "asing": "malade",
+      "baca": "malad",
+      "tema": "kesehatan",
+      "level": "a2"
+    },
+    {
+      "id": "dokter",
+      "asing": "le médecin",
+      "baca": "le médseng",
+      "tema": "kesehatan",
+      "level": "a2"
+    },
+    {
+      "id": "obat",
+      "asing": "le médicament",
+      "baca": "le médikamang",
+      "tema": "kesehatan",
+      "level": "a2"
+    },
+    {
+      "id": "demam",
+      "asing": "la fièvre",
+      "baca": "la fyévr",
+      "tema": "kesehatan",
+      "level": "a2"
+    },
+    {
+      "id": "sakit kepala",
+      "asing": "le mal de tête",
+      "baca": "le mal de tét",
+      "tema": "kesehatan",
+      "level": "a2"
+    },
+    {
+      "id": "batuk",
+      "asing": "la toux",
+      "baca": "la tu",
+      "tema": "kesehatan",
+      "level": "a2"
+    },
+    {
+      "id": "beristirahat",
+      "asing": "se reposer",
+      "baca": "se repozé",
+      "tema": "kesehatan",
+      "level": "a2"
+    },
+    {
+      "id": "sehat",
+      "asing": "en bonne santé",
+      "baca": "ang bon sangté",
+      "tema": "kesehatan",
+      "level": "a2"
+    },
+    {
+      "id": "apotek",
+      "asing": "la pharmacie",
+      "baca": "la farmasi",
+      "tema": "kesehatan",
+      "level": "a2"
+    },
+    {
+      "id": "luka",
+      "asing": "la blessure",
+      "baca": "la blésür",
+      "tema": "kesehatan",
+      "level": "a2"
+    },
+    {
+      "id": "musik",
+      "asing": "la musique",
+      "baca": "la müzik",
+      "tema": "hobi",
+      "level": "a2"
+    },
+    {
+      "id": "olahraga",
+      "asing": "le sport",
+      "baca": "le spor",
+      "tema": "hobi",
+      "level": "a2"
+    },
+    {
+      "id": "menyanyi",
+      "asing": "chanter",
+      "baca": "syangté",
+      "tema": "hobi",
+      "level": "a2"
+    },
+    {
+      "id": "menari",
+      "asing": "danser",
+      "baca": "dangsé",
+      "tema": "hobi",
+      "level": "a2"
+    },
+    {
+      "id": "berenang",
+      "asing": "nager",
+      "baca": "nazhé",
+      "tema": "hobi",
+      "level": "a2"
+    },
+    {
+      "id": "memasak",
+      "asing": "cuisiner",
+      "baca": "kwiziné",
+      "tema": "hobi",
+      "level": "a2"
+    },
+    {
+      "id": "film",
+      "asing": "le film",
+      "baca": "le film",
+      "tema": "hobi",
+      "level": "a2"
+    },
+    {
+      "id": "menggambar",
+      "asing": "dessiner",
+      "baca": "désiné",
+      "tema": "hobi",
+      "level": "a2"
+    },
+    {
+      "id": "sepak bola",
+      "asing": "le football",
+      "baca": "le futbol",
+      "tema": "hobi",
+      "level": "a2"
+    },
+    {
+      "id": "bermain",
+      "asing": "jouer",
+      "baca": "zhwé",
+      "tema": "hobi",
+      "level": "a2"
+    },
+    {
+      "id": "senang",
+      "asing": "heureux",
+      "baca": "örö",
+      "tema": "perasaan",
+      "level": "a2"
+    },
+    {
+      "id": "sedih",
+      "asing": "triste",
+      "baca": "trist",
+      "tema": "perasaan",
+      "level": "a2"
+    },
+    {
+      "id": "marah",
+      "asing": "fâché",
+      "baca": "fasyé",
+      "tema": "perasaan",
+      "level": "a2"
+    },
+    {
+      "id": "takut",
+      "asing": "effrayé",
+      "baca": "éfréyé",
+      "tema": "perasaan",
+      "level": "a2"
+    },
+    {
+      "id": "lelah",
+      "asing": "fatigué",
+      "baca": "fatigé",
+      "tema": "perasaan",
+      "level": "a2"
+    },
+    {
+      "id": "terkejut",
+      "asing": "surpris",
+      "baca": "sürpri",
+      "tema": "perasaan",
+      "level": "a2"
+    },
+    {
+      "id": "gugup",
+      "asing": "nerveux",
+      "baca": "nérvö",
+      "tema": "perasaan",
+      "level": "a2"
+    },
+    {
+      "id": "bangga",
+      "asing": "fier",
+      "baca": "fyér",
+      "tema": "perasaan",
+      "level": "a2"
+    },
+    {
+      "id": "cinta",
+      "asing": "l'amour",
+      "baca": "lamur",
+      "tema": "perasaan",
+      "level": "a2"
+    },
+    {
+      "id": "khawatir",
+      "asing": "inquiet",
+      "baca": "engkyé",
+      "tema": "perasaan",
+      "level": "a2"
+    },
+    {
+      "id": "bandara",
+      "asing": "l'aéroport",
+      "baca": "la-éropor",
+      "tema": "perjalanan",
+      "level": "b1"
+    },
+    {
+      "id": "tiket",
+      "asing": "le billet",
+      "baca": "le biyé",
+      "tema": "perjalanan",
+      "level": "b1"
+    },
+    {
+      "id": "hotel",
+      "asing": "l'hôtel",
+      "baca": "lotél",
+      "tema": "perjalanan",
+      "level": "b1"
+    },
+    {
+      "id": "paspor",
+      "asing": "le passeport",
+      "baca": "le paspor",
+      "tema": "perjalanan",
+      "level": "b1"
+    },
+    {
+      "id": "reservasi",
+      "asing": "la réservation",
+      "baca": "la rézérvasyong",
+      "tema": "perjalanan",
+      "level": "b1"
+    },
+    {
+      "id": "bagasi",
+      "asing": "les bagages",
+      "baca": "lé bagazh",
+      "tema": "perjalanan",
+      "level": "b1"
+    },
+    {
+      "id": "terlambat",
+      "asing": "en retard",
+      "baca": "ang retar",
+      "tema": "perjalanan",
+      "level": "b1"
+    },
+    {
+      "id": "perjalanan",
+      "asing": "le voyage",
+      "baca": "le vwayazh",
+      "tema": "perjalanan",
+      "level": "b1"
+    },
+    {
+      "id": "liburan",
+      "asing": "les vacances",
+      "baca": "lé vakangs",
+      "tema": "perjalanan",
+      "level": "b1"
+    },
+    {
+      "id": "peta",
+      "asing": "la carte",
+      "baca": "la kart",
+      "tema": "perjalanan",
+      "level": "b1"
+    },
+    {
+      "id": "perusahaan",
+      "asing": "l'entreprise",
+      "baca": "langtrepriz",
+      "tema": "kerja",
+      "level": "b1"
+    },
+    {
+      "id": "rapat",
+      "asing": "la réunion",
+      "baca": "la ré-ünyong",
+      "tema": "kerja",
+      "level": "b1"
+    },
+    {
+      "id": "rekan kerja",
+      "asing": "le collègue",
+      "baca": "le kolég",
+      "tema": "kerja",
+      "level": "b1"
+    },
+    {
+      "id": "gaji",
+      "asing": "le salaire",
+      "baca": "le salér",
+      "tema": "kerja",
+      "level": "b1"
+    },
+    {
+      "id": "wawancara kerja",
+      "asing": "l'entretien d'embauche",
+      "baca": "langtretyeng dangbosy",
+      "tema": "kerja",
+      "level": "b1"
+    },
+    {
+      "id": "lamaran",
+      "asing": "la candidature",
+      "baca": "la kangdidatür",
+      "tema": "kerja",
+      "level": "b1"
+    },
+    {
+      "id": "pengalaman",
+      "asing": "l'expérience",
+      "baca": "lékspériyangs",
+      "tema": "kerja",
+      "level": "b1"
+    },
+    {
+      "id": "tenggat",
+      "asing": "la date limite",
+      "baca": "la dat limit",
+      "tema": "kerja",
+      "level": "b1"
+    },
+    {
+      "id": "kantor",
+      "asing": "le bureau",
+      "baca": "le büro",
+      "tema": "kerja",
+      "level": "b1"
+    },
+    {
+      "id": "pelanggan",
+      "asing": "le client",
+      "baca": "le kliyang",
+      "tema": "kerja",
+      "level": "b1"
+    },
+    {
+      "id": "komputer",
+      "asing": "l'ordinateur",
+      "baca": "lordinatör",
+      "tema": "teknologi",
+      "level": "b1"
+    },
+    {
+      "id": "ponsel",
+      "asing": "le portable",
+      "baca": "le portabl",
+      "tema": "teknologi",
+      "level": "b1"
+    },
+    {
+      "id": "kata sandi",
+      "asing": "le mot de passe",
+      "baca": "le mo de pas",
+      "tema": "teknologi",
+      "level": "b1"
+    },
+    {
+      "id": "mengunduh",
+      "asing": "télécharger",
+      "baca": "télésyarzhé",
+      "tema": "teknologi",
+      "level": "b1"
+    },
+    {
+      "id": "layar",
+      "asing": "l'écran",
+      "baca": "lékrang",
+      "tema": "teknologi",
+      "level": "b1"
+    },
+    {
+      "id": "pesan",
+      "asing": "le message",
+      "baca": "le mésazh",
+      "tema": "teknologi",
+      "level": "b1"
+    },
+    {
+      "id": "aplikasi",
+      "asing": "l'application",
+      "baca": "laplikasyong",
+      "tema": "teknologi",
+      "level": "b1"
+    },
+    {
+      "id": "mengirim",
+      "asing": "envoyer",
+      "baca": "angvwayé",
+      "tema": "teknologi",
+      "level": "b1"
+    },
+    {
+      "id": "menyimpan",
+      "asing": "enregistrer",
+      "baca": "angrezhistré",
+      "tema": "teknologi",
+      "level": "b1"
+    },
+    {
+      "id": "internet",
+      "asing": "Internet",
+      "baca": "engtérnét",
+      "tema": "teknologi",
+      "level": "b1"
+    },
+    {
+      "id": "gunung",
+      "asing": "la montagne",
+      "baca": "la mongtany",
+      "tema": "alam",
+      "level": "b1"
+    },
+    {
+      "id": "laut",
+      "asing": "la mer",
+      "baca": "la mér",
+      "tema": "alam",
+      "level": "b1"
+    },
+    {
+      "id": "sungai",
+      "asing": "la rivière",
+      "baca": "la rivyér",
+      "tema": "alam",
+      "level": "b1"
+    },
+    {
+      "id": "hutan",
+      "asing": "la forêt",
+      "baca": "la foré",
+      "tema": "alam",
+      "level": "b1"
+    },
+    {
+      "id": "pantai",
+      "asing": "la plage",
+      "baca": "la plazh",
+      "tema": "alam",
+      "level": "b1"
+    },
+    {
+      "id": "pohon",
+      "asing": "l'arbre",
+      "baca": "larbr",
+      "tema": "alam",
+      "level": "b1"
+    },
+    {
+      "id": "bunga",
+      "asing": "la fleur",
+      "baca": "la flör",
+      "tema": "alam",
+      "level": "b1"
+    },
+    {
+      "id": "sampah",
+      "asing": "les déchets",
+      "baca": "lé désyé",
+      "tema": "alam",
+      "level": "b1"
+    },
+    {
+      "id": "polusi",
+      "asing": "la pollution",
+      "baca": "la polüsyong",
+      "tema": "alam",
+      "level": "b1"
+    },
+    {
+      "id": "mendaur ulang",
+      "asing": "recycler",
+      "baca": "resiklé",
+      "tema": "alam",
+      "level": "b1"
+    },
+    {
+      "id": "ramah",
+      "asing": "aimable",
+      "baca": "émabl",
+      "tema": "hubungan",
+      "level": "b1"
+    },
+    {
+      "id": "jujur",
+      "asing": "honnête",
+      "baca": "onét",
+      "tema": "hubungan",
+      "level": "b1"
+    },
+    {
+      "id": "sabar",
+      "asing": "patient",
+      "baca": "pasyang",
+      "tema": "hubungan",
+      "level": "b1"
+    },
+    {
+      "id": "malas",
+      "asing": "paresseux",
+      "baca": "parésö",
+      "tema": "hubungan",
+      "level": "b1"
+    },
+    {
+      "id": "rajin",
+      "asing": "travailleur",
+      "baca": "travayör",
+      "tema": "hubungan",
+      "level": "b1"
+    },
+    {
+      "id": "pemalu",
+      "asing": "timide",
+      "baca": "timid",
+      "tema": "hubungan",
+      "level": "b1"
+    },
+    {
+      "id": "menikah",
+      "asing": "se marier",
+      "baca": "se maryé",
+      "tema": "hubungan",
+      "level": "b1"
+    },
+    {
+      "id": "tetangga",
+      "asing": "le voisin",
+      "baca": "le vwazeng",
+      "tema": "hubungan",
+      "level": "b1"
+    },
+    {
+      "id": "memercayai",
+      "asing": "faire confiance",
+      "baca": "fér kongfyangs",
+      "tema": "hubungan",
+      "level": "b1"
+    },
+    {
+      "id": "bertengkar",
+      "asing": "se disputer",
+      "baca": "se dispüté",
+      "tema": "hubungan",
+      "level": "b1"
+    },
+    {
+      "id": "menurut saya",
+      "asing": "à mon avis",
+      "baca": "a mong navi",
+      "tema": "opini",
+      "level": "b2"
+    },
+    {
+      "id": "saya setuju",
+      "asing": "je suis d'accord",
+      "baca": "zhe swi dakor",
+      "tema": "opini",
+      "level": "b2"
+    },
+    {
+      "id": "saya tidak setuju",
+      "asing": "je ne suis pas d'accord",
+      "baca": "zhe ne swi pa dakor",
+      "tema": "opini",
+      "level": "b2"
+    },
+    {
+      "id": "pertama",
+      "asing": "d'abord",
+      "baca": "dabor",
+      "tema": "opini",
+      "level": "b2"
+    },
+    {
+      "id": "selain itu",
+      "asing": "de plus",
+      "baca": "de plüs",
+      "tema": "opini",
+      "level": "b2"
+    },
+    {
+      "id": "namun",
+      "asing": "cependant",
+      "baca": "sepangdang",
+      "tema": "opini",
+      "level": "b2"
+    },
+    {
+      "id": "oleh karena itu",
+      "asing": "donc",
+      "baca": "dongk",
+      "tema": "opini",
+      "level": "b2"
+    },
+    {
+      "id": "misalnya",
+      "asing": "par exemple",
+      "baca": "par égzangpl",
+      "tema": "opini",
+      "level": "b2"
+    },
+    {
+      "id": "kesimpulannya",
+      "asing": "en conclusion",
+      "baca": "ang kongklüzyong",
+      "tema": "opini",
+      "level": "b2"
+    },
+    {
+      "id": "di satu sisi … di sisi lain",
+      "asing": "d'une part … d'autre part",
+      "baca": "dün par … dotr par",
+      "tema": "opini",
+      "level": "b2"
+    },
+    {
+      "id": "pemerintah",
+      "asing": "le gouvernement",
+      "baca": "le guvérnemang",
+      "tema": "masyarakat",
+      "level": "b2"
+    },
+    {
+      "id": "ekonomi",
+      "asing": "l'économie",
+      "baca": "lékonomi",
+      "tema": "masyarakat",
+      "level": "b2"
+    },
+    {
+      "id": "lingkungan",
+      "asing": "l'environnement",
+      "baca": "langvironmang",
+      "tema": "masyarakat",
+      "level": "b2"
+    },
+    {
+      "id": "pendidikan",
+      "asing": "l'éducation",
+      "baca": "lédükasyong",
+      "tema": "masyarakat",
+      "level": "b2"
+    },
+    {
+      "id": "perubahan iklim",
+      "asing": "le changement climatique",
+      "baca": "le syangzhmang klimatik",
+      "tema": "masyarakat",
+      "level": "b2"
+    },
+    {
+      "id": "pengangguran",
+      "asing": "le chômage",
+      "baca": "le syomazh",
+      "tema": "masyarakat",
+      "level": "b2"
+    },
+    {
+      "id": "pemilihan umum",
+      "asing": "les élections",
+      "baca": "lé zéléksyong",
+      "tema": "masyarakat",
+      "level": "b2"
+    },
+    {
+      "id": "masyarakat",
+      "asing": "la société",
+      "baca": "la sosyété",
+      "tema": "masyarakat",
+      "level": "b2"
+    },
+    {
+      "id": "teknologi",
+      "asing": "la technologie",
+      "baca": "la téknolozhi",
+      "tema": "masyarakat",
+      "level": "b2"
+    },
+    {
+      "id": "kesehatan",
+      "asing": "la santé",
+      "baca": "la sangté",
+      "tema": "masyarakat",
+      "level": "b2"
+    },
+    {
+      "id": "uang",
+      "asing": "l'argent",
+      "baca": "larzhang",
+      "tema": "keuangan",
+      "level": "b2"
+    },
+    {
+      "id": "tabungan",
+      "asing": "l'épargne",
+      "baca": "léparny",
+      "tema": "keuangan",
+      "level": "b2"
+    },
+    {
+      "id": "pinjaman",
+      "asing": "le prêt",
+      "baca": "le pré",
+      "tema": "keuangan",
+      "level": "b2"
+    },
+    {
+      "id": "bunga (bank)",
+      "asing": "les intérêts",
+      "baca": "lé zengtéré",
+      "tema": "keuangan",
+      "level": "b2"
+    },
+    {
+      "id": "pajak",
+      "asing": "l'impôt",
+      "baca": "lengpo",
+      "tema": "keuangan",
+      "level": "b2"
+    },
+    {
+      "id": "anggaran",
+      "asing": "le budget",
+      "baca": "le büdzhé",
+      "tema": "keuangan",
+      "level": "b2"
+    },
+    {
+      "id": "investasi",
+      "asing": "l'investissement",
+      "baca": "lengvéstismang",
+      "tema": "keuangan",
+      "level": "b2"
+    },
+    {
+      "id": "utang",
+      "asing": "la dette",
+      "baca": "la dét",
+      "tema": "keuangan",
+      "level": "b2"
+    },
+    {
+      "id": "asuransi",
+      "asing": "l'assurance",
+      "baca": "lasürangs",
+      "tema": "keuangan",
+      "level": "b2"
+    },
+    {
+      "id": "keuntungan",
+      "asing": "le bénéfice",
+      "baca": "le bénéfis",
+      "tema": "keuangan",
+      "level": "b2"
+    },
+    {
+      "id": "percobaan",
+      "asing": "l'expérience",
+      "baca": "lékspériyangs",
+      "tema": "sains",
+      "level": "b2"
+    },
+    {
+      "id": "teori",
+      "asing": "la théorie",
+      "baca": "la té-ori",
+      "tema": "sains",
+      "level": "b2"
+    },
+    {
+      "id": "bukti",
+      "asing": "la preuve",
+      "baca": "la pröv",
+      "tema": "sains",
+      "level": "b2"
+    },
+    {
+      "id": "ilmuwan",
+      "asing": "le scientifique",
+      "baca": "le syangtifik",
+      "tema": "sains",
+      "level": "b2"
+    },
+    {
+      "id": "penemuan",
+      "asing": "la découverte",
+      "baca": "la dékuvért",
+      "tema": "sains",
+      "level": "b2"
+    },
+    {
+      "id": "data",
+      "asing": "les données",
+      "baca": "lé doné",
+      "tema": "sains",
+      "level": "b2"
+    },
+    {
+      "id": "laboratorium",
+      "asing": "le laboratoire",
+      "baca": "le laboratwar",
+      "tema": "sains",
+      "level": "b2"
+    },
+    {
+      "id": "mengukur",
+      "asing": "mesurer",
+      "baca": "mezüré",
+      "tema": "sains",
+      "level": "b2"
+    },
+    {
+      "id": "mengamati",
+      "asing": "observer",
+      "baca": "opsérvé",
+      "tema": "sains",
+      "level": "b2"
+    },
+    {
+      "id": "hipotesis",
+      "asing": "l'hypothèse",
+      "baca": "lipotéz",
+      "tema": "sains",
+      "level": "b2"
+    },
+    {
+      "id": "sangat mudah",
+      "asing": "c'est du gâteau",
+      "baca": "sé dü gato",
+      "tema": "ekspresi",
+      "level": "c1"
+    },
+    {
+      "id": "menunggu lama sekali",
+      "asing": "poireauter",
+      "baca": "pwaroté",
+      "tema": "ekspresi",
+      "level": "c1"
+    },
+    {
+      "id": "tidak peduli",
+      "asing": "s'en ficher",
+      "baca": "sang fisyé",
+      "tema": "ekspresi",
+      "level": "c1"
+    },
+    {
+      "id": "berbicara blak-blakan",
+      "asing": "ne pas mâcher ses mots",
+      "baca": "ne pa masyé sé mo",
+      "tema": "ekspresi",
+      "level": "c1"
+    },
+    {
+      "id": "sedang tidak enak badan",
+      "asing": "ne pas être dans son assiette",
+      "baca": "ne pa étr dang song nasyét",
+      "tema": "ekspresi",
+      "level": "c1"
+    },
+    {
+      "id": "sekali dayung dua pulau terlampaui",
+      "asing": "faire d'une pierre deux coups",
+      "baca": "fér dün pyér dö ku",
+      "tema": "ekspresi",
+      "level": "c1"
+    },
+    {
+      "id": "omong kosong",
+      "asing": "n'importe quoi",
+      "baca": "nengport kwa",
+      "tema": "ekspresi",
+      "level": "c1"
+    },
+    {
+      "id": "sial sekali",
+      "asing": "avoir la poisse",
+      "baca": "avwar la pwas",
+      "tema": "ekspresi",
+      "level": "c1"
+    },
+    {
+      "id": "menganalisis",
+      "asing": "analyser",
+      "baca": "analizé",
+      "tema": "formal",
+      "level": "c1"
+    },
+    {
+      "id": "penelitian",
+      "asing": "la recherche",
+      "baca": "la resyérsy",
+      "tema": "formal",
+      "level": "c1"
+    },
+    {
+      "id": "secara signifikan",
+      "asing": "de manière significative",
+      "baca": "de manyér sinyifikativ",
+      "tema": "formal",
+      "level": "c1"
+    },
+    {
+      "id": "akibatnya",
+      "asing": "par conséquent",
+      "baca": "par kongsékang",
+      "tema": "formal",
+      "level": "c1"
+    },
+    {
+      "id": "meskipun demikian",
+      "asing": "néanmoins",
+      "baca": "né-angmweng",
+      "tema": "formal",
+      "level": "c1"
+    },
+    {
+      "id": "sehubungan dengan",
+      "asing": "en ce qui concerne",
+      "baca": "ang se ki kongsérn",
+      "tema": "formal",
+      "level": "c1"
+    },
+    {
+      "id": "dengan hormat (pembuka surat)",
+      "asing": "Madame, Monsieur",
+      "baca": "madam, mesyö",
+      "tema": "formal",
+      "level": "c1"
+    },
+    {
+      "id": "salam hormat (penutup)",
+      "asing": "Veuillez agréer mes salutations distinguées",
+      "baca": "vöyé agré-é mé salütasyong distengé",
+      "tema": "formal",
+      "level": "c1"
+    },
+    {
+      "id": "mempertimbangkan",
+      "asing": "considérer",
+      "baca": "kongsidéré",
+      "tema": "kerja-lanjut",
+      "level": "c1"
+    },
+    {
+      "id": "menekankan",
+      "asing": "souligner",
+      "baca": "suliny-é",
+      "tema": "kerja-lanjut",
+      "level": "c1"
+    },
+    {
+      "id": "mengusulkan",
+      "asing": "proposer",
+      "baca": "propozé",
+      "tema": "kerja-lanjut",
+      "level": "c1"
+    },
+    {
+      "id": "mencapai",
+      "asing": "atteindre",
+      "baca": "atengdr",
+      "tema": "kerja-lanjut",
+      "level": "c1"
+    },
+    {
+      "id": "mengatasi",
+      "asing": "surmonter",
+      "baca": "sürmongté",
+      "tema": "kerja-lanjut",
+      "level": "c1"
+    },
+    {
+      "id": "mendukung",
+      "asing": "soutenir",
+      "baca": "sutnir",
+      "tema": "kerja-lanjut",
+      "level": "c1"
+    },
+    {
+      "id": "menolak",
+      "asing": "refuser",
+      "baca": "refüzé",
+      "tema": "kerja-lanjut",
+      "level": "c1"
+    },
+    {
+      "id": "membandingkan",
+      "asing": "comparer",
+      "baca": "kongparé",
+      "tema": "kerja-lanjut",
+      "level": "c1"
+    },
+    {
+      "id": "mengembangkan",
+      "asing": "développer",
+      "baca": "dévlopé",
+      "tema": "kerja-lanjut",
+      "level": "c1"
+    },
+    {
+      "id": "memengaruhi",
+      "asing": "influencer",
+      "baca": "engflüangsé",
+      "tema": "kerja-lanjut",
+      "level": "c1"
+    },
+    {
+      "id": "kebebasan",
+      "asing": "la liberté",
+      "baca": "la libérté",
+      "tema": "abstrak",
+      "level": "c1"
+    },
+    {
+      "id": "keadilan",
+      "asing": "la justice",
+      "baca": "la zhüstis",
+      "tema": "abstrak",
+      "level": "c1"
+    },
+    {
+      "id": "tanggung jawab",
+      "asing": "la responsabilité",
+      "baca": "la réspongsabilité",
+      "tema": "abstrak",
+      "level": "c1"
+    },
+    {
+      "id": "kesempatan",
+      "asing": "l'occasion",
+      "baca": "lokazyong",
+      "tema": "abstrak",
+      "level": "c1"
+    },
+    {
+      "id": "tantangan",
+      "asing": "le défi",
+      "baca": "le défi",
+      "tema": "abstrak",
+      "level": "c1"
+    },
+    {
+      "id": "kemajuan",
+      "asing": "le progrès",
+      "baca": "le progré",
+      "tema": "abstrak",
+      "level": "c1"
+    },
+    {
+      "id": "keberlanjutan",
+      "asing": "la durabilité",
+      "baca": "la dürabilité",
+      "tema": "abstrak",
+      "level": "c1"
+    },
+    {
+      "id": "kesetaraan",
+      "asing": "l'égalité",
+      "baca": "légalité",
+      "tema": "abstrak",
+      "level": "c1"
+    },
+    {
+      "id": "kepercayaan",
+      "asing": "la confiance",
+      "baca": "la kongfyangs",
+      "tema": "abstrak",
+      "level": "c1"
+    },
+    {
+      "id": "kebijaksanaan",
+      "asing": "la sagesse",
+      "baca": "la sazhés",
+      "tema": "abstrak",
+      "level": "c1"
+    },
+    {
+      "id": "sedikit demi sedikit (burung membangun sarang)",
+      "asing": "petit à petit, l'oiseau fait son nid",
+      "baca": "peti ta peti, lwazo fé song ni",
+      "tema": "peribahasa",
+      "level": "c2"
+    },
+    {
+      "id": "siapa cepat dia dapat",
+      "asing": "premier arrivé, premier servi",
+      "baca": "premyé arivé, premyé sérvi",
+      "tema": "peribahasa",
+      "level": "c2"
+    },
+    {
+      "id": "tak ada asap tanpa api",
+      "asing": "il n'y a pas de fumée sans feu",
+      "baca": "il nya pa de fümé sang fö",
+      "tema": "peribahasa",
+      "level": "c2"
+    },
+    {
+      "id": "pakaian tidak menjadikan biarawan (jangan nilai dari luarnya)",
+      "asing": "l'habit ne fait pas le moine",
+      "baca": "labi ne fé pa le mwan",
+      "tema": "peribahasa",
+      "level": "c2"
+    },
+    {
+      "id": "lebih baik terlambat daripada tidak sama sekali",
+      "asing": "mieux vaut tard que jamais",
+      "baca": "myö vo tar ke zhamé",
+      "tema": "peribahasa",
+      "level": "c2"
+    },
+    {
+      "id": "seperti ayah seperti anak",
+      "asing": "tel père, tel fils",
+      "baca": "tél pér, tél fis",
+      "tema": "peribahasa",
+      "level": "c2"
+    },
+    {
+      "id": "kenikmatan hidup",
+      "asing": "la joie de vivre",
+      "baca": "la zhwa de vivr",
+      "tema": "nuansa",
+      "level": "c2"
+    },
+    {
+      "id": "rasa pernah mengalami",
+      "asing": "le déjà-vu",
+      "baca": "le dézha vü",
+      "tema": "nuansa",
+      "level": "c2"
+    },
+    {
+      "id": "pandai berperilaku dalam situasi sosial",
+      "asing": "le savoir-faire",
+      "baca": "le savwar fér",
+      "tema": "nuansa",
+      "level": "c2"
+    },
+    {
+      "id": "ucapan cerdas",
+      "asing": "le bon mot",
+      "baca": "le bong mo",
+      "tema": "nuansa",
+      "level": "c2"
+    },
+    {
+      "id": "ironi",
+      "asing": "l'ironie",
+      "baca": "lironi",
+      "tema": "nuansa",
+      "level": "c2"
+    },
+    {
+      "id": "bahasa kiasan",
+      "asing": "la métaphore",
+      "baca": "la métafor",
+      "tema": "nuansa",
+      "level": "c2"
+    },
+    {
+      "id": "gaya bahasa halus",
+      "asing": "l'euphémisme",
+      "baca": "löfémism",
+      "tema": "nuansa",
+      "level": "c2"
+    },
+    {
+      "id": "kefasihan",
+      "asing": "l'éloquence",
+      "baca": "lélokangs",
+      "tema": "nuansa",
+      "level": "c2"
+    },
+    {
+      "id": "nostalgia",
+      "asing": "la nostalgie",
+      "baca": "la nostalzhi",
+      "tema": "perasaan-halus",
+      "level": "c2"
+    },
+    {
+      "id": "keraguan",
+      "asing": "le doute",
+      "baca": "le dut",
+      "tema": "perasaan-halus",
+      "level": "c2"
+    },
+    {
+      "id": "kekaguman",
+      "asing": "l'admiration",
+      "baca": "ladmirasyong",
+      "tema": "perasaan-halus",
+      "level": "c2"
+    },
+    {
+      "id": "penyesalan",
+      "asing": "le regret",
+      "baca": "le regré",
+      "tema": "perasaan-halus",
+      "level": "c2"
+    },
+    {
+      "id": "rasa syukur",
+      "asing": "la gratitude",
+      "baca": "la gratitüd",
+      "tema": "perasaan-halus",
+      "level": "c2"
+    },
+    {
+      "id": "rasa malu",
+      "asing": "la honte",
+      "baca": "la ongt",
+      "tema": "perasaan-halus",
+      "level": "c2"
+    },
+    {
+      "id": "kecemburuan",
+      "asing": "la jalousie",
+      "baca": "la zhaluzi",
+      "tema": "perasaan-halus",
+      "level": "c2"
+    },
+    {
+      "id": "kelegaan",
+      "asing": "le soulagement",
+      "baca": "le sulazhmang",
+      "tema": "perasaan-halus",
+      "level": "c2"
+    },
+    {
+      "id": "keputusasaan",
+      "asing": "le désespoir",
+      "baca": "le dézéspwar",
+      "tema": "perasaan-halus",
+      "level": "c2"
+    },
+    {
+      "id": "kerendahan hati",
+      "asing": "l'humilité",
+      "baca": "lümilité",
+      "tema": "perasaan-halus",
+      "level": "c2"
+    },
+    {
+      "id": "perjanjian (antarnegara)",
+      "asing": "le traité",
+      "baca": "le trété",
+      "tema": "hukum",
+      "level": "c2"
+    },
+    {
+      "id": "undang-undang",
+      "asing": "la loi",
+      "baca": "la lwa",
+      "tema": "hukum",
+      "level": "c2"
+    },
+    {
+      "id": "hak asasi manusia",
+      "asing": "les droits de l'homme",
+      "baca": "lé drwa de lom",
+      "tema": "hukum",
+      "level": "c2"
+    },
+    {
+      "id": "kedaulatan",
+      "asing": "la souveraineté",
+      "baca": "la suvrénté",
+      "tema": "hukum",
+      "level": "c2"
+    },
+    {
+      "id": "warga negara",
+      "asing": "le citoyen",
+      "baca": "le sitwayeng",
+      "tema": "hukum",
+      "level": "c2"
+    },
+    {
+      "id": "pengadilan",
+      "asing": "le tribunal",
+      "baca": "le tribünal",
+      "tema": "hukum",
+      "level": "c2"
+    },
+    {
+      "id": "saksi",
+      "asing": "le témoin",
+      "baca": "le témweng",
+      "tema": "hukum",
+      "level": "c2"
+    },
+    {
+      "id": "konstitusi",
+      "asing": "la constitution",
+      "baca": "la kongstitüsyong",
+      "tema": "hukum",
+      "level": "c2"
+    },
+    {
+      "id": "pemungutan suara",
+      "asing": "le vote",
+      "baca": "le vot",
+      "tema": "hukum",
+      "level": "c2"
+    },
+    {
+      "id": "hakim",
+      "asing": "le juge",
+      "baca": "le zhüzh",
+      "tema": "hukum",
+      "level": "c2"
+    }
+  ],
+  "fakta": [
+    {
+      "kelompok": "a1",
+      "tanya": "Nous ___ amis.",
+      "jawab": "sommes",
+      "salah": [
+        "êtes",
+        "sont",
+        "suis"
+      ],
+      "penjelasan": "Kata kerja être (adalah): je suis, tu es, il/elle est, nous sommes, vous êtes, ils/elles sont.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a1",
+      "tanya": "Artikel untuk \"école\" (sekolah) adalah…",
+      "jawab": "l'",
+      "salah": [
+        "le",
+        "les",
+        "un"
+      ],
+      "penjelasan": "Artikel le, la, les: le (maskulin), la (feminin), les (jamak), l' sebelum vokal.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a2",
+      "tanya": "Hier, j'___ regardé un film.",
+      "jawab": "ai",
+      "salah": [
+        "suis",
+        "es",
+        "as"
+      ],
+      "penjelasan": "Passé composé: avoir/être + participe passé untuk kejadian lampau.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a2",
+      "tanya": "\"Saya tidak mengerti\" = Je ___ comprends ___.",
+      "jawab": "ne … pas",
+      "salah": [
+        "pas … ne",
+        "non … pas",
+        "ne … non"
+      ],
+      "penjelasan": "Kalimat negatif ne … pas: Kata kerja diapit ne … pas.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b1",
+      "tanya": "Bentuk futur \"je (parler)\" adalah…",
+      "jawab": "je parlerai",
+      "salah": [
+        "je parlais",
+        "je parle",
+        "j'ai parlé"
+      ],
+      "penjelasan": "Futur simple: Infinitif + -ai, -as, -a, -ons, -ez, -ont.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b1",
+      "tanya": "\"Dulu saya tinggal di Lyon\" = J'___ à Lyon.",
+      "jawab": "habitais",
+      "salah": [
+        "habiterai",
+        "ai habité",
+        "habite"
+      ],
+      "penjelasan": "Imparfait: Untuk kebiasaan atau keadaan di masa lalu.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b2",
+      "tanya": "Il faut que nous ___ (partir).",
+      "jawab": "partions",
+      "salah": [
+        "partons",
+        "partirons",
+        "partis"
+      ],
+      "penjelasan": "Subjonctif: Setelah il faut que, je veux que, bien que.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b2",
+      "tanya": "Si j'étais riche, j'___ une maison.",
+      "jawab": "achèterais",
+      "salah": [
+        "achète",
+        "achèterai",
+        "ai acheté"
+      ],
+      "penjelasan": "Conditionnel: Untuk pengandaian dan permintaan sopan.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c1",
+      "tanya": "La raison pour ___ je suis venu. (la raison, feminin)",
+      "jawab": "laquelle",
+      "salah": [
+        "lequel",
+        "lesquels",
+        "que"
+      ],
+      "penjelasan": "Kata ganti relatif lequel: lequel/laquelle/lesquels setelah preposisi.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c1",
+      "tanya": "\"Sambil berjalan\" = en ___",
+      "jawab": "marchant",
+      "salah": [
+        "marcher",
+        "marché",
+        "marche"
+      ],
+      "penjelasan": "Gérondif: en + participe présent: sambil/dengan cara.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c2",
+      "tanya": "Passé simple dari \"il est\" (être) adalah…",
+      "jawab": "il fut",
+      "salah": [
+        "il était",
+        "il a été",
+        "il sera"
+      ],
+      "penjelasan": "Passé simple: Bentuk lampau sastra (dipakai dalam novel & sejarah).",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c2",
+      "tanya": "Pada \"avant qu'il ne pleuve\", kata \"ne\" berfungsi…",
+      "jawab": "gaya resmi, bukan negatif",
+      "salah": [
+        "membuat kalimat negatif",
+        "menunjukkan masa depan",
+        "menunjukkan jamak"
+      ],
+      "penjelasan": "Ne explétif: ne tanpa arti negatif dalam bahasa resmi, mis. setelah avant que, de peur que.",
+      "tanpaSuara": true
+    }
+  ]
+}

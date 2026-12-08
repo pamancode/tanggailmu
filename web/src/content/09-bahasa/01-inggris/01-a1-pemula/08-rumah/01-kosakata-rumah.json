@@ -1,0 +1,107 @@
+{
+  "judul": "Rumah & Perabot",
+  "ikon": "🏠",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨house⁩, ⁨room⁩, ⁨door⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"rumah & perabot\" dalam bahasa Inggris",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Inggris"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🏠 Rumah & Perabot",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": suku kata dipisah tanda \"-\", dan yang ditulis HURUF BESAR diucapkan lebih keras/panjang. é dibaca seperti \"enak\", e seperti \"emas\". th = ujung lidah di antara gigi. Huruf ganda (ii, uu) dibaca panjang."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "house",
+      "baca": "haus",
+      "arti": "rumah",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "room",
+      "baca": "ruum",
+      "arti": "kamar",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "door",
+      "baca": "dor",
+      "arti": "pintu",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "window",
+      "baca": "WIN-dou",
+      "arti": "jendela",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "table",
+      "baca": "TÉI-bel",
+      "arti": "meja",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "chair",
+      "baca": "chér",
+      "arti": "kursi",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "bed",
+      "baca": "béd",
+      "arti": "tempat tidur",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "kitchen",
+      "baca": "KI-chen",
+      "arti": "dapur",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "bathroom",
+      "baca": "BÉTH-ruum",
+      "arti": "kamar mandi",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "lamp",
+      "baca": "lémp",
+      "arti": "lampu",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Pakai kata baru dalam kalimatmu sendiri hari ini juga."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "rumah",
+      "nama": "Inggris",
+      "lang": "en-US"
+    }
+  ],
+  "jumlahSoal": 8
+}

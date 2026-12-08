@@ -1,0 +1,107 @@
+{
+  "judul": "Kota & Transportasi",
+  "ikon": "🚌",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨le bus⁩, ⁨le train⁩, ⁨la voiture⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"kota & transportasi\" dalam bahasa Prancis",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Prancis"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🚌 Kota & Transportasi",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": ang/ong/eng = bunyi sengau lewat hidung (g hampir tidak terdengar). zh = seperti \"s\" pada kata Inggris \"measure\". ü = bibir dibulatkan sambil bilang \"i\"; ö = bibir bulat sambil bilang \"e\". r diucapkan di tenggorokan, seperti berkumur pelan. é seperti \"enak\", e seperti \"emas\". Huruf terakhir kata Prancis sering tidak dibaca."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le bus",
+      "baca": "le büs",
+      "arti": "bus",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le train",
+      "baca": "le treng",
+      "arti": "kereta",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la voiture",
+      "baca": "la vwatür",
+      "arti": "mobil",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le vélo",
+      "baca": "le vélo",
+      "arti": "sepeda",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "l'hôpital",
+      "baca": "lopital",
+      "arti": "rumah sakit",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la banque",
+      "baca": "la bangk",
+      "arti": "bank",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le restaurant",
+      "baca": "le réstorang",
+      "arti": "restoran",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le parc",
+      "baca": "le park",
+      "arti": "taman",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la rue",
+      "baca": "la rü",
+      "arti": "jalan raya",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le pont",
+      "baca": "le pong",
+      "arti": "jembatan",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Kata benda punya jenis: le (maskulin), la (feminin)."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a2",
+      "tema": "kota",
+      "nama": "Prancis",
+      "lang": "fr-FR"
+    }
+  ],
+  "jumlahSoal": 8
+}

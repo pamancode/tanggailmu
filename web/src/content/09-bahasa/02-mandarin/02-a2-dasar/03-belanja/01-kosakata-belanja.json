@@ -1,0 +1,103 @@
+{
+  "judul": "Belanja",
+  "ikon": "🛒",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨多少钱?⁩, ⁨贵⁩, ⁨便宜⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"belanja\" dalam bahasa Mandarin",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Mandarin"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🛒 Belanja",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "多少钱?",
+      "baca": "duōshao qián?",
+      "arti": "berapa harganya?",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "贵",
+      "baca": "guì",
+      "arti": "mahal",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "便宜",
+      "baca": "piányi",
+      "arti": "murah",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "买",
+      "baca": "mǎi",
+      "arti": "membeli",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "卖",
+      "baca": "mài",
+      "arti": "menjual",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "钱",
+      "baca": "qián",
+      "arti": "uang",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "商店",
+      "baca": "shāngdiàn",
+      "arti": "toko",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "大",
+      "baca": "dà",
+      "arti": "besar",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "小",
+      "baca": "xiǎo",
+      "arti": "kecil",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "要",
+      "baca": "yào",
+      "arti": "mau",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Mandarin punya 4 nada. Nada mengubah arti: mā (ibu), mǎ (kuda)."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a2",
+      "tema": "belanja",
+      "nama": "Mandarin",
+      "lang": "zh-CN"
+    }
+  ],
+  "jumlahSoal": 8
+}

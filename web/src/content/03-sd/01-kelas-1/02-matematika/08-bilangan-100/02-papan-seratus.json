@@ -1,0 +1,61 @@
+{
+  "judul": "Papan Seratus",
+  "ikon": "🟨",
+  "menit": 5,
+  "ringkasan": "Membaca, mengurutkan, dan membandingkan bilangan sampai 100.",
+  "tujuan": [
+    "Membaca bilangan sampai 100",
+    "Mengurutkan dan membandingkan bilangan sampai 100"
+  ],
+  "langkah": [
+    {
+      "jenis": "papan-angka",
+      "sampai": 100
+    },
+    {
+      "jenis": "tips",
+      "isi": "Pada papan seratus, ke kanan bertambah 1, ke bawah bertambah 10."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Bilangan 45 dibaca…",
+      "pilihan": [
+        "empat puluh lima",
+        "lima puluh empat",
+        "empat lima",
+        "empat ratus lima"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Membaca, mengurutkan, dan membandingkan bilangan sampai 100."
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Mana yang lebih besar?",
+      "pilihan": [
+        "72",
+        "27",
+        "57",
+        "70"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Membaca, mengurutkan, dan membandingkan bilangan sampai 100."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "urutan",
+      "maks": 100
+    },
+    {
+      "jenis": "bandingkan",
+      "maks": 100
+    },
+    {
+      "jenis": "dengar-angka",
+      "maks": 99
+    }
+  ],
+  "jumlahSoal": 6
+}

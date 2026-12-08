@@ -1,0 +1,103 @@
+{
+  "judul": "Perasaan yang Halus",
+  "ikon": "🎐",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨حنين⁩, ⁨شك⁩, ⁨إعجاب⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"perasaan yang halus\" dalam bahasa Arab",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Arab"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🎐 Perasaan yang Halus",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "حنين",
+      "baca": "ḥanīn",
+      "arti": "nostalgia",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "شك",
+      "baca": "shakk",
+      "arti": "keraguan",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "إعجاب",
+      "baca": "iʿjāb",
+      "arti": "kekaguman",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ندم",
+      "baca": "nadam",
+      "arti": "penyesalan",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "امتنان",
+      "baca": "imtinān",
+      "arti": "rasa syukur",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "خجل",
+      "baca": "khajal",
+      "arti": "rasa malu",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "غيرة",
+      "baca": "ghīrah",
+      "arti": "kecemburuan",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ارتياح",
+      "baca": "irtiyāḥ",
+      "arti": "kelegaan",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "يأس",
+      "baca": "yaʾs",
+      "arti": "keputusasaan",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "تواضع",
+      "baca": "tawāḍuʿ",
+      "arti": "kerendahan hati",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Bahasa Arab ditulis dari kanan ke kiri."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "c2",
+      "tema": "perasaan-halus",
+      "nama": "Arab",
+      "lang": "ar-SA"
+    }
+  ],
+  "jumlahSoal": 8
+}

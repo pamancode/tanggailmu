@@ -1,0 +1,169 @@
+{
+  "judul": "Gaya Dorong dan Tarik",
+  "ikon": "🛒",
+  "menit": 5,
+  "ringkasan": "Gaya adalah dorongan atau tarikan yang dapat mengubah gerak dan bentuk benda.",
+  "tujuan": [
+    "Membedakan gaya dorong dan tarik",
+    "Menyebutkan pengaruh gaya"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Pengaruh gaya",
+      "butir": [
+        "Benda diam menjadi bergerak (menendang bola)",
+        "Benda bergerak menjadi diam (menangkap bola)",
+        "Arah gerak berubah (memukul bola kasti)",
+        "Bentuk benda berubah (meremas plastisin)"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Gaya lain",
+      "butir": [
+        "Gaya gravitasi: menarik benda jatuh ke bawah",
+        "Gaya magnet: menarik benda dari besi",
+        "Gaya gesek: memperlambat gerak"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Membuka laci termasuk gaya…",
+      "pilihan": [
+        "tarik",
+        "dorong",
+        "magnet",
+        "gravitasi"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Gaya adalah dorongan atau tarikan yang dapat mengubah gerak dan bentuk benda."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "membuka laci",
+          "gaya tarik"
+        ],
+        [
+          "menimba air dari sumur",
+          "gaya tarik"
+        ],
+        [
+          "menarik tali layang-layang",
+          "gaya tarik"
+        ],
+        [
+          "mencabut rumput",
+          "gaya tarik"
+        ],
+        [
+          "mendorong troli belanja",
+          "gaya dorong"
+        ],
+        [
+          "menutup pintu dengan mendorongnya",
+          "gaya dorong"
+        ],
+        [
+          "menendang bola",
+          "gaya dorong"
+        ],
+        [
+          "menekan tombol lift",
+          "gaya dorong"
+        ]
+      ],
+      "tanyaB": [
+        "Kegiatan \"{a}\" menggunakan…"
+      ],
+      "tanyaA": [
+        "Contoh {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "buah jatuh dari pohon",
+          "gaya gravitasi"
+        ],
+        [
+          "paku menempel pada magnet",
+          "gaya magnet"
+        ],
+        [
+          "sepeda melambat saat direm",
+          "gaya gesek"
+        ],
+        [
+          "plastisin berubah bentuk saat diremas",
+          "gaya otot"
+        ]
+      ],
+      "tanyaB": [
+        "Peristiwa \"{a}\" disebabkan oleh…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "gaya",
+      "benar": [
+        "Gaya dapat membuat benda diam menjadi bergerak.",
+        "Gaya dapat mengubah bentuk benda.",
+        "Gaya dapat mengubah arah gerak benda.",
+        "Gravitasi menarik benda ke bawah.",
+        "Magnet menarik benda dari besi.",
+        "Gaya gesek memperlambat gerak benda.",
+        "Membuka laci memakai gaya tarik."
+      ],
+      "salah": [
+        "Gaya tidak dapat mengubah bentuk benda.",
+        "Magnet dapat menarik kayu.",
+        "Gravitasi mendorong benda ke atas langit.",
+        "Gaya gesek mempercepat benda tanpa batas.",
+        "Mendorong troli memakai gaya tarik.",
+        "Benda jatuh karena gaya magnet bumi saja.",
+        "Gaya hanya bisa dilakukan oleh mesin."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "menendang bola diam hingga bergerak",
+          "benda diam menjadi bergerak"
+        ],
+        [
+          "menangkap bola yang meluncur",
+          "benda bergerak menjadi diam"
+        ],
+        [
+          "memukul bola kasti yang datang",
+          "arah gerak benda berubah"
+        ],
+        [
+          "meremas plastisin",
+          "bentuk benda berubah"
+        ],
+        [
+          "menginjak kaleng bekas",
+          "bentuk benda berubah"
+        ],
+        [
+          "mendorong mobil mainan",
+          "benda diam menjadi bergerak"
+        ]
+      ],
+      "tanyaB": [
+        "Kegiatan \"{a}\" menunjukkan gaya dapat…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

@@ -1,0 +1,140 @@
+{
+  "judul": "Membaca dan Menulis Petunjuk",
+  "ikon": "📋",
+  "menit": 5,
+  "ringkasan": "Teks petunjuk berisi langkah-langkah berurutan untuk melakukan sesuatu.",
+  "tujuan": [
+    "Mengurutkan langkah dalam teks petunjuk",
+    "Menulis petunjuk sederhana"
+  ],
+  "langkah": [
+    {
+      "jenis": "contoh",
+      "judul": "Cara mencuci tangan",
+      "isi": "1. Basahi tangan dengan air mengalir.\n2. Gosok tangan dengan sabun.\n3. Gosok sela-sela jari dan kuku.\n4. Bilas sampai bersih.\n5. Keringkan dengan lap bersih."
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Ciri teks petunjuk",
+      "butir": [
+        "Ada tujuan (judul)",
+        "Ada alat dan bahan (jika perlu)",
+        "Langkah berurutan dan bernomor",
+        "Memakai kata perintah: siapkan, masukkan, aduk"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Langkah pertama mencuci tangan adalah…",
+      "pilihan": [
+        "membasahi tangan dengan air mengalir",
+        "mengeringkan tangan",
+        "membilas tangan",
+        "menggosok kuku"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Teks petunjuk berisi langkah-langkah berurutan untuk melakukan sesuatu."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "membasahi tangan dengan air mengalir",
+          "langkah 1"
+        ],
+        [
+          "menggosok tangan dengan sabun",
+          "langkah 2"
+        ],
+        [
+          "menggosok sela-sela jari dan kuku",
+          "langkah 3"
+        ],
+        [
+          "membilas sampai bersih",
+          "langkah 4"
+        ],
+        [
+          "mengeringkan dengan lap bersih",
+          "langkah 5"
+        ]
+      ],
+      "tanyaB": [
+        "Cara mencuci tangan: \"{a}\" adalah…"
+      ],
+      "tanyaA": [
+        "Cara mencuci tangan: {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "teks petunjuk",
+      "benar": [
+        "Teks petunjuk berisi langkah-langkah berurutan.",
+        "Teks petunjuk memakai kata perintah.",
+        "Langkah dalam teks petunjuk biasanya diberi nomor.",
+        "Urutan langkah tidak boleh ditukar sembarangan.",
+        "Resep masakan termasuk teks petunjuk."
+      ],
+      "salah": [
+        "Teks petunjuk tidak perlu urutan.",
+        "Teks petunjuk selalu berupa puisi.",
+        "Langkah terakhir boleh dikerjakan paling awal.",
+        "Teks petunjuk tidak memiliki tujuan.",
+        "Dongeng termasuk teks petunjuk."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "siapkan",
+          "kata perintah"
+        ],
+        [
+          "masukkan",
+          "kata perintah"
+        ],
+        [
+          "aduk",
+          "kata perintah"
+        ],
+        [
+          "tuangkan",
+          "kata perintah"
+        ],
+        [
+          "potong",
+          "kata perintah"
+        ],
+        [
+          "pertama",
+          "kata urutan"
+        ],
+        [
+          "kemudian",
+          "kata urutan"
+        ],
+        [
+          "setelah itu",
+          "kata urutan"
+        ],
+        [
+          "terakhir",
+          "kata urutan"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam teks petunjuk, \"{a}\" termasuk…"
+      ],
+      "tanyaA": [
+        "Contoh {b} dalam teks petunjuk adalah…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

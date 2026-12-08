@@ -1,0 +1,103 @@
+{
+  "judul": "Salam & Perkenalan",
+  "ikon": "👋",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨السلام عليكم⁩, ⁨صباح الخير⁩, ⁨مساء الخير⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"salam & perkenalan\" dalam bahasa Arab",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Arab"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "👋 Salam & Perkenalan",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "السلام عليكم",
+      "baca": "as-salāmu ʿalaykum",
+      "arti": "semoga keselamatan atasmu",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "صباح الخير",
+      "baca": "ṣabāḥ al-khayr",
+      "arti": "selamat pagi",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "مساء الخير",
+      "baca": "masāʾ al-khayr",
+      "arti": "selamat sore/malam (sapaan)",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "شكرا",
+      "baca": "shukran",
+      "arti": "terima kasih",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "عفوا",
+      "baca": "ʿafwan",
+      "arti": "sama-sama",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "نعم",
+      "baca": "naʿam",
+      "arti": "ya",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "لا",
+      "baca": "lā",
+      "arti": "tidak",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "اسمي ...",
+      "baca": "ismī ...",
+      "arti": "nama saya ...",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "كيف حالك؟",
+      "baca": "kayfa ḥāluk?",
+      "arti": "apa kabar?",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "مع السلامة",
+      "baca": "maʿa as-salāmah",
+      "arti": "sampai jumpa",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Bahasa Arab ditulis dari kanan ke kiri."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "salam",
+      "nama": "Arab",
+      "lang": "ar-SA"
+    }
+  ],
+  "jumlahSoal": 8
+}

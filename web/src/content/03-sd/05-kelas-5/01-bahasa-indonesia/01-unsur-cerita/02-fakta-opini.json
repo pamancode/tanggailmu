@@ -1,0 +1,105 @@
+{
+  "judul": "Kalimat Fakta dan Opini",
+  "ikon": "🧐",
+  "menit": 5,
+  "ringkasan": "Fakta adalah kenyataan yang dapat dibuktikan; opini adalah pendapat seseorang.",
+  "tujuan": [
+    "Membedakan kalimat fakta dan opini"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Ciri fakta",
+      "butir": [
+        "Dapat dibuktikan kebenarannya",
+        "Sering memuat angka, tanggal, atau data",
+        "Benar untuk semua orang"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Ciri opini",
+      "butir": [
+        "Berupa pendapat atau perasaan",
+        "Sering memakai kata: menurut saya, sebaiknya, mungkin, paling, sepertinya",
+        "Bisa berbeda antara satu orang dan orang lain"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Menurut saya, nasi goreng adalah makanan paling enak.\" Kalimat ini termasuk…",
+      "pilihan": [
+        "opini",
+        "fakta",
+        "pantun",
+        "berita"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Fakta adalah kenyataan yang dapat dibuktikan; opini adalah pendapat seseorang."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Indonesia merdeka pada 17 Agustus 1945.",
+          "fakta"
+        ],
+        [
+          "Air mendidih pada suhu 100 °C di permukaan laut.",
+          "fakta"
+        ],
+        [
+          "Bendera Indonesia berwarna merah dan putih.",
+          "fakta"
+        ],
+        [
+          "Satu minggu terdiri atas tujuh hari.",
+          "fakta"
+        ],
+        [
+          "Kelas kami terdiri atas 28 siswa.",
+          "fakta"
+        ],
+        [
+          "Matahari terbit di sebelah timur.",
+          "fakta"
+        ],
+        [
+          "Menurut saya, film itu sangat membosankan.",
+          "opini"
+        ],
+        [
+          "Sepertinya besok akan menjadi hari yang menyenangkan.",
+          "opini"
+        ],
+        [
+          "Rendang adalah makanan paling enak di dunia.",
+          "opini"
+        ],
+        [
+          "Sebaiknya kita berlibur ke pantai saja.",
+          "opini"
+        ],
+        [
+          "Lagu itu terdengar paling merdu di telingaku.",
+          "opini"
+        ],
+        [
+          "Mungkin Rina lebih cocok menjadi ketua kelas.",
+          "opini"
+        ]
+      ],
+      "tanyaB": [
+        "Kalimat \"{a}\" termasuk…"
+      ],
+      "tanyaA": [
+        "Contoh kalimat {b} adalah…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

@@ -1,0 +1,103 @@
+{
+  "judul": "Angka",
+  "ikon": "🔢",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨واحد⁩, ⁨اثنان⁩, ⁨ثلاثة⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"angka\" dalam bahasa Arab",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Arab"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🔢 Angka",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "واحد",
+      "baca": "wāḥid",
+      "arti": "satu",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "اثنان",
+      "baca": "ithnān",
+      "arti": "dua",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ثلاثة",
+      "baca": "thalāthah",
+      "arti": "tiga",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "أربعة",
+      "baca": "arbaʿah",
+      "arti": "empat",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "خمسة",
+      "baca": "khamsah",
+      "arti": "lima",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ستة",
+      "baca": "sittah",
+      "arti": "enam",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "سبعة",
+      "baca": "sabʿah",
+      "arti": "tujuh",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ثمانية",
+      "baca": "thamāniyah",
+      "arti": "delapan",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "تسعة",
+      "baca": "tisʿah",
+      "arti": "sembilan",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "عشرة",
+      "baca": "ʿasharah",
+      "arti": "sepuluh",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Banyak kata Indonesia berasal dari bahasa Arab (kitab, ilmu, waktu) — manfaatkan itu!"
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "angka",
+      "nama": "Arab",
+      "lang": "ar-SA"
+    }
+  ],
+  "jumlahSoal": 8
+}

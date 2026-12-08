@@ -1,0 +1,103 @@
+{
+  "judul": "Hukum & Kenegaraan",
+  "ikon": "🏛️",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨조약⁩, ⁨법률⁩, ⁨인권⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"hukum & kenegaraan\" dalam bahasa Korea",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Korea"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🏛️ Hukum & Kenegaraan",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "조약",
+      "baca": "joyak",
+      "arti": "perjanjian (antarnegara)",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "법률",
+      "baca": "beomnyul",
+      "arti": "undang-undang",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "인권",
+      "baca": "ingwon",
+      "arti": "hak asasi manusia",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "주권",
+      "baca": "jugwon",
+      "arti": "kedaulatan",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "시민",
+      "baca": "simin",
+      "arti": "warga negara",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "법원",
+      "baca": "beobwon",
+      "arti": "pengadilan",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "증인",
+      "baca": "jeungin",
+      "arti": "saksi",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "헌법",
+      "baca": "heonbeop",
+      "arti": "konstitusi",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "투표",
+      "baca": "tupyo",
+      "arti": "pemungutan suara",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "판사",
+      "baca": "pansa",
+      "arti": "hakim",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Akhiran -요 membuat kalimat sopan."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "c2",
+      "tema": "hukum",
+      "nama": "Korea",
+      "lang": "ko-KR"
+    }
+  ],
+  "jumlahSoal": 8
+}

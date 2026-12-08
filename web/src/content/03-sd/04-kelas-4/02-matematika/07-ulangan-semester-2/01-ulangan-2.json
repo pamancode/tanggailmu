@@ -1,0 +1,265 @@
+{
+  "judul": "Penilaian Akhir Tahun",
+  "ikon": "📝",
+  "menit": 5,
+  "ringkasan": "Soal campuran dari semua bab Matematika semester 2. Kerjakan dengan tenang ya!",
+  "tujuan": [
+    "Mengerjakan soal campuran Matematika semester 2",
+    "Mengetahui bab mana yang perlu diulang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Siap ulangan?",
+      "isi": "Ulangan ini berisi soal dari semua bab Matematika semester 2: Keliling, Luas, dan Sudut, Satuan dan Penyajian Data."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Baca soal pelan-pelan. Kalau ragu, buka lagi bab yang berhubungan, lalu coba ulangi ulangan ini."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "matematika-s2"
+    },
+    {
+      "jenis": "keliling-luas",
+      "maks": 15
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "keliling persegi",
+          "4 × sisi"
+        ],
+        [
+          "luas persegi",
+          "sisi × sisi"
+        ],
+        [
+          "keliling persegi panjang",
+          "2 × (panjang + lebar)"
+        ],
+        [
+          "luas persegi panjang",
+          "panjang × lebar"
+        ]
+      ],
+      "tanyaB": [
+        "Rumus {a} adalah…"
+      ],
+      "tanyaA": [
+        "Rumus \"{b}\" dipakai untuk menghitung…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "30°",
+          "sudut lancip"
+        ],
+        [
+          "45°",
+          "sudut lancip"
+        ],
+        [
+          "60°",
+          "sudut lancip"
+        ],
+        [
+          "75°",
+          "sudut lancip"
+        ],
+        [
+          "89°",
+          "sudut lancip"
+        ],
+        [
+          "90°",
+          "sudut siku-siku"
+        ],
+        [
+          "100°",
+          "sudut tumpul"
+        ],
+        [
+          "120°",
+          "sudut tumpul"
+        ],
+        [
+          "135°",
+          "sudut tumpul"
+        ],
+        [
+          "150°",
+          "sudut tumpul"
+        ],
+        [
+          "179°",
+          "sudut tumpul"
+        ],
+        [
+          "180°",
+          "sudut lurus"
+        ]
+      ],
+      "tanyaB": [
+        "Sudut {a} termasuk…"
+      ],
+      "tanyaA": [
+        "Contoh besar {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "3.00",
+          "90°"
+        ],
+        [
+          "6.00",
+          "180°"
+        ],
+        [
+          "9.00",
+          "90°"
+        ],
+        [
+          "1.00",
+          "30°"
+        ],
+        [
+          "2.00",
+          "60°"
+        ],
+        [
+          "4.00",
+          "120°"
+        ],
+        [
+          "5.00",
+          "150°"
+        ]
+      ],
+      "tanyaB": [
+        "Sudut terkecil yang dibentuk jarum jam pada pukul {a} adalah…"
+      ]
+    },
+    {
+      "jenis": "konversi",
+      "satuan": [
+        [
+          "km",
+          "hm",
+          10
+        ],
+        [
+          "hm",
+          "dam",
+          10
+        ],
+        [
+          "dam",
+          "m",
+          10
+        ],
+        [
+          "km",
+          "m",
+          1000
+        ],
+        [
+          "hm",
+          "m",
+          100
+        ],
+        [
+          "m",
+          "dm",
+          10
+        ],
+        [
+          "m",
+          "cm",
+          100
+        ],
+        [
+          "m",
+          "mm",
+          1000
+        ],
+        [
+          "kg",
+          "hg",
+          10
+        ],
+        [
+          "kg",
+          "dag",
+          100
+        ],
+        [
+          "kg",
+          "g",
+          1000
+        ],
+        [
+          "hg",
+          "g",
+          100
+        ]
+      ],
+      "maks": 20
+    },
+    {
+      "jenis": "data",
+      "maks": 12
+    },
+    {
+      "jenis": "uang",
+      "maks": 100000
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Belanja Rp7.500, membayar Rp10.000",
+          "Rp2.500"
+        ],
+        [
+          "Belanja Rp13.000, membayar Rp20.000",
+          "Rp7.000"
+        ],
+        [
+          "Belanja Rp24.500, membayar Rp50.000",
+          "Rp25.500"
+        ],
+        [
+          "Belanja Rp61.000, membayar Rp100.000",
+          "Rp39.000"
+        ],
+        [
+          "Belanja Rp4.200, membayar Rp5.000",
+          "Rp800"
+        ],
+        [
+          "Belanja Rp36.750, membayar Rp40.000",
+          "Rp3.250"
+        ],
+        [
+          "Belanja Rp18.000, membayar Rp20.000",
+          "Rp2.000"
+        ]
+      ],
+      "tanyaB": [
+        "{a}. Kembaliannya…"
+      ]
+    }
+  ],
+  "jumlahSoal": 15
+}

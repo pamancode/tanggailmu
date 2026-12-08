@@ -1,0 +1,46 @@
+{
+  "menit": 7,
+  "latihan": [],
+  "jumlahSoal": 8,
+  "judul": "Soal Cerita sampai 100",
+  "ikon": "📝",
+  "ringkasan": "Menambah dan mengurangi dalam cerita.",
+  "langkah": [
+    {
+      "jenis": "teks",
+      "isi": "Baca soalnya pelan-pelan. Cari angkanya, lalu tentukan: ditambah atau dikurangi?"
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Kata kunci",
+      "butir": [
+        "\"dapat lagi\", \"dibelikan\", \"total\" → tambah",
+        "\"diberikan\", \"hilang\", \"dimakan\", \"sisa\" → kurang"
+      ]
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "cerita",
+      "operasi": "+",
+      "maks": 100
+    },
+    {
+      "jenis": "cerita",
+      "operasi": "-",
+      "maks": 100
+    },
+    {
+      "jenis": "tambah",
+      "maks": 100
+    },
+    {
+      "jenis": "kurang",
+      "maks": 100
+    }
+  ],
+  "tujuan": [
+    "Menemukan kata kunci tambah/kurang dalam soal cerita",
+    "Menyelesaikan soal cerita sampai 100"
+  ]
+}

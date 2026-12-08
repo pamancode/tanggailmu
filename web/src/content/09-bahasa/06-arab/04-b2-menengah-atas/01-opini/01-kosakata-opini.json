@@ -1,0 +1,103 @@
+{
+  "judul": "Berpendapat",
+  "ikon": "🗣️",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨في رأيي⁩, ⁨أوافق⁩, ⁨لا أوافق⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"berpendapat\" dalam bahasa Arab",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Arab"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🗣️ Berpendapat",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "في رأيي",
+      "baca": "fī raʾyī",
+      "arti": "menurut saya",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "أوافق",
+      "baca": "uwāfiq",
+      "arti": "saya setuju",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "لا أوافق",
+      "baca": "lā uwāfiq",
+      "arti": "saya tidak setuju",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "أولا",
+      "baca": "awwalan",
+      "arti": "pertama",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "بالإضافة إلى ذلك",
+      "baca": "bil-iḍāfati ilā dhālik",
+      "arti": "selain itu",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "لكن",
+      "baca": "lākin",
+      "arti": "namun",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "لذلك",
+      "baca": "lidhālik",
+      "arti": "oleh karena itu",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "مثلا",
+      "baca": "mathalan",
+      "arti": "misalnya",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "في الختام",
+      "baca": "fil-khitām",
+      "arti": "kesimpulannya",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "لأن",
+      "baca": "liʾanna",
+      "arti": "karena",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Bahasa Arab ditulis dari kanan ke kiri."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "b2",
+      "tema": "opini",
+      "nama": "Arab",
+      "lang": "ar-SA"
+    }
+  ],
+  "jumlahSoal": 8
+}

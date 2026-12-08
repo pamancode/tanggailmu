@@ -1,0 +1,11 @@
+{
+  "jenis": "mapel",
+  "nama": "Jaringan Dasar",
+  "ikon": "🌐",
+  "warna": "#0ea5e9",
+  "keterangan": "Subnetting, biner, OSI, port",
+  "lencana": {
+    "nama": "Network Engineer Muda",
+    "ikon": "🌐"
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "judul": "Hobi & Waktu Luang",
+  "ikon": "⚽",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨die Musik⁩, ⁨der Sport⁩, ⁨singen⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"hobi & waktu luang\" dalam bahasa Jerman",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jerman"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "⚽ Hobi & Waktu Luang",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": é dibaca seperti \"enak\", e seperti \"emas\". kh = h kasar dari tenggorokan (seperti \"akhir\"). sy = \"sy\" seperti \"syarat\". ü = bibir dibulatkan seperti mau bilang \"u\" tetapi lidah bilang \"i\"; ö = bibir bulat sambil bilang \"e\". Huruf ganda (aa, ii, éé) dibaca panjang. r di akhir kata hampir tidak terdengar."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "die Musik",
+      "baca": "dii muziik",
+      "arti": "musik",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "der Sport",
+      "baca": "dér syport",
+      "arti": "olahraga",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "singen",
+      "baca": "zingen",
+      "arti": "menyanyi",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "tanzen",
+      "baca": "tantsen",
+      "arti": "menari",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "schwimmen",
+      "baca": "syvimen",
+      "arti": "berenang",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "kochen",
+      "baca": "kokhen",
+      "arti": "memasak",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "der Film",
+      "baca": "dér film",
+      "arti": "film",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "zeichnen",
+      "baca": "tsaikhnen",
+      "arti": "menggambar",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "der Fußball",
+      "baca": "dér fusbal",
+      "arti": "sepak bola",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "spielen",
+      "baca": "sypiilen",
+      "arti": "bermain",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Kata benda dalam bahasa Jerman selalu diawali huruf kapital."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a2",
+      "tema": "hobi",
+      "nama": "Jerman",
+      "lang": "de-DE"
+    }
+  ],
+  "jumlahSoal": 8
+}

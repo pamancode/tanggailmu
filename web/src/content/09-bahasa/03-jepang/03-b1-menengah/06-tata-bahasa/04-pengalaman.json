@@ -1,0 +1,55 @@
+{
+  "judul": "Pengalaman: ～たことがある",
+  "ikon": "🧩",
+  "menit": 8,
+  "ringkasan": "Bentuk た + ことが あります = pernah melakukan.",
+  "tujuan": [
+    "Memahami: Pengalaman: ～たことがある",
+    "Menjawab 2 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Bentuk た + ことが あります = pernah melakukan."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "すしを たべた ことが あります。= Saya pernah makan sushi.\nふじさんに のぼった ことが ありません。= Belum pernah mendaki Gunung Fuji."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Pernah pergi ke Kyoto\" = きょうとに ___ ことが あります。",
+      "pilihan": [
+        "いった (itta)",
+        "いく (iku)",
+        "いって (itte)",
+        "いきた (ikita)"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Bentuk た + ことが あります = pernah melakukan.",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"～たことがありません\" artinya…",
+      "pilihan": [
+        "belum/tidak pernah",
+        "sedang",
+        "ingin",
+        "harus"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Bentuk た + ことが あります = pernah melakukan.",
+      "tanpaSuara": true
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "jenis": "mapel",
+  "nama": "Kenal Dunia",
+  "ikon": "🌈",
+  "warna": "#f59e0b",
+  "keterangan": "Hewan, buah, kendaraan, dan benda di sekitar",
+  "lencana": {
+    "nama": "Penjelajah Cilik",
+    "ikon": "🌈"
+  }
+}

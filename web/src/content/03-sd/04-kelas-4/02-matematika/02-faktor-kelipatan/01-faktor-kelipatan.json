@@ -1,0 +1,73 @@
+{
+  "judul": "Faktor, Kelipatan, dan Bilangan Prima",
+  "ikon": "🧩",
+  "menit": 6,
+  "ringkasan": "Faktor membagi habis sebuah bilangan; kelipatan adalah hasil perkalian bilangan itu.",
+  "tujuan": [
+    "Menentukan faktor dan kelipatan bilangan",
+    "Mengenali bilangan prima"
+  ],
+  "langkah": [
+    {
+      "jenis": "contoh",
+      "judul": "Faktor",
+      "isi": "Faktor 12 = 1, 2, 3, 4, 6, 12 (semuanya membagi habis 12)"
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Kelipatan",
+      "isi": "Kelipatan 4 = 4, 8, 12, 16, 20, …"
+    },
+    {
+      "jenis": "teks",
+      "judul": "Bilangan prima",
+      "isi": "Bilangan prima hanya mempunyai dua faktor: 1 dan bilangan itu sendiri. Contoh: 2, 3, 5, 7, 11, 13. Angka 1 bukan bilangan prima."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Faktor dari 15 adalah…",
+      "pilihan": [
+        "1, 3, 5, 15",
+        "1, 2, 3, 15",
+        "3, 5, 10, 15",
+        "1, 5, 10, 15"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Faktor membagi habis sebuah bilangan; kelipatan adalah hasil perkalian bilangan itu."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "faktor-kelipatan",
+      "maks": 60,
+      "mode": [
+        "faktor",
+        "kelipatan",
+        "prima"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "faktor, kelipatan, dan prima",
+      "benar": [
+        "2 adalah satu-satunya bilangan prima yang genap.",
+        "1 bukan bilangan prima.",
+        "Setiap bilangan adalah kelipatan dirinya sendiri.",
+        "1 adalah faktor dari semua bilangan cacah selain nol.",
+        "7 adalah bilangan prima.",
+        "24 adalah kelipatan 6."
+      ],
+      "salah": [
+        "9 adalah bilangan prima.",
+        "1 adalah bilangan prima.",
+        "5 adalah faktor dari 12.",
+        "Semua bilangan ganjil adalah bilangan prima.",
+        "20 adalah kelipatan 3.",
+        "15 adalah bilangan prima."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

@@ -1,0 +1,171 @@
+{
+  "judul": "The Weather",
+  "ikon": "🌦️",
+  "menit": 13,
+  "ringkasan": "Menyebutkan keadaan cuaca dalam bahasa Inggris.",
+  "tujuan": [
+    "Menyebutkan cuaca dalam bahasa Inggris"
+  ],
+  "langkah": [
+    {
+      "jenis": "frasa",
+      "asing": "How's the weather today?",
+      "baca": "hauz dhe WÉ-dher tu-DÉI?",
+      "arti": "Bagaimana cuaca hari ini?",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "It is sunny.",
+      "baca": "it iz SA-ni",
+      "arti": "Cuacanya cerah.",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "sunny",
+      "baca": "SA-ni",
+      "arti": "cerah",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "rainy",
+      "baca": "RÉI-ni",
+      "arti": "hujan",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "cloudy",
+      "baca": "KLAU-di",
+      "arti": "berawan",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "windy",
+      "baca": "WIN-di",
+      "arti": "berangin",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "stormy",
+      "baca": "STOR-mi",
+      "arti": "badai",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "hot",
+      "baca": "hot",
+      "arti": "panas",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "cold",
+      "baca": "kould",
+      "arti": "dingin",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "foggy",
+      "baca": "FO-gi",
+      "arti": "berkabut",
+      "lang": "en-US"
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"It is rainy\" artinya…",
+      "pilihan": [
+        "Cuacanya hujan",
+        "Cuacanya cerah",
+        "Cuacanya berangin",
+        "Cuacanya dingin"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Menyebutkan keadaan cuaca dalam bahasa Inggris."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "sunny",
+          "cerah"
+        ],
+        [
+          "rainy",
+          "hujan"
+        ],
+        [
+          "cloudy",
+          "berawan"
+        ],
+        [
+          "windy",
+          "berangin"
+        ],
+        [
+          "stormy",
+          "badai"
+        ],
+        [
+          "hot",
+          "panas"
+        ],
+        [
+          "cold",
+          "dingin"
+        ],
+        [
+          "foggy",
+          "berkabut"
+        ]
+      ],
+      "tanyaB": [
+        "Arti \"{a}\" adalah…",
+        "\"{a}\" dalam bahasa Indonesia adalah…"
+      ],
+      "tanyaA": [
+        "Bahasa Inggris dari \"{b}\" adalah…"
+      ],
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "umbrella",
+          "rainy"
+        ],
+        [
+          "sunglasses",
+          "sunny"
+        ],
+        [
+          "jacket",
+          "cold"
+        ],
+        [
+          "kite",
+          "windy"
+        ]
+      ],
+      "tanyaB": [
+        "We use a/an {a} when it is…"
+      ],
+      "tanyaA": [
+        "When it is {b}, we usually use a/an…"
+      ],
+      "tanpaSuara": true
+    }
+  ],
+  "jumlahSoal": 6
+}

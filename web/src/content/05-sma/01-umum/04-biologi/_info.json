@@ -1,0 +1,11 @@
+{
+  "jenis": "mapel",
+  "nama": "Biologi",
+  "ikon": "🧬",
+  "warna": "#22c55e",
+  "keterangan": "Sel, genetika, ekologi, sistem tubuh",
+  "lencana": {
+    "nama": "Biolog Muda",
+    "ikon": "🧬"
+  }
+}

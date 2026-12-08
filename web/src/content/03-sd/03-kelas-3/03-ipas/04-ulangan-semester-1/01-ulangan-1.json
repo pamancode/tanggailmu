@@ -1,0 +1,454 @@
+{
+  "judul": "Penilaian Akhir Semester 1",
+  "ikon": "📝",
+  "menit": 5,
+  "ringkasan": "Soal campuran dari semua bab IPAS semester 1. Kerjakan dengan tenang ya!",
+  "tujuan": [
+    "Mengerjakan soal campuran IPAS semester 1",
+    "Mengetahui bab mana yang perlu diulang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Siap ulangan?",
+      "isi": "Ulangan ini berisi soal dari semua bab IPAS semester 1: Bagian Tubuh Tumbuhan, Hewan di Sekitarku, Wujud Benda."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Baca soal pelan-pelan. Kalau ragu, buka lagi bab yang berhubungan, lalu coba ulangi ulangan ini."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "ipas-s1"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "akar",
+          "menyerap air dan zat hara dari tanah"
+        ],
+        [
+          "batang",
+          "menyalurkan air dan makanan ke seluruh tumbuhan"
+        ],
+        [
+          "daun",
+          "tempat membuat makanan (fotosintesis)"
+        ],
+        [
+          "bunga",
+          "alat perkembangbiakan"
+        ],
+        [
+          "buah",
+          "melindungi biji"
+        ],
+        [
+          "biji",
+          "calon tumbuhan baru"
+        ]
+      ],
+      "tanyaB": [
+        "Fungsi {a} adalah…"
+      ],
+      "tanyaA": [
+        "Bagian tumbuhan yang berfungsi {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "wortel",
+          "akar"
+        ],
+        [
+          "singkong",
+          "akar"
+        ],
+        [
+          "lobak",
+          "akar"
+        ],
+        [
+          "tebu",
+          "batang"
+        ],
+        [
+          "kentang",
+          "batang (umbi batang)"
+        ],
+        [
+          "bayam",
+          "daun"
+        ],
+        [
+          "kangkung",
+          "daun dan batang muda"
+        ],
+        [
+          "kembang kol",
+          "bunga"
+        ],
+        [
+          "brokoli",
+          "bunga"
+        ],
+        [
+          "kacang tanah",
+          "biji"
+        ],
+        [
+          "jagung",
+          "biji"
+        ]
+      ],
+      "tanyaB": [
+        "Bagian {a} yang biasa kita makan adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "mangga",
+          "biji"
+        ],
+        [
+          "jagung",
+          "biji"
+        ],
+        [
+          "kentang",
+          "umbi"
+        ],
+        [
+          "bawang merah",
+          "umbi"
+        ],
+        [
+          "singkong",
+          "stek batang"
+        ],
+        [
+          "mawar",
+          "stek batang"
+        ],
+        [
+          "pisang",
+          "tunas"
+        ],
+        [
+          "bambu",
+          "tunas"
+        ],
+        [
+          "tumbuhan paku",
+          "spora"
+        ],
+        [
+          "jamur",
+          "spora"
+        ]
+      ],
+      "tanyaB": [
+        "{a} biasa berkembang biak dengan…"
+      ],
+      "tanyaA": [
+        "Tumbuhan yang berkembang biak dengan {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "ayam",
+          "bertelur"
+        ],
+        [
+          "bebek",
+          "bertelur"
+        ],
+        [
+          "ikan mas",
+          "bertelur"
+        ],
+        [
+          "katak",
+          "bertelur"
+        ],
+        [
+          "penyu",
+          "bertelur"
+        ],
+        [
+          "buaya",
+          "bertelur"
+        ],
+        [
+          "kucing",
+          "melahirkan"
+        ],
+        [
+          "sapi",
+          "melahirkan"
+        ],
+        [
+          "kambing",
+          "melahirkan"
+        ],
+        [
+          "paus",
+          "melahirkan"
+        ],
+        [
+          "kelelawar",
+          "melahirkan"
+        ],
+        [
+          "lumba-lumba",
+          "melahirkan"
+        ]
+      ],
+      "tanyaB": [
+        "{a} berkembang biak dengan cara…"
+      ],
+      "tanyaA": [
+        "Hewan yang berkembang biak dengan cara {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "kambing",
+          "herbivora"
+        ],
+        [
+          "kerbau",
+          "herbivora"
+        ],
+        [
+          "kelinci",
+          "herbivora"
+        ],
+        [
+          "ulat",
+          "herbivora"
+        ],
+        [
+          "harimau",
+          "karnivora"
+        ],
+        [
+          "elang",
+          "karnivora"
+        ],
+        [
+          "buaya",
+          "karnivora"
+        ],
+        [
+          "ayam",
+          "omnivora"
+        ],
+        [
+          "tikus",
+          "omnivora"
+        ],
+        [
+          "beruang",
+          "omnivora"
+        ]
+      ],
+      "tanyaB": [
+        "Menurut makanannya, {a} termasuk…"
+      ],
+      "tanyaA": [
+        "Contoh hewan {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "telur kupu-kupu",
+          "ulat"
+        ],
+        [
+          "ulat",
+          "kepompong"
+        ],
+        [
+          "kepompong",
+          "kupu-kupu"
+        ],
+        [
+          "telur katak",
+          "berudu"
+        ],
+        [
+          "berudu",
+          "katak muda"
+        ],
+        [
+          "katak muda",
+          "katak dewasa"
+        ],
+        [
+          "telur belalang",
+          "nimfa"
+        ],
+        [
+          "nimfa belalang",
+          "belalang dewasa"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam daur hidupnya, {a} berubah menjadi…"
+      ],
+      "tanyaA": [
+        "Tahap sebelum {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "kupu-kupu",
+          "metamorfosis sempurna"
+        ],
+        [
+          "nyamuk",
+          "metamorfosis sempurna"
+        ],
+        [
+          "lalat",
+          "metamorfosis sempurna"
+        ],
+        [
+          "belalang",
+          "metamorfosis tidak sempurna"
+        ],
+        [
+          "kecoak",
+          "metamorfosis tidak sempurna"
+        ],
+        [
+          "jangkrik",
+          "metamorfosis tidak sempurna"
+        ]
+      ],
+      "tanyaB": [
+        "{a} mengalami…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "batu",
+          "padat"
+        ],
+        [
+          "kayu",
+          "padat"
+        ],
+        [
+          "kelereng",
+          "padat"
+        ],
+        [
+          "es batu",
+          "padat"
+        ],
+        [
+          "air",
+          "cair"
+        ],
+        [
+          "minyak goreng",
+          "cair"
+        ],
+        [
+          "susu",
+          "cair"
+        ],
+        [
+          "kecap",
+          "cair"
+        ],
+        [
+          "udara",
+          "gas"
+        ],
+        [
+          "uap air",
+          "gas"
+        ],
+        [
+          "oksigen",
+          "gas"
+        ]
+      ],
+      "tanyaB": [
+        "{a} termasuk benda…"
+      ],
+      "tanyaA": [
+        "Contoh benda {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "es krim meleleh",
+          "mencair"
+        ],
+        [
+          "mentega dipanaskan",
+          "mencair"
+        ],
+        [
+          "air menjadi es di freezer",
+          "membeku"
+        ],
+        [
+          "lilin cair mengeras kembali",
+          "membeku"
+        ],
+        [
+          "air mendidih berkurang",
+          "menguap"
+        ],
+        [
+          "jemuran menjadi kering",
+          "menguap"
+        ],
+        [
+          "embun pagi di daun",
+          "mengembun"
+        ],
+        [
+          "gelas es basah di luarnya",
+          "mengembun"
+        ],
+        [
+          "kapur barus mengecil",
+          "menyublim"
+        ]
+      ],
+      "tanyaB": [
+        "Peristiwa \"{a}\" disebut…"
+      ],
+      "tanyaA": [
+        "Contoh peristiwa {b} adalah…"
+      ]
+    }
+  ],
+  "jumlahSoal": 15
+}

@@ -1,0 +1,107 @@
+{
+  "judul": "Perasaan yang Halus",
+  "ikon": "🎐",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨nostalgia⁩, ⁨doubt⁩, ⁨admiration⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"perasaan yang halus\" dalam bahasa Inggris",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Inggris"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🎐 Perasaan yang Halus",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": suku kata dipisah tanda \"-\", dan yang ditulis HURUF BESAR diucapkan lebih keras/panjang. é dibaca seperti \"enak\", e seperti \"emas\". th = ujung lidah di antara gigi. Huruf ganda (ii, uu) dibaca panjang."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "nostalgia",
+      "baca": "nos-TÉL-je",
+      "arti": "nostalgia",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "doubt",
+      "baca": "daut",
+      "arti": "keraguan",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "admiration",
+      "baca": "éd-mi-RÉI-syen",
+      "arti": "kekaguman",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "regret",
+      "baca": "ri-GRÉT",
+      "arti": "penyesalan",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "gratitude",
+      "baca": "GRÉ-ti-tyuud",
+      "arti": "rasa syukur",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "shame",
+      "baca": "syéim",
+      "arti": "rasa malu",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "jealousy",
+      "baca": "JÉ-le-si",
+      "arti": "kecemburuan",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "relief",
+      "baca": "ri-LIIF",
+      "arti": "kelegaan",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "despair",
+      "baca": "di-SPÉR",
+      "arti": "keputusasaan",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "humility",
+      "baca": "hyu-MI-le-ti",
+      "arti": "kerendahan hati",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Dengarkan pengucapan lalu tirukan keras-keras."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "c2",
+      "tema": "perasaan-halus",
+      "nama": "Inggris",
+      "lang": "en-US"
+    }
+  ],
+  "jumlahSoal": 8
+}

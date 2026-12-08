@@ -1,0 +1,107 @@
+{
+  "judul": "Anggota Tubuh",
+  "ikon": "🧍",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨der Kopf⁩, ⁨das Auge⁩, ⁨das Ohr⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"anggota tubuh\" dalam bahasa Jerman",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jerman"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🧍 Anggota Tubuh",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": é dibaca seperti \"enak\", e seperti \"emas\". kh = h kasar dari tenggorokan (seperti \"akhir\"). sy = \"sy\" seperti \"syarat\". ü = bibir dibulatkan seperti mau bilang \"u\" tetapi lidah bilang \"i\"; ö = bibir bulat sambil bilang \"e\". Huruf ganda (aa, ii, éé) dibaca panjang. r di akhir kata hampir tidak terdengar."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "der Kopf",
+      "baca": "dér kopf",
+      "arti": "kepala",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "das Auge",
+      "baca": "das auge",
+      "arti": "mata",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "das Ohr",
+      "baca": "das oor",
+      "arti": "telinga",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "die Nase",
+      "baca": "dii naze",
+      "arti": "hidung",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "der Mund",
+      "baca": "dér munt",
+      "arti": "mulut",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "die Hand",
+      "baca": "dii hant",
+      "arti": "tangan",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "der Fuß",
+      "baca": "dér fus",
+      "arti": "kaki",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "das Haar",
+      "baca": "das haar",
+      "arti": "rambut",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "der Zahn",
+      "baca": "dér tsaan",
+      "arti": "gigi",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "der Bauch",
+      "baca": "dér baukh",
+      "arti": "perut",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Kata benda dalam bahasa Jerman selalu diawali huruf kapital."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "tubuh",
+      "nama": "Jerman",
+      "lang": "de-DE"
+    }
+  ],
+  "jumlahSoal": 8
+}

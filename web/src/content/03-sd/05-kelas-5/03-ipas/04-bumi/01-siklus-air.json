@@ -1,0 +1,157 @@
+{
+  "judul": "Siklus Air",
+  "ikon": "🌧️",
+  "menit": 5,
+  "ringkasan": "Air terus berputar: menguap, mengembun menjadi awan, turun sebagai hujan, dan meresap.",
+  "tujuan": [
+    "Mengurutkan tahap siklus air",
+    "Menjelaskan cara menghemat air"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Tahap siklus air",
+      "butir": [
+        "Evaporasi: air laut dan sungai menguap karena panas matahari",
+        "Transpirasi: penguapan air dari tumbuhan",
+        "Kondensasi: uap air mengembun menjadi awan",
+        "Presipitasi: air turun sebagai hujan",
+        "Infiltrasi: air hujan meresap ke dalam tanah"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Uap air berubah menjadi awan disebut…",
+      "pilihan": [
+        "kondensasi",
+        "evaporasi",
+        "presipitasi",
+        "infiltrasi"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Air terus berputar: menguap, mengembun menjadi awan, turun sebagai hujan, dan meresap."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "evaporasi",
+          "penguapan air laut, sungai, dan danau"
+        ],
+        [
+          "transpirasi",
+          "penguapan air dari tumbuhan"
+        ],
+        [
+          "kondensasi",
+          "pengembunan uap air menjadi awan"
+        ],
+        [
+          "presipitasi",
+          "turunnya hujan"
+        ],
+        [
+          "infiltrasi",
+          "meresapnya air ke dalam tanah"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam siklus air, {a} adalah…"
+      ],
+      "tanyaA": [
+        "Dalam siklus air, {b} disebut…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "menghemat dan menjaga air",
+      "benar": [
+        "Menutup kran setelah dipakai.",
+        "Menyiram tanaman dengan air bekas mencuci sayur.",
+        "Membuat lubang biopori.",
+        "Menanam pohon di sekitar rumah.",
+        "Tidak membuang sampah ke sungai."
+      ],
+      "salah": [
+        "Membiarkan kran menetes terus.",
+        "Mandi berjam-jam sambil bermain air.",
+        "Membuang sampah ke sungai.",
+        "Menebang pohon sembarangan.",
+        "Menutup semua tanah halaman dengan semen."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Menutup kran setelah dipakai.",
+          "sikap yang baik"
+        ],
+        [
+          "Menyiram tanaman dengan air bekas mencuci sayur.",
+          "sikap yang baik"
+        ],
+        [
+          "Membuat lubang biopori.",
+          "sikap yang baik"
+        ],
+        [
+          "Menanam pohon di sekitar rumah.",
+          "sikap yang baik"
+        ],
+        [
+          "Tidak membuang sampah ke sungai.",
+          "sikap yang baik"
+        ],
+        [
+          "Membiarkan kran menetes terus.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Mandi berjam-jam sambil bermain air.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Membuang sampah ke sungai.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Menebang pohon sembarangan.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Menutup semua tanah halaman dengan semen.",
+          "sikap yang tidak baik"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" termasuk…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "siklus air",
+      "benar": [
+        "Panas matahari menyebabkan air menguap.",
+        "Awan terbentuk dari uap air yang mengembun.",
+        "Hujan adalah bagian dari siklus air.",
+        "Air hujan sebagian meresap ke dalam tanah.",
+        "Tumbuhan juga menguapkan air melalui daunnya.",
+        "Siklus air terjadi terus-menerus."
+      ],
+      "salah": [
+        "Awan terbentuk dari asap kendaraan saja.",
+        "Air hujan tidak pernah meresap ke tanah.",
+        "Siklus air hanya terjadi sekali setahun.",
+        "Penguapan terjadi karena air membeku.",
+        "Tumbuhan tidak berhubungan dengan siklus air.",
+        "Kondensasi adalah turunnya hujan ke tanah."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

@@ -1,0 +1,103 @@
+{
+  "judul": "Belanja & Tempat",
+  "ikon": "🛒",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨بكم هذا؟⁩, ⁨غال⁩, ⁨رخيص⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"belanja & tempat\" dalam bahasa Arab",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Arab"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🛒 Belanja & Tempat",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "بكم هذا؟",
+      "baca": "bikam hādhā?",
+      "arti": "berapa harganya?",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "غال",
+      "baca": "ghālin",
+      "arti": "mahal",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "رخيص",
+      "baca": "rakhīṣ",
+      "arti": "murah",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "سوق",
+      "baca": "sūq",
+      "arti": "pasar",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "دكان",
+      "baca": "dukkān",
+      "arti": "toko",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "مسجد",
+      "baca": "masjid",
+      "arti": "masjid",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "يمين",
+      "baca": "yamīn",
+      "arti": "kanan",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "يسار",
+      "baca": "yasār",
+      "arti": "kiri",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "أين ...؟",
+      "baca": "ayna ...?",
+      "arti": "di mana ...?",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "نقود",
+      "baca": "nuqūd",
+      "arti": "uang",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Bahasa Arab ditulis dari kanan ke kiri."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a2",
+      "tema": "belanja",
+      "nama": "Arab",
+      "lang": "ar-SA"
+    }
+  ],
+  "jumlahSoal": 8
+}

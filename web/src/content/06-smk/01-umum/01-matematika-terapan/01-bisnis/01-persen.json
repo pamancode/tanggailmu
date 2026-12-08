@@ -1,0 +1,23 @@
+{
+  "menit": 7,
+  "latihan": [],
+  "jumlahSoal": 8,
+  "judul": "Persen & Diskon",
+  "ikon": "🏷️",
+  "ringkasan": "Dipakai di semua jurusan.",
+  "langkah": [
+    {
+      "jenis": "contoh",
+      "judul": "Kenaikan 10% dari Rp200.000",
+      "isi": "Naik = 10/100 × 200.000 = Rp20.000\nHarga baru = Rp220.000"
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "persen"
+    }
+  ],
+  "tujuan": [
+    "Menghitung persen, diskon, dan kenaikan harga"
+  ]
+}

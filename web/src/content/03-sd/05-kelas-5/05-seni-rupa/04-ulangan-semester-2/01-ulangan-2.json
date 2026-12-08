@@ -1,0 +1,146 @@
+{
+  "judul": "Penilaian Akhir Tahun",
+  "ikon": "📝",
+  "menit": 5,
+  "ringkasan": "Soal campuran dari semua bab Seni Rupa semester 2. Kerjakan dengan tenang ya!",
+  "tujuan": [
+    "Mengerjakan soal campuran Seni Rupa semester 2",
+    "Mengetahui bab mana yang perlu diulang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Siap ulangan?",
+      "isi": "Ulangan ini berisi soal dari semua bab Seni Rupa semester 2: Kerajinan Anyaman."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Baca soal pelan-pelan. Kalau ragu, buka lagi bab yang berhubungan, lalu coba ulangi ulangan ini."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "seni-rupa-s2"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "bambu",
+          "bahan alam"
+        ],
+        [
+          "rotan",
+          "bahan alam"
+        ],
+        [
+          "daun pandan",
+          "bahan alam"
+        ],
+        [
+          "janur (daun kelapa muda)",
+          "bahan alam"
+        ],
+        [
+          "mendong",
+          "bahan alam"
+        ],
+        [
+          "kertas warna",
+          "bahan buatan"
+        ],
+        [
+          "tali plastik",
+          "bahan buatan"
+        ],
+        [
+          "pita",
+          "bahan buatan"
+        ]
+      ],
+      "tanyaB": [
+        "Bahan anyaman {a} termasuk…"
+      ],
+      "tanyaA": [
+        "Contoh {b} untuk anyaman adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "lungsin",
+          "bahan anyaman yang dipasang tegak"
+        ],
+        [
+          "pakan",
+          "bahan anyaman yang disisipkan menyilang"
+        ],
+        [
+          "anyaman tunggal",
+          "menyilang satu-satu secara bergantian"
+        ],
+        [
+          "anyaman ganda",
+          "menyilang dua-dua secara bergantian"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam menganyam, {a} adalah…"
+      ],
+      "tanyaA": [
+        "Dalam menganyam, {b} disebut…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "tikar",
+          "pandan atau mendong"
+        ],
+        [
+          "ketupat",
+          "janur"
+        ],
+        [
+          "bakul nasi",
+          "bambu"
+        ],
+        [
+          "kursi anyam",
+          "rotan"
+        ]
+      ],
+      "tanyaB": [
+        "{a} biasanya dianyam dari…"
+      ],
+      "tanyaA": [
+        "Benda yang biasa dianyam dari {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "anyaman",
+      "benar": [
+        "Menganyam adalah menyilangkan bahan secara bergantian.",
+        "Tikar dapat dibuat dari daun pandan.",
+        "Ketupat dianyam dari janur.",
+        "Rotan adalah bahan anyaman dari alam.",
+        "Kertas warna dapat dipakai untuk latihan menganyam.",
+        "Lungsin dipasang tegak, pakan disisipkan menyilang."
+      ],
+      "salah": [
+        "Menganyam adalah melelehkan bahan dengan api.",
+        "Ketupat dianyam dari kawat besi.",
+        "Pakan dipasang tegak dan tidak bergerak.",
+        "Anyaman hanya bisa dibuat dari logam.",
+        "Rotan adalah bahan buatan pabrik plastik.",
+        "Lungsin disisipkan menyilang di antara pakan."
+      ]
+    }
+  ],
+  "jumlahSoal": 15
+}

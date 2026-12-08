@@ -1,0 +1,107 @@
+{
+  "judul": "Makanan & Minuman",
+  "ikon": "🥐",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨le pain⁩, ⁨l'eau⁩, ⁨le café⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"makanan & minuman\" dalam bahasa Prancis",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Prancis"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🥐 Makanan & Minuman",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": ang/ong/eng = bunyi sengau lewat hidung (g hampir tidak terdengar). zh = seperti \"s\" pada kata Inggris \"measure\". ü = bibir dibulatkan sambil bilang \"i\"; ö = bibir bulat sambil bilang \"e\". r diucapkan di tenggorokan, seperti berkumur pelan. é seperti \"enak\", e seperti \"emas\". Huruf terakhir kata Prancis sering tidak dibaca."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le pain",
+      "baca": "le peng",
+      "arti": "roti",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "l'eau",
+      "baca": "lo",
+      "arti": "air",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le café",
+      "baca": "le kafé",
+      "arti": "kopi",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le fromage",
+      "baca": "le fromazh",
+      "arti": "keju",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la viande",
+      "baca": "la vyangd",
+      "arti": "daging",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "manger",
+      "baca": "mangzhé",
+      "arti": "makan",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "boire",
+      "baca": "bwar",
+      "arti": "minum",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "délicieux",
+      "baca": "délisyö",
+      "arti": "enak",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le petit-déjeuner",
+      "baca": "le peti dézhöné",
+      "arti": "sarapan",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "l'addition, s'il vous plaît",
+      "baca": "ladisyong, sil vu plé",
+      "arti": "tagihan, tolong",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Huruf terakhir kata Prancis sering tidak dibaca: \"petit\" dibaca \"peti\"."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a2",
+      "tema": "makanan",
+      "nama": "Prancis",
+      "lang": "fr-FR"
+    }
+  ],
+  "jumlahSoal": 8
+}

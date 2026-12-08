@@ -1,0 +1,134 @@
+{
+  "judul": "Suku Kata ka sa ta",
+  "ikon": "🔤",
+  "menit": 7,
+  "ringkasan": "Suku kata dari huruf k, s, dan t.",
+  "tujuan": [
+    "Membaca suku kata dari huruf k, s, t"
+  ],
+  "langkah": [
+    {
+      "jenis": "suku-kata",
+      "judul": "Suku kata k",
+      "suku": [
+        "ka",
+        "ki",
+        "ku",
+        "ke",
+        "ko"
+      ]
+    },
+    {
+      "jenis": "suku-kata",
+      "judul": "Suku kata s",
+      "suku": [
+        "sa",
+        "si",
+        "su",
+        "se",
+        "so"
+      ]
+    },
+    {
+      "jenis": "suku-kata",
+      "judul": "Suku kata t",
+      "suku": [
+        "ta",
+        "ti",
+        "tu",
+        "te",
+        "to"
+      ]
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Gabungkan!",
+      "isi": "sa + pi = sapi\nku + da = kuda\nto + pi = topi"
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "s + a + p + i dibaca…",
+      "pilihan": [
+        "sapi",
+        "sipa",
+        "pasi",
+        "sopa"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Suku kata dari huruf k, s, dan t."
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "k + u + d + a dibaca…",
+      "pilihan": [
+        "kuda",
+        "duka",
+        "kada",
+        "kudu"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Suku kata dari huruf k, s, dan t."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "dengar-suku",
+      "konsonan": "kst"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "sa + pi",
+          "sapi"
+        ],
+        [
+          "ku + da",
+          "kuda"
+        ],
+        [
+          "to + pi",
+          "topi"
+        ],
+        [
+          "ka + ki",
+          "kaki"
+        ],
+        [
+          "su + su",
+          "susu"
+        ],
+        [
+          "ta + li",
+          "tali"
+        ],
+        [
+          "ki + ta",
+          "kita"
+        ],
+        [
+          "so + to",
+          "soto"
+        ],
+        [
+          "ka + tak",
+          "katak"
+        ],
+        [
+          "ti + kus",
+          "tikus"
+        ]
+      ],
+      "tanyaB": [
+        "{a} dibaca…",
+        "Jika digabung, {a} menjadi kata…"
+      ],
+      "tanyaA": [
+        "Kata \"{b}\" terdiri dari suku kata…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

@@ -1,0 +1,107 @@
+{
+  "judul": "Kata Kerja Dasar",
+  "ikon": "🏃",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨to eat⁩, ⁨to drink⁩, ⁨to sleep⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"kata kerja dasar\" dalam bahasa Inggris",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Inggris"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🏃 Kata Kerja Dasar",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": suku kata dipisah tanda \"-\", dan yang ditulis HURUF BESAR diucapkan lebih keras/panjang. é dibaca seperti \"enak\", e seperti \"emas\". th = ujung lidah di antara gigi. Huruf ganda (ii, uu) dibaca panjang."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "to eat",
+      "baca": "tu iit",
+      "arti": "makan",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "to drink",
+      "baca": "tu dringk",
+      "arti": "minum",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "to sleep",
+      "baca": "tu sliip",
+      "arti": "tidur",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "to go",
+      "baca": "tu gou",
+      "arti": "pergi",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "to come",
+      "baca": "tu kam",
+      "arti": "datang",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "to see",
+      "baca": "tu sii",
+      "arti": "melihat",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "to hear",
+      "baca": "tu hir",
+      "arti": "mendengar",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "to speak",
+      "baca": "tu spiik",
+      "arti": "berbicara",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "to read",
+      "baca": "tu riid",
+      "arti": "membaca",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "to write",
+      "baca": "tu rait",
+      "arti": "menulis",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Pakai kata baru dalam kalimatmu sendiri hari ini juga."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "kerja-dasar",
+      "nama": "Inggris",
+      "lang": "en-US"
+    }
+  ],
+  "jumlahSoal": 8
+}

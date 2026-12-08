@@ -1,0 +1,128 @@
+{
+  "menit": 7,
+  "latihan": [],
+  "jumlahSoal": 10,
+  "judul": "Sel dan Organelnya",
+  "ikon": "🔬",
+  "ringkasan": "Unit terkecil kehidupan.",
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Organel penting",
+      "butir": [
+        "Nukleus: pusat pengatur sel, berisi DNA",
+        "Mitokondria: penghasil energi",
+        "Ribosom: tempat sintesis protein",
+        "Kloroplas (tumbuhan): tempat fotosintesis"
+      ]
+    },
+    {
+      "jenis": "teks",
+      "isi": "Sel hewan tidak punya dinding sel dan kloroplas; sel tumbuhan punya keduanya."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "sel"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "retikulum endoplasma kasar",
+          "mengangkut protein yang dibuat ribosom"
+        ],
+        [
+          "badan Golgi",
+          "mengemas dan menyekresikan zat"
+        ],
+        [
+          "lisosom",
+          "mencerna zat dan organel rusak dengan enzim"
+        ],
+        [
+          "mitokondria",
+          "respirasi seluler penghasil ATP"
+        ],
+        [
+          "ribosom",
+          "sintesis protein"
+        ],
+        [
+          "nukleus",
+          "menyimpan materi genetik dan mengatur kegiatan sel"
+        ],
+        [
+          "kloroplas",
+          "fotosintesis"
+        ],
+        [
+          "sentriol",
+          "membantu pembelahan sel hewan"
+        ]
+      ],
+      "tanyaB": [
+        "Fungsi {a} adalah…"
+      ],
+      "tanyaA": [
+        "Organel yang berfungsi {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "difusi",
+          "perpindahan zat dari konsentrasi tinggi ke rendah tanpa energi"
+        ],
+        [
+          "osmosis",
+          "perpindahan air melalui membran semipermeabel"
+        ],
+        [
+          "transpor aktif",
+          "perpindahan zat melawan gradien konsentrasi dengan energi ATP"
+        ],
+        [
+          "endositosis",
+          "pemasukan zat besar ke dalam sel dengan membentuk vesikel"
+        ],
+        [
+          "eksositosis",
+          "pengeluaran zat dari sel melalui vesikel"
+        ]
+      ],
+      "tanyaB": [
+        "{a} adalah…"
+      ],
+      "tanyaA": [
+        "Proses {b} disebut…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "sel",
+      "benar": [
+        "Sel prokariotik tidak memiliki membran inti.",
+        "Bakteri termasuk sel prokariotik.",
+        "Sel eukariotik memiliki membran inti.",
+        "Mitokondria memiliki DNA sendiri.",
+        "Membran sel bersifat selektif permeabel.",
+        "Mitosis menghasilkan dua sel anak identik."
+      ],
+      "salah": [
+        "Bakteri memiliki membran inti.",
+        "Sel prokariotik memiliki mitokondria seperti sel hewan.",
+        "Mitosis menghasilkan empat sel anak haploid.",
+        "Membran sel bisa dilewati semua zat dengan bebas.",
+        "Ribosom hanya ada pada sel tumbuhan.",
+        "Lisosom berfungsi untuk fotosintesis."
+      ]
+    }
+  ],
+  "tujuan": [
+    "Menyebut fungsi organel sel",
+    "Membedakan sel hewan dan tumbuhan"
+  ]
+}

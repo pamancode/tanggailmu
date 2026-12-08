@@ -1,0 +1,80 @@
+{
+  "judul": "Lebih Banyak, Lebih Sedikit, dan Urutan",
+  "ikon": "⚖️",
+  "menit": 7,
+  "ringkasan": "Membandingkan dua kelompok benda dan mengurutkan bilangan.",
+  "tujuan": [
+    "Membandingkan banyak benda",
+    "Mengurutkan bilangan 1–10 dari kecil ke besar"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Membandingkan",
+      "isi": "Kelompok yang bendanya lebih banyak punya bilangan lebih besar."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "🍎🍎🍎 (3) lebih banyak dari 🍎🍎 (2)\nJadi 3 lebih besar dari 2."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Urutan",
+      "isi": "1, 2, 3, 4, 5, 6, 7, 8, 9, 10"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Bilangan sesudah 7 adalah 8. Bilangan sebelum 7 adalah 6."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Bilangan sesudah 5 adalah…",
+      "pilihan": [
+        "6",
+        "4",
+        "7",
+        "3"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Membandingkan dua kelompok benda dan mengurutkan bilangan."
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Bilangan sebelum 9 adalah…",
+      "pilihan": [
+        "8",
+        "10",
+        "7",
+        "6"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Membandingkan dua kelompok benda dan mengurutkan bilangan."
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Mana yang lebih besar?",
+      "pilihan": [
+        "8",
+        "3",
+        "5",
+        "1"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Membandingkan dua kelompok benda dan mengurutkan bilangan."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "bandingkan",
+      "maks": 10
+    },
+    {
+      "jenis": "urutan",
+      "maks": 10
+    }
+  ],
+  "jumlahSoal": 6
+}

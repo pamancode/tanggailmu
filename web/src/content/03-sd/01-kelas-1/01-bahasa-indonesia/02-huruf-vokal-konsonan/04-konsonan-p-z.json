@@ -1,0 +1,101 @@
+{
+  "judul": "Huruf P sampai Z",
+  "ikon": "🔡",
+  "menit": 12,
+  "ringkasan": "Huruf p, q, r, s, t, v, w, x, y, z dan bunyinya.",
+  "tujuan": [
+    "Mengenal bentuk dan bunyi huruf p sampai z",
+    "Menyebutkan huruf A sampai Z berurutan"
+  ],
+  "langkah": [
+    {
+      "jenis": "kartu-huruf",
+      "huruf": "P",
+      "gambar": "🍌",
+      "kata": "Pisang"
+    },
+    {
+      "jenis": "kartu-huruf",
+      "huruf": "R",
+      "gambar": "🏠",
+      "kata": "Rumah"
+    },
+    {
+      "jenis": "kartu-huruf",
+      "huruf": "S",
+      "gambar": "🐄",
+      "kata": "Sapi"
+    },
+    {
+      "jenis": "kartu-huruf",
+      "huruf": "T",
+      "gambar": "🎩",
+      "kata": "Topi"
+    },
+    {
+      "jenis": "kartu-huruf",
+      "huruf": "W",
+      "gambar": "🥕",
+      "kata": "Wortel"
+    },
+    {
+      "jenis": "kartu-huruf",
+      "huruf": "Y",
+      "gambar": "🪀",
+      "kata": "Yoyo"
+    },
+    {
+      "jenis": "kartu-huruf",
+      "huruf": "Z",
+      "gambar": "🦓",
+      "kata": "Zebra"
+    },
+    {
+      "jenis": "teks",
+      "isi": "Sekarang kamu sudah kenal 26 huruf, dari A sampai Z. Hebat!"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Nyanyikan lagu A-B-C sambil menunjuk hurufnya."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "dengar-pilih",
+      "suara": "Mana huruf S?",
+      "pilihan": [
+        "Z",
+        "S",
+        "C"
+      ],
+      "jawaban": 1
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Huruf alfabet ada…",
+      "pilihan": [
+        "26",
+        "5",
+        "10",
+        "20"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Huruf p, q, r, s, t, v, w, x, y, z dan bunyinya."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "dengar-huruf",
+      "huruf": "PRSTWYZ"
+    },
+    {
+      "jenis": "huruf-awal",
+      "huruf": "PRSTWZ"
+    },
+    {
+      "jenis": "dengar-huruf",
+      "huruf": "ABCDEFGHIJKLMNOPRSTUWZ"
+    }
+  ],
+  "jumlahSoal": 6
+}

@@ -1,0 +1,155 @@
+{
+  "judul": "Mencegah Penyakit Menular",
+  "ikon": "🦠",
+  "menit": 5,
+  "ringkasan": "Penyakit seperti flu, diare, dan demam berdarah bisa dicegah dengan hidup bersih.",
+  "tujuan": [
+    "Menyebutkan cara penularan dan pencegahan penyakit"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Penyakit dan penularannya",
+      "butir": [
+        "Flu/batuk: lewat percikan bersin dan batuk",
+        "Diare: lewat makanan dan minuman kotor",
+        "Demam berdarah: lewat gigitan nyamuk Aedes aegypti",
+        "Cacingan: lewat tangan dan kaki yang kotor"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "3M Plus (demam berdarah)",
+      "butir": [
+        "Menguras tempat penampungan air",
+        "Menutup tempat penampungan air",
+        "Mendaur ulang barang bekas",
+        "Plus: memakai losion antinyamuk, menanam tanaman pengusir nyamuk"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Demam berdarah ditularkan oleh…",
+      "pilihan": [
+        "nyamuk Aedes aegypti",
+        "lalat",
+        "kucing",
+        "air hujan"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Penyakit seperti flu, diare, dan demam berdarah bisa dicegah dengan hidup bersih."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "flu",
+          "percikan bersin dan batuk"
+        ],
+        [
+          "diare",
+          "makanan dan minuman yang kotor"
+        ],
+        [
+          "demam berdarah",
+          "gigitan nyamuk Aedes aegypti"
+        ],
+        [
+          "cacingan",
+          "tangan dan kaki yang kotor"
+        ],
+        [
+          "malaria",
+          "gigitan nyamuk Anopheles"
+        ]
+      ],
+      "tanyaB": [
+        "Penyakit {a} menular melalui…"
+      ],
+      "tanyaA": [
+        "Penyakit yang menular melalui {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "mencegah penyakit",
+      "benar": [
+        "Menutup mulut dengan lengan saat batuk.",
+        "Mencuci tangan dengan sabun.",
+        "Menguras bak mandi seminggu sekali.",
+        "Memakai alas kaki saat bermain di tanah.",
+        "Minum air yang sudah dimasak.",
+        "Memotong kuku secara rutin."
+      ],
+      "salah": [
+        "Batuk tanpa menutup mulut.",
+        "Jajan makanan yang dihinggapi lalat.",
+        "Membiarkan genangan air di kaleng bekas.",
+        "Bermain di tanah tanpa alas kaki lalu makan tanpa cuci tangan.",
+        "Minum air mentah dari sungai.",
+        "Membiarkan kuku panjang dan kotor."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Menutup mulut dengan lengan saat batuk.",
+          "sikap yang baik"
+        ],
+        [
+          "Mencuci tangan dengan sabun.",
+          "sikap yang baik"
+        ],
+        [
+          "Menguras bak mandi seminggu sekali.",
+          "sikap yang baik"
+        ],
+        [
+          "Memakai alas kaki saat bermain di tanah.",
+          "sikap yang baik"
+        ],
+        [
+          "Minum air yang sudah dimasak.",
+          "sikap yang baik"
+        ],
+        [
+          "Memotong kuku secara rutin.",
+          "sikap yang baik"
+        ],
+        [
+          "Batuk tanpa menutup mulut.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Jajan makanan yang dihinggapi lalat.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Membiarkan genangan air di kaleng bekas.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Bermain di tanah tanpa alas kaki lalu makan tanpa cuci tangan.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Minum air mentah dari sungai.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Membiarkan kuku panjang dan kotor.",
+          "sikap yang tidak baik"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" termasuk…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

@@ -1,0 +1,199 @@
+{
+  "judul": "Penilaian Akhir Tahun",
+  "ikon": "📝",
+  "menit": 5,
+  "ringkasan": "Soal campuran dari semua bab Bahasa Inggris semester 2. Kerjakan dengan tenang ya!",
+  "tujuan": [
+    "Mengerjakan soal campuran Bahasa Inggris semester 2",
+    "Mengetahui bab mana yang perlu diulang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Siap ulangan?",
+      "isi": "Ulangan ini berisi soal dari semua bab Bahasa Inggris semester 2: Places and Positions."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Baca soal pelan-pelan. Kalau ragu, buka lagi bab yang berhubungan, lalu coba ulangi ulangan ini."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "bahasa-inggris-s2"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "hospital",
+          "rumah sakit"
+        ],
+        [
+          "school",
+          "sekolah"
+        ],
+        [
+          "market",
+          "pasar"
+        ],
+        [
+          "library",
+          "perpustakaan"
+        ],
+        [
+          "mosque",
+          "masjid"
+        ],
+        [
+          "church",
+          "gereja"
+        ],
+        [
+          "bank",
+          "bank"
+        ],
+        [
+          "post office",
+          "kantor pos"
+        ],
+        [
+          "police station",
+          "kantor polisi"
+        ],
+        [
+          "park",
+          "taman"
+        ],
+        [
+          "restaurant",
+          "restoran"
+        ],
+        [
+          "zoo",
+          "kebun binatang"
+        ]
+      ],
+      "tanyaB": [
+        "Arti \"{a}\" adalah…",
+        "\"{a}\" dalam bahasa Indonesia adalah…"
+      ],
+      "tanyaA": [
+        "Bahasa Inggris dari \"{b}\" adalah…"
+      ],
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "borrow books",
+          "library"
+        ],
+        [
+          "buy vegetables",
+          "market"
+        ],
+        [
+          "see a doctor",
+          "hospital"
+        ],
+        [
+          "see animals",
+          "zoo"
+        ],
+        [
+          "send a letter",
+          "post office"
+        ],
+        [
+          "save money",
+          "bank"
+        ]
+      ],
+      "tanyaB": [
+        "We go to the … to {a}."
+      ],
+      "tanyaA": [
+        "We go to the {b} to…"
+      ],
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "in",
+          "di dalam"
+        ],
+        [
+          "on",
+          "di atas (menempel)"
+        ],
+        [
+          "under",
+          "di bawah"
+        ],
+        [
+          "next to",
+          "di samping"
+        ],
+        [
+          "behind",
+          "di belakang"
+        ],
+        [
+          "in front of",
+          "di depan"
+        ]
+      ],
+      "tanyaB": [
+        "Arti \"{a}\" adalah…",
+        "\"{a}\" dalam bahasa Indonesia adalah…"
+      ],
+      "tanyaA": [
+        "Bahasa Inggris dari \"{b}\" adalah…"
+      ],
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "The cat is under the table.",
+          "Kucing itu di bawah meja."
+        ],
+        [
+          "The book is on the desk.",
+          "Buku itu di atas meja."
+        ],
+        [
+          "The ball is in the box.",
+          "Bola itu di dalam kotak."
+        ],
+        [
+          "The bag is behind the door.",
+          "Tas itu di belakang pintu."
+        ],
+        [
+          "The bike is next to the tree.",
+          "Sepeda itu di samping pohon."
+        ],
+        [
+          "The car is in front of the house.",
+          "Mobil itu di depan rumah."
+        ]
+      ],
+      "tanyaB": [
+        "Arti \"{a}\" adalah…"
+      ],
+      "tanyaA": [
+        "Bahasa Inggris dari \"{b}\" adalah…"
+      ],
+      "tanpaSuara": true
+    }
+  ],
+  "jumlahSoal": 15
+}

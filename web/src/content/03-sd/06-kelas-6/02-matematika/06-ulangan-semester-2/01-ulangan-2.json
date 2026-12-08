@@ -1,0 +1,186 @@
+{
+  "judul": "Penilaian Akhir Tahun",
+  "ikon": "📝",
+  "menit": 5,
+  "ringkasan": "Soal campuran dari semua bab Matematika semester 2. Kerjakan dengan tenang ya!",
+  "tujuan": [
+    "Mengerjakan soal campuran Matematika semester 2",
+    "Mengetahui bab mana yang perlu diulang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Siap ulangan?",
+      "isi": "Ulangan ini berisi soal dari semua bab Matematika semester 2: Volume dan Luas Permukaan, Statistika."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Baca soal pelan-pelan. Kalau ragu, buka lagi bab yang berhubungan, lalu coba ulangi ulangan ini."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "matematika-s2"
+    },
+    {
+      "jenis": "terapan",
+      "mode": [
+        "tabung",
+        "prisma",
+        "volume"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "volume kubus",
+          "s × s × s"
+        ],
+        [
+          "volume balok",
+          "p × l × t"
+        ],
+        [
+          "volume prisma",
+          "luas alas × tinggi"
+        ],
+        [
+          "volume tabung",
+          "π × r × r × t"
+        ],
+        [
+          "luas lingkaran",
+          "π × r × r"
+        ],
+        [
+          "keliling lingkaran",
+          "2 × π × r"
+        ]
+      ],
+      "tanyaB": [
+        "Rumus {a} adalah…"
+      ],
+      "tanyaA": [
+        "Rumus {b} dipakai untuk menghitung…"
+      ]
+    },
+    {
+      "jenis": "terapan",
+      "mode": [
+        "luas-permukaan"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "luas permukaan",
+      "benar": [
+        "Luas permukaan kubus = 6 × s × s.",
+        "Kubus memiliki 6 sisi berbentuk persegi.",
+        "Balok memiliki 3 pasang sisi yang sama besar.",
+        "Satuan luas permukaan adalah satuan persegi, misalnya cm².",
+        "Luas permukaan adalah jumlah luas semua sisi."
+      ],
+      "salah": [
+        "Luas permukaan kubus = s × s × s.",
+        "Satuan luas permukaan adalah cm³.",
+        "Kubus memiliki 8 sisi.",
+        "Balok memiliki 12 sisi.",
+        "Luas permukaan sama dengan volume."
+      ]
+    },
+    {
+      "jenis": "statistik"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "rata-rata (mean)",
+          "jumlah semua data dibagi banyak data"
+        ],
+        [
+          "median",
+          "nilai tengah setelah data diurutkan"
+        ],
+        [
+          "modus",
+          "data yang paling sering muncul"
+        ],
+        [
+          "jangkauan",
+          "data terbesar dikurangi data terkecil"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam statistika, {a} adalah…"
+      ],
+      "tanyaA": [
+        "Dalam statistika, {b} disebut…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "2, 3, 3, 5, 7",
+          "3"
+        ],
+        [
+          "1, 4, 6, 8, 9",
+          "6"
+        ],
+        [
+          "5, 7, 9",
+          "7"
+        ],
+        [
+          "10, 12, 15, 20, 30",
+          "15"
+        ],
+        [
+          "8, 2, 5",
+          "5"
+        ],
+        [
+          "9, 1, 4, 7, 3",
+          "4"
+        ]
+      ],
+      "tanyaB": [
+        "Median dari data {a} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "4, 4, 6, 8, 8, 8",
+          "8"
+        ],
+        [
+          "2, 9, 9, 3",
+          "9"
+        ],
+        [
+          "5, 5, 1, 2",
+          "5"
+        ],
+        [
+          "7, 3, 3, 3, 7",
+          "3"
+        ],
+        [
+          "1, 6, 6, 2, 6",
+          "6"
+        ]
+      ],
+      "tanyaB": [
+        "Modus dari data {a} adalah…"
+      ]
+    }
+  ],
+  "jumlahSoal": 15
+}

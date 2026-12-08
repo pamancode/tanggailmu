@@ -1,0 +1,142 @@
+{
+  "judul": "Aturan di Sekolah",
+  "ikon": "🏫",
+  "menit": 5,
+  "ringkasan": "Aturan sekolah membuat kegiatan belajar tertib dan nyaman.",
+  "tujuan": [
+    "Menyebutkan contoh aturan sekolah",
+    "Mempraktikkan sikap tertib di kelas"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Contoh aturan sekolah",
+      "butir": [
+        "Datang tepat waktu",
+        "Memakai seragam yang rapi",
+        "Mengangkat tangan sebelum bertanya",
+        "Membuang sampah di tempat sampah",
+        "Antre dengan tertib"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "Mematuhi aturan bukan karena takut dihukum, tetapi karena kita ingin semua nyaman."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Sebelum bertanya kepada guru di kelas, sebaiknya kita…",
+      "pilihan": [
+        "mengangkat tangan",
+        "berteriak",
+        "berlari ke depan",
+        "diam saja selamanya"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Aturan sekolah membuat kegiatan belajar tertib dan nyaman."
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Membuang sampah yang benar adalah…",
+      "pilihan": [
+        "di tempat sampah",
+        "di laci meja",
+        "di lantai kelas",
+        "di halaman"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Aturan sekolah membuat kegiatan belajar tertib dan nyaman."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "pernyataan",
+      "topik": "aturan di sekolah",
+      "benar": [
+        "Datang tepat waktu.",
+        "Memakai seragam rapi.",
+        "Mengangkat tangan sebelum bertanya.",
+        "Antre saat membeli jajan.",
+        "Membuang sampah di tempat sampah.",
+        "Mendengarkan guru menjelaskan.",
+        "Ikut piket kelas."
+      ],
+      "salah": [
+        "Mencontek saat ulangan.",
+        "Berlari-lari di dalam kelas.",
+        "Mencoret meja kelas.",
+        "Menyerobot antrean.",
+        "Berbicara saat guru menjelaskan.",
+        "Bolos sekolah.",
+        "Membuang sampah ke laci."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Datang tepat waktu.",
+          "sikap yang baik"
+        ],
+        [
+          "Memakai seragam rapi.",
+          "sikap yang baik"
+        ],
+        [
+          "Mengangkat tangan sebelum bertanya.",
+          "sikap yang baik"
+        ],
+        [
+          "Antre saat membeli jajan.",
+          "sikap yang baik"
+        ],
+        [
+          "Membuang sampah di tempat sampah.",
+          "sikap yang baik"
+        ],
+        [
+          "Mendengarkan guru menjelaskan.",
+          "sikap yang baik"
+        ],
+        [
+          "Ikut piket kelas.",
+          "sikap yang baik"
+        ],
+        [
+          "Mencontek saat ulangan.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Berlari-lari di dalam kelas.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Mencoret meja kelas.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Menyerobot antrean.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Berbicara saat guru menjelaskan.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Bolos sekolah.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Membuang sampah ke laci.",
+          "sikap yang tidak baik"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" termasuk…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

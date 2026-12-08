@@ -1,0 +1,103 @@
+{
+  "judul": "Sekolah & Alat Tulis",
+  "ikon": "🎒",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨本⁩, ⁨ペン⁩, ⁨鉛筆⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"sekolah & alat tulis\" dalam bahasa Jepang",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jepang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🎒 Sekolah & Alat Tulis",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "本",
+      "baca": "hon",
+      "arti": "buku",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ペン",
+      "baca": "pen",
+      "arti": "pena",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "鉛筆",
+      "baca": "enpitsu",
+      "arti": "pensil",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "かばん",
+      "baca": "kaban",
+      "arti": "tas",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "学校",
+      "baca": "gakkō",
+      "arti": "sekolah",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "教室",
+      "baca": "kyōshitsu",
+      "arti": "ruang kelas",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "消しゴム",
+      "baca": "keshigomu",
+      "arti": "penghapus",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "授業",
+      "baca": "jugyō",
+      "arti": "pelajaran",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "宿題",
+      "baca": "shukudai",
+      "arti": "pekerjaan rumah (PR)",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "紙",
+      "baca": "kami",
+      "arti": "kertas",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Kuasai hiragana dulu (46 huruf), lalu katakana, baru kanji."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "sekolah",
+      "nama": "Jepang",
+      "lang": "ja-JP"
+    }
+  ],
+  "jumlahSoal": 8
+}

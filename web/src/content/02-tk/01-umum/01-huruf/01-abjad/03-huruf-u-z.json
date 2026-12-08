@@ -1,0 +1,67 @@
+{
+  "menit": 5,
+  "latihan": [],
+  "jumlahSoal": 6,
+  "judul": "Huruf U sampai Z",
+  "ikon": "🔡",
+  "ringkasan": "Huruf terakhir dan dengar kata.",
+  "langkah": [
+    {
+      "jenis": "teks",
+      "isi": "Tinggal sedikit lagi, semangat!"
+    },
+    {
+      "jenis": "kartu-huruf",
+      "huruf": "U",
+      "gambar": "🐍",
+      "kata": "Ular"
+    },
+    {
+      "jenis": "kartu-huruf",
+      "huruf": "V",
+      "gambar": "🎻",
+      "kata": "Viola"
+    },
+    {
+      "jenis": "kartu-huruf",
+      "huruf": "W",
+      "gambar": "🥕",
+      "kata": "Wortel"
+    },
+    {
+      "jenis": "kartu-huruf",
+      "huruf": "X",
+      "gambar": "🎹",
+      "kata": "Xilofon"
+    },
+    {
+      "jenis": "kartu-huruf",
+      "huruf": "Y",
+      "gambar": "🪀",
+      "kata": "Yoyo"
+    },
+    {
+      "jenis": "kartu-huruf",
+      "huruf": "Z",
+      "gambar": "🦓",
+      "kata": "Zebra"
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "dengar-huruf",
+      "huruf": "UVWXYZ"
+    },
+    {
+      "jenis": "dengar-huruf",
+      "huruf": "ABCDEFGHIJKLMNOPRSTUWYZ"
+    },
+    {
+      "jenis": "dengar-gambar"
+    }
+  ],
+  "tujuan": [
+    "Mengenali huruf U sampai Z",
+    "Mengenali semua huruf A–Z"
+  ]
+}

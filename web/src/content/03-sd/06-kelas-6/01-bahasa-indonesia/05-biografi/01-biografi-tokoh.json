@@ -1,0 +1,158 @@
+{
+  "judul": "Biografi Tokoh Pahlawan",
+  "ikon": "🦸",
+  "menit": 6,
+  "ringkasan": "Biografi adalah riwayat hidup seseorang yang ditulis orang lain.",
+  "tujuan": [
+    "Menyebutkan struktur biografi",
+    "Menemukan informasi penting dari biografi tokoh"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Struktur biografi",
+      "butir": [
+        "Orientasi: pengenalan tokoh (nama, kelahiran)",
+        "Peristiwa penting: perjalanan hidup dan karya",
+        "Reorientasi: penutup atau penilaian penulis"
+      ]
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh singkat",
+      "isi": "Raden Ajeng Kartini lahir di Jepara pada 21 April 1879. Ia memperjuangkan pendidikan bagi perempuan. Surat-suratnya dibukukan dengan judul \"Habis Gelap Terbitlah Terang\". Hari lahirnya diperingati sebagai Hari Kartini."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Biografi ditulis orang lain; autobiografi ditulis oleh tokoh itu sendiri."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Riwayat hidup yang ditulis oleh tokoh itu sendiri disebut…",
+      "pilihan": [
+        "autobiografi",
+        "biografi",
+        "dongeng",
+        "iklan"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Biografi adalah riwayat hidup seseorang yang ditulis orang lain."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "R.A. Kartini",
+          "memperjuangkan pendidikan bagi perempuan"
+        ],
+        [
+          "Ki Hajar Dewantara",
+          "mendirikan Taman Siswa dan disebut Bapak Pendidikan Nasional"
+        ],
+        [
+          "Cut Nyak Dhien",
+          "memimpin perlawanan rakyat Aceh melawan Belanda"
+        ],
+        [
+          "Pangeran Diponegoro",
+          "memimpin Perang Jawa (1825–1830)"
+        ],
+        [
+          "Bung Tomo",
+          "membakar semangat arek-arek Surabaya pada pertempuran 10 November 1945"
+        ],
+        [
+          "Dewi Sartika",
+          "mendirikan sekolah perempuan di Bandung"
+        ]
+      ],
+      "tanyaB": [
+        "Tokoh {a} dikenal karena…"
+      ],
+      "tanyaA": [
+        "Tokoh yang dikenal karena {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Hari Kartini",
+          "21 April"
+        ],
+        [
+          "Hari Pendidikan Nasional",
+          "2 Mei"
+        ],
+        [
+          "Hari Pahlawan",
+          "10 November"
+        ],
+        [
+          "Hari Sumpah Pemuda",
+          "28 Oktober"
+        ],
+        [
+          "Hari Kebangkitan Nasional",
+          "20 Mei"
+        ],
+        [
+          "Hari Ibu",
+          "22 Desember"
+        ]
+      ],
+      "tanyaB": [
+        "{a} diperingati setiap tanggal…"
+      ],
+      "tanyaA": [
+        "Hari besar yang diperingati setiap tanggal {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "orientasi",
+          "pengenalan tokoh"
+        ],
+        [
+          "peristiwa penting",
+          "perjalanan hidup dan karya tokoh"
+        ],
+        [
+          "reorientasi",
+          "penutup atau penilaian penulis tentang tokoh"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam biografi, {a} berisi…"
+      ],
+      "tanyaA": [
+        "Bagian biografi yang berisi {b} disebut…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "biografi",
+      "benar": [
+        "Biografi berisi riwayat hidup seseorang.",
+        "Biografi ditulis berdasarkan fakta.",
+        "Autobiografi ditulis oleh tokoh itu sendiri.",
+        "Biografi dapat memberi teladan bagi pembaca.",
+        "R.A. Kartini lahir di Jepara."
+      ],
+      "salah": [
+        "Biografi berisi cerita khayalan.",
+        "Autobiografi ditulis oleh orang lain.",
+        "Biografi tidak boleh memuat tanggal lahir tokoh.",
+        "R.A. Kartini lahir di Aceh.",
+        "Ki Hajar Dewantara dikenal sebagai Bapak Koperasi."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

@@ -1,0 +1,103 @@
+{
+  "judul": "Kata Kerja Tingkat Lanjut",
+  "ikon": "🧠",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨고려하다⁩, ⁨강조하다⁩, ⁨제안하다⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"kata kerja tingkat lanjut\" dalam bahasa Korea",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Korea"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🧠 Kata Kerja Tingkat Lanjut",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "고려하다",
+      "baca": "goryeohada",
+      "arti": "mempertimbangkan",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "강조하다",
+      "baca": "gangjohada",
+      "arti": "menekankan",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "제안하다",
+      "baca": "jeanhada",
+      "arti": "mengusulkan",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "달성하다",
+      "baca": "dalseonghada",
+      "arti": "mencapai",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "극복하다",
+      "baca": "geukbokhada",
+      "arti": "mengatasi",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "지지하다",
+      "baca": "jijihada",
+      "arti": "mendukung",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "거절하다",
+      "baca": "geojeolhada",
+      "arti": "menolak",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "비교하다",
+      "baca": "bigyohada",
+      "arti": "membandingkan",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "개발하다",
+      "baca": "gaebalhada",
+      "arti": "mengembangkan",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "영향을 미치다",
+      "baca": "yeonghyangeul michida",
+      "arti": "memengaruhi",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Hangeul bisa dikuasai dalam beberapa hari: 14 konsonan dan 10 vokal dasar."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "c1",
+      "tema": "kerja-lanjut",
+      "nama": "Korea",
+      "lang": "ko-KR"
+    }
+  ],
+  "jumlahSoal": 8
+}

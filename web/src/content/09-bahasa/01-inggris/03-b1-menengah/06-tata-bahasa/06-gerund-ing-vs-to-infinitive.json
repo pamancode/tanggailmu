@@ -1,0 +1,68 @@
+{
+  "judul": "Gerund (-ing) vs to + infinitive",
+  "ikon": "🧩",
+  "menit": 9,
+  "ringkasan": "Sebagian kata kerja diikuti -ing (enjoy, finish, avoid, mind), sebagian diiku…",
+  "tujuan": [
+    "Memahami: Gerund (-ing) vs to + infinitive",
+    "Menjawab 3 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Sebagian kata kerja diikuti -ing (enjoy, finish, avoid, mind), sebagian diikuti to + verb (want, decide, hope, plan)."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "I enjoy reading.\nShe decided to leave.\nThey finished eating."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "I enjoy ___ to music.",
+      "pilihan": [
+        "listening",
+        "to listen",
+        "listen",
+        "listened"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Sebagian kata kerja diikuti -ing (enjoy, finish, avoid, mind), sebagian diikuti to + verb (want, decide, hope, plan).",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "We decided ___ a new car.",
+      "pilihan": [
+        "to buy",
+        "buying",
+        "buy",
+        "bought"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Sebagian kata kerja diikuti -ing (enjoy, finish, avoid, mind), sebagian diikuti to + verb (want, decide, hope, plan).",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Would you mind ___ the door?",
+      "pilihan": [
+        "opening",
+        "to open",
+        "open",
+        "opened"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Sebagian kata kerja diikuti -ing (enjoy, finish, avoid, mind), sebagian diikuti to + verb (want, decide, hope, plan).",
+      "tanpaSuara": true
+    }
+  ]
+}

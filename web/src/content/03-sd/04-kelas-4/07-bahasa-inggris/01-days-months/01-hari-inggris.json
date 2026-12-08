@@ -1,0 +1,169 @@
+{
+  "judul": "Days of the Week",
+  "ikon": "📅",
+  "menit": 12,
+  "ringkasan": "Nama-nama hari dalam bahasa Inggris.",
+  "tujuan": [
+    "Menyebutkan nama hari dalam bahasa Inggris"
+  ],
+  "langkah": [
+    {
+      "jenis": "frasa",
+      "asing": "Monday",
+      "baca": "MAN-déi",
+      "arti": "Senin",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "Tuesday",
+      "baca": "TYUUZ-déi",
+      "arti": "Selasa",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "Wednesday",
+      "baca": "WÉNZ-déi",
+      "arti": "Rabu",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "Thursday",
+      "baca": "THERZ-déi",
+      "arti": "Kamis",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "Friday",
+      "baca": "FRAI-déi",
+      "arti": "Jumat",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "Saturday",
+      "baca": "SÉ-ter-déi",
+      "arti": "Sabtu",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "Sunday",
+      "baca": "SAN-déi",
+      "arti": "Minggu",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "Today is Monday.",
+      "baca": "tu-DÉI iz MAN-déi",
+      "arti": "Hari ini hari Senin.",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Nama hari dalam bahasa Inggris selalu diawali huruf kapital."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Wednesday\" artinya…",
+      "pilihan": [
+        "Rabu",
+        "Selasa",
+        "Kamis",
+        "Senin"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Nama-nama hari dalam bahasa Inggris."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Monday",
+          "Senin"
+        ],
+        [
+          "Tuesday",
+          "Selasa"
+        ],
+        [
+          "Wednesday",
+          "Rabu"
+        ],
+        [
+          "Thursday",
+          "Kamis"
+        ],
+        [
+          "Friday",
+          "Jumat"
+        ],
+        [
+          "Saturday",
+          "Sabtu"
+        ],
+        [
+          "Sunday",
+          "Minggu"
+        ]
+      ],
+      "tanyaB": [
+        "Arti kata \"{a}\" adalah…",
+        "\"{a}\" dalam bahasa Indonesia adalah…"
+      ],
+      "tanyaA": [
+        "Bahasa Inggris dari \"{b}\" adalah…"
+      ],
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Monday",
+          "Tuesday"
+        ],
+        [
+          "Tuesday",
+          "Wednesday"
+        ],
+        [
+          "Wednesday",
+          "Thursday"
+        ],
+        [
+          "Thursday",
+          "Friday"
+        ],
+        [
+          "Friday",
+          "Saturday"
+        ],
+        [
+          "Saturday",
+          "Sunday"
+        ],
+        [
+          "Sunday",
+          "Monday"
+        ]
+      ],
+      "tanyaB": [
+        "The day after {a} is…"
+      ],
+      "tanyaA": [
+        "The day before {b} is…"
+      ],
+      "tanpaSuara": true
+    }
+  ],
+  "jumlahSoal": 6
+}

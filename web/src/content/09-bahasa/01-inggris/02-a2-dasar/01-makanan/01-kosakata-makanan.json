@@ -1,0 +1,107 @@
+{
+  "judul": "Makanan & Minuman",
+  "ikon": "🍜",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨rice⁩, ⁨bread⁩, ⁨water⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"makanan & minuman\" dalam bahasa Inggris",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Inggris"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🍜 Makanan & Minuman",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": suku kata dipisah tanda \"-\", dan yang ditulis HURUF BESAR diucapkan lebih keras/panjang. é dibaca seperti \"enak\", e seperti \"emas\". th = ujung lidah di antara gigi. Huruf ganda (ii, uu) dibaca panjang."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "rice",
+      "baca": "rais",
+      "arti": "nasi",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "bread",
+      "baca": "bréd",
+      "arti": "roti",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "water",
+      "baca": "WO-ter",
+      "arti": "air",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "chicken",
+      "baca": "CHI-ken",
+      "arti": "ayam",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "vegetables",
+      "baca": "VÉJ-te-belz",
+      "arti": "sayuran",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "fruit",
+      "baca": "fruut",
+      "arti": "buah",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "hungry",
+      "baca": "HANG-gri",
+      "arti": "lapar",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "thirsty",
+      "baca": "THERS-ti",
+      "arti": "haus",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "delicious",
+      "baca": "di-LI-syes",
+      "arti": "enak",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "breakfast",
+      "baca": "BRÉK-fest",
+      "arti": "sarapan",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Dengarkan pengucapan lalu tirukan keras-keras."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a2",
+      "tema": "makanan",
+      "nama": "Inggris",
+      "lang": "en-US"
+    }
+  ],
+  "jumlahSoal": 8
+}

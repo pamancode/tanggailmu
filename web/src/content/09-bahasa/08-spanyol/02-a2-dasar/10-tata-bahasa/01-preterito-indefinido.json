@@ -1,0 +1,42 @@
+{
+  "judul": "Pretérito indefinido",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "Lampau selesai: hablar → hablé, comer → comí.",
+  "tujuan": [
+    "Memahami: Pretérito indefinido",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Lampau selesai: hablar → hablé, comer → comí."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "Ayer comí paella."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Kemarin saya berbicara\" = Ayer ___.",
+      "pilihan": [
+        "hablé",
+        "hablo",
+        "hablaré",
+        "hablaba"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Lampau selesai: hablar → hablé, comer → comí.",
+      "tanpaSuara": true
+    }
+  ]
+}

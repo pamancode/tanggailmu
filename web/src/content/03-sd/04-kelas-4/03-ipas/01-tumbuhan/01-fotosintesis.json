@@ -1,0 +1,198 @@
+{
+  "judul": "Fotosintesis",
+  "ikon": "☀️",
+  "menit": 6,
+  "ringkasan": "Tumbuhan membuat makanan sendiri di daun dengan bantuan cahaya matahari.",
+  "tujuan": [
+    "Menjelaskan bahan dan hasil fotosintesis",
+    "Menjelaskan pentingnya tumbuhan bagi makhluk hidup"
+  ],
+  "langkah": [
+    {
+      "jenis": "contoh",
+      "judul": "Fotosintesis",
+      "isi": "air + karbon dioksida → (cahaya matahari, klorofil) → gula (makanan) + oksigen"
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Peran bagian tumbuhan",
+      "butir": [
+        "Akar menyerap air",
+        "Batang mengangkut air ke daun",
+        "Daun mengambil karbon dioksida lewat stomata",
+        "Klorofil (zat hijau daun) menangkap cahaya"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "Oksigen hasil fotosintesis dipakai manusia dan hewan untuk bernapas."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Gas yang dihasilkan fotosintesis adalah…",
+      "pilihan": [
+        "oksigen",
+        "karbon dioksida",
+        "nitrogen",
+        "uap air saja"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Tumbuhan membuat makanan sendiri di daun dengan bantuan cahaya matahari."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "air",
+          "bahan fotosintesis"
+        ],
+        [
+          "karbon dioksida",
+          "bahan fotosintesis"
+        ],
+        [
+          "gula (glukosa)",
+          "hasil fotosintesis"
+        ],
+        [
+          "oksigen",
+          "hasil fotosintesis"
+        ],
+        [
+          "cahaya matahari",
+          "sumber energi fotosintesis"
+        ],
+        [
+          "klorofil",
+          "zat hijau daun penangkap cahaya"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam fotosintesis, {a} adalah…"
+      ],
+      "tanyaA": [
+        "Contoh {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "stomata",
+          "tempat keluar masuknya gas di daun"
+        ],
+        [
+          "klorofil",
+          "zat hijau daun penangkap cahaya"
+        ],
+        [
+          "akar",
+          "menyerap air dari tanah"
+        ],
+        [
+          "batang",
+          "mengangkut air ke daun"
+        ],
+        [
+          "daun",
+          "tempat utama fotosintesis"
+        ]
+      ],
+      "tanyaB": [
+        "Fungsi {a} adalah…"
+      ],
+      "tanyaA": [
+        "Bagian yang berfungsi {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "fotosintesis",
+      "benar": [
+        "Fotosintesis terjadi terutama di daun.",
+        "Fotosintesis memerlukan cahaya matahari.",
+        "Fotosintesis menghasilkan oksigen.",
+        "Klorofil berwarna hijau.",
+        "Tumbuhan disebut produsen karena membuat makanan sendiri."
+      ],
+      "salah": [
+        "Fotosintesis menghasilkan karbon dioksida.",
+        "Fotosintesis paling banyak terjadi di akar.",
+        "Fotosintesis tidak memerlukan air.",
+        "Hewan dapat berfotosintesis seperti tumbuhan.",
+        "Klorofil berwarna merah."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "produsen",
+          "makhluk hidup yang membuat makanannya sendiri"
+        ],
+        [
+          "konsumen",
+          "makhluk hidup yang memakan makhluk hidup lain"
+        ],
+        [
+          "pengurai",
+          "makhluk hidup yang menguraikan sisa makhluk hidup"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam rantai makanan, {a} adalah…"
+      ],
+      "tanyaA": [
+        "Makhluk hidup {b} disebut…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "padi",
+          "produsen"
+        ],
+        [
+          "rumput",
+          "produsen"
+        ],
+        [
+          "pohon mangga",
+          "produsen"
+        ],
+        [
+          "kambing",
+          "konsumen"
+        ],
+        [
+          "ulat",
+          "konsumen"
+        ],
+        [
+          "elang",
+          "konsumen"
+        ],
+        [
+          "jamur",
+          "pengurai"
+        ],
+        [
+          "bakteri pembusuk",
+          "pengurai"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam rantai makanan, {a} berperan sebagai…"
+      ],
+      "tanyaA": [
+        "Contoh {b} adalah…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

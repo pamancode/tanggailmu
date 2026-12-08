@@ -1,0 +1,42 @@
+{
+  "judul": "Tasybih (perumpamaan)",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "Membandingkan dua hal dengan kata seperti ك (ka) atau مثل (mithl).",
+  "tujuan": [
+    "Memahami: Tasybih (perumpamaan)",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Membandingkan dua hal dengan kata seperti ك (ka) atau مثل (mithl)."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "العلم كالنور = Ilmu itu seperti cahaya."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Gaya bahasa perumpamaan dengan \"ka\" disebut…",
+      "pilihan": [
+        "tashbīh",
+        "istiʿārah",
+        "kināyah",
+        "iḍāfah"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Membandingkan dua hal dengan kata seperti ك (ka) atau مثل (mithl).",
+      "tanpaSuara": true
+    }
+  ]
+}

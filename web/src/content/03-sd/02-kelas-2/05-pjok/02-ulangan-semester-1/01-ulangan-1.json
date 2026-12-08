@@ -1,0 +1,165 @@
+{
+  "judul": "Penilaian Akhir Semester 1",
+  "ikon": "📝",
+  "menit": 5,
+  "ringkasan": "Soal campuran dari semua bab PJOK semester 1. Kerjakan dengan tenang ya!",
+  "tujuan": [
+    "Mengerjakan soal campuran PJOK semester 1",
+    "Mengetahui bab mana yang perlu diulang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Siap ulangan?",
+      "isi": "Ulangan ini berisi soal dari semua bab PJOK semester 1: Variasi Gerak Dasar."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Baca soal pelan-pelan. Kalau ragu, buka lagi bab yang berhubungan, lalu coba ulangi ulangan ini."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "pjok-s1"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "berjalan mundur",
+          "lokomotor"
+        ],
+        [
+          "lari zig-zag",
+          "lokomotor"
+        ],
+        [
+          "engklek",
+          "lokomotor"
+        ],
+        [
+          "lompat kangkang",
+          "lokomotor"
+        ],
+        [
+          "merangkak",
+          "lokomotor"
+        ],
+        [
+          "memutar lengan",
+          "non-lokomotor"
+        ],
+        [
+          "membungkuk",
+          "non-lokomotor"
+        ],
+        [
+          "memutar pinggang",
+          "non-lokomotor"
+        ],
+        [
+          "menggiring bola",
+          "manipulatif"
+        ],
+        [
+          "melempar bola",
+          "manipulatif"
+        ],
+        [
+          "menangkap bola",
+          "manipulatif"
+        ]
+      ],
+      "tanyaB": [
+        "Gerak \"{a}\" termasuk gerak…"
+      ],
+      "tanyaA": [
+        "Contoh gerak {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "pemanasan dan pendinginan",
+      "benar": [
+        "Pemanasan dilakukan sebelum olahraga.",
+        "Pendinginan dilakukan setelah olahraga.",
+        "Pemanasan mencegah cedera otot.",
+        "Minum air putih setelah berolahraga itu baik."
+      ],
+      "salah": [
+        "Pemanasan dilakukan setelah olahraga selesai.",
+        "Pendinginan dilakukan sebelum olahraga dimulai.",
+        "Olahraga tanpa pemanasan lebih aman.",
+        "Setelah olahraga tidak boleh minum sama sekali."
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "keseimbangan",
+      "benar": [
+        "Berdiri satu kaki melatih keseimbangan.",
+        "Berjalan di atas garis lurus melatih keseimbangan.",
+        "Pandangan lurus ke depan membantu keseimbangan.",
+        "Tangan yang direntangkan membantu menjaga keseimbangan.",
+        "Sikap pesawat terbang melatih keseimbangan."
+      ],
+      "salah": [
+        "Menutup mata membuat keseimbangan lebih mudah.",
+        "Keseimbangan tidak perlu dilatih.",
+        "Berlari cepat adalah latihan keseimbangan utama.",
+        "Melihat ke belakang terus membuat tubuh lebih seimbang.",
+        "Tangan harus dimasukkan saku agar seimbang."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "berdiri satu kaki",
+          "keseimbangan"
+        ],
+        [
+          "berjalan di atas garis",
+          "keseimbangan"
+        ],
+        [
+          "sikap pesawat terbang",
+          "keseimbangan"
+        ],
+        [
+          "lari 50 meter",
+          "kecepatan"
+        ],
+        [
+          "lari bolak-balik cepat",
+          "kecepatan"
+        ],
+        [
+          "push-up",
+          "kekuatan otot lengan"
+        ],
+        [
+          "sit-up",
+          "kekuatan otot perut"
+        ],
+        [
+          "lari jarak jauh pelan",
+          "daya tahan"
+        ],
+        [
+          "membungkuk menyentuh ujung kaki",
+          "kelenturan"
+        ]
+      ],
+      "tanyaB": [
+        "Latihan \"{a}\" melatih…"
+      ],
+      "tanyaA": [
+        "Contoh latihan {b} adalah…"
+      ]
+    }
+  ],
+  "jumlahSoal": 15
+}

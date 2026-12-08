@@ -1,0 +1,107 @@
+{
+  "judul": "Belanja & Arah",
+  "ikon": "🛒",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨combien ça coûte ?⁩, ⁨cher⁩, ⁨pas cher⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"belanja & arah\" dalam bahasa Prancis",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Prancis"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🛒 Belanja & Arah",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": ang/ong/eng = bunyi sengau lewat hidung (g hampir tidak terdengar). zh = seperti \"s\" pada kata Inggris \"measure\". ü = bibir dibulatkan sambil bilang \"i\"; ö = bibir bulat sambil bilang \"e\". r diucapkan di tenggorokan, seperti berkumur pelan. é seperti \"enak\", e seperti \"emas\". Huruf terakhir kata Prancis sering tidak dibaca."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "combien ça coûte ?",
+      "baca": "kongbyeng sa kut?",
+      "arti": "berapa harganya?",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "cher",
+      "baca": "syér",
+      "arti": "mahal",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "pas cher",
+      "baca": "pa syér",
+      "arti": "murah",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "je voudrais ...",
+      "baca": "zhe vudré ...",
+      "arti": "saya mau ...",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le magasin",
+      "baca": "le magazeng",
+      "arti": "toko",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la gare",
+      "baca": "la gar",
+      "arti": "stasiun",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "à gauche",
+      "baca": "a gosy",
+      "arti": "kiri",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "à droite",
+      "baca": "a drwat",
+      "arti": "kanan",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "tout droit",
+      "baca": "tu drwa",
+      "arti": "lurus",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "où est ... ?",
+      "baca": "u é ...?",
+      "arti": "di mana ...?",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Huruf terakhir kata Prancis sering tidak dibaca: \"petit\" dibaca \"peti\"."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a2",
+      "tema": "belanja",
+      "nama": "Prancis",
+      "lang": "fr-FR"
+    }
+  ],
+  "jumlahSoal": 8
+}

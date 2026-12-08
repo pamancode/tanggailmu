@@ -1,0 +1,68 @@
+{
+  "judul": "Partikel に dan で: tempat & waktu",
+  "ikon": "🧩",
+  "menit": 9,
+  "ringkasan": "に (ni) untuk tujuan dan waktu tertentu (\"ke\", \"pada\"). で (de) untuk tempat ke…",
+  "tujuan": [
+    "Memahami: Partikel に dan で: tempat & waktu",
+    "Menjawab 3 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "に (ni) untuk tujuan dan waktu tertentu (\"ke\", \"pada\"). で (de) untuk tempat kegiatan (\"di\") dan alat (\"dengan\")."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "がっこうに いきます。(Gakkō ni ikimasu.) = Pergi ke sekolah.\n7じに おきます。(Shichi-ji ni okimasu.) = Bangun pukul 7.\nうちで たべます。(Uchi de tabemasu.) = Makan di rumah.\nバスで いきます。(Basu de ikimasu.) = Pergi dengan bus."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "としょかん ___ べんきょうします。(Belajar DI perpustakaan)",
+      "pilihan": [
+        "で (de)",
+        "に (ni)",
+        "を (o)",
+        "の (no)"
+      ],
+      "jawaban": 0,
+      "penjelasan": "に (ni) untuk tujuan dan waktu tertentu (\"ke\", \"pada\"). で (de) untuk tempat kegiatan (\"di\") dan alat (\"dengan\").",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "にほん ___ いきます。(Pergi KE Jepang)",
+      "pilihan": [
+        "に (ni)",
+        "で (de)",
+        "を (o)",
+        "の (no)"
+      ],
+      "jawaban": 0,
+      "penjelasan": "に (ni) untuk tujuan dan waktu tertentu (\"ke\", \"pada\"). で (de) untuk tempat kegiatan (\"di\") dan alat (\"dengan\").",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "でんしゃ ___ かいしゃに いきます。(Pergi ke kantor NAIK kereta)",
+      "pilihan": [
+        "で (de)",
+        "に (ni)",
+        "が (ga)",
+        "は (wa)"
+      ],
+      "jawaban": 0,
+      "penjelasan": "に (ni) untuk tujuan dan waktu tertentu (\"ke\", \"pada\"). で (de) untuk tempat kegiatan (\"di\") dan alat (\"dengan\").",
+      "tanpaSuara": true
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "judul": "Bhinneka Tunggal Ika",
+  "ikon": "🤝",
+  "menit": 5,
+  "ringkasan": "Berbeda-beda tetapi tetap satu jua.",
+  "tujuan": [
+    "Menjelaskan arti Bhinneka Tunggal Ika",
+    "Menunjukkan sikap menghargai perbedaan"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Semboyan bangsa",
+      "isi": "Semboyan Bhinneka Tunggal Ika tertulis pada pita yang dicengkeram Garuda Pancasila. Artinya \"berbeda-beda tetapi tetap satu jua\". Semboyan ini diambil dari Kitab Sutasoma karya Mpu Tantular."
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Keberagaman Indonesia",
+      "butir": [
+        "Suku bangsa",
+        "Bahasa daerah",
+        "Agama",
+        "Adat istiadat dan budaya"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Semboyan Bhinneka Tunggal Ika berasal dari kitab…",
+      "pilihan": [
+        "Sutasoma",
+        "Negarakertagama",
+        "Arjunawiwaha",
+        "Pararaton"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Berbeda-beda tetapi tetap satu jua."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "arti Bhinneka Tunggal Ika",
+          "berbeda-beda tetapi tetap satu jua"
+        ],
+        [
+          "kitab asal semboyan",
+          "Sutasoma"
+        ],
+        [
+          "pengarang Kitab Sutasoma",
+          "Mpu Tantular"
+        ],
+        [
+          "letak semboyan pada lambang negara",
+          "pita yang dicengkeram Garuda"
+        ],
+        [
+          "bahasa asal semboyan",
+          "Jawa Kuno"
+        ]
+      ],
+      "tanyaB": [
+        "Tentang semboyan negara: {a} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "menghargai perbedaan",
+      "benar": [
+        "Berteman dengan siapa saja tanpa memandang suku.",
+        "Menghormati teman yang berbeda agama.",
+        "Belajar lagu dan tarian dari daerah lain.",
+        "Tidak menertawakan logat bicara teman.",
+        "Bekerja sama dalam kelompok dengan teman yang berbeda."
+      ],
+      "salah": [
+        "Mengejek logat bahasa daerah teman.",
+        "Hanya mau berteman dengan yang satu suku.",
+        "Menganggap budaya daerah sendiri paling hebat.",
+        "Menolak bekerja kelompok dengan teman berbeda agama.",
+        "Memberi julukan buruk karena warna kulit."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Berteman dengan siapa saja tanpa memandang suku.",
+          "sikap yang baik"
+        ],
+        [
+          "Menghormati teman yang berbeda agama.",
+          "sikap yang baik"
+        ],
+        [
+          "Belajar lagu dan tarian dari daerah lain.",
+          "sikap yang baik"
+        ],
+        [
+          "Tidak menertawakan logat bicara teman.",
+          "sikap yang baik"
+        ],
+        [
+          "Bekerja sama dalam kelompok dengan teman yang berbeda.",
+          "sikap yang baik"
+        ],
+        [
+          "Mengejek logat bahasa daerah teman.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Hanya mau berteman dengan yang satu suku.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Menganggap budaya daerah sendiri paling hebat.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Menolak bekerja kelompok dengan teman berbeda agama.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Memberi julukan buruk karena warna kulit.",
+          "sikap yang tidak baik"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" termasuk…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Garuda Pancasila",
+          "lambang negara"
+        ],
+        [
+          "Bhinneka Tunggal Ika",
+          "semboyan negara"
+        ],
+        [
+          "Bahasa Indonesia",
+          "bahasa negara"
+        ],
+        [
+          "Indonesia Raya",
+          "lagu kebangsaan"
+        ],
+        [
+          "Sang Saka Merah Putih",
+          "bendera negara"
+        ]
+      ],
+      "tanyaB": [
+        "{a} adalah…"
+      ],
+      "tanyaA": [
+        "{b} Indonesia adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "keberagaman Indonesia",
+      "benar": [
+        "Indonesia memiliki ratusan suku bangsa.",
+        "Indonesia memiliki ratusan bahasa daerah.",
+        "Bahasa Indonesia mempersatukan berbagai suku bangsa.",
+        "Keberagaman adalah kekayaan bangsa.",
+        "Perbedaan suku tidak boleh menjadi alasan bermusuhan."
+      ],
+      "salah": [
+        "Indonesia hanya memiliki satu suku bangsa.",
+        "Keberagaman membuat kita harus saling bermusuhan.",
+        "Bahasa daerah dilarang dipakai di rumah.",
+        "Semua orang Indonesia harus berasal dari daerah yang sama.",
+        "Perbedaan agama adalah alasan untuk saling mengejek."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

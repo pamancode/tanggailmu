@@ -1,0 +1,11 @@
+{
+  "jenis": "mapel",
+  "nama": "PJOK",
+  "ikon": "⚽",
+  "warna": "#16a34a",
+  "keterangan": "Sepak bola, bola voli, kebugaran, renang, dan makanan bergizi",
+  "lencana": {
+    "nama": "Lulus PJOK Kelas 4",
+    "ikon": "⚽"
+  }
+}

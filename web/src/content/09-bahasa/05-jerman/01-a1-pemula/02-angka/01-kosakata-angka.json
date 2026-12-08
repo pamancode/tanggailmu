@@ -1,0 +1,107 @@
+{
+  "judul": "Angka",
+  "ikon": "🔢",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨eins⁩, ⁨zwei⁩, ⁨drei⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"angka\" dalam bahasa Jerman",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jerman"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🔢 Angka",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": é dibaca seperti \"enak\", e seperti \"emas\". kh = h kasar dari tenggorokan (seperti \"akhir\"). sy = \"sy\" seperti \"syarat\". ü = bibir dibulatkan seperti mau bilang \"u\" tetapi lidah bilang \"i\"; ö = bibir bulat sambil bilang \"e\". Huruf ganda (aa, ii, éé) dibaca panjang. r di akhir kata hampir tidak terdengar."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "eins",
+      "baca": "ains",
+      "arti": "satu",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "zwei",
+      "baca": "tsvai",
+      "arti": "dua",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "drei",
+      "baca": "drai",
+      "arti": "tiga",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "vier",
+      "baca": "fiir",
+      "arti": "empat",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "fünf",
+      "baca": "fünf",
+      "arti": "lima",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "sechs",
+      "baca": "zeks",
+      "arti": "enam",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "sieben",
+      "baca": "ziiben",
+      "arti": "tujuh",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "acht",
+      "baca": "akht",
+      "arti": "delapan",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "neun",
+      "baca": "noin",
+      "arti": "sembilan",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "zehn",
+      "baca": "tséén",
+      "arti": "sepuluh",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Kata benda dalam bahasa Jerman selalu diawali huruf kapital."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "angka",
+      "nama": "Jerman",
+      "lang": "de-DE"
+    }
+  ],
+  "jumlahSoal": 8
+}

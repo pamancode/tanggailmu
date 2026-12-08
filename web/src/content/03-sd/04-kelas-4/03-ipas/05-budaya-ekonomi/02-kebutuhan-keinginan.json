@@ -1,0 +1,159 @@
+{
+  "judul": "Kebutuhan dan Keinginan",
+  "ikon": "🛍️",
+  "menit": 5,
+  "ringkasan": "Kebutuhan harus dipenuhi; keinginan boleh ditunda. Kebutuhan dibagi primer, sekunder, tersier.",
+  "tujuan": [
+    "Membedakan kebutuhan dan keinginan",
+    "Menggolongkan kebutuhan primer, sekunder, tersier"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Jenis kebutuhan",
+      "butir": [
+        "Primer (pokok): sandang, pangan, papan",
+        "Sekunder (pelengkap): sepeda, lemari, televisi",
+        "Tersier (kemewahan): mobil mewah, perhiasan, liburan ke luar negeri"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "Dahulukan kebutuhan daripada keinginan, dan biasakan menabung."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Makanan termasuk kebutuhan…",
+      "pilihan": [
+        "primer",
+        "sekunder",
+        "tersier",
+        "mewah"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Kebutuhan harus dipenuhi; keinginan boleh ditunda. Kebutuhan dibagi primer, sekunder, tersier."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "makanan",
+          "kebutuhan primer"
+        ],
+        [
+          "pakaian",
+          "kebutuhan primer"
+        ],
+        [
+          "rumah tempat tinggal",
+          "kebutuhan primer"
+        ],
+        [
+          "air bersih",
+          "kebutuhan primer"
+        ],
+        [
+          "lemari",
+          "kebutuhan sekunder"
+        ],
+        [
+          "sepeda",
+          "kebutuhan sekunder"
+        ],
+        [
+          "kipas angin",
+          "kebutuhan sekunder"
+        ],
+        [
+          "perhiasan emas",
+          "kebutuhan tersier"
+        ],
+        [
+          "mobil mewah",
+          "kebutuhan tersier"
+        ],
+        [
+          "liburan ke luar negeri",
+          "kebutuhan tersier"
+        ]
+      ],
+      "tanyaB": [
+        "Umumnya, {a} termasuk…"
+      ],
+      "tanyaA": [
+        "Contoh {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "mengatur uang jajan",
+      "benar": [
+        "Menabung sebagian uang jajan.",
+        "Membeli barang yang benar-benar diperlukan.",
+        "Mencatat pengeluaran.",
+        "Membandingkan harga sebelum membeli.",
+        "Menunda membeli mainan sampai tabungan cukup."
+      ],
+      "salah": [
+        "Menghabiskan uang jajan untuk barang yang tidak diperlukan.",
+        "Meminjam uang teman untuk membeli mainan.",
+        "Membeli barang hanya karena ikut-ikutan teman.",
+        "Tidak pernah menabung.",
+        "Membeli jajanan berlebihan sampai tidak bisa membeli buku."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Menabung sebagian uang jajan.",
+          "sikap yang baik"
+        ],
+        [
+          "Membeli barang yang benar-benar diperlukan.",
+          "sikap yang baik"
+        ],
+        [
+          "Mencatat pengeluaran.",
+          "sikap yang baik"
+        ],
+        [
+          "Membandingkan harga sebelum membeli.",
+          "sikap yang baik"
+        ],
+        [
+          "Menunda membeli mainan sampai tabungan cukup.",
+          "sikap yang baik"
+        ],
+        [
+          "Menghabiskan uang jajan untuk barang yang tidak diperlukan.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Meminjam uang teman untuk membeli mainan.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Membeli barang hanya karena ikut-ikutan teman.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Tidak pernah menabung.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Membeli jajanan berlebihan sampai tidak bisa membeli buku.",
+          "sikap yang tidak baik"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" termasuk…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

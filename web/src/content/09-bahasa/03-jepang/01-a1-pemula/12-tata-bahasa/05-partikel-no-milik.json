@@ -1,0 +1,55 @@
+{
+  "judul": "Partikel の (no): milik",
+  "ikon": "🧩",
+  "menit": 8,
+  "ringkasan": "の menghubungkan dua kata benda: A の B = B milik A / B dari A.",
+  "tujuan": [
+    "Memahami: Partikel の (no): milik",
+    "Menjawab 2 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "の menghubungkan dua kata benda: A の B = B milik A / B dari A."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "わたしの ほん (watashi no hon) = buku saya\nにほんごの せんせい (nihongo no sensei) = guru bahasa Jepang"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Tas saya\" dalam bahasa Jepang adalah…",
+      "pilihan": [
+        "わたしの かばん (watashi no kaban)",
+        "かばんの わたし (kaban no watashi)",
+        "わたしは かばん (watashi wa kaban)",
+        "わたしを かばん (watashi o kaban)"
+      ],
+      "jawaban": 0,
+      "penjelasan": "の menghubungkan dua kata benda: A の B = B milik A / B dari A.",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Urutan \"A の B\" artinya…",
+      "pilihan": [
+        "B milik A",
+        "A milik B",
+        "A dan B",
+        "A atau B"
+      ],
+      "jawaban": 0,
+      "penjelasan": "の menghubungkan dua kata benda: A の B = B milik A / B dari A.",
+      "tanpaSuara": true
+    }
+  ]
+}

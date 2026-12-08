@@ -1,0 +1,103 @@
+{
+  "judul": "Pekerjaan",
+  "ikon": "💼",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨かいしゃ⁩, ⁨かいぎ⁩, ⁨どうりょう⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"pekerjaan\" dalam bahasa Jepang",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jepang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "💼 Pekerjaan",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "かいしゃ",
+      "baca": "kaisha",
+      "arti": "perusahaan",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "かいぎ",
+      "baca": "kaigi",
+      "arti": "rapat",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "どうりょう",
+      "baca": "dōryō",
+      "arti": "rekan kerja",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "じょうし",
+      "baca": "jōshi",
+      "arti": "atasan",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "きゅうりょう",
+      "baca": "kyūryō",
+      "arti": "gaji",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "めんせつ",
+      "baca": "mensetsu",
+      "arti": "wawancara",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ざんぎょう",
+      "baca": "zangyō",
+      "arti": "lembur",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "めいし",
+      "baca": "meishi",
+      "arti": "kartu nama",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "おつかれさまです",
+      "baca": "otsukaresama desu",
+      "arti": "terima kasih atas kerja kerasnya",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ほうこく",
+      "baca": "hōkoku",
+      "arti": "laporan",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Partikel (wa, ga, o, ni) adalah kunci tata bahasa Jepang."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "b1",
+      "tema": "kerja",
+      "nama": "Jepang",
+      "lang": "ja-JP"
+    }
+  ],
+  "jumlahSoal": 8
+}

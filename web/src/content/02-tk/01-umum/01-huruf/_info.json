@@ -1,0 +1,11 @@
+{
+  "jenis": "mapel",
+  "nama": "Kenal Huruf",
+  "ikon": "🔤",
+  "warna": "#ec4899",
+  "keterangan": "Huruf A sampai Z dan bunyinya",
+  "lencana": {
+    "nama": "Sahabat Huruf",
+    "ikon": "🔤"
+  }
+}

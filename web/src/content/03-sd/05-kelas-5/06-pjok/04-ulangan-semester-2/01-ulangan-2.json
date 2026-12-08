@@ -1,0 +1,247 @@
+{
+  "judul": "Penilaian Akhir Tahun",
+  "ikon": "📝",
+  "menit": 5,
+  "ringkasan": "Soal campuran dari semua bab PJOK semester 2. Kerjakan dengan tenang ya!",
+  "tujuan": [
+    "Mengerjakan soal campuran PJOK semester 2",
+    "Mengetahui bab mana yang perlu diulang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Siap ulangan?",
+      "isi": "Ulangan ini berisi soal dari semua bab PJOK semester 2: Renang dan Hidup Sehat."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Baca soal pelan-pelan. Kalau ragu, buka lagi bab yang berhubungan, lalu coba ulangi ulangan ini."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "pjok-s2"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "gaya bebas",
+          "telungkup dengan kaki naik turun bergantian"
+        ],
+        [
+          "gaya dada",
+          "gerakan kaki seperti katak"
+        ],
+        [
+          "gaya punggung",
+          "posisi tubuh telentang"
+        ],
+        [
+          "gaya kupu-kupu",
+          "kedua lengan diayun bersamaan dan kaki seperti lumba-lumba"
+        ]
+      ],
+      "tanyaB": [
+        "Ciri renang {a} adalah…"
+      ],
+      "tanyaA": [
+        "Gaya renang dengan ciri \"{b}\" disebut…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "keselamatan berenang",
+      "benar": [
+        "Melakukan pemanasan sebelum berenang.",
+        "Berenang di tempat yang diawasi petugas.",
+        "Berjalan pelan di tepi kolam.",
+        "Berenang di kolam sesuai kedalaman kemampuan.",
+        "Keluar dari air jika kaki kram."
+      ],
+      "salah": [
+        "Berlari di tepi kolam.",
+        "Mendorong teman ke kolam.",
+        "Berenang di sungai deras sendirian.",
+        "Langsung berenang setelah makan sangat kenyang.",
+        "Melompat ke kolam dangkal dengan kepala lebih dulu."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Melakukan pemanasan sebelum berenang.",
+          "sikap yang baik"
+        ],
+        [
+          "Berenang di tempat yang diawasi petugas.",
+          "sikap yang baik"
+        ],
+        [
+          "Berjalan pelan di tepi kolam.",
+          "sikap yang baik"
+        ],
+        [
+          "Berenang di kolam sesuai kedalaman kemampuan.",
+          "sikap yang baik"
+        ],
+        [
+          "Keluar dari air jika kaki kram.",
+          "sikap yang baik"
+        ],
+        [
+          "Berlari di tepi kolam.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Mendorong teman ke kolam.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Berenang di sungai deras sendirian.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Langsung berenang setelah makan sangat kenyang.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Melompat ke kolam dangkal dengan kepala lebih dulu.",
+          "sikap yang tidak baik"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" termasuk…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "renang",
+      "benar": [
+        "Gaya bebas dilakukan dengan posisi telungkup.",
+        "Gaya punggung dilakukan dengan posisi telentang.",
+        "Pemanasan dilakukan sebelum berenang.",
+        "Mengambil napas dilakukan saat wajah di atas air.",
+        "Berenang melatih hampir semua otot tubuh."
+      ],
+      "salah": [
+        "Gaya punggung dilakukan dengan posisi telungkup.",
+        "Mengambil napas dilakukan saat wajah di dalam air.",
+        "Pemanasan tidak perlu sebelum berenang.",
+        "Berlari di tepi kolam itu aman.",
+        "Gaya dada memakai gerakan kaki seperti lumba-lumba."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "nikotin",
+          "membuat kecanduan"
+        ],
+        [
+          "tar",
+          "menempel di paru-paru dan dapat memicu kanker"
+        ],
+        [
+          "karbon monoksida",
+          "mengurangi kemampuan darah mengangkut oksigen"
+        ]
+      ],
+      "tanyaB": [
+        "Zat {a} dalam rokok…"
+      ],
+      "tanyaA": [
+        "Zat dalam rokok yang {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "menolak rokok",
+      "benar": [
+        "Menolak dengan tegas saat ditawari rokok.",
+        "Menjauhi asap rokok.",
+        "Bercerita kepada orang tua jika dipaksa merokok.",
+        "Memilih kegiatan positif seperti olahraga.",
+        "Mengingatkan dengan sopan agar tidak merokok di dekat anak-anak."
+      ],
+      "salah": [
+        "Mencoba rokok karena penasaran.",
+        "Merokok agar dianggap keren.",
+        "Menyimpan rokok milik teman.",
+        "Membeli rokok dengan uang jajan.",
+        "Mengikuti ajakan teman merokok diam-diam."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Menolak dengan tegas saat ditawari rokok.",
+          "sikap yang baik"
+        ],
+        [
+          "Menjauhi asap rokok.",
+          "sikap yang baik"
+        ],
+        [
+          "Bercerita kepada orang tua jika dipaksa merokok.",
+          "sikap yang baik"
+        ],
+        [
+          "Memilih kegiatan positif seperti olahraga.",
+          "sikap yang baik"
+        ],
+        [
+          "Mengingatkan dengan sopan agar tidak merokok di dekat anak-anak.",
+          "sikap yang baik"
+        ],
+        [
+          "Mencoba rokok karena penasaran.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Merokok agar dianggap keren.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Menyimpan rokok milik teman.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Membeli rokok dengan uang jajan.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Mengikuti ajakan teman merokok diam-diam.",
+          "sikap yang tidak baik"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" termasuk…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "bahaya rokok",
+      "benar": [
+        "Rokok mengandung nikotin yang membuat kecanduan.",
+        "Asap rokok membahayakan orang di sekitarnya.",
+        "Perokok pasif ikut terkena bahaya asap rokok.",
+        "Merokok dapat merusak paru-paru.",
+        "Tar dalam rokok dapat memicu kanker."
+      ],
+      "salah": [
+        "Rokok menyehatkan paru-paru.",
+        "Asap rokok tidak berbahaya bagi orang di sekitar.",
+        "Nikotin adalah vitamin untuk tubuh.",
+        "Merokok membuat jantung lebih kuat.",
+        "Anak-anak boleh merokok asal sedikit."
+      ]
+    }
+  ],
+  "jumlahSoal": 15
+}

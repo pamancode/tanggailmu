@@ -1,0 +1,143 @@
+{
+  "judul": "Tolak Peluru, Lempar Cakram, dan Lempar Lembing",
+  "ikon": "🥏",
+  "menit": 6,
+  "ringkasan": "Tiga nomor lempar dalam atletik dan cara melakukannya dengan aman.",
+  "tujuan": [
+    "Membedakan nomor lempar atletik",
+    "Melakukan gerak dasar tolak peluru dengan aman"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Nomor lempar",
+      "butir": [
+        "Tolak peluru: peluru ditolak (didorong) dari bahu",
+        "Lempar cakram: cakram dilempar dengan putaran badan",
+        "Lempar lembing: lembing dilempar setelah awalan lari",
+        "Lontar martil: martil diputar lalu dilontarkan"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Tahap tolak peluru",
+      "butir": [
+        "Cara memegang: peluru diletakkan di pangkal jari, menempel di leher",
+        "Awalan: gaya menyamping atau membelakangi (O'Brien)",
+        "Menolak: dorong peluru ke depan atas",
+        "Gerak lanjutan: menjaga keseimbangan agar tidak keluar lingkaran"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "Jangan berada di daerah lemparan saat teman berlatih."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Peluru dalam tolak peluru dilepaskan dengan cara…",
+      "pilihan": [
+        "ditolak dari bahu",
+        "diayun dari bawah",
+        "ditendang",
+        "digelindingkan"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Tiga nomor lempar dalam atletik dan cara melakukannya dengan aman."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "tolak peluru",
+          "peluru ditolak atau didorong dari bahu"
+        ],
+        [
+          "lempar cakram",
+          "cakram dilempar dengan putaran badan"
+        ],
+        [
+          "lempar lembing",
+          "lembing dilempar setelah awalan lari"
+        ],
+        [
+          "lontar martil",
+          "martil diputar lalu dilontarkan"
+        ]
+      ],
+      "tanyaB": [
+        "Pada {a},…"
+      ],
+      "tanyaA": [
+        "Nomor lempar yang dilakukan dengan \"{b}\" adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "nomor lempar",
+      "benar": [
+        "Tolak peluru dilakukan di dalam lingkaran.",
+        "Peluru ditolak, bukan dilempar.",
+        "Lembing dilempar setelah awalan lari.",
+        "Gaya O'Brien adalah gaya membelakangi dalam tolak peluru.",
+        "Penonton tidak boleh berada di daerah lemparan."
+      ],
+      "salah": [
+        "Peluru ditendang dengan kaki.",
+        "Lembing dilempar sambil duduk.",
+        "Penonton boleh berdiri di daerah jatuhnya peluru.",
+        "Lempar cakram dilakukan di kolam renang.",
+        "Tolak peluru dilakukan sambil berlari mengelilingi lapangan."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "lingkaran tolakan",
+          "tempat berdiri saat menolak peluru"
+        ],
+        [
+          "balok penahan",
+          "papan di depan lingkaran tolak peluru agar tidak keluar"
+        ],
+        [
+          "sektor lemparan",
+          "daerah tempat jatuhnya alat lempar"
+        ],
+        [
+          "awalan",
+          "gerakan persiapan sebelum melempar atau menolak"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam nomor lempar, {a} adalah…"
+      ],
+      "tanyaA": [
+        "Dalam nomor lempar, {b} disebut…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "latihan nomor lempar",
+      "benar": [
+        "Melempar hanya setelah ada aba-aba dari guru.",
+        "Memastikan sektor lemparan kosong sebelum melempar.",
+        "Mengambil alat lempar setelah semua selesai melempar.",
+        "Melakukan pemanasan bahu dan lengan.",
+        "Membawa lembing dengan ujung menghadap ke bawah."
+      ],
+      "salah": [
+        "Melempar lembing ke arah teman.",
+        "Berlari di sektor lemparan saat teman melempar.",
+        "Bercanda dengan memutar-mutar peluru.",
+        "Melempar tanpa menunggu aba-aba.",
+        "Membawa lembing sambil berlari ke arah kerumunan."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

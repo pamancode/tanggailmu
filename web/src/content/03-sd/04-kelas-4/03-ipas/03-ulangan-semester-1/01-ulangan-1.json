@@ -1,0 +1,433 @@
+{
+  "judul": "Penilaian Akhir Semester 1",
+  "ikon": "📝",
+  "menit": 5,
+  "ringkasan": "Soal campuran dari semua bab IPAS semester 1. Kerjakan dengan tenang ya!",
+  "tujuan": [
+    "Mengerjakan soal campuran IPAS semester 1",
+    "Mengetahui bab mana yang perlu diulang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Siap ulangan?",
+      "isi": "Ulangan ini berisi soal dari semua bab IPAS semester 1: Tumbuhan Sumber Kehidupan, Magnet, Cahaya, dan Bunyi."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Baca soal pelan-pelan. Kalau ragu, buka lagi bab yang berhubungan, lalu coba ulangi ulangan ini."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "ipas-s1"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "air",
+          "bahan fotosintesis"
+        ],
+        [
+          "karbon dioksida",
+          "bahan fotosintesis"
+        ],
+        [
+          "gula (glukosa)",
+          "hasil fotosintesis"
+        ],
+        [
+          "oksigen",
+          "hasil fotosintesis"
+        ],
+        [
+          "cahaya matahari",
+          "sumber energi fotosintesis"
+        ],
+        [
+          "klorofil",
+          "zat hijau daun penangkap cahaya"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam fotosintesis, {a} adalah…"
+      ],
+      "tanyaA": [
+        "Contoh {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "stomata",
+          "tempat keluar masuknya gas di daun"
+        ],
+        [
+          "klorofil",
+          "zat hijau daun penangkap cahaya"
+        ],
+        [
+          "akar",
+          "menyerap air dari tanah"
+        ],
+        [
+          "batang",
+          "mengangkut air ke daun"
+        ],
+        [
+          "daun",
+          "tempat utama fotosintesis"
+        ]
+      ],
+      "tanyaB": [
+        "Fungsi {a} adalah…"
+      ],
+      "tanyaA": [
+        "Bagian yang berfungsi {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "fotosintesis",
+      "benar": [
+        "Fotosintesis terjadi terutama di daun.",
+        "Fotosintesis memerlukan cahaya matahari.",
+        "Fotosintesis menghasilkan oksigen.",
+        "Klorofil berwarna hijau.",
+        "Tumbuhan disebut produsen karena membuat makanan sendiri."
+      ],
+      "salah": [
+        "Fotosintesis menghasilkan karbon dioksida.",
+        "Fotosintesis paling banyak terjadi di akar.",
+        "Fotosintesis tidak memerlukan air.",
+        "Hewan dapat berfotosintesis seperti tumbuhan.",
+        "Klorofil berwarna merah."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "produsen",
+          "makhluk hidup yang membuat makanannya sendiri"
+        ],
+        [
+          "konsumen",
+          "makhluk hidup yang memakan makhluk hidup lain"
+        ],
+        [
+          "pengurai",
+          "makhluk hidup yang menguraikan sisa makhluk hidup"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam rantai makanan, {a} adalah…"
+      ],
+      "tanyaA": [
+        "Makhluk hidup {b} disebut…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "padi",
+          "produsen"
+        ],
+        [
+          "rumput",
+          "produsen"
+        ],
+        [
+          "pohon mangga",
+          "produsen"
+        ],
+        [
+          "kambing",
+          "konsumen"
+        ],
+        [
+          "ulat",
+          "konsumen"
+        ],
+        [
+          "elang",
+          "konsumen"
+        ],
+        [
+          "jamur",
+          "pengurai"
+        ],
+        [
+          "bakteri pembusuk",
+          "pengurai"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam rantai makanan, {a} berperan sebagai…"
+      ],
+      "tanyaA": [
+        "Contoh {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "kelopak bunga",
+          "melindungi kuncup bunga"
+        ],
+        [
+          "mahkota bunga",
+          "menarik serangga"
+        ],
+        [
+          "benang sari",
+          "menghasilkan serbuk sari (alat kelamin jantan)"
+        ],
+        [
+          "putik",
+          "alat kelamin betina"
+        ],
+        [
+          "tangkai bunga",
+          "menopang bunga"
+        ]
+      ],
+      "tanyaB": [
+        "Fungsi {a} adalah…"
+      ],
+      "tanyaA": [
+        "Bagian bunga yang berfungsi {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "jagung",
+          "angin"
+        ],
+        [
+          "rumput",
+          "angin"
+        ],
+        [
+          "bunga matahari",
+          "serangga"
+        ],
+        [
+          "mawar",
+          "serangga"
+        ],
+        [
+          "vanili",
+          "manusia"
+        ]
+      ],
+      "tanyaB": [
+        "Penyerbukan {a} biasanya dibantu oleh…"
+      ],
+      "tanyaA": [
+        "Contoh tumbuhan yang penyerbukannya dibantu {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "bunga dan penyerbukan",
+      "benar": [
+        "Benang sari menghasilkan serbuk sari.",
+        "Putik adalah alat kelamin betina pada bunga.",
+        "Penyerbukan adalah menempelnya serbuk sari di kepala putik.",
+        "Mahkota bunga yang berwarna cerah menarik serangga.",
+        "Kelopak bunga melindungi bunga saat masih kuncup.",
+        "Setelah penyerbukan dan pembuahan, bakal buah dapat menjadi buah.",
+        "Lebah membantu penyerbukan saat mengisap nektar."
+      ],
+      "salah": [
+        "Putik menghasilkan serbuk sari.",
+        "Benang sari adalah alat kelamin betina.",
+        "Mahkota bunga berfungsi menyerap air dari tanah.",
+        "Penyerbukan adalah jatuhnya daun ke tanah.",
+        "Kelopak bunga menghasilkan biji.",
+        "Lebah merusak semua bunga yang dihinggapinya.",
+        "Penyerbukan hanya bisa dibantu oleh manusia."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "paku besi",
+          "benda magnetis"
+        ],
+        [
+          "peniti",
+          "benda magnetis"
+        ],
+        [
+          "jarum jahit",
+          "benda magnetis"
+        ],
+        [
+          "klip besi",
+          "benda magnetis"
+        ],
+        [
+          "mur besi",
+          "benda magnetis"
+        ],
+        [
+          "penghapus karet",
+          "benda nonmagnetis"
+        ],
+        [
+          "pensil kayu",
+          "benda nonmagnetis"
+        ],
+        [
+          "kertas",
+          "benda nonmagnetis"
+        ],
+        [
+          "gelas kaca",
+          "benda nonmagnetis"
+        ],
+        [
+          "sedotan plastik",
+          "benda nonmagnetis"
+        ],
+        [
+          "kain",
+          "benda nonmagnetis"
+        ]
+      ],
+      "tanyaB": [
+        "{a} termasuk…"
+      ],
+      "tanyaA": [
+        "Contoh {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "utara dan utara",
+          "tolak-menolak"
+        ],
+        [
+          "selatan dan selatan",
+          "tolak-menolak"
+        ],
+        [
+          "utara dan selatan",
+          "tarik-menarik"
+        ],
+        [
+          "selatan dan utara",
+          "tarik-menarik"
+        ]
+      ],
+      "tanyaB": [
+        "Kutub {a} jika didekatkan akan…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "kompas",
+          "jarum magnet"
+        ],
+        [
+          "pintu kulkas",
+          "karet bermagnet"
+        ],
+        [
+          "bel listrik",
+          "elektromagnet"
+        ],
+        [
+          "pengeras suara (speaker)",
+          "magnet permanen"
+        ],
+        [
+          "derek di tempat barang bekas",
+          "elektromagnet"
+        ]
+      ],
+      "tanyaB": [
+        "Pada {a}, magnet dipakai dalam bentuk…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "bayangan terbentuk di belakang benda",
+          "cahaya merambat lurus"
+        ],
+        [
+          "sinar senter di ruang gelap terlihat lurus",
+          "cahaya merambat lurus"
+        ],
+        [
+          "wajah terlihat di cermin",
+          "cahaya dapat dipantulkan"
+        ],
+        [
+          "spion kendaraan",
+          "cahaya dapat dipantulkan"
+        ],
+        [
+          "sedotan tampak patah di dalam air",
+          "cahaya dapat dibiaskan"
+        ],
+        [
+          "dasar kolam tampak lebih dangkal",
+          "cahaya dapat dibiaskan"
+        ],
+        [
+          "cahaya masuk lewat kaca jendela",
+          "cahaya dapat menembus benda bening"
+        ],
+        [
+          "pelangi setelah hujan",
+          "cahaya dapat diuraikan"
+        ]
+      ],
+      "tanyaB": [
+        "Peristiwa \"{a}\" menunjukkan…"
+      ],
+      "tanyaA": [
+        "Contoh peristiwa yang menunjukkan {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "bunyi",
+      "benar": [
+        "Bunyi berasal dari benda yang bergetar.",
+        "Bunyi dapat merambat melalui air.",
+        "Bunyi dapat merambat melalui benda padat.",
+        "Bunyi tidak dapat merambat di ruang hampa.",
+        "Gema adalah bunyi pantul.",
+        "Telepon kaleng memanfaatkan perambatan bunyi melalui benang."
+      ],
+      "salah": [
+        "Bunyi dapat merambat di ruang hampa.",
+        "Bunyi hanya dapat merambat melalui udara.",
+        "Benda diam yang tidak bergetar menghasilkan bunyi.",
+        "Gema adalah cahaya pantul.",
+        "Ikan tidak mungkin mendengar bunyi di dalam air.",
+        "Bunyi merambat lebih cepat daripada cahaya."
+      ]
+    }
+  ],
+  "jumlahSoal": 15
+}

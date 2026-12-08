@@ -1,0 +1,121 @@
+{
+  "judul": "Angka & Warna",
+  "ikon": "🔢",
+  "menit": 8,
+  "ringkasan": "12 kata & frasa: ⁨one⁩, ⁨two⁩, ⁨three⁩, …",
+  "tujuan": [
+    "Mengenal 12 kata & frasa bertema \"angka & warna\" dalam bahasa Inggris",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Inggris"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🔢 Angka & Warna",
+      "isi": "Di pelajaran ini ada 12 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": suku kata dipisah tanda \"-\", dan yang ditulis HURUF BESAR diucapkan lebih keras/panjang. é dibaca seperti \"enak\", e seperti \"emas\". th = ujung lidah di antara gigi. Huruf ganda (ii, uu) dibaca panjang."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "one",
+      "baca": "wan",
+      "arti": "satu",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "two",
+      "baca": "tuu",
+      "arti": "dua",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "three",
+      "baca": "thrii",
+      "arti": "tiga",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "four",
+      "baca": "for",
+      "arti": "empat",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "five",
+      "baca": "faiv",
+      "arti": "lima",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "six",
+      "baca": "siks",
+      "arti": "enam",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "seven",
+      "baca": "SÉ-ven",
+      "arti": "tujuh",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "eight",
+      "baca": "éit",
+      "arti": "delapan",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "nine",
+      "baca": "nain",
+      "arti": "sembilan",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ten",
+      "baca": "tén",
+      "arti": "sepuluh",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "twenty",
+      "baca": "TWÉN-ti",
+      "arti": "dua puluh",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "one hundred",
+      "baca": "wan HAN-dred",
+      "arti": "seratus",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Pakai kata baru dalam kalimatmu sendiri hari ini juga."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "angka",
+      "nama": "Inggris",
+      "lang": "en-US"
+    }
+  ],
+  "jumlahSoal": 8
+}

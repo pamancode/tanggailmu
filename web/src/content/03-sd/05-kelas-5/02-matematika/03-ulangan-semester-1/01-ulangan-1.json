@@ -1,0 +1,138 @@
+{
+  "judul": "Penilaian Akhir Semester 1",
+  "ikon": "📝",
+  "menit": 5,
+  "ringkasan": "Soal campuran dari semua bab Matematika semester 1. Kerjakan dengan tenang ya!",
+  "tujuan": [
+    "Mengerjakan soal campuran Matematika semester 1",
+    "Mengetahui bab mana yang perlu diulang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Siap ulangan?",
+      "isi": "Ulangan ini berisi soal dari semua bab Matematika semester 1: Operasi Pecahan, Kecepatan, Debit, dan Skala."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Baca soal pelan-pelan. Kalau ragu, buka lagi bab yang berhubungan, lalu coba ulangi ulangan ini."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "matematika-s1"
+    },
+    {
+      "jenis": "pecahan",
+      "mode": [
+        "tambah-beda",
+        "kurang-beda",
+        "campuran"
+      ]
+    },
+    {
+      "jenis": "pecahan",
+      "mode": [
+        "kali",
+        "persen"
+      ]
+    },
+    {
+      "jenis": "persen"
+    },
+    {
+      "jenis": "terapan",
+      "mode": [
+        "kecepatan"
+      ]
+    },
+    {
+      "jenis": "konversi",
+      "satuan": [
+        [
+          "jam",
+          "menit",
+          60
+        ],
+        [
+          "km",
+          "m",
+          1000
+        ]
+      ],
+      "maks": 10
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "kecepatan",
+      "benar": [
+        "Satuan kecepatan dapat ditulis km/jam.",
+        "Jarak sama dengan kecepatan dikali waktu.",
+        "Kecepatan sama dengan jarak dibagi waktu.",
+        "Waktu sama dengan jarak dibagi kecepatan.",
+        "Makin besar kecepatan, makin singkat waktu untuk jarak yang sama."
+      ],
+      "salah": [
+        "Jarak sama dengan kecepatan ditambah waktu.",
+        "Kecepatan sama dengan jarak dikali waktu.",
+        "Satuan kecepatan adalah kilogram.",
+        "Makin besar kecepatan, makin lama waktu untuk jarak yang sama.",
+        "Waktu sama dengan kecepatan dikali jarak."
+      ]
+    },
+    {
+      "jenis": "terapan",
+      "mode": [
+        "debit"
+      ]
+    },
+    {
+      "jenis": "konversi",
+      "satuan": [
+        [
+          "liter",
+          "ml",
+          1000
+        ],
+        [
+          "m³",
+          "liter",
+          1000
+        ],
+        [
+          "m³",
+          "dm³",
+          1000
+        ]
+      ],
+      "maks": 10
+    },
+    {
+      "jenis": "terapan",
+      "mode": [
+        "skala"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "skala",
+      "benar": [
+        "Skala 1 : 100.000 berarti 1 cm di peta mewakili 1 km sebenarnya.",
+        "1 km sama dengan 100.000 cm.",
+        "Peta dibuat dengan skala agar ukurannya mengecil.",
+        "Jarak sebenarnya = jarak pada peta × penyebut skala.",
+        "Skala 1 : 500.000 berarti 1 cm di peta mewakili 5 km."
+      ],
+      "salah": [
+        "1 km sama dengan 1.000 cm.",
+        "Skala 1 : 100.000 berarti 1 cm di peta mewakili 100 km.",
+        "Jarak sebenarnya = jarak pada peta : penyebut skala.",
+        "Peta selalu digambar sama besar dengan aslinya.",
+        "Skala 1 : 500.000 berarti 1 cm di peta mewakili 50 km."
+      ]
+    }
+  ],
+  "jumlahSoal": 15
+}

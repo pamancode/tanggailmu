@@ -1,0 +1,126 @@
+{
+  "judul": "Satuan Panjang dan Berat",
+  "ikon": "📏",
+  "menit": 5,
+  "ringkasan": "km, m, cm untuk panjang; kg dan g untuk berat.",
+  "tujuan": [
+    "Mengubah satuan panjang dan berat",
+    "Memilih satuan yang tepat"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Satuan panjang",
+      "butir": [
+        "1 km = 1.000 m",
+        "1 m = 100 cm",
+        "1 cm = 10 mm"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Satuan berat",
+      "butir": [
+        "1 kg = 1.000 g",
+        "1 ons = 100 g",
+        "1 kg = 10 ons"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "2 km = … m",
+      "pilihan": [
+        "2.000",
+        "200",
+        "20",
+        "20.000"
+      ],
+      "jawaban": 0,
+      "penjelasan": "km, m, cm untuk panjang; kg dan g untuk berat."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "konversi",
+      "satuan": [
+        [
+          "km",
+          "m",
+          1000
+        ],
+        [
+          "m",
+          "cm",
+          100
+        ],
+        [
+          "cm",
+          "mm",
+          10
+        ],
+        [
+          "kg",
+          "g",
+          1000
+        ],
+        [
+          "kg",
+          "ons",
+          10
+        ],
+        [
+          "ons",
+          "g",
+          100
+        ]
+      ],
+      "maks": 20
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "jarak Jakarta ke Bandung",
+          "kilometer (km)"
+        ],
+        [
+          "jarak rumah ke kota lain",
+          "kilometer (km)"
+        ],
+        [
+          "panjang lapangan sepak bola",
+          "meter (m)"
+        ],
+        [
+          "tinggi pohon kelapa",
+          "meter (m)"
+        ],
+        [
+          "panjang buku tulis",
+          "sentimeter (cm)"
+        ],
+        [
+          "panjang pensil",
+          "sentimeter (cm)"
+        ],
+        [
+          "tebal koin",
+          "milimeter (mm)"
+        ],
+        [
+          "panjang semut",
+          "milimeter (mm)"
+        ]
+      ],
+      "tanyaB": [
+        "Satuan yang paling cocok untuk {a} adalah…"
+      ],
+      "tanyaA": [
+        "Contoh yang paling cocok diukur dalam {b} adalah…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

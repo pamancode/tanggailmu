@@ -1,0 +1,103 @@
+{
+  "judul": "Hewan",
+  "ikon": "🐾",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨قطة⁩, ⁨كلب⁩, ⁨طائر⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"hewan\" dalam bahasa Arab",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Arab"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🐾 Hewan",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "قطة",
+      "baca": "qiṭṭah",
+      "arti": "kucing",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "كلب",
+      "baca": "kalb",
+      "arti": "anjing",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "طائر",
+      "baca": "ṭāʾir",
+      "arti": "burung",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "سمك",
+      "baca": "samak",
+      "arti": "ikan",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "بقرة",
+      "baca": "baqarah",
+      "arti": "sapi",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "حصان",
+      "baca": "ḥiṣān",
+      "arti": "kuda",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "دجاجة",
+      "baca": "dajājah",
+      "arti": "ayam",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "فيل",
+      "baca": "fīl",
+      "arti": "gajah",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "قرد",
+      "baca": "qird",
+      "arti": "monyet",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "نمر",
+      "baca": "namir",
+      "arti": "harimau",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Bahasa Arab ditulis dari kanan ke kiri."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "hewan",
+      "nama": "Arab",
+      "lang": "ar-SA"
+    }
+  ],
+  "jumlahSoal": 8
+}

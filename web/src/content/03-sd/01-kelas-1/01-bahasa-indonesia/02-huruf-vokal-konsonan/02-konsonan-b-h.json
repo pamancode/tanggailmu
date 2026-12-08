@@ -1,0 +1,88 @@
+{
+  "judul": "Huruf B sampai H",
+  "ikon": "🅱️",
+  "menit": 11,
+  "ringkasan": "Huruf b, c, d, f, g, h dan bunyinya.",
+  "tujuan": [
+    "Mengenal bentuk dan bunyi huruf b, c, d, f, g, h"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "isi": "Selain vokal, ada huruf konsonan. Ayo kenali satu per satu!"
+    },
+    {
+      "jenis": "kartu-huruf",
+      "huruf": "B",
+      "gambar": "⚽",
+      "kata": "Bola"
+    },
+    {
+      "jenis": "kartu-huruf",
+      "huruf": "C",
+      "gambar": "🌶️",
+      "kata": "Cabai"
+    },
+    {
+      "jenis": "kartu-huruf",
+      "huruf": "D",
+      "gambar": "🎲",
+      "kata": "Dadu"
+    },
+    {
+      "jenis": "kartu-huruf",
+      "huruf": "F",
+      "gambar": "📷",
+      "kata": "Foto"
+    },
+    {
+      "jenis": "kartu-huruf",
+      "huruf": "G",
+      "gambar": "🐘",
+      "kata": "Gajah"
+    },
+    {
+      "jenis": "kartu-huruf",
+      "huruf": "H",
+      "gambar": "🐯",
+      "kata": "Harimau"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Huruf b dan d mirip! b perutnya di kanan, d perutnya di kiri."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "dengar-pilih",
+      "suara": "Mana huruf D?",
+      "pilihan": [
+        "B",
+        "D",
+        "P"
+      ],
+      "jawaban": 1
+    },
+    {
+      "jenis": "dengar-pilih",
+      "suara": "Mana huruf G?",
+      "pilihan": [
+        "G",
+        "C",
+        "Q"
+      ],
+      "jawaban": 0
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "dengar-huruf",
+      "huruf": "BCDFGH"
+    },
+    {
+      "jenis": "huruf-awal",
+      "huruf": "BCDFGH"
+    }
+  ],
+  "jumlahSoal": 6
+}

@@ -1,0 +1,103 @@
+{
+  "judul": "Kesehatan",
+  "ikon": "🩺",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨病気⁩, ⁨医者⁩, ⁨薬⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"kesehatan\" dalam bahasa Jepang",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jepang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🩺 Kesehatan",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "病気",
+      "baca": "byōki",
+      "arti": "sakit",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "医者",
+      "baca": "isha",
+      "arti": "dokter",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "薬",
+      "baca": "kusuri",
+      "arti": "obat",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "熱",
+      "baca": "netsu",
+      "arti": "demam",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "頭痛",
+      "baca": "zutsū",
+      "arti": "sakit kepala",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "咳",
+      "baca": "seki",
+      "arti": "batuk",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "休む",
+      "baca": "yasumu",
+      "arti": "beristirahat",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "元気",
+      "baca": "genki",
+      "arti": "sehat",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "薬局",
+      "baca": "yakkyoku",
+      "arti": "apotek",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "傷",
+      "baca": "kizu",
+      "arti": "luka",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Kuasai hiragana dulu (46 huruf), lalu katakana, baru kanji."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a2",
+      "tema": "kesehatan",
+      "nama": "Jepang",
+      "lang": "ja-JP"
+    }
+  ],
+  "jumlahSoal": 8
+}

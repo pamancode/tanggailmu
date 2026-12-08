@@ -1,0 +1,247 @@
+{
+  "judul": "Penilaian Akhir Semester 1",
+  "ikon": "📝",
+  "menit": 5,
+  "ringkasan": "Soal campuran dari semua bab Seni Rupa semester 1. Kerjakan dengan tenang ya!",
+  "tujuan": [
+    "Mengerjakan soal campuran Seni Rupa semester 1",
+    "Mengetahui bab mana yang perlu diulang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Siap ulangan?",
+      "isi": "Ulangan ini berisi soal dari semua bab Seni Rupa semester 1: Garis dan Bentuk."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Baca soal pelan-pelan. Kalau ragu, buka lagi bab yang berhubungan, lalu coba ulangi ulangan ini."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "seni-rupa-s1"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "ombak laut",
+          "bergelombang"
+        ],
+        [
+          "petir",
+          "zig-zag"
+        ],
+        [
+          "tiang bendera",
+          "lurus"
+        ],
+        [
+          "pelangi",
+          "lengkung"
+        ],
+        [
+          "gigi gergaji",
+          "zig-zag"
+        ],
+        [
+          "rambut keriting",
+          "bergelombang"
+        ],
+        [
+          "penggaris",
+          "lurus"
+        ],
+        [
+          "bulan sabit",
+          "lengkung"
+        ],
+        [
+          "ular berjalan",
+          "bergelombang"
+        ]
+      ],
+      "tanyaB": [
+        "Garis yang cocok untuk menggambar {a} adalah garis…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "garis",
+      "benar": [
+        "Garis lurus tidak berbelok.",
+        "Garis zig-zag berbentuk patah-patah.",
+        "Garis lengkung berbentuk melengkung.",
+        "Gambar dibuat dari garis.",
+        "Ombak cocok digambar dengan garis bergelombang."
+      ],
+      "salah": [
+        "Garis lurus berbentuk bergelombang.",
+        "Garis zig-zag berbentuk melingkar.",
+        "Gambar tidak memakai garis.",
+        "Petir digambar dengan garis lengkung saja.",
+        "Garis lengkung sama dengan garis lurus."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "garis lurus",
+          "—"
+        ],
+        [
+          "garis lengkung",
+          "⌒"
+        ],
+        [
+          "garis bergelombang",
+          "〰️"
+        ],
+        [
+          "garis zig-zag",
+          "⚡"
+        ],
+        [
+          "garis putus-putus",
+          "- - -"
+        ],
+        [
+          "garis titik-titik",
+          "· · ·"
+        ]
+      ],
+      "tanyaB": [
+        "Bentuk {a} adalah…"
+      ],
+      "tanyaA": [
+        "Garis \"{b}\" disebut…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "tiang listrik",
+          "lurus"
+        ],
+        [
+          "senyum",
+          "lengkung"
+        ],
+        [
+          "sungai berkelok",
+          "bergelombang"
+        ],
+        [
+          "tepi meja",
+          "lurus"
+        ],
+        [
+          "pinggiran piring",
+          "lengkung"
+        ],
+        [
+          "pagar runcing",
+          "zig-zag"
+        ]
+      ],
+      "tanyaB": [
+        "Garis untuk menggambar {a} adalah garis…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "merah + kuning",
+          "oranye"
+        ],
+        [
+          "kuning + biru",
+          "hijau"
+        ],
+        [
+          "merah + biru",
+          "ungu"
+        ],
+        [
+          "merah + putih",
+          "merah muda"
+        ],
+        [
+          "hitam + putih",
+          "abu-abu"
+        ]
+      ],
+      "tanyaB": [
+        "{a} menjadi warna…",
+        "Campuran {a} menghasilkan…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "langit cerah",
+          "biru"
+        ],
+        [
+          "daun segar",
+          "hijau"
+        ],
+        [
+          "pisang matang",
+          "kuning"
+        ],
+        [
+          "tomat matang",
+          "merah"
+        ],
+        [
+          "awan",
+          "putih"
+        ],
+        [
+          "batang pohon",
+          "cokelat"
+        ],
+        [
+          "wortel",
+          "oranye"
+        ],
+        [
+          "terong",
+          "ungu"
+        ]
+      ],
+      "tanyaB": [
+        "Warna yang cocok untuk {a} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "warna",
+      "benar": [
+        "Merah adalah warna pokok.",
+        "Kuning adalah warna pokok.",
+        "Biru adalah warna pokok.",
+        "Hijau adalah warna campuran.",
+        "Ungu adalah warna campuran.",
+        "Oranye adalah warna campuran."
+      ],
+      "salah": [
+        "Hijau adalah warna pokok.",
+        "Ungu adalah warna pokok.",
+        "Merah adalah warna campuran.",
+        "Biru adalah warna campuran.",
+        "Oranye adalah warna pokok.",
+        "Kuning dan biru menjadi merah."
+      ]
+    }
+  ],
+  "jumlahSoal": 15
+}

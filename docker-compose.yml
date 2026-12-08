@@ -1,0 +1,105 @@
+# =============================================================
+# Tangga Ilmu — docker compose
+#   Mode pengembangan : docker compose --profile dev up
+#   Mode produksi     : docker compose --profile prod up
+# Port di laptop diatur lewat APP_PORT di file .env (default 9080).
+#
+# Isi:
+#   web-dev / web-prod : aplikasi (PWA). Tetap jalan offline tanpa server.
+#   api                : server akun & sinkron progres (Rust)
+#   db                 : database PostgreSQL (data tersimpan di volume "tangga-data")
+#   tunnel             : Cloudflare Tunnel → aplikasi bisa dibuka dari internet (aktif jika
+#                        CLOUDFLARE_TUNNEL_TOKEN diisi di .env, lihat README)
+# =============================================================
+
+name: tangga-ilmu
+
+x-api-env: &api-env
+  DATABASE_URL: "postgres://tangga:${DB_PASSWORD:-tangga-lokal}@db:5432/tangga_ilmu"
+  # Alamat aplikasi yang dibuka pengguna (dipakai untuk alamat kembali dari Google).
+  PUBLIC_URL: "${PUBLIC_URL:-http://localhost:${APP_PORT:-9080}}"
+  GOOGLE_CLIENT_ID: "${GOOGLE_CLIENT_ID:-}"
+  GOOGLE_CLIENT_SECRET: "${GOOGLE_CLIENT_SECRET:-}"
+
+services:
+  # ---------- Database ----------
+  db:
+    profiles: ["dev", "prod"]
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_DB: tangga_ilmu
+      POSTGRES_USER: tangga
+      POSTGRES_PASSWORD: "${DB_PASSWORD:-tangga-lokal}"
+    volumes:
+      - tangga-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "tangga", "-d", "tangga_ilmu"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
+
+  # ---------- Server akun & sinkron (Rust) ----------
+  api:
+    profiles: ["dev", "prod"]
+    build:
+      context: ./backend
+    environment: *api-env
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: unless-stopped
+
+  # ---------- Mode pengembangan (hot reload) ----------
+  web-dev:
+    profiles: ["dev"]
+    build:
+      context: ./web
+      target: dev
+    ports:
+      - "${APP_PORT:-9080}:5173"
+    volumes:
+      - ./web:/app            # kode di laptop langsung terbaca di container
+      - /app/node_modules     # node_modules tetap milik container (tidak ditimpa)
+    environment:
+      VITE_USE_POLLING: "true"            # agar hot reload jalan di Windows/Mac
+      VITE_HMR_PORT: "${APP_PORT:-9080}"  # browser tersambung ke port laptop
+      VITE_API_PROXY: "http://api:8080"   # permintaan /api diteruskan ke server Rust
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "http://127.0.0.1:5173/"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+    restart: unless-stopped
+
+  # ---------- Mode produksi (Nginx) ----------
+  web-prod:
+    profiles: ["prod"]
+    build:
+      context: ./web
+      target: prod
+    ports:
+      - "${APP_PORT:-9080}:80"
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "http://127.0.0.1/"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 5s
+    restart: unless-stopped
+
+  # ---------- Online lewat Cloudflare Tunnel (gratis) ----------
+  # Meneruskan https://<domain-kamu> ke web-prod tanpa membuka port di router.
+  # Tujuan (Public Hostname) diatur di dasbor Cloudflare: HTTP → web-prod:80
+  tunnel:
+    profiles: ["online"]
+    image: cloudflare/cloudflared:latest
+    # --url: semua alamat yang diarahkan ke tunnel ini diteruskan ke aplikasi (web-prod).
+    command: tunnel --no-autoupdate run --url http://web-prod:80
+    environment:
+      TUNNEL_TOKEN: "${CLOUDFLARE_TUNNEL_TOKEN:-}"
+    restart: unless-stopped
+
+volumes:
+  tangga-data:

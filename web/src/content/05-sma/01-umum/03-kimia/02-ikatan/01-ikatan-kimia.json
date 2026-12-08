@@ -1,0 +1,129 @@
+{
+  "menit": 7,
+  "latihan": [],
+  "jumlahSoal": 10,
+  "judul": "Ikatan Kimia",
+  "ikon": "🔗",
+  "ringkasan": "Ion, kovalen, logam.",
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Jenis ikatan",
+      "butir": [
+        "Ion: logam + nonlogam, serah-terima elektron (NaCl)",
+        "Kovalen: nonlogam + nonlogam, pemakaian bersama elektron (H₂O)",
+        "Logam: antaratom logam, lautan elektron (Fe)"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "Atom berikatan supaya stabil seperti gas mulia (aturan oktet: 8 elektron terluar)."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "ikatan"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "NaCl",
+          "ikatan ion"
+        ],
+        [
+          "KBr",
+          "ikatan ion"
+        ],
+        [
+          "MgO",
+          "ikatan ion"
+        ],
+        [
+          "CaCl₂",
+          "ikatan ion"
+        ],
+        [
+          "H₂O",
+          "ikatan kovalen"
+        ],
+        [
+          "CH₄",
+          "ikatan kovalen"
+        ],
+        [
+          "NH₃",
+          "ikatan kovalen"
+        ],
+        [
+          "CO₂",
+          "ikatan kovalen"
+        ],
+        [
+          "Fe (padat)",
+          "ikatan logam"
+        ],
+        [
+          "Cu (padat)",
+          "ikatan logam"
+        ]
+      ],
+      "tanyaB": [
+        "Senyawa/zat {a} memiliki…"
+      ],
+      "tanyaA": [
+        "Contoh zat dengan {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "ikatan ion",
+          "serah-terima elektron antara logam dan nonlogam"
+        ],
+        [
+          "ikatan kovalen",
+          "pemakaian bersama pasangan elektron antar-nonlogam"
+        ],
+        [
+          "ikatan logam",
+          "lautan elektron yang mengikat ion-ion logam"
+        ],
+        [
+          "ikatan kovalen koordinasi",
+          "pasangan elektron bersama yang berasal dari satu atom saja"
+        ]
+      ],
+      "tanyaB": [
+        "{a} terbentuk melalui…"
+      ],
+      "tanyaA": [
+        "Ikatan yang terbentuk melalui {b} disebut…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "ikatan kimia",
+      "benar": [
+        "Atom cenderung mencapai konfigurasi elektron gas mulia (kaidah oktet).",
+        "Senyawa ion umumnya memiliki titik leleh tinggi.",
+        "Lelehan senyawa ion dapat menghantarkan listrik.",
+        "Gas mulia sukar bereaksi karena konfigurasinya stabil.",
+        "Ikatan rangkap tiga terdapat pada molekul N₂."
+      ],
+      "salah": [
+        "Senyawa ion terbentuk antar-atom gas mulia.",
+        "Ikatan kovalen terbentuk melalui serah-terima elektron.",
+        "Gas mulia sangat mudah bereaksi.",
+        "Molekul H₂ berikatan ion.",
+        "Padatan logam tidak dapat menghantarkan listrik."
+      ]
+    }
+  ],
+  "tujuan": [
+    "Membedakan ikatan ion, kovalen, logam",
+    "Memahami aturan oktet"
+  ]
+}

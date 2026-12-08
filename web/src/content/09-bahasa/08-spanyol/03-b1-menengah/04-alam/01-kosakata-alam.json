@@ -1,0 +1,107 @@
+{
+  "judul": "Alam & Lingkungan",
+  "ikon": "🌿",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨la montaña⁩, ⁨el mar⁩, ⁨el río⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"alam & lingkungan\" dalam bahasa Spanyol",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Spanyol"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🌿 Alam & Lingkungan",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": hampir semua huruf dibaca seperti bahasa Indonesia. é dibaca seperti \"enak\". th = ujung lidah di antara gigi (logat Spanyol). kh = h kasar dari tenggorokan (seperti \"akhir\"). c dibaca seperti \"cari\". r di awal kata dan rr digetarkan kuat."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la montaña",
+      "baca": "la montanya",
+      "arti": "gunung",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "el mar",
+      "baca": "él mar",
+      "arti": "laut",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "el río",
+      "baca": "él rio",
+      "arti": "sungai",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "el bosque",
+      "baca": "él boské",
+      "arti": "hutan",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la playa",
+      "baca": "la playa",
+      "arti": "pantai",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "el árbol",
+      "baca": "él arbol",
+      "arti": "pohon",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la flor",
+      "baca": "la flor",
+      "arti": "bunga",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la basura",
+      "baca": "la basura",
+      "arti": "sampah",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la contaminación",
+      "baca": "la kontaminathion",
+      "arti": "polusi",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "reciclar",
+      "baca": "réthiklar",
+      "arti": "mendaur ulang",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Tanda tanya dan seru dibuka terbalik: ¿…? ¡…!"
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "b1",
+      "tema": "alam",
+      "nama": "Spanyol",
+      "lang": "es-ES"
+    }
+  ],
+  "jumlahSoal": 8
+}

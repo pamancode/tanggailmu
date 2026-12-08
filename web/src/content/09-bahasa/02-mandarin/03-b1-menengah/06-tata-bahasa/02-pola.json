@@ -1,0 +1,42 @@
+{
+  "judul": "Pola 因为…所以…",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "Karena …, maka … (sebab-akibat).",
+  "tujuan": [
+    "Memahami: Pola 因为…所以…",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Karena …, maka … (sebab-akibat)."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "因为下雨,所以我不去。= Karena hujan, maka saya tidak pergi."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Pasangan yang tepat untuk 因为 adalah…",
+      "pilihan": [
+        "所以",
+        "但是",
+        "如果",
+        "虽然"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Karena …, maka … (sebab-akibat).",
+      "tanpaSuara": true
+    }
+  ]
+}

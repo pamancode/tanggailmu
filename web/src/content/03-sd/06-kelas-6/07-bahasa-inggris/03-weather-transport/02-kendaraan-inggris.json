@@ -1,0 +1,171 @@
+{
+  "judul": "Transportation",
+  "ikon": "🚆",
+  "menit": 13,
+  "ringkasan": "Nama-nama kendaraan dalam bahasa Inggris.",
+  "tujuan": [
+    "Menyebutkan kendaraan dalam bahasa Inggris"
+  ],
+  "langkah": [
+    {
+      "jenis": "frasa",
+      "asing": "How do you go to school?",
+      "baca": "hau duu yuu gou tu skuul?",
+      "arti": "Bagaimana kamu pergi ke sekolah?",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "I go to school by bus.",
+      "baca": "ai gou tu skuul bai bas",
+      "arti": "Saya pergi ke sekolah naik bus.",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "car",
+      "baca": "kar",
+      "arti": "mobil",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "bus",
+      "baca": "bas",
+      "arti": "bus",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "train",
+      "baca": "tréin",
+      "arti": "kereta api",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "plane",
+      "baca": "pléin",
+      "arti": "pesawat",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ship",
+      "baca": "syip",
+      "arti": "kapal",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "bicycle",
+      "baca": "BAI-si-kel",
+      "arti": "sepeda",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "motorcycle",
+      "baca": "MOU-ter-sai-kel",
+      "arti": "sepeda motor",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "truck",
+      "baca": "trak",
+      "arti": "truk",
+      "lang": "en-US"
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"I go to school by bicycle\" artinya…",
+      "pilihan": [
+        "Saya pergi ke sekolah naik sepeda",
+        "Saya pergi ke sekolah naik bus",
+        "Saya berjalan ke sekolah",
+        "Saya pergi ke pasar naik sepeda"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Nama-nama kendaraan dalam bahasa Inggris."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "car",
+          "mobil"
+        ],
+        [
+          "bus",
+          "bus"
+        ],
+        [
+          "train",
+          "kereta api"
+        ],
+        [
+          "plane",
+          "pesawat"
+        ],
+        [
+          "ship",
+          "kapal"
+        ],
+        [
+          "bicycle",
+          "sepeda"
+        ],
+        [
+          "motorcycle",
+          "sepeda motor"
+        ],
+        [
+          "truck",
+          "truk"
+        ]
+      ],
+      "tanyaB": [
+        "Arti \"{a}\" adalah…",
+        "\"{a}\" dalam bahasa Indonesia adalah…"
+      ],
+      "tanyaA": [
+        "Bahasa Inggris dari \"{b}\" adalah…"
+      ],
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "plane",
+          "in the air"
+        ],
+        [
+          "ship",
+          "on the sea"
+        ],
+        [
+          "train",
+          "on the railway"
+        ],
+        [
+          "car",
+          "on the road"
+        ]
+      ],
+      "tanyaB": [
+        "A {a} moves…"
+      ],
+      "tanyaA": [
+        "What moves {b}?"
+      ],
+      "tanpaSuara": true
+    }
+  ],
+  "jumlahSoal": 6
+}

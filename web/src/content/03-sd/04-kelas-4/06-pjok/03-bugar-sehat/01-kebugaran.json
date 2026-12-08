@@ -1,0 +1,107 @@
+{
+  "judul": "Latihan Kebugaran Jasmani",
+  "ikon": "💪",
+  "menit": 5,
+  "ringkasan": "Kekuatan, kelenturan, kecepatan, daya tahan, dan kelincahan.",
+  "tujuan": [
+    "Menyebutkan komponen kebugaran dan bentuk latihannya"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Komponen dan contoh latihan",
+      "butir": [
+        "Kekuatan otot lengan: push-up",
+        "Kekuatan otot perut: sit-up",
+        "Kelenturan: sikap kayang, membungkuk menyentuh ujung kaki",
+        "Kecepatan: lari cepat 40 meter",
+        "Daya tahan: lari jarak jauh",
+        "Kelincahan: lari bolak-balik (shuttle run)"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "Lakukan pemanasan sebelum dan pendinginan sesudah latihan."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Push-up melatih kekuatan otot…",
+      "pilihan": [
+        "lengan",
+        "perut",
+        "leher",
+        "telapak kaki"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Kekuatan, kelenturan, kecepatan, daya tahan, dan kelincahan."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "push-up",
+          "kekuatan otot lengan dan dada"
+        ],
+        [
+          "sit-up",
+          "kekuatan otot perut"
+        ],
+        [
+          "back-up",
+          "kekuatan otot punggung"
+        ],
+        [
+          "squat jump",
+          "kekuatan otot kaki"
+        ],
+        [
+          "lari bolak-balik",
+          "kelincahan"
+        ],
+        [
+          "lari jarak jauh",
+          "daya tahan jantung dan paru-paru"
+        ],
+        [
+          "lari cepat 40 meter",
+          "kecepatan"
+        ],
+        [
+          "membungkuk menyentuh ujung kaki",
+          "kelenturan"
+        ]
+      ],
+      "tanyaB": [
+        "Latihan {a} terutama melatih…"
+      ],
+      "tanyaA": [
+        "Latihan untuk {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "pemanasan",
+          "sebelum latihan inti"
+        ],
+        [
+          "latihan inti",
+          "setelah pemanasan"
+        ],
+        [
+          "pendinginan",
+          "setelah latihan inti"
+        ]
+      ],
+      "tanyaB": [
+        "{a} dilakukan…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

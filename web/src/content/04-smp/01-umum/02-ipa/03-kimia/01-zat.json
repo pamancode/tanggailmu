@@ -1,0 +1,172 @@
+{
+  "menit": 7,
+  "latihan": [],
+  "jumlahSoal": 10,
+  "judul": "Unsur, Senyawa, Campuran & pH",
+  "ikon": "⚗️",
+  "ringkasan": "Klasifikasi zat dan sifat asam-basa.",
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Klasifikasi zat",
+      "butir": [
+        "Unsur: satu jenis atom (O₂, Fe)",
+        "Senyawa: gabungan unsur (H₂O)",
+        "Campuran: beberapa zat tanpa reaksi (air laut)"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Skala pH",
+      "butir": [
+        "pH < 7 asam",
+        "pH = 7 netral",
+        "pH > 7 basa"
+      ]
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "kimia"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "H₂O",
+          "air"
+        ],
+        [
+          "NaCl",
+          "garam dapur (natrium klorida)"
+        ],
+        [
+          "CO₂",
+          "karbon dioksida"
+        ],
+        [
+          "O₂",
+          "gas oksigen"
+        ],
+        [
+          "C₆H₁₂O₆",
+          "glukosa"
+        ],
+        [
+          "NH₃",
+          "amonia"
+        ],
+        [
+          "HCl",
+          "asam klorida"
+        ]
+      ],
+      "tanyaB": [
+        "Rumus kimia {a} adalah lambang dari…"
+      ],
+      "tanyaA": [
+        "Rumus kimia {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "H",
+          "hidrogen"
+        ],
+        [
+          "O",
+          "oksigen"
+        ],
+        [
+          "C",
+          "karbon"
+        ],
+        [
+          "N",
+          "nitrogen"
+        ],
+        [
+          "Na",
+          "natrium"
+        ],
+        [
+          "Fe",
+          "besi"
+        ],
+        [
+          "Cu",
+          "tembaga"
+        ],
+        [
+          "Au",
+          "emas"
+        ],
+        [
+          "Ag",
+          "perak"
+        ],
+        [
+          "Ca",
+          "kalsium"
+        ]
+      ],
+      "tanyaB": [
+        "Unsur dengan lambang {a} adalah…"
+      ],
+      "tanyaA": [
+        "Lambang unsur {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "emas",
+          "unsur"
+        ],
+        [
+          "oksigen",
+          "unsur"
+        ],
+        [
+          "besi",
+          "unsur"
+        ],
+        [
+          "air",
+          "senyawa"
+        ],
+        [
+          "garam dapur",
+          "senyawa"
+        ],
+        [
+          "karbon dioksida",
+          "senyawa"
+        ],
+        [
+          "udara",
+          "campuran"
+        ],
+        [
+          "air laut",
+          "campuran"
+        ],
+        [
+          "sirup",
+          "campuran"
+        ]
+      ],
+      "tanyaB": [
+        "{a} termasuk…"
+      ]
+    }
+  ],
+  "tujuan": [
+    "Membedakan unsur, senyawa, dan campuran",
+    "Menentukan sifat asam/basa dari pH"
+  ]
+}

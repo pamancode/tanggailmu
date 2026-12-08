@@ -1,0 +1,42 @@
+{
+  "judul": "～にもかかわらず",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "Meskipun/walaupun (formal).",
+  "tujuan": [
+    "Memahami: ～にもかかわらず",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Meskipun/walaupun (formal)."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "雨にもかかわらず、試合は行われた。= Meski hujan, pertandingan tetap diadakan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Arti ～にもかかわらず adalah…",
+      "pilihan": [
+        "meskipun",
+        "karena",
+        "supaya",
+        "setelah"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Meskipun/walaupun (formal).",
+      "tanpaSuara": true
+    }
+  ]
+}

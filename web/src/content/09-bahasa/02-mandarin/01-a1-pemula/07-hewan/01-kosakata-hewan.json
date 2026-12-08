@@ -1,0 +1,103 @@
+{
+  "judul": "Hewan",
+  "ikon": "🐾",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨猫⁩, ⁨狗⁩, ⁨鸟⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"hewan\" dalam bahasa Mandarin",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Mandarin"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🐾 Hewan",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "猫",
+      "baca": "māo",
+      "arti": "kucing",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "狗",
+      "baca": "gǒu",
+      "arti": "anjing",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "鸟",
+      "baca": "niǎo",
+      "arti": "burung",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "鱼",
+      "baca": "yú",
+      "arti": "ikan",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "牛",
+      "baca": "niú",
+      "arti": "sapi",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "马",
+      "baca": "mǎ",
+      "arti": "kuda",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "鸡",
+      "baca": "jī",
+      "arti": "ayam",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "大象",
+      "baca": "dàxiàng",
+      "arti": "gajah",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "猴子",
+      "baca": "hóuzi",
+      "arti": "monyet",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "老虎",
+      "baca": "lǎohǔ",
+      "arti": "harimau",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Mandarin punya 4 nada. Nada mengubah arti: mā (ibu), mǎ (kuda)."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "hewan",
+      "nama": "Mandarin",
+      "lang": "zh-CN"
+    }
+  ],
+  "jumlahSoal": 8
+}

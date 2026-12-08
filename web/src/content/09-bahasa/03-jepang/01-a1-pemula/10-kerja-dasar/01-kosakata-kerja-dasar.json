@@ -1,0 +1,103 @@
+{
+  "judul": "Kata Kerja Dasar",
+  "ikon": "🏃",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨食べる⁩, ⁨飲む⁩, ⁨寝る⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"kata kerja dasar\" dalam bahasa Jepang",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jepang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🏃 Kata Kerja Dasar",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "食べる",
+      "baca": "taberu",
+      "arti": "makan",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "飲む",
+      "baca": "nomu",
+      "arti": "minum",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "寝る",
+      "baca": "neru",
+      "arti": "tidur",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "行く",
+      "baca": "iku",
+      "arti": "pergi",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "来る",
+      "baca": "kuru",
+      "arti": "datang",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "見る",
+      "baca": "miru",
+      "arti": "melihat",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "聞く",
+      "baca": "kiku",
+      "arti": "mendengar",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "話す",
+      "baca": "hanasu",
+      "arti": "berbicara",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "読む",
+      "baca": "yomu",
+      "arti": "membaca",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "書く",
+      "baca": "kaku",
+      "arti": "menulis",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Partikel (wa, ga, o, ni) adalah kunci tata bahasa Jepang."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "kerja-dasar",
+      "nama": "Jepang",
+      "lang": "ja-JP"
+    }
+  ],
+  "jumlahSoal": 8
+}

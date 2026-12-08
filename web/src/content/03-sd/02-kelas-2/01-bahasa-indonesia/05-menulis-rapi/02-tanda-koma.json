@@ -1,0 +1,278 @@
+{
+  "judul": "Tanda Koma untuk Perincian",
+  "ikon": "✒️",
+  "menit": 5,
+  "ringkasan": "Tanda koma (,) memisahkan benda yang disebutkan satu per satu.",
+  "tujuan": [
+    "Memakai tanda koma untuk memerinci benda"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Koma perincian",
+      "isi": "Jika menyebutkan beberapa benda berurutan, pisahkan dengan koma. Sebelum benda terakhir pakai kata \"dan\"."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "Ibu membeli bayam, wortel, dan tomat.\nDi kelas ada meja, kursi, dan papan tulis."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Penulisan yang benar adalah…",
+      "pilihan": [
+        "Aku suka apel, jeruk, dan pisang.",
+        "Aku suka apel jeruk dan pisang.",
+        "Aku suka, apel jeruk dan pisang.",
+        "Aku, suka apel, jeruk, dan, pisang."
+      ],
+      "jawaban": 0,
+      "penjelasan": "Tanda koma (,) memisahkan benda yang disebutkan satu per satu."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Di tasku ada buku pensil dan penghapus.",
+          "Di tasku ada buku, pensil, dan penghapus."
+        ],
+        [
+          "Rina membeli gula telur dan tepung.",
+          "Rina membeli gula, telur, dan tepung."
+        ],
+        [
+          "Hewan di kebun ada ayam bebek dan kambing.",
+          "Hewan di kebun ada ayam, bebek, dan kambing."
+        ],
+        [
+          "Warna pelangi ada merah kuning dan hijau.",
+          "Warna pelangi ada merah, kuning, dan hijau."
+        ],
+        [
+          "Ayah menanam cabai tomat dan terong.",
+          "Ayah menanam cabai, tomat, dan terong."
+        ],
+        [
+          "Aku punya kakak adik dan sepupu.",
+          "Aku punya kakak, adik, dan sepupu."
+        ]
+      ],
+      "tanyaB": [
+        "Penulisan yang benar untuk \"{a}\" adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "tanda koma",
+      "benar": [
+        "Koma dipakai untuk memisahkan perincian benda.",
+        "Sebelum benda terakhir biasanya ditulis kata \"dan\".",
+        "Saat membaca, berhenti sebentar di tanda koma.",
+        "Koma ditulis menempel pada kata sebelumnya."
+      ],
+      "salah": [
+        "Koma dipakai di akhir kalimat berita.",
+        "Koma ditulis sebelum setiap kata dalam kalimat.",
+        "Saat membaca, tanda koma dilewati tanpa berhenti.",
+        "Koma dipakai untuk mengakhiri kalimat tanya."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Ibu menjemur baju celana dan selimut.",
+          "Ibu menjemur baju, celana, dan selimut."
+        ],
+        [
+          "Di kebun ada mawar melati dan anggrek.",
+          "Di kebun ada mawar, melati, dan anggrek."
+        ],
+        [
+          "Adik suka susu roti dan keju.",
+          "Adik suka susu, roti, dan keju."
+        ],
+        [
+          "Kami bermain petak umpet lompat tali dan kelereng.",
+          "Kami bermain petak umpet, lompat tali, dan kelereng."
+        ],
+        [
+          "Paman memelihara sapi kerbau dan domba.",
+          "Paman memelihara sapi, kerbau, dan domba."
+        ],
+        [
+          "Budi membawa topi botol minum dan bekal.",
+          "Budi membawa topi, botol minum, dan bekal."
+        ]
+      ],
+      "tanyaB": [
+        "Penulisan yang benar untuk \"{a}\" adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "penulisan kalimat \"Ibu membeli bayam wortel tomat\"",
+      "benar": [
+        "Ibu membeli bayam, wortel, dan tomat."
+      ],
+      "salah": [
+        "Ibu membeli bayam wortel dan tomat.",
+        "Ibu membeli, bayam wortel, dan tomat.",
+        "Ibu membeli bayam, wortel, dan, tomat.",
+        "Ibu membeli bayam, wortel dan tomat,",
+        "Ibu membeli bayam ,wortel , dan tomat.",
+        "Ibu membeli bayam, wortel, dan tomat",
+        "Ibu membeli bayam. wortel. dan tomat."
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "penulisan kalimat \"Di kelas ada meja kursi lemari\"",
+      "benar": [
+        "Di kelas ada meja, kursi, dan lemari."
+      ],
+      "salah": [
+        "Di kelas ada meja kursi dan lemari.",
+        "Di kelas ada, meja kursi, dan lemari.",
+        "Di kelas ada meja, kursi, dan, lemari.",
+        "Di kelas ada meja, kursi dan lemari,",
+        "Di kelas ada meja ,kursi , dan lemari.",
+        "Di kelas ada meja, kursi, dan lemari",
+        "Di kelas ada meja. kursi. dan lemari."
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "penulisan kalimat \"Aku suka apel jeruk pisang\"",
+      "benar": [
+        "Aku suka apel, jeruk, dan pisang."
+      ],
+      "salah": [
+        "Aku suka apel jeruk dan pisang.",
+        "Aku suka, apel jeruk, dan pisang.",
+        "Aku suka apel, jeruk, dan, pisang.",
+        "Aku suka apel, jeruk dan pisang,",
+        "Aku suka apel ,jeruk , dan pisang.",
+        "Aku suka apel, jeruk, dan pisang",
+        "Aku suka apel. jeruk. dan pisang."
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "penulisan kalimat \"Kakek memelihara ayam bebek kambing\"",
+      "benar": [
+        "Kakek memelihara ayam, bebek, dan kambing."
+      ],
+      "salah": [
+        "Kakek memelihara ayam bebek dan kambing.",
+        "Kakek memelihara, ayam bebek, dan kambing.",
+        "Kakek memelihara ayam, bebek, dan, kambing.",
+        "Kakek memelihara ayam, bebek dan kambing,",
+        "Kakek memelihara ayam ,bebek , dan kambing.",
+        "Kakek memelihara ayam, bebek, dan kambing",
+        "Kakek memelihara ayam. bebek. dan kambing."
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "penulisan kalimat \"Rani membawa buku pensil penggaris\"",
+      "benar": [
+        "Rani membawa buku, pensil, dan penggaris."
+      ],
+      "salah": [
+        "Rani membawa buku pensil dan penggaris.",
+        "Rani membawa, buku pensil, dan penggaris.",
+        "Rani membawa buku, pensil, dan, penggaris.",
+        "Rani membawa buku, pensil dan penggaris,",
+        "Rani membawa buku ,pensil , dan penggaris.",
+        "Rani membawa buku, pensil, dan penggaris",
+        "Rani membawa buku. pensil. dan penggaris."
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "penulisan kalimat \"Kami menanam cabai terong kacang\"",
+      "benar": [
+        "Kami menanam cabai, terong, dan kacang."
+      ],
+      "salah": [
+        "Kami menanam cabai terong dan kacang.",
+        "Kami menanam, cabai terong, dan kacang.",
+        "Kami menanam cabai, terong, dan, kacang.",
+        "Kami menanam cabai, terong dan kacang,",
+        "Kami menanam cabai ,terong , dan kacang.",
+        "Kami menanam cabai, terong, dan kacang",
+        "Kami menanam cabai. terong. dan kacang."
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "penulisan kalimat \"Ayah memperbaiki meja pintu jendela\"",
+      "benar": [
+        "Ayah memperbaiki meja, pintu, dan jendela."
+      ],
+      "salah": [
+        "Ayah memperbaiki meja pintu dan jendela.",
+        "Ayah memperbaiki, meja pintu, dan jendela.",
+        "Ayah memperbaiki meja, pintu, dan, jendela.",
+        "Ayah memperbaiki meja, pintu dan jendela,",
+        "Ayah memperbaiki meja ,pintu , dan jendela.",
+        "Ayah memperbaiki meja, pintu, dan jendela",
+        "Ayah memperbaiki meja. pintu. dan jendela."
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "penulisan kalimat \"Nenek memasak sayur asem ikan goreng sambal\"",
+      "benar": [
+        "Nenek memasak sayur asem, ikan goreng, dan sambal."
+      ],
+      "salah": [
+        "Nenek memasak sayur asem ikan goreng dan sambal.",
+        "Nenek memasak, sayur asem ikan goreng, dan sambal.",
+        "Nenek memasak sayur asem, ikan goreng, dan, sambal.",
+        "Nenek memasak sayur asem, ikan goreng dan sambal,",
+        "Nenek memasak sayur asem ,ikan goreng , dan sambal.",
+        "Nenek memasak sayur asem, ikan goreng, dan sambal",
+        "Nenek memasak sayur asem. ikan goreng. dan sambal."
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "penulisan kalimat \"Di pantai ada pasir kerang ombak\"",
+      "benar": [
+        "Di pantai ada pasir, kerang, dan ombak."
+      ],
+      "salah": [
+        "Di pantai ada pasir kerang dan ombak.",
+        "Di pantai ada, pasir kerang, dan ombak.",
+        "Di pantai ada pasir, kerang, dan, ombak.",
+        "Di pantai ada pasir, kerang dan ombak,",
+        "Di pantai ada pasir ,kerang , dan ombak.",
+        "Di pantai ada pasir, kerang, dan ombak",
+        "Di pantai ada pasir. kerang. dan ombak."
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "penulisan kalimat \"Adik menggambar rumah pohon matahari\"",
+      "benar": [
+        "Adik menggambar rumah, pohon, dan matahari."
+      ],
+      "salah": [
+        "Adik menggambar rumah pohon dan matahari.",
+        "Adik menggambar, rumah pohon, dan matahari.",
+        "Adik menggambar rumah, pohon, dan, matahari.",
+        "Adik menggambar rumah, pohon dan matahari,",
+        "Adik menggambar rumah ,pohon , dan matahari.",
+        "Adik menggambar rumah, pohon, dan matahari",
+        "Adik menggambar rumah. pohon. dan matahari."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

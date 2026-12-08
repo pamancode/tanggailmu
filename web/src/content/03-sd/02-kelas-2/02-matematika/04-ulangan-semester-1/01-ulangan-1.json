@@ -1,0 +1,524 @@
+{
+  "judul": "Penilaian Akhir Semester 1",
+  "ikon": "📝",
+  "menit": 5,
+  "ringkasan": "Soal campuran dari semua bab Matematika semester 1. Kerjakan dengan tenang ya!",
+  "tujuan": [
+    "Mengerjakan soal campuran Matematika semester 1",
+    "Mengetahui bab mana yang perlu diulang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Siap ulangan?",
+      "isi": "Ulangan ini berisi soal dari semua bab Matematika semester 1: Bilangan sampai 1.000, Penjumlahan dan Pengurangan, Panjang dan Berat."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Baca soal pelan-pelan. Kalau ragu, buka lagi bab yang berhubungan, lalu coba ulangi ulangan ini."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "matematika-s1"
+    },
+    {
+      "jenis": "nilai-angka",
+      "maks": 999
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "125",
+          "seratus dua puluh lima"
+        ],
+        [
+          "210",
+          "dua ratus sepuluh"
+        ],
+        [
+          "348",
+          "tiga ratus empat puluh delapan"
+        ],
+        [
+          "407",
+          "empat ratus tujuh"
+        ],
+        [
+          "560",
+          "lima ratus enam puluh"
+        ],
+        [
+          "615",
+          "enam ratus lima belas"
+        ],
+        [
+          "789",
+          "tujuh ratus delapan puluh sembilan"
+        ],
+        [
+          "890",
+          "delapan ratus sembilan puluh"
+        ],
+        [
+          "903",
+          "sembilan ratus tiga"
+        ],
+        [
+          "1.000",
+          "seribu"
+        ],
+        [
+          "111",
+          "seratus sebelas"
+        ],
+        [
+          "999",
+          "sembilan ratus sembilan puluh sembilan"
+        ]
+      ],
+      "tanyaB": [
+        "Bilangan {a} dibaca…"
+      ],
+      "tanyaA": [
+        "\"{b}\" ditulis…"
+      ]
+    },
+    {
+      "jenis": "bandingkan",
+      "maks": 999
+    },
+    {
+      "jenis": "urutan",
+      "maks": 999
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "327 … 372",
+          "<"
+        ],
+        [
+          "500 … 499",
+          ">"
+        ],
+        [
+          "618 … 618",
+          "="
+        ],
+        [
+          "909 … 990",
+          "<"
+        ],
+        [
+          "745 … 547",
+          ">"
+        ],
+        [
+          "120 … 102",
+          ">"
+        ],
+        [
+          "333 … 333",
+          "="
+        ],
+        [
+          "281 … 812",
+          "<"
+        ],
+        [
+          "654 … 645",
+          ">"
+        ],
+        [
+          "400 … 404",
+          "<"
+        ]
+      ],
+      "tanyaB": [
+        "Tanda yang tepat untuk {a} adalah…"
+      ]
+    },
+    {
+      "jenis": "loncat",
+      "langkah": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "12",
+          "genap"
+        ],
+        [
+          "30",
+          "genap"
+        ],
+        [
+          "48",
+          "genap"
+        ],
+        [
+          "64",
+          "genap"
+        ],
+        [
+          "86",
+          "genap"
+        ],
+        [
+          "100",
+          "genap"
+        ],
+        [
+          "222",
+          "genap"
+        ],
+        [
+          "410",
+          "genap"
+        ],
+        [
+          "536",
+          "genap"
+        ],
+        [
+          "778",
+          "genap"
+        ],
+        [
+          "13",
+          "ganjil"
+        ],
+        [
+          "27",
+          "ganjil"
+        ],
+        [
+          "45",
+          "ganjil"
+        ],
+        [
+          "59",
+          "ganjil"
+        ],
+        [
+          "71",
+          "ganjil"
+        ],
+        [
+          "99",
+          "ganjil"
+        ],
+        [
+          "305",
+          "ganjil"
+        ],
+        [
+          "417",
+          "ganjil"
+        ],
+        [
+          "583",
+          "ganjil"
+        ],
+        [
+          "761",
+          "ganjil"
+        ]
+      ],
+      "tanyaB": [
+        "Bilangan {a} termasuk bilangan…"
+      ],
+      "tanyaA": [
+        "Contoh bilangan {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "100, 200, 300, …",
+          "400"
+        ],
+        [
+          "150, 250, 350, …",
+          "450"
+        ],
+        [
+          "900, 800, 700, …",
+          "600"
+        ],
+        [
+          "20, 40, 60, …",
+          "80"
+        ],
+        [
+          "25, 50, 75, …",
+          "100"
+        ],
+        [
+          "3, 6, 9, …",
+          "12"
+        ]
+      ],
+      "tanyaB": [
+        "Lanjutkan polanya: {a}"
+      ]
+    },
+    {
+      "jenis": "tambah",
+      "maks": 100
+    },
+    {
+      "jenis": "cerita",
+      "operasi": "+",
+      "maks": 100
+    },
+    {
+      "jenis": "kurang",
+      "maks": 100
+    },
+    {
+      "jenis": "cerita",
+      "operasi": "-",
+      "maks": 100
+    },
+    {
+      "jenis": "tambah",
+      "maks": 1000
+    },
+    {
+      "jenis": "kurang",
+      "maks": 1000
+    },
+    {
+      "jenis": "konversi",
+      "satuan": [
+        [
+          "m",
+          "cm",
+          100
+        ]
+      ],
+      "maks": 9
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "panjang pensil",
+          "sentimeter (cm)"
+        ],
+        [
+          "lebar buku",
+          "sentimeter (cm)"
+        ],
+        [
+          "panjang penghapus",
+          "sentimeter (cm)"
+        ],
+        [
+          "panjang lapangan",
+          "meter (m)"
+        ],
+        [
+          "tinggi tiang bendera",
+          "meter (m)"
+        ],
+        [
+          "panjang kolam renang",
+          "meter (m)"
+        ]
+      ],
+      "tanyaB": [
+        "Satuan yang paling cocok untuk mengukur {a} adalah…"
+      ]
+    },
+    {
+      "jenis": "konversi",
+      "satuan": [
+        [
+          "m",
+          "cm",
+          100
+        ]
+      ],
+      "maks": 30
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "mengukur panjang",
+      "benar": [
+        "1 meter sama dengan 100 sentimeter.",
+        "Penggaris dipakai untuk mengukur panjang pensil.",
+        "Meteran dipakai untuk mengukur panjang kelas.",
+        "Satuan baku hasilnya sama untuk semua orang.",
+        "Jengkal adalah satuan tidak baku.",
+        "Mengukur dimulai dari angka 0 pada penggaris."
+      ],
+      "salah": [
+        "1 meter sama dengan 10 sentimeter.",
+        "Timbangan dipakai untuk mengukur panjang.",
+        "Jengkal adalah satuan baku.",
+        "Hasil mengukur dengan jengkal selalu sama untuk semua orang.",
+        "Mengukur dimulai dari angka 5 pada penggaris.",
+        "Jam dipakai untuk mengukur panjang meja."
+      ]
+    },
+    {
+      "jenis": "konversi",
+      "satuan": [
+        [
+          "kg",
+          "g",
+          1000
+        ]
+      ],
+      "maks": 5
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "beras 5 kg atau beras 2 kg",
+          "beras 5 kg"
+        ],
+        [
+          "semangka 3 kg atau jeruk 1 kg",
+          "semangka 3 kg"
+        ],
+        [
+          "gula 2 kg atau garam 1 kg",
+          "gula 2 kg"
+        ],
+        [
+          "tepung 4 kg atau tepung 6 kg",
+          "tepung 6 kg"
+        ],
+        [
+          "ikan 1 kg atau daging 3 kg",
+          "daging 3 kg"
+        ],
+        [
+          "kentang 7 kg atau bawang 2 kg",
+          "kentang 7 kg"
+        ]
+      ],
+      "tanyaB": [
+        "Mana yang lebih berat: {a}?"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "mengukur berat",
+      "benar": [
+        "Timbangan dipakai untuk mengukur berat.",
+        "1 kilogram sama dengan 1.000 gram.",
+        "Sekarung beras 10 kg lebih berat dari 1 kg gula.",
+        "Satuan baku berat adalah kilogram."
+      ],
+      "salah": [
+        "Penggaris dipakai untuk mengukur berat.",
+        "1 kilogram sama dengan 10 gram.",
+        "Kilogram adalah satuan panjang.",
+        "Jam dipakai untuk mengukur berat."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "timbangan badan",
+          "mengukur berat badan"
+        ],
+        [
+          "timbangan kue",
+          "menimbang bahan kue"
+        ],
+        [
+          "timbangan gantung",
+          "menimbang barang di pasar"
+        ],
+        [
+          "penggaris",
+          "mengukur panjang"
+        ],
+        [
+          "meteran",
+          "mengukur panjang"
+        ],
+        [
+          "jam",
+          "mengukur waktu"
+        ]
+      ],
+      "tanyaB": [
+        "Kegunaan {a} adalah…"
+      ],
+      "tanyaA": [
+        "Alat untuk {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "sekarung beras",
+          "kilogram (kg)"
+        ],
+        [
+          "semangka",
+          "kilogram (kg)"
+        ],
+        [
+          "kambing",
+          "kilogram (kg)"
+        ],
+        [
+          "berat badanmu",
+          "kilogram (kg)"
+        ],
+        [
+          "sekeranjang mangga",
+          "kilogram (kg)"
+        ],
+        [
+          "sebuah karet gelang",
+          "gram (g)"
+        ],
+        [
+          "sebutir permen",
+          "gram (g)"
+        ],
+        [
+          "sebuah koin",
+          "gram (g)"
+        ],
+        [
+          "sebatang pensil",
+          "gram (g)"
+        ],
+        [
+          "selembar kertas",
+          "gram (g)"
+        ]
+      ],
+      "tanyaB": [
+        "Satuan yang paling cocok untuk berat {a} adalah…"
+      ],
+      "tanyaA": [
+        "Benda yang beratnya cocok diukur dalam {b} adalah…"
+      ]
+    }
+  ],
+  "jumlahSoal": 15
+}

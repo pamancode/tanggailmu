@@ -1,0 +1,107 @@
+{
+  "judul": "Kata Kerja Dasar",
+  "ikon": "🏃",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨essen⁩, ⁨trinken⁩, ⁨schlafen⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"kata kerja dasar\" dalam bahasa Jerman",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jerman"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🏃 Kata Kerja Dasar",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": é dibaca seperti \"enak\", e seperti \"emas\". kh = h kasar dari tenggorokan (seperti \"akhir\"). sy = \"sy\" seperti \"syarat\". ü = bibir dibulatkan seperti mau bilang \"u\" tetapi lidah bilang \"i\"; ö = bibir bulat sambil bilang \"e\". Huruf ganda (aa, ii, éé) dibaca panjang. r di akhir kata hampir tidak terdengar."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "essen",
+      "baca": "esen",
+      "arti": "makan",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "trinken",
+      "baca": "tringken",
+      "arti": "minum",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "schlafen",
+      "baca": "sylafen",
+      "arti": "tidur",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "gehen",
+      "baca": "gééen",
+      "arti": "pergi",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "kommen",
+      "baca": "komen",
+      "arti": "datang",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "sehen",
+      "baca": "zééen",
+      "arti": "melihat",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "hören",
+      "baca": "hören",
+      "arti": "mendengar",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "sprechen",
+      "baca": "syprekhen",
+      "arti": "berbicara",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "lesen",
+      "baca": "lezen",
+      "arti": "membaca",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "schreiben",
+      "baca": "syraiben",
+      "arti": "menulis",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Kata benda dalam bahasa Jerman selalu diawali huruf kapital."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "kerja-dasar",
+      "nama": "Jerman",
+      "lang": "de-DE"
+    }
+  ],
+  "jumlahSoal": 8
+}

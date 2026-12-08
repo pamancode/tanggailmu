@@ -1,0 +1,107 @@
+{
+  "judul": "Hukum & Kenegaraan",
+  "ikon": "🏛️",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨treaty⁩, ⁨law⁩, ⁨human rights⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"hukum & kenegaraan\" dalam bahasa Inggris",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Inggris"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🏛️ Hukum & Kenegaraan",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": suku kata dipisah tanda \"-\", dan yang ditulis HURUF BESAR diucapkan lebih keras/panjang. é dibaca seperti \"enak\", e seperti \"emas\". th = ujung lidah di antara gigi. Huruf ganda (ii, uu) dibaca panjang."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "treaty",
+      "baca": "TRII-ti",
+      "arti": "perjanjian (antarnegara)",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "law",
+      "baca": "loo",
+      "arti": "undang-undang",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "human rights",
+      "baca": "HYU-men raits",
+      "arti": "hak asasi manusia",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "sovereignty",
+      "baca": "SOV-ren-ti",
+      "arti": "kedaulatan",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "citizen",
+      "baca": "SI-ti-zen",
+      "arti": "warga negara",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "court",
+      "baca": "kort",
+      "arti": "pengadilan",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "witness",
+      "baca": "WIT-nes",
+      "arti": "saksi",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "constitution",
+      "baca": "KON-sti-TYU-syen",
+      "arti": "konstitusi",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "vote",
+      "baca": "vout",
+      "arti": "pemungutan suara",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "judge",
+      "baca": "jaj",
+      "arti": "hakim",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Pakai kata baru dalam kalimatmu sendiri hari ini juga."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "c2",
+      "tema": "hukum",
+      "nama": "Inggris",
+      "lang": "en-US"
+    }
+  ],
+  "jumlahSoal": 8
+}

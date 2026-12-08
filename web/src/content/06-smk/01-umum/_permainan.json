@@ -1,0 +1,49 @@
+{
+  "permainan": [
+    {
+      "id": "auto-hujan",
+      "jenis": "hujan",
+      "judul": "Hujan Jawaban",
+      "ikon": "🌧️",
+      "keterangan": "Tangkap jawaban yang benar sebelum jatuh!",
+      "resep": [
+        {
+          "jenis": "persen"
+        },
+        {
+          "jenis": "bep"
+        },
+        {
+          "jenis": "kosakata"
+        }
+      ]
+    },
+    {
+      "id": "auto-kilat-matematika-terapan",
+      "jenis": "kilat",
+      "judul": "Kuis Kilat Matematika Terapan",
+      "ikon": "⚡",
+      "keterangan": "60 detik · combo · rekor",
+      "resep": [
+        {
+          "jenis": "persen"
+        },
+        {
+          "jenis": "bep"
+        }
+      ]
+    },
+    {
+      "id": "auto-kilat-bahasa-inggris-kerja",
+      "jenis": "kilat",
+      "judul": "Kuis Kilat Bahasa Inggris Kerja",
+      "ikon": "⚡",
+      "keterangan": "60 detik · combo · rekor",
+      "resep": [
+        {
+          "jenis": "kosakata"
+        }
+      ]
+    }
+  ]
+}

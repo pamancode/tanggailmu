@@ -1,0 +1,172 @@
+{
+  "judul": "Penilaian Akhir Semester 1",
+  "ikon": "📝",
+  "menit": 5,
+  "ringkasan": "Soal campuran dari semua bab PJOK semester 1. Kerjakan dengan tenang ya!",
+  "tujuan": [
+    "Mengerjakan soal campuran PJOK semester 1",
+    "Mengetahui bab mana yang perlu diulang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Siap ulangan?",
+      "isi": "Ulangan ini berisi soal dari semua bab PJOK semester 1: Atletik Nomor Lempar, Pencak Silat."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Baca soal pelan-pelan. Kalau ragu, buka lagi bab yang berhubungan, lalu coba ulangi ulangan ini."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "pjok-s1"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "tolak peluru",
+          "peluru ditolak atau didorong dari bahu"
+        ],
+        [
+          "lempar cakram",
+          "cakram dilempar dengan putaran badan"
+        ],
+        [
+          "lempar lembing",
+          "lembing dilempar setelah awalan lari"
+        ],
+        [
+          "lontar martil",
+          "martil diputar lalu dilontarkan"
+        ]
+      ],
+      "tanyaB": [
+        "Pada {a},…"
+      ],
+      "tanyaA": [
+        "Nomor lempar yang dilakukan dengan \"{b}\" adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "nomor lempar",
+      "benar": [
+        "Tolak peluru dilakukan di dalam lingkaran.",
+        "Peluru ditolak, bukan dilempar.",
+        "Lembing dilempar setelah awalan lari.",
+        "Gaya O'Brien adalah gaya membelakangi dalam tolak peluru.",
+        "Penonton tidak boleh berada di daerah lemparan."
+      ],
+      "salah": [
+        "Peluru ditendang dengan kaki.",
+        "Lembing dilempar sambil duduk.",
+        "Penonton boleh berdiri di daerah jatuhnya peluru.",
+        "Lempar cakram dilakukan di kolam renang.",
+        "Tolak peluru dilakukan sambil berlari mengelilingi lapangan."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "lingkaran tolakan",
+          "tempat berdiri saat menolak peluru"
+        ],
+        [
+          "balok penahan",
+          "papan di depan lingkaran tolak peluru agar tidak keluar"
+        ],
+        [
+          "sektor lemparan",
+          "daerah tempat jatuhnya alat lempar"
+        ],
+        [
+          "awalan",
+          "gerakan persiapan sebelum melempar atau menolak"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam nomor lempar, {a} adalah…"
+      ],
+      "tanyaA": [
+        "Dalam nomor lempar, {b} disebut…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "latihan nomor lempar",
+      "benar": [
+        "Melempar hanya setelah ada aba-aba dari guru.",
+        "Memastikan sektor lemparan kosong sebelum melempar.",
+        "Mengambil alat lempar setelah semua selesai melempar.",
+        "Melakukan pemanasan bahu dan lengan.",
+        "Membawa lembing dengan ujung menghadap ke bawah."
+      ],
+      "salah": [
+        "Melempar lembing ke arah teman.",
+        "Berlari di sektor lemparan saat teman melempar.",
+        "Bercanda dengan memutar-mutar peluru.",
+        "Melempar tanpa menunggu aba-aba.",
+        "Membawa lembing sambil berlari ke arah kerumunan."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "kuda-kuda",
+          "posisi kaki yang kokoh sebagai tumpuan"
+        ],
+        [
+          "sikap pasang",
+          "sikap siap menghadapi lawan"
+        ],
+        [
+          "pukulan",
+          "serangan dengan tangan"
+        ],
+        [
+          "tendangan",
+          "serangan dengan kaki"
+        ],
+        [
+          "tangkisan",
+          "menahan serangan lawan"
+        ],
+        [
+          "elakan",
+          "menghindari serangan lawan"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam pencak silat, {a} adalah…"
+      ],
+      "tanyaA": [
+        "Dalam pencak silat, gerak {b} disebut…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "pencak silat",
+      "benar": [
+        "Pencak silat adalah bela diri asli Indonesia.",
+        "Pencak silat diakui UNESCO pada tahun 2019.",
+        "Kuda-kuda membuat tubuh kokoh.",
+        "Pesilat menghormati lawan sebelum bertanding.",
+        "Pencak silat melatih kedisiplinan."
+      ],
+      "salah": [
+        "Pencak silat berasal dari Eropa.",
+        "Pencak silat dipelajari untuk berkelahi di jalan.",
+        "Kuda-kuda dilakukan dengan berdiri satu kaki sambil menutup mata.",
+        "Pesilat boleh menyerang lawan yang sudah menyerah.",
+        "Pencak silat tidak memerlukan pemanasan."
+      ]
+    }
+  ],
+  "jumlahSoal": 15
+}

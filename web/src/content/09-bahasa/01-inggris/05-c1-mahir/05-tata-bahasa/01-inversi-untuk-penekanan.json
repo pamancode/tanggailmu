@@ -1,0 +1,42 @@
+{
+  "judul": "Inversi untuk penekanan",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "Kata keterangan negatif di awal kalimat membuat susunan seperti pertanyaan.",
+  "tujuan": [
+    "Memahami: Inversi untuk penekanan",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Kata keterangan negatif di awal kalimat membuat susunan seperti pertanyaan."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "Never have I seen such a beautiful view.\nRarely does he complain."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Not only ___ late, but he also forgot the tickets.",
+      "pilihan": [
+        "was he",
+        "he was",
+        "he is",
+        "is he being"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Kata keterangan negatif di awal kalimat membuat susunan seperti pertanyaan.",
+      "tanpaSuara": true
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "jenis": "mapel",
+  "nama": "PJOK",
+  "ikon": "⚽",
+  "warna": "#16a34a",
+  "keterangan": "Kasti, atletik, senam lantai, kebugaran, dan kesehatan",
+  "lencana": {
+    "nama": "Lulus PJOK Kelas 3",
+    "ikon": "⚽"
+  }
+}

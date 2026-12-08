@@ -1,0 +1,103 @@
+{
+  "judul": "Pekerjaan",
+  "ikon": "💼",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨公司⁩, ⁨开会⁩, ⁨同事⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"pekerjaan\" dalam bahasa Mandarin",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Mandarin"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "💼 Pekerjaan",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "公司",
+      "baca": "gōngsī",
+      "arti": "perusahaan",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "开会",
+      "baca": "kāihuì",
+      "arti": "rapat",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "同事",
+      "baca": "tóngshì",
+      "arti": "rekan kerja",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "工资",
+      "baca": "gōngzī",
+      "arti": "gaji",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "面试",
+      "baca": "miànshì",
+      "arti": "wawancara",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "经验",
+      "baca": "jīngyàn",
+      "arti": "pengalaman",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "经理",
+      "baca": "jīnglǐ",
+      "arti": "manajer",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "加班",
+      "baca": "jiābān",
+      "arti": "lembur",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "办公室",
+      "baca": "bàngōngshì",
+      "arti": "kantor",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "客户",
+      "baca": "kèhù",
+      "arti": "pelanggan",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Hafalkan pinyin dan nadanya bersama hanzi-nya."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "b1",
+      "tema": "kerja",
+      "nama": "Mandarin",
+      "lang": "zh-CN"
+    }
+  ],
+  "jumlahSoal": 8
+}

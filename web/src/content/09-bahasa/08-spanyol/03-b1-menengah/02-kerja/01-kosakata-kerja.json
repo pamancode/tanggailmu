@@ -1,0 +1,107 @@
+{
+  "judul": "Pekerjaan",
+  "ikon": "💼",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨la empresa⁩, ⁨la reunión⁩, ⁨el compañero de trabajo⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"pekerjaan\" dalam bahasa Spanyol",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Spanyol"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "💼 Pekerjaan",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": hampir semua huruf dibaca seperti bahasa Indonesia. é dibaca seperti \"enak\". th = ujung lidah di antara gigi (logat Spanyol). kh = h kasar dari tenggorokan (seperti \"akhir\"). c dibaca seperti \"cari\". r di awal kata dan rr digetarkan kuat."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la empresa",
+      "baca": "la émprésa",
+      "arti": "perusahaan",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la reunión",
+      "baca": "la réunion",
+      "arti": "rapat",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "el compañero de trabajo",
+      "baca": "él kompanyéro dé trabakho",
+      "arti": "rekan kerja",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "el sueldo",
+      "baca": "él suéldo",
+      "arti": "gaji",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la entrevista de trabajo",
+      "baca": "la éntrébista dé trabakho",
+      "arti": "wawancara kerja",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la experiencia",
+      "baca": "la ékspériénthia",
+      "arti": "pengalaman",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "el plazo",
+      "baca": "él platho",
+      "arti": "tenggat",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la oficina",
+      "baca": "la ofithina",
+      "arti": "kantor",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "el cliente",
+      "baca": "él kliénté",
+      "arti": "pelanggan",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "el puesto",
+      "baca": "él puésto",
+      "arti": "jabatan",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Tanda tanya dan seru dibuka terbalik: ¿…? ¡…!"
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "b1",
+      "tema": "kerja",
+      "nama": "Spanyol",
+      "lang": "es-ES"
+    }
+  ],
+  "jumlahSoal": 8
+}

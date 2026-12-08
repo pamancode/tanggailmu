@@ -1,0 +1,11 @@
+{
+  "jenis": "mapel",
+  "nama": "PJOK",
+  "ikon": "⚽",
+  "warna": "#16a34a",
+  "keterangan": "Bola basket, bulu tangkis, renang, dan bahaya rokok",
+  "lencana": {
+    "nama": "Lulus PJOK Kelas 5",
+    "ikon": "⚽"
+  }
+}

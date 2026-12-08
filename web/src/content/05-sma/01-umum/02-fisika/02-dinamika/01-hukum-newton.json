@@ -1,0 +1,37 @@
+{
+  "menit": 7,
+  "latihan": [],
+  "jumlahSoal": 8,
+  "judul": "Hukum Newton",
+  "ikon": "🍎",
+  "ringkasan": "Gaya, massa, dan percepatan.",
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Tiga Hukum Newton",
+      "butir": [
+        "I. Benda diam tetap diam / bergerak lurus beraturan jika tidak ada gaya total (kelembaman)",
+        "II. F = m × a",
+        "III. Setiap aksi menimbulkan reaksi yang sama besar dan berlawanan arah"
+      ]
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Hukum II",
+      "isi": "Mobil 1.000 kg dipercepat 2 m/s²\nF = 1.000 × 2 = 2.000 N"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Satuan harus SI dulu: massa dalam kg, percepatan dalam m/s², gaya dalam newton (N)."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "newton"
+    }
+  ],
+  "tujuan": [
+    "Menjelaskan tiga hukum Newton",
+    "Menghitung soal F = m × a"
+  ]
+}

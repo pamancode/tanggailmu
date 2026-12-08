@@ -1,0 +1,107 @@
+{
+  "judul": "Pakaian",
+  "ikon": "👕",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨das Hemd⁩, ⁨die Hose⁩, ⁨die Schuhe⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"pakaian\" dalam bahasa Jerman",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jerman"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "👕 Pakaian",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": é dibaca seperti \"enak\", e seperti \"emas\". kh = h kasar dari tenggorokan (seperti \"akhir\"). sy = \"sy\" seperti \"syarat\". ü = bibir dibulatkan seperti mau bilang \"u\" tetapi lidah bilang \"i\"; ö = bibir bulat sambil bilang \"e\". Huruf ganda (aa, ii, éé) dibaca panjang. r di akhir kata hampir tidak terdengar."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "das Hemd",
+      "baca": "das hemt",
+      "arti": "kemeja",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "die Hose",
+      "baca": "dii hoze",
+      "arti": "celana",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "die Schuhe",
+      "baca": "dii syuue",
+      "arti": "sepatu",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "der Hut",
+      "baca": "dér hut",
+      "arti": "topi",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "der Rock",
+      "baca": "dér rok",
+      "arti": "rok",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "die Jacke",
+      "baca": "dii yake",
+      "arti": "jaket",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "die Socken",
+      "baca": "dii zoken",
+      "arti": "kaus kaki",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "das Kleid",
+      "baca": "das klait",
+      "arti": "gaun",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "tragen",
+      "baca": "tragen",
+      "arti": "memakai (pakaian)",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "die Größe",
+      "baca": "dii gröse",
+      "arti": "ukuran",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Kata benda dalam bahasa Jerman selalu diawali huruf kapital."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a2",
+      "tema": "pakaian",
+      "nama": "Jerman",
+      "lang": "de-DE"
+    }
+  ],
+  "jumlahSoal": 8
+}

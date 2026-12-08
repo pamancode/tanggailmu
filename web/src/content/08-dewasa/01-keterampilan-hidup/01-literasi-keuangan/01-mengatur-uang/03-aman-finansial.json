@@ -1,0 +1,106 @@
+{
+  "menit": 7,
+  "latihan": [],
+  "jumlahSoal": 10,
+  "judul": "Aman dari Jebakan Keuangan",
+  "ikon": "🛡️",
+  "ringkasan": "Pinjol, investasi bodong, dana darurat.",
+  "langkah": [
+    {
+      "jenis": "teks",
+      "isi": "Cek legalitas pinjaman dan investasi di situs resmi OJK sebelum mendaftar."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "uang"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "dana darurat",
+          "tabungan untuk kejadian tak terduga, idealnya 3–6 bulan pengeluaran"
+        ],
+        [
+          "asuransi",
+          "perlindungan risiko dengan membayar premi"
+        ],
+        [
+          "investasi",
+          "menanamkan uang agar nilainya bertambah di masa depan"
+        ],
+        [
+          "inflasi",
+          "kenaikan harga yang membuat nilai uang turun"
+        ],
+        [
+          "diversifikasi",
+          "menyebar investasi ke beberapa jenis aset"
+        ],
+        [
+          "bunga majemuk",
+          "bunga yang dihitung dari pokok ditambah bunga sebelumnya"
+        ]
+      ],
+      "tanyaB": [
+        "{a} adalah…"
+      ],
+      "tanyaA": [
+        "Istilah untuk {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "OJK (Otoritas Jasa Keuangan)",
+          "mengawasi lembaga jasa keuangan dan memberi izin usaha"
+        ],
+        [
+          "LPS (Lembaga Penjamin Simpanan)",
+          "menjamin simpanan nasabah bank"
+        ],
+        [
+          "Bank Indonesia",
+          "bank sentral yang menjaga nilai rupiah"
+        ],
+        [
+          "BPJS Kesehatan",
+          "jaminan kesehatan nasional"
+        ]
+      ],
+      "tanyaB": [
+        "Peran {a} adalah…"
+      ],
+      "tanyaA": [
+        "Lembaga yang berperan {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "aman finansial",
+      "benar": [
+        "Investasi yang menjanjikan untung tetap sangat tinggi tanpa risiko patut dicurigai sebagai penipuan.",
+        "Cek izin pinjaman online dan investasi di situs resmi OJK.",
+        "Jangan membagikan kode OTP kepada siapa pun.",
+        "Dana darurat sebaiknya mudah dicairkan.",
+        "Semakin tinggi potensi imbal hasil, umumnya semakin tinggi risikonya.",
+        "Cicilan utang sebaiknya tidak melebihi sekitar sepertiga penghasilan."
+      ],
+      "salah": [
+        "Investasi dengan untung 10% per hari pasti aman.",
+        "Kode OTP boleh diberikan ke petugas yang menelepon.",
+        "Pinjaman online ilegal aman karena prosesnya cepat.",
+        "Dana darurat sebaiknya disimpan di aset yang sulit dicairkan.",
+        "Investasi tanpa risiko pasti memberi untung besar.",
+        "Meminjam untuk menutup utang lain adalah cara aman keluar dari utang."
+      ]
+    }
+  ],
+  "tujuan": [
+    "Mengenali pinjol ilegal dan investasi bodong",
+    "Menyiapkan dana darurat"
+  ]
+}

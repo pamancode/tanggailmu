@@ -1,0 +1,1634 @@
+{
+  "kata": [
+    {
+      "kata": "bola",
+      "suku": [
+        "bo",
+        "la"
+      ],
+      "gambar": "⚽"
+    },
+    {
+      "kata": "buku",
+      "suku": [
+        "bu",
+        "ku"
+      ],
+      "gambar": "📕"
+    },
+    {
+      "kata": "sapi",
+      "suku": [
+        "sa",
+        "pi"
+      ],
+      "gambar": "🐄"
+    },
+    {
+      "kata": "topi",
+      "suku": [
+        "to",
+        "pi"
+      ],
+      "gambar": "🎩"
+    },
+    {
+      "kata": "kuda",
+      "suku": [
+        "ku",
+        "da"
+      ],
+      "gambar": "🐴"
+    },
+    {
+      "kata": "mata",
+      "suku": [
+        "ma",
+        "ta"
+      ],
+      "gambar": "👁️"
+    },
+    {
+      "kata": "roti",
+      "suku": [
+        "ro",
+        "ti"
+      ],
+      "gambar": "🍞"
+    },
+    {
+      "kata": "susu",
+      "suku": [
+        "su",
+        "su"
+      ],
+      "gambar": "🥛"
+    },
+    {
+      "kata": "batu",
+      "suku": [
+        "ba",
+        "tu"
+      ],
+      "gambar": "🪨"
+    },
+    {
+      "kata": "kopi",
+      "suku": [
+        "ko",
+        "pi"
+      ],
+      "gambar": "☕"
+    },
+    {
+      "kata": "gigi",
+      "suku": [
+        "gi",
+        "gi"
+      ],
+      "gambar": "🦷"
+    },
+    {
+      "kata": "kaki",
+      "suku": [
+        "ka",
+        "ki"
+      ],
+      "gambar": "🦶"
+    },
+    {
+      "kata": "dadu",
+      "suku": [
+        "da",
+        "du"
+      ],
+      "gambar": "🎲"
+    },
+    {
+      "kata": "bulu",
+      "suku": [
+        "bu",
+        "lu"
+      ],
+      "gambar": "🪶"
+    },
+    {
+      "kata": "nasi",
+      "suku": [
+        "na",
+        "si"
+      ],
+      "gambar": "🍚"
+    },
+    {
+      "kata": "sate",
+      "suku": [
+        "sa",
+        "te"
+      ],
+      "gambar": "🍢"
+    },
+    {
+      "kata": "labu",
+      "suku": [
+        "la",
+        "bu"
+      ],
+      "gambar": "🎃"
+    },
+    {
+      "kata": "madu",
+      "suku": [
+        "ma",
+        "du"
+      ],
+      "gambar": "🍯"
+    },
+    {
+      "kata": "ratu",
+      "suku": [
+        "ra",
+        "tu"
+      ],
+      "gambar": "👸"
+    },
+    {
+      "kata": "raja",
+      "suku": [
+        "ra",
+        "ja"
+      ],
+      "gambar": "🤴"
+    },
+    {
+      "kata": "peri",
+      "suku": [
+        "pe",
+        "ri"
+      ],
+      "gambar": "🧚"
+    },
+    {
+      "kata": "rusa",
+      "suku": [
+        "ru",
+        "sa"
+      ],
+      "gambar": "🦌"
+    },
+    {
+      "kata": "baju",
+      "suku": [
+        "ba",
+        "ju"
+      ],
+      "gambar": "👕"
+    },
+    {
+      "kata": "keju",
+      "suku": [
+        "ke",
+        "ju"
+      ],
+      "gambar": "🧀"
+    },
+    {
+      "kata": "kado",
+      "suku": [
+        "ka",
+        "do"
+      ],
+      "gambar": "🎁"
+    },
+    {
+      "kata": "koki",
+      "suku": [
+        "ko",
+        "ki"
+      ],
+      "gambar": "🧑‍🍳"
+    },
+    {
+      "kata": "guru",
+      "suku": [
+        "gu",
+        "ru"
+      ],
+      "gambar": "🧑‍🏫"
+    },
+    {
+      "kata": "bayi",
+      "suku": [
+        "ba",
+        "yi"
+      ],
+      "gambar": "👶"
+    },
+    {
+      "kata": "bumi",
+      "suku": [
+        "bu",
+        "mi"
+      ],
+      "gambar": "🌍"
+    },
+    {
+      "kata": "api",
+      "suku": [
+        "a",
+        "pi"
+      ],
+      "gambar": "🔥"
+    },
+    {
+      "kata": "kue",
+      "suku": [
+        "ku",
+        "e"
+      ],
+      "gambar": "🍰"
+    },
+    {
+      "kata": "nanas",
+      "suku": [
+        "na",
+        "nas"
+      ],
+      "gambar": "🍍"
+    },
+    {
+      "kata": "pisang",
+      "suku": [
+        "pi",
+        "sang"
+      ],
+      "gambar": "🍌"
+    },
+    {
+      "kata": "jeruk",
+      "suku": [
+        "je",
+        "ruk"
+      ],
+      "gambar": "🍊"
+    },
+    {
+      "kata": "kucing",
+      "suku": [
+        "ku",
+        "cing"
+      ],
+      "gambar": "🐱"
+    },
+    {
+      "kata": "lampu",
+      "suku": [
+        "lam",
+        "pu"
+      ],
+      "gambar": "💡"
+    },
+    {
+      "kata": "mobil",
+      "suku": [
+        "mo",
+        "bil"
+      ],
+      "gambar": "🚗"
+    },
+    {
+      "kata": "rumah",
+      "suku": [
+        "ru",
+        "mah"
+      ],
+      "gambar": "🏠"
+    },
+    {
+      "kata": "gajah",
+      "suku": [
+        "ga",
+        "jah"
+      ],
+      "gambar": "🐘"
+    },
+    {
+      "kata": "ikan",
+      "suku": [
+        "i",
+        "kan"
+      ],
+      "gambar": "🐟"
+    },
+    {
+      "kata": "ayam",
+      "suku": [
+        "a",
+        "yam"
+      ],
+      "gambar": "🐔"
+    },
+    {
+      "kata": "ular",
+      "suku": [
+        "u",
+        "lar"
+      ],
+      "gambar": "🐍"
+    },
+    {
+      "kata": "bebek",
+      "suku": [
+        "be",
+        "bek"
+      ],
+      "gambar": "🦆"
+    },
+    {
+      "kata": "kodok",
+      "suku": [
+        "ko",
+        "dok"
+      ],
+      "gambar": "🐸"
+    },
+    {
+      "kata": "panda",
+      "suku": [
+        "pan",
+        "da"
+      ],
+      "gambar": "🐼"
+    },
+    {
+      "kata": "zebra",
+      "suku": [
+        "ze",
+        "bra"
+      ],
+      "gambar": "🦓"
+    },
+    {
+      "kata": "lebah",
+      "suku": [
+        "le",
+        "bah"
+      ],
+      "gambar": "🐝"
+    },
+    {
+      "kata": "semut",
+      "suku": [
+        "se",
+        "mut"
+      ],
+      "gambar": "🐜"
+    },
+    {
+      "kata": "bunga",
+      "suku": [
+        "bu",
+        "nga"
+      ],
+      "gambar": "🌸"
+    },
+    {
+      "kata": "daun",
+      "suku": [
+        "da",
+        "un"
+      ],
+      "gambar": "🍃"
+    },
+    {
+      "kata": "pohon",
+      "suku": [
+        "po",
+        "hon"
+      ],
+      "gambar": "🌳"
+    },
+    {
+      "kata": "bulan",
+      "suku": [
+        "bu",
+        "lan"
+      ],
+      "gambar": "🌙"
+    },
+    {
+      "kata": "bintang",
+      "suku": [
+        "bin",
+        "tang"
+      ],
+      "gambar": "⭐"
+    },
+    {
+      "kata": "awan",
+      "suku": [
+        "a",
+        "wan"
+      ],
+      "gambar": "☁️"
+    },
+    {
+      "kata": "hujan",
+      "suku": [
+        "hu",
+        "jan"
+      ],
+      "gambar": "🌧️"
+    },
+    {
+      "kata": "gunung",
+      "suku": [
+        "gu",
+        "nung"
+      ],
+      "gambar": "⛰️"
+    },
+    {
+      "kata": "pantai",
+      "suku": [
+        "pan",
+        "tai"
+      ],
+      "gambar": "🏖️"
+    },
+    {
+      "kata": "kapal",
+      "suku": [
+        "ka",
+        "pal"
+      ],
+      "gambar": "🚢"
+    },
+    {
+      "kata": "robot",
+      "suku": [
+        "ro",
+        "bot"
+      ],
+      "gambar": "🤖"
+    },
+    {
+      "kata": "roket",
+      "suku": [
+        "ro",
+        "ket"
+      ],
+      "gambar": "🚀"
+    },
+    {
+      "kata": "piza",
+      "suku": [
+        "pi",
+        "za"
+      ],
+      "gambar": "🍕"
+    },
+    {
+      "kata": "donat",
+      "suku": [
+        "do",
+        "nat"
+      ],
+      "gambar": "🍩"
+    },
+    {
+      "kata": "ponsel",
+      "suku": [
+        "pon",
+        "sel"
+      ],
+      "gambar": "📱"
+    },
+    {
+      "kata": "laptop",
+      "suku": [
+        "lap",
+        "top"
+      ],
+      "gambar": "💻"
+    },
+    {
+      "kata": "gitar",
+      "suku": [
+        "gi",
+        "tar"
+      ],
+      "gambar": "🎸"
+    },
+    {
+      "kata": "balon",
+      "suku": [
+        "ba",
+        "lon"
+      ],
+      "gambar": "🎈"
+    },
+    {
+      "kata": "skuter",
+      "suku": [
+        "sku",
+        "ter"
+      ],
+      "gambar": "🛴"
+    },
+    {
+      "kata": "planet",
+      "suku": [
+        "pla",
+        "net"
+      ],
+      "gambar": "🪐"
+    },
+    {
+      "kata": "permen",
+      "suku": [
+        "per",
+        "men"
+      ],
+      "gambar": "🍬"
+    },
+    {
+      "kata": "burger",
+      "suku": [
+        "bur",
+        "ger"
+      ],
+      "gambar": "🍔"
+    },
+    {
+      "kata": "jagung",
+      "suku": [
+        "ja",
+        "gung"
+      ],
+      "gambar": "🌽"
+    },
+    {
+      "kata": "wortel",
+      "suku": [
+        "wor",
+        "tel"
+      ],
+      "gambar": "🥕"
+    },
+    {
+      "kata": "tomat",
+      "suku": [
+        "to",
+        "mat"
+      ],
+      "gambar": "🍅"
+    },
+    {
+      "kata": "anggur",
+      "suku": [
+        "ang",
+        "gur"
+      ],
+      "gambar": "🍇"
+    },
+    {
+      "kata": "apel",
+      "suku": [
+        "a",
+        "pel"
+      ],
+      "gambar": "🍎"
+    },
+    {
+      "kata": "payung",
+      "suku": [
+        "pa",
+        "yung"
+      ],
+      "gambar": "☂️"
+    },
+    {
+      "kata": "pensil",
+      "suku": [
+        "pen",
+        "sil"
+      ],
+      "gambar": "✏️"
+    },
+    {
+      "kata": "kunci",
+      "suku": [
+        "kun",
+        "ci"
+      ],
+      "gambar": "🔑"
+    },
+    {
+      "kata": "lilin",
+      "suku": [
+        "li",
+        "lin"
+      ],
+      "gambar": "🕯️"
+    },
+    {
+      "kata": "sabun",
+      "suku": [
+        "sa",
+        "bun"
+      ],
+      "gambar": "🧼"
+    },
+    {
+      "kata": "raket",
+      "suku": [
+        "ra",
+        "ket"
+      ],
+      "gambar": "🏸"
+    },
+    {
+      "kata": "magnet",
+      "suku": [
+        "mag",
+        "net"
+      ],
+      "gambar": "🧲"
+    },
+    {
+      "kata": "salju",
+      "suku": [
+        "sal",
+        "ju"
+      ],
+      "gambar": "❄️"
+    },
+    {
+      "kata": "dokter",
+      "suku": [
+        "dok",
+        "ter"
+      ],
+      "gambar": "🧑‍⚕️"
+    },
+    {
+      "kata": "pilot",
+      "suku": [
+        "pi",
+        "lot"
+      ],
+      "gambar": "🧑‍✈️"
+    },
+    {
+      "kata": "nenek",
+      "suku": [
+        "ne",
+        "nek"
+      ],
+      "gambar": "👵"
+    },
+    {
+      "kata": "kakek",
+      "suku": [
+        "ka",
+        "kek"
+      ],
+      "gambar": "👴"
+    },
+    {
+      "kata": "monyet",
+      "suku": [
+        "mo",
+        "nyet"
+      ],
+      "gambar": "🐵"
+    },
+    {
+      "kata": "piala",
+      "suku": [
+        "pi",
+        "a",
+        "la"
+      ],
+      "gambar": "🏆"
+    },
+    {
+      "kata": "kelinci",
+      "suku": [
+        "ke",
+        "lin",
+        "ci"
+      ],
+      "gambar": "🐰"
+    },
+    {
+      "kata": "harimau",
+      "suku": [
+        "ha",
+        "ri",
+        "mau"
+      ],
+      "gambar": "🐯"
+    },
+    {
+      "kata": "jerapah",
+      "suku": [
+        "je",
+        "ra",
+        "pah"
+      ],
+      "gambar": "🦒"
+    },
+    {
+      "kata": "pelangi",
+      "suku": [
+        "pe",
+        "la",
+        "ngi"
+      ],
+      "gambar": "🌈"
+    },
+    {
+      "kata": "pesawat",
+      "suku": [
+        "pe",
+        "sa",
+        "wat"
+      ],
+      "gambar": "✈️"
+    },
+    {
+      "kata": "kereta",
+      "suku": [
+        "ke",
+        "re",
+        "ta"
+      ],
+      "gambar": "🚆"
+    },
+    {
+      "kata": "sepatu",
+      "suku": [
+        "se",
+        "pa",
+        "tu"
+      ],
+      "gambar": "👟"
+    },
+    {
+      "kata": "kelapa",
+      "suku": [
+        "ke",
+        "la",
+        "pa"
+      ],
+      "gambar": "🥥"
+    },
+    {
+      "kata": "kamera",
+      "suku": [
+        "ka",
+        "me",
+        "ra"
+      ],
+      "gambar": "📷"
+    },
+    {
+      "kata": "video",
+      "suku": [
+        "vi",
+        "de",
+        "o"
+      ],
+      "gambar": "📹"
+    },
+    {
+      "kata": "radio",
+      "suku": [
+        "ra",
+        "di",
+        "o"
+      ],
+      "gambar": "📻"
+    },
+    {
+      "kata": "piano",
+      "suku": [
+        "pi",
+        "a",
+        "no"
+      ],
+      "gambar": "🎹"
+    },
+    {
+      "kata": "satelit",
+      "suku": [
+        "sa",
+        "te",
+        "lit"
+      ],
+      "gambar": "🛰️"
+    },
+    {
+      "kata": "cokelat",
+      "suku": [
+        "co",
+        "ke",
+        "lat"
+      ],
+      "gambar": "🍫"
+    },
+    {
+      "kata": "semangka",
+      "suku": [
+        "se",
+        "mang",
+        "ka"
+      ],
+      "gambar": "🍉"
+    },
+    {
+      "kata": "stroberi",
+      "suku": [
+        "stro",
+        "be",
+        "ri"
+      ],
+      "gambar": "🍓"
+    },
+    {
+      "kata": "alpukat",
+      "suku": [
+        "al",
+        "pu",
+        "kat"
+      ],
+      "gambar": "🥑"
+    },
+    {
+      "kata": "celana",
+      "suku": [
+        "ce",
+        "la",
+        "na"
+      ],
+      "gambar": "👖"
+    },
+    {
+      "kata": "medali",
+      "suku": [
+        "me",
+        "da",
+        "li"
+      ],
+      "gambar": "🏅"
+    },
+    {
+      "kata": "baterai",
+      "suku": [
+        "ba",
+        "te",
+        "rai"
+      ],
+      "gambar": "🔋"
+    },
+    {
+      "kata": "komputer",
+      "suku": [
+        "kom",
+        "pu",
+        "ter"
+      ],
+      "gambar": "🖥️"
+    },
+    {
+      "kata": "ambulans",
+      "suku": [
+        "am",
+        "bu",
+        "lans"
+      ],
+      "gambar": "🚑"
+    },
+    {
+      "kata": "polisi",
+      "suku": [
+        "po",
+        "li",
+        "si"
+      ],
+      "gambar": "👮"
+    },
+    {
+      "kata": "petani",
+      "suku": [
+        "pe",
+        "ta",
+        "ni"
+      ],
+      "gambar": "🧑‍🌾"
+    },
+    {
+      "kata": "astronaut",
+      "suku": [
+        "as",
+        "tro",
+        "naut"
+      ],
+      "gambar": "🧑‍🚀"
+    },
+    {
+      "kata": "matahari",
+      "suku": [
+        "ma",
+        "ta",
+        "ha",
+        "ri"
+      ],
+      "gambar": "☀️"
+    },
+    {
+      "kata": "televisi",
+      "suku": [
+        "te",
+        "le",
+        "vi",
+        "si"
+      ],
+      "gambar": "📺"
+    },
+    {
+      "kata": "kacamata",
+      "suku": [
+        "ka",
+        "ca",
+        "ma",
+        "ta"
+      ],
+      "gambar": "👓"
+    },
+    {
+      "kata": "helikopter",
+      "suku": [
+        "he",
+        "li",
+        "kop",
+        "ter"
+      ],
+      "gambar": "🚁"
+    },
+    {
+      "kata": "dinosaurus",
+      "suku": [
+        "di",
+        "no",
+        "sau",
+        "rus"
+      ],
+      "gambar": "🦖"
+    }
+  ],
+  "benda": [
+    "🤖",
+    "🚀",
+    "🦖",
+    "🎮",
+    "🍩",
+    "🍕",
+    "🛸",
+    "🦄",
+    "⚽",
+    "🎧",
+    "🛴",
+    "🧸",
+    "🍦",
+    "🐱",
+    "🐶",
+    "🦋",
+    "🌈",
+    "⭐",
+    "🍓",
+    "🎈",
+    "🪁",
+    "🚁",
+    "🐼",
+    "🍪",
+    "🧁",
+    "🎨",
+    "🏀",
+    "🐢",
+    "🌻",
+    "🍉"
+  ],
+  "nama": [
+    "Raka",
+    "Nadia",
+    "Bima",
+    "Kirana",
+    "Dewa",
+    "Ayu",
+    "Fajar",
+    "Sinta",
+    "Gilang",
+    "Putri",
+    "Arka",
+    "Lala",
+    "Yusuf",
+    "Mei",
+    "Tegar",
+    "Intan",
+    "Made",
+    "Ucok",
+    "Tiara",
+    "Rafi"
+  ],
+  "barang": [
+    {
+      "nama": "stiker",
+      "gambar": "🌟"
+    },
+    {
+      "nama": "robot mainan",
+      "gambar": "🤖"
+    },
+    {
+      "nama": "kartu koleksi",
+      "gambar": "🃏"
+    },
+    {
+      "nama": "kelereng",
+      "gambar": "🔵"
+    },
+    {
+      "nama": "donat",
+      "gambar": "🍩"
+    },
+    {
+      "nama": "layangan",
+      "gambar": "🪁"
+    },
+    {
+      "nama": "krayon",
+      "gambar": "🖍️"
+    },
+    {
+      "nama": "balon",
+      "gambar": "🎈"
+    },
+    {
+      "nama": "buku cerita",
+      "gambar": "📚"
+    },
+    {
+      "nama": "mobil mainan",
+      "gambar": "🚗"
+    },
+    {
+      "nama": "permen",
+      "gambar": "🍬"
+    },
+    {
+      "nama": "kue",
+      "gambar": "🧁"
+    }
+  ],
+  "kalimat": [
+    "Ini {kata}.",
+    "Itu {kata}.",
+    "{nama} suka {kata}.",
+    "{nama} punya {kata}.",
+    "Ada {kata} di sini.",
+    "Wah, {kata} baru!"
+  ],
+  "fakta": [
+    {
+      "kelompok": "bahasa-indonesia-s1",
+      "tanya": "Saat membaca kalimat tanya, nada di akhir kalimat…",
+      "jawab": "naik",
+      "salah": [
+        "turun",
+        "datar dan pelan",
+        "berbisik"
+      ],
+      "penjelasan": "Membaca dengan suara jelas dan nada yang sesuai tanda baca."
+    },
+    {
+      "kelompok": "bahasa-indonesia-s1",
+      "tanya": "Saat bertemu tanda koma, kita…",
+      "jawab": "berhenti sebentar",
+      "salah": [
+        "berhenti lama sekali",
+        "berteriak",
+        "melompati kalimat"
+      ],
+      "penjelasan": "Membaca dengan suara jelas dan nada yang sesuai tanda baca."
+    },
+    {
+      "kelompok": "bahasa-indonesia-s1",
+      "tanya": "Kata \"menyapu\" termasuk…",
+      "jawab": "kata kerja",
+      "salah": [
+        "kata benda",
+        "kata sifat",
+        "kata tanya"
+      ],
+      "penjelasan": "Kata benda = nama benda, kata kerja = kegiatan, kata sifat = keadaan."
+    },
+    {
+      "kelompok": "bahasa-indonesia-s1",
+      "tanya": "Sinonim kata \"senang\" adalah…",
+      "jawab": "gembira",
+      "salah": [
+        "sedih",
+        "marah",
+        "takut"
+      ],
+      "penjelasan": "Sinonim adalah kata yang artinya sama atau mirip."
+    },
+    {
+      "kelompok": "bahasa-indonesia-s1",
+      "tanya": "Lawan kata \"naik\" adalah…",
+      "jawab": "turun",
+      "salah": [
+        "tinggi",
+        "atas",
+        "lari"
+      ],
+      "penjelasan": "Antonim adalah kata yang artinya berlawanan."
+    },
+    {
+      "kelompok": "bahasa-indonesia-s1",
+      "tanya": "Dalam kalimat \"Ayah mencuci mobil.\", siapa pelakunya?",
+      "jawab": "Ayah",
+      "salah": [
+        "mencuci",
+        "mobil",
+        "Ibu"
+      ],
+      "penjelasan": "Kalimat sederhana memiliki pelaku (subjek), kegiatan (predikat), dan sering juga objek."
+    },
+    {
+      "kelompok": "bahasa-indonesia-s1",
+      "tanya": "Kata tanya untuk menanyakan tempat adalah…",
+      "jawab": "di mana",
+      "salah": [
+        "kapan",
+        "siapa",
+        "berapa"
+      ],
+      "penjelasan": "Apa, siapa, di mana, kapan, mengapa, bagaimana, dan berapa."
+    },
+    {
+      "kelompok": "bahasa-indonesia-s2",
+      "tanya": "Penulisan yang benar adalah…",
+      "jawab": "Kota Surabaya",
+      "salah": [
+        "kota surabaya",
+        "Kota surabaya",
+        "kOTA sURABAYA"
+      ],
+      "penjelasan": "Huruf kapital dipakai di awal kalimat dan nama orang, tempat, hari, bulan, dan Tuhan."
+    },
+    {
+      "kelompok": "bahasa-indonesia-s2",
+      "tanya": "Penulisan yang benar adalah…",
+      "jawab": "Aku suka apel, jeruk, dan pisang.",
+      "salah": [
+        "Aku suka apel jeruk dan pisang.",
+        "Aku suka, apel jeruk dan pisang.",
+        "Aku, suka apel, jeruk, dan, pisang."
+      ],
+      "penjelasan": "Tanda koma (,) memisahkan benda yang disebutkan satu per satu."
+    },
+    {
+      "kelompok": "bahasa-indonesia-s2",
+      "tanya": "Puisi \"Pelangi\" terdiri atas berapa bait?",
+      "jawab": "2",
+      "salah": [
+        "4",
+        "8",
+        "1"
+      ],
+      "penjelasan": "Puisi terdiri atas bait dan baris; kata di akhir baris sering berbunyi sama (rima)."
+    },
+    {
+      "kelompok": "bahasa-indonesia-s2",
+      "tanya": "Satu bait puisi \"Pelangi\" terdiri atas berapa baris?",
+      "jawab": "4",
+      "salah": [
+        "2",
+        "8",
+        "6"
+      ],
+      "penjelasan": "Puisi terdiri atas bait dan baris; kata di akhir baris sering berbunyi sama (rima)."
+    },
+    {
+      "kelompok": "bahasa-indonesia-s2",
+      "tanya": "Tokoh fabel \"Kancil dan Buaya\" adalah…",
+      "jawab": "kancil dan buaya",
+      "salah": [
+        "kucing dan anjing",
+        "semut dan gajah",
+        "ayam dan bebek"
+      ],
+      "penjelasan": "Fabel adalah cerita dengan tokoh hewan yang berperilaku seperti manusia."
+    },
+    {
+      "kelompok": "bahasa-indonesia-s2",
+      "tanya": "Bagaimana cara kancil menyeberang sungai?",
+      "jawab": "melompat di punggung buaya",
+      "salah": [
+        "naik perahu",
+        "berenang sendiri",
+        "terbang"
+      ],
+      "penjelasan": "Fabel adalah cerita dengan tokoh hewan yang berperilaku seperti manusia."
+    },
+    {
+      "kelompok": "bahasa-indonesia-s2",
+      "tanya": "Pesan cerita kura-kura dan kelinci adalah…",
+      "jawab": "jangan sombong dan tetap tekun",
+      "salah": [
+        "jangan berlari",
+        "kelinci selalu menang",
+        "tidur itu penting saat lomba"
+      ],
+      "penjelasan": "Setiap cerita punya pesan baik yang bisa kita tiru."
+    },
+    {
+      "kelompok": "bahasa-indonesia-s2",
+      "tanya": "Kata yang dipakai untuk kejadian terakhir adalah…",
+      "jawab": "akhirnya",
+      "salah": [
+        "pertama",
+        "mula-mula",
+        "kemudian"
+      ],
+      "penjelasan": "Cerita yang baik urut: pertama, kemudian, setelah itu, akhirnya."
+    },
+    {
+      "kelompok": "matematika-s1",
+      "tanya": "Nilai angka 7 pada 732 adalah…",
+      "jawab": "700",
+      "salah": [
+        "70",
+        "7",
+        "32"
+      ],
+      "penjelasan": "Bilangan tiga angka terdiri atas ratusan, puluhan, dan satuan."
+    },
+    {
+      "kelompok": "matematika-s1",
+      "tanya": "Bilangan 609 dibaca…",
+      "jawab": "enam ratus sembilan",
+      "salah": [
+        "enam puluh sembilan",
+        "enam ratus sembilan puluh",
+        "sembilan ratus enam"
+      ],
+      "penjelasan": "Bilangan tiga angka terdiri atas ratusan, puluhan, dan satuan."
+    },
+    {
+      "kelompok": "matematika-s1",
+      "tanya": "Tanda yang tepat untuk 456 … 465 adalah…",
+      "jawab": "<",
+      "salah": [
+        ">",
+        "=",
+        "+"
+      ],
+      "penjelasan": "Memakai tanda > (lebih dari), < (kurang dari), dan = (sama dengan)."
+    },
+    {
+      "kelompok": "matematika-s1",
+      "tanya": "Bilangan 57 termasuk bilangan…",
+      "jawab": "ganjil",
+      "salah": [
+        "genap",
+        "puluhan",
+        "ratusan"
+      ],
+      "penjelasan": "Membilang loncat 2, 5, 10, 100 serta mengenal bilangan ganjil dan genap."
+    },
+    {
+      "kelompok": "matematika-s1",
+      "tanya": "47 + 35 = …",
+      "jawab": "82",
+      "salah": [
+        "72",
+        "712",
+        "81"
+      ],
+      "penjelasan": "Menjumlahkan dengan cara bersusun, termasuk menyimpan."
+    },
+    {
+      "kelompok": "matematika-s1",
+      "tanya": "70 − 26 = …",
+      "jawab": "44",
+      "salah": [
+        "54",
+        "56",
+        "46"
+      ],
+      "penjelasan": "Mengurangkan dengan cara bersusun, termasuk meminjam."
+    },
+    {
+      "kelompok": "matematika-s1",
+      "tanya": "600 + 300 = …",
+      "jawab": "900",
+      "salah": [
+        "630",
+        "9.000",
+        "800"
+      ],
+      "penjelasan": "Menjumlahkan dan mengurangkan bilangan sampai 1.000."
+    },
+    {
+      "kelompok": "matematika-s1",
+      "tanya": "1 meter = … cm",
+      "jawab": "100",
+      "salah": [
+        "10",
+        "1.000",
+        "50"
+      ],
+      "penjelasan": "Panjang diukur dengan penggaris (cm) dan meteran (m). 1 m = 100 cm."
+    },
+    {
+      "kelompok": "matematika-s1",
+      "tanya": "Alat untuk mengukur panjang pensil adalah…",
+      "jawab": "penggaris",
+      "salah": [
+        "timbangan",
+        "jam",
+        "termometer"
+      ],
+      "penjelasan": "Panjang diukur dengan penggaris (cm) dan meteran (m). 1 m = 100 cm."
+    },
+    {
+      "kelompok": "matematika-s1",
+      "tanya": "Alat untuk mengukur berat adalah…",
+      "jawab": "timbangan",
+      "salah": [
+        "penggaris",
+        "jam",
+        "meteran"
+      ],
+      "penjelasan": "Berat diukur dengan timbangan dalam satuan kilogram (kg)."
+    },
+    {
+      "kelompok": "matematika-s2",
+      "tanya": "4 + 4 + 4 sama dengan…",
+      "jawab": "3 × 4",
+      "salah": [
+        "4 × 4",
+        "3 + 4",
+        "4 × 1"
+      ],
+      "penjelasan": "3 × 4 artinya 4 + 4 + 4 = 12."
+    },
+    {
+      "kelompok": "matematika-s2",
+      "tanya": "15 : 3 = …",
+      "jawab": "5",
+      "salah": [
+        "3",
+        "12",
+        "45"
+      ],
+      "penjelasan": "12 : 3 artinya 12 benda dibagi rata kepada 3 anak, masing-masing 4."
+    },
+    {
+      "kelompok": "matematika-s2",
+      "tanya": "Kue dibagi 4 bagian sama besar. Satu bagian disebut…",
+      "jawab": "seperempat",
+      "salah": [
+        "setengah",
+        "sepertiga",
+        "satu"
+      ],
+      "penjelasan": "Setengah (½) = 1 dari 2 bagian sama besar; seperempat (¼) = 1 dari 4 bagian sama besar."
+    },
+    {
+      "kelompok": "matematika-s2",
+      "tanya": "Setengah dari 10 permen adalah…",
+      "jawab": "5",
+      "salah": [
+        "2",
+        "10",
+        "20"
+      ],
+      "penjelasan": "Setengah (½) = 1 dari 2 bagian sama besar; seperempat (¼) = 1 dari 4 bagian sama besar."
+    },
+    {
+      "kelompok": "matematika-s2",
+      "tanya": "1 jam = … menit",
+      "jawab": "60",
+      "salah": [
+        "100",
+        "30",
+        "24"
+      ],
+      "penjelasan": "Jarum panjang di 12 → jam tepat; jarum panjang di 6 → setengah jam lewat."
+    },
+    {
+      "kelompok": "matematika-s2",
+      "tanya": "1 hari = … jam",
+      "jawab": "24",
+      "salah": [
+        "12",
+        "60",
+        "7"
+      ],
+      "penjelasan": "Jarum panjang di 12 → jam tepat; jarum panjang di 6 → setengah jam lewat."
+    },
+    {
+      "kelompok": "matematika-s2",
+      "tanya": "Rp2.000 + Rp2.000 + Rp1.000 = …",
+      "jawab": "Rp5.000",
+      "salah": [
+        "Rp4.000",
+        "Rp6.000",
+        "Rp50.000"
+      ],
+      "penjelasan": "Uang koin dan kertas rupiah; menjumlahkan dan menghitung kembalian."
+    },
+    {
+      "kelompok": "matematika-s2",
+      "tanya": "Segi enam memiliki … sisi",
+      "jawab": "6",
+      "salah": [
+        "5",
+        "4",
+        "8"
+      ],
+      "penjelasan": "Menghitung sisi dan sudut segitiga, persegi, persegi panjang, dan segi lima."
+    },
+    {
+      "kelompok": "matematika-s2",
+      "tanya": "Dari contoh, berapa anak yang suka apel?",
+      "jawab": "4",
+      "salah": [
+        "6",
+        "2",
+        "12"
+      ],
+      "penjelasan": "Piktogram menyajikan data memakai gambar."
+    },
+    {
+      "kelompok": "pendidikan-pancasila-s1",
+      "tanya": "Sila ketiga Pancasila berbunyi…",
+      "jawab": "Persatuan Indonesia",
+      "salah": [
+        "Ketuhanan Yang Maha Esa",
+        "Kemanusiaan yang Adil dan Beradab",
+        "Keadilan Sosial bagi Seluruh Rakyat Indonesia"
+      ],
+      "penjelasan": "Lima sila Pancasila dan simbolnya."
+    },
+    {
+      "kelompok": "pendidikan-pancasila-s1",
+      "tanya": "Musyawarah memilih ketua kelas sesuai sila ke…",
+      "jawab": "4",
+      "salah": [
+        "1",
+        "2",
+        "5"
+      ],
+      "penjelasan": "Mengamalkan Pancasila di rumah dan sekolah."
+    },
+    {
+      "kelompok": "pendidikan-pancasila-s1",
+      "tanya": "Belajar dengan rajin termasuk…",
+      "jawab": "kewajiban",
+      "salah": [
+        "hak",
+        "hukuman",
+        "hadiah"
+      ],
+      "penjelasan": "Hak adalah sesuatu yang boleh kita terima; kewajiban adalah sesuatu yang harus kita kerjakan."
+    },
+    {
+      "kelompok": "pendidikan-pancasila-s2",
+      "tanya": "Lagu \"Manuk Dadali\" berasal dari…",
+      "jawab": "Jawa Barat",
+      "salah": [
+        "Papua",
+        "Aceh",
+        "Bali"
+      ],
+      "penjelasan": "Setiap daerah punya lagu daerah yang khas."
+    },
+    {
+      "kelompok": "pendidikan-pancasila-s2",
+      "tanya": "Rumah adat Honai berasal dari…",
+      "jawab": "Papua",
+      "salah": [
+        "Jawa Tengah",
+        "Bali",
+        "Aceh"
+      ],
+      "penjelasan": "Pakaian adat dan rumah adat dari berbagai daerah."
+    },
+    {
+      "kelompok": "pendidikan-pancasila-s2",
+      "tanya": "Contoh hidup rukun dengan tetangga adalah…",
+      "jawab": "menjenguk tetangga yang sakit",
+      "salah": [
+        "menyalakan musik keras tengah malam",
+        "membuang sampah ke halaman tetangga",
+        "tidak pernah menyapa"
+      ],
+      "penjelasan": "Hidup rukun di lingkungan rumah: saling menolong dan menghormati."
+    },
+    {
+      "kelompok": "seni-rupa-s1",
+      "tanya": "Bentuk awan termasuk bentuk…",
+      "jawab": "organik",
+      "salah": [
+        "geometris",
+        "persegi",
+        "segitiga"
+      ],
+      "penjelasan": "Bentuk geometris teratur (lingkaran, persegi); bentuk organik bebas seperti di alam (daun, awan)."
+    },
+    {
+      "kelompok": "seni-rupa-s1",
+      "tanya": "Permukaan kaca jendela teksturnya…",
+      "jawab": "halus",
+      "salah": [
+        "kasar",
+        "berduri",
+        "berbulu"
+      ],
+      "penjelasan": "Tekstur adalah sifat permukaan benda yang bisa diraba."
+    },
+    {
+      "kelompok": "seni-rupa-s2",
+      "tanya": "Benda yang bisa dipakai untuk mencetak adalah…",
+      "jawab": "daun",
+      "salah": [
+        "gelas kaca pecah",
+        "paku",
+        "pisau"
+      ],
+      "penjelasan": "Membuat gambar dengan cap jari, cap daun, atau cap pelepah pisang."
+    },
+    {
+      "kelompok": "seni-rupa-s2",
+      "tanya": "Biji-bijian bisa dibuat menjadi…",
+      "jawab": "mozaik",
+      "salah": [
+        "baju",
+        "sepatu",
+        "kaca"
+      ],
+      "penjelasan": "Daun, ranting, biji, dan kerang bisa diubah menjadi karya indah."
+    },
+    {
+      "kelompok": "pjok-s1",
+      "tanya": "Permainan engklek melatih gerak…",
+      "jawab": "melompat dengan satu kaki",
+      "salah": [
+        "berenang",
+        "melempar bola",
+        "menggiring bola"
+      ],
+      "penjelasan": "Berjalan maju-mundur-menyamping, lari zig-zag, lompat kangkang."
+    },
+    {
+      "kelompok": "pjok-s1",
+      "tanya": "Agar tidak mudah jatuh saat berdiri satu kaki, pandangan sebaiknya…",
+      "jawab": "lurus ke depan",
+      "salah": [
+        "ke atas langit",
+        "menutup mata",
+        "menoleh ke belakang terus"
+      ],
+      "penjelasan": "Berdiri satu kaki, berjalan di atas garis, dan sikap pesawat terbang."
+    },
+    {
+      "kelompok": "pjok-s2",
+      "tanya": "Saat menggiring, bola sebaiknya…",
+      "jawab": "tetap dekat dengan kaki",
+      "salah": [
+        "ditendang sejauh-jauhnya",
+        "dipegang dengan tangan",
+        "didiamkan"
+      ],
+      "penjelasan": "Menggiring bola dengan kaki bagian dalam, lalu menendang ke sasaran."
+    },
+    {
+      "kelompok": "pjok-s2",
+      "tanya": "Telur termasuk sumber…",
+      "jawab": "protein",
+      "salah": [
+        "karbohidrat",
+        "lemak saja",
+        "air"
+      ],
+      "penjelasan": "Isi Piringku: makanan pokok, lauk-pauk, sayur, dan buah."
+    }
+  ]
+}

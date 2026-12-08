@@ -1,0 +1,11 @@
+{
+  "jenis": "mapel",
+  "nama": "Bahasa Inggris",
+  "ikon": "🇬🇧",
+  "warna": "#0ea5e9",
+  "keterangan": "Sapaan, angka, warna, keluarga, benda di kelas, dan hewan",
+  "lencana": {
+    "nama": "Lulus Bahasa Inggris Kelas 3",
+    "ikon": "🇬🇧"
+  }
+}

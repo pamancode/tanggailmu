@@ -1,0 +1,55 @@
+{
+  "judul": "Elipsis & substitusi",
+  "ikon": "🧩",
+  "menit": 8,
+  "ringkasan": "Penutur asli menghilangkan atau mengganti bagian yang sudah jelas agar tidak …",
+  "tujuan": [
+    "Memahami: Elipsis & substitusi",
+    "Menjawab 2 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Penutur asli menghilangkan atau mengganti bagian yang sudah jelas agar tidak berulang: so, not, do so, one(s)."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "Will it rain? — I hope not.\nShe can sing better than I can.\nI wanted the red shirt, not the blue one."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Is he coming?\" — \"I think ___.\"",
+      "pilihan": [
+        "so",
+        "it",
+        "yes",
+        "that"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Penutur asli menghilangkan atau mengganti bagian yang sudah jelas agar tidak berulang: so, not, do so, one(s).",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "These shoes are old. I need new ___.",
+      "pilihan": [
+        "ones",
+        "one",
+        "them",
+        "it"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Penutur asli menghilangkan atau mengganti bagian yang sudah jelas agar tidak berulang: so, not, do so, one(s).",
+      "tanpaSuara": true
+    }
+  ]
+}

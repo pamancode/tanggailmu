@@ -1,0 +1,162 @@
+{
+  "judul": "Pernapasan dan Pencernaan",
+  "ikon": "🫁",
+  "menit": 6,
+  "ringkasan": "Alat pernapasan menukar oksigen dan karbon dioksida; alat pencernaan mengolah makanan.",
+  "tujuan": [
+    "Mengurutkan alat pernapasan dan pencernaan",
+    "Menjelaskan fungsi setiap organ"
+  ],
+  "langkah": [
+    {
+      "jenis": "contoh",
+      "judul": "Jalan udara",
+      "isi": "hidung → tenggorokan → bronkus → bronkiolus → alveolus (di paru-paru)"
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Jalan makanan",
+      "isi": "mulut → kerongkongan → lambung → usus halus → usus besar → anus"
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Fungsi organ",
+      "butir": [
+        "Alveolus: tempat pertukaran oksigen dan karbon dioksida",
+        "Lambung: mencerna makanan dengan asam lambung",
+        "Usus halus: menyerap sari-sari makanan",
+        "Usus besar: menyerap air dari sisa makanan"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Sari-sari makanan diserap di…",
+      "pilihan": [
+        "usus halus",
+        "lambung",
+        "kerongkongan",
+        "usus besar"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Alat pernapasan menukar oksigen dan karbon dioksida; alat pencernaan mengolah makanan."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "hidung",
+          "tenggorokan"
+        ],
+        [
+          "tenggorokan",
+          "bronkus"
+        ],
+        [
+          "bronkus",
+          "bronkiolus"
+        ],
+        [
+          "bronkiolus",
+          "alveolus"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam jalan pernapasan, setelah {a} udara masuk ke…"
+      ],
+      "tanyaA": [
+        "Sebelum masuk ke {b}, udara melewati…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "mulut",
+          "kerongkongan"
+        ],
+        [
+          "kerongkongan",
+          "lambung"
+        ],
+        [
+          "lambung",
+          "usus halus"
+        ],
+        [
+          "usus halus",
+          "usus besar"
+        ],
+        [
+          "usus besar",
+          "anus"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam pencernaan, setelah dari {a} makanan menuju…"
+      ],
+      "tanyaA": [
+        "Sebelum sampai di {b}, makanan melewati…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "alveolus",
+          "tempat pertukaran oksigen dan karbon dioksida"
+        ],
+        [
+          "lambung",
+          "mencerna makanan dengan bantuan asam lambung"
+        ],
+        [
+          "usus halus",
+          "menyerap sari-sari makanan"
+        ],
+        [
+          "usus besar",
+          "menyerap air dari sisa makanan"
+        ],
+        [
+          "kerongkongan",
+          "menyalurkan makanan dari mulut ke lambung"
+        ],
+        [
+          "gigi",
+          "mengunyah dan menghaluskan makanan"
+        ]
+      ],
+      "tanyaB": [
+        "Fungsi {a} adalah…"
+      ],
+      "tanyaA": [
+        "Organ yang berfungsi {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "pernapasan dan pencernaan",
+      "benar": [
+        "Pertukaran oksigen dan karbon dioksida terjadi di alveolus.",
+        "Saat bernapas, kita menghirup oksigen.",
+        "Saat bernapas, kita mengeluarkan karbon dioksida.",
+        "Lambung mengandung asam lambung.",
+        "Makanan dikunyah oleh gigi di dalam mulut.",
+        "Rambut hidung menyaring kotoran dari udara."
+      ],
+      "salah": [
+        "Pertukaran gas terjadi di lambung.",
+        "Saat bernapas, kita mengeluarkan oksigen dan menghirup karbon dioksida.",
+        "Usus halus menghasilkan asam lambung.",
+        "Makanan langsung masuk dari mulut ke usus besar.",
+        "Paru-paru adalah alat pencernaan.",
+        "Kerongkongan berfungsi menyerap sari makanan."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

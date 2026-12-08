@@ -1,0 +1,107 @@
+{
+  "judul": "Hubungan & Kepribadian",
+  "ikon": "🤝",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨aimable⁩, ⁨honnête⁩, ⁨patient⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"hubungan & kepribadian\" dalam bahasa Prancis",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Prancis"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🤝 Hubungan & Kepribadian",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": ang/ong/eng = bunyi sengau lewat hidung (g hampir tidak terdengar). zh = seperti \"s\" pada kata Inggris \"measure\". ü = bibir dibulatkan sambil bilang \"i\"; ö = bibir bulat sambil bilang \"e\". r diucapkan di tenggorokan, seperti berkumur pelan. é seperti \"enak\", e seperti \"emas\". Huruf terakhir kata Prancis sering tidak dibaca."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "aimable",
+      "baca": "émabl",
+      "arti": "ramah",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "honnête",
+      "baca": "onét",
+      "arti": "jujur",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "patient",
+      "baca": "pasyang",
+      "arti": "sabar",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "paresseux",
+      "baca": "parésö",
+      "arti": "malas",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "travailleur",
+      "baca": "travayör",
+      "arti": "rajin",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "timide",
+      "baca": "timid",
+      "arti": "pemalu",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "se marier",
+      "baca": "se maryé",
+      "arti": "menikah",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le voisin",
+      "baca": "le vwazeng",
+      "arti": "tetangga",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "faire confiance",
+      "baca": "fér kongfyangs",
+      "arti": "memercayai",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "se disputer",
+      "baca": "se dispüté",
+      "arti": "bertengkar",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Huruf terakhir kata Prancis sering tidak dibaca: \"petit\" dibaca \"peti\"."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "b1",
+      "tema": "hubungan",
+      "nama": "Prancis",
+      "lang": "fr-FR"
+    }
+  ],
+  "jumlahSoal": 8
+}

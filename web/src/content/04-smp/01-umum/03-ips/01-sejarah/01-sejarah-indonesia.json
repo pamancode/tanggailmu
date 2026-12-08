@@ -1,0 +1,118 @@
+{
+  "menit": 7,
+  "latihan": [],
+  "jumlahSoal": 10,
+  "judul": "Sejarah Indonesia",
+  "ikon": "📜",
+  "ringkasan": "Kerajaan, pergerakan nasional, kemerdekaan.",
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Garis waktu",
+      "butir": [
+        "Abad ke-4: Kerajaan Kutai",
+        "Abad ke-7: Sriwijaya",
+        "1908: Budi Utomo",
+        "1928: Sumpah Pemuda",
+        "1945: Proklamasi"
+      ]
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "sejarah"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Kutai",
+          "kerajaan Hindu tertua di Indonesia (Kalimantan Timur)"
+        ],
+        [
+          "Sriwijaya",
+          "kerajaan maritim Buddha di Sumatra"
+        ],
+        [
+          "Majapahit",
+          "kerajaan Hindu-Buddha dengan patih Gajah Mada"
+        ],
+        [
+          "Samudra Pasai",
+          "kerajaan Islam di pesisir utara Aceh dengan raja Sultan Malik as-Saleh"
+        ],
+        [
+          "Demak",
+          "kerajaan Islam pertama di Jawa"
+        ],
+        [
+          "Mataram Kuno",
+          "kerajaan yang membangun Candi Borobudur dan Prambanan"
+        ]
+      ],
+      "tanyaB": [
+        "Kerajaan {a} dikenal sebagai…"
+      ],
+      "tanyaA": [
+        "Kerajaan yang dikenal sebagai {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Budi Utomo berdiri",
+          "1908"
+        ],
+        [
+          "Sumpah Pemuda",
+          "1928"
+        ],
+        [
+          "Proklamasi Kemerdekaan",
+          "1945"
+        ],
+        [
+          "Pertempuran Surabaya",
+          "1945"
+        ],
+        [
+          "Konferensi Meja Bundar",
+          "1949"
+        ],
+        [
+          "Konferensi Asia Afrika di Bandung",
+          "1955"
+        ]
+      ],
+      "tanyaB": [
+        "Peristiwa \"{a}\" terjadi pada tahun…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "sejarah Indonesia",
+      "benar": [
+        "VOC adalah kongsi dagang Belanda.",
+        "Sumpah Pemuda berisi ikrar satu tanah air, satu bangsa, dan satu bahasa.",
+        "Teks proklamasi diketik oleh Sayuti Melik.",
+        "Jepang menduduki Indonesia pada 1942–1945.",
+        "BPUPKI merumuskan dasar negara.",
+        "Gajah Mada terkenal dengan Sumpah Palapa."
+      ],
+      "salah": [
+        "VOC adalah kongsi dagang Jepang.",
+        "Sumpah Pemuda terjadi tahun 1945.",
+        "Teks proklamasi diketik oleh Gajah Mada.",
+        "Jepang menjajah Indonesia selama 350 tahun.",
+        "Sumpah Palapa diucapkan oleh Soekarno.",
+        "Budi Utomo berdiri tahun 1945."
+      ]
+    }
+  ],
+  "tujuan": [
+    "Mengurutkan peristiwa penting sejarah Indonesia",
+    "Mengenal kerajaan-kerajaan Nusantara"
+  ]
+}

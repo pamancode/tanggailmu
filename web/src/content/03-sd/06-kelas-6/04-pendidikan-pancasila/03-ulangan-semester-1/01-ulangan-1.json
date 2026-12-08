@@ -1,0 +1,235 @@
+{
+  "judul": "Penilaian Akhir Semester 1",
+  "ikon": "📝",
+  "menit": 5,
+  "ringkasan": "Soal campuran dari semua bab Pendidikan Pancasila semester 1. Kerjakan dengan tenang ya!",
+  "tujuan": [
+    "Mengerjakan soal campuran Pendidikan Pancasila semester 1",
+    "Mengetahui bab mana yang perlu diulang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Siap ulangan?",
+      "isi": "Ulangan ini berisi soal dari semua bab Pendidikan Pancasila semester 1: Pancasila Pandangan Hidup Bangsa, UUD 1945 dan Lembaga Negara."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Baca soal pelan-pelan. Kalau ragu, buka lagi bab yang berhubungan, lalu coba ulangi ulangan ini."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "pendidikan-pancasila-s1"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "dasar negara",
+          "landasan penyelenggaraan negara"
+        ],
+        [
+          "pandangan hidup bangsa",
+          "pedoman bersikap dan bertingkah laku sehari-hari"
+        ],
+        [
+          "sumber dari segala sumber hukum",
+          "semua peraturan tidak boleh bertentangan dengan Pancasila"
+        ],
+        [
+          "pemersatu bangsa",
+          "mempersatukan masyarakat yang beragam"
+        ]
+      ],
+      "tanyaB": [
+        "Pancasila sebagai {a} berarti…"
+      ],
+      "tanyaA": [
+        "Fungsi Pancasila yang berarti \"{b}\" adalah Pancasila sebagai…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "sila pertama",
+          "Ketuhanan Yang Maha Esa"
+        ],
+        [
+          "sila kedua",
+          "Kemanusiaan yang adil dan beradab"
+        ],
+        [
+          "sila ketiga",
+          "Persatuan Indonesia"
+        ],
+        [
+          "sila keempat",
+          "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan"
+        ],
+        [
+          "sila kelima",
+          "Keadilan sosial bagi seluruh rakyat Indonesia"
+        ]
+      ],
+      "tanyaB": [
+        "Bunyi {a} Pancasila adalah…"
+      ],
+      "tanyaA": [
+        "\"{b}\" adalah bunyi…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "kedudukan Pancasila",
+      "benar": [
+        "Pancasila adalah dasar negara Indonesia.",
+        "Pancasila adalah pandangan hidup bangsa Indonesia.",
+        "Peraturan perundang-undangan tidak boleh bertentangan dengan Pancasila.",
+        "Rumusan Pancasila terdapat pada Pembukaan UUD 1945.",
+        "Pancasila mempersatukan bangsa yang beragam."
+      ],
+      "salah": [
+        "Pancasila hanya berlaku untuk pejabat negara.",
+        "Pancasila boleh diganti setiap tahun.",
+        "Peraturan boleh bertentangan dengan Pancasila.",
+        "Rumusan Pancasila terdapat pada lagu Indonesia Raya.",
+        "Pancasila hanya berlaku di Pulau Jawa."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Ketuhanan Yang Maha Esa",
+          "bintang"
+        ],
+        [
+          "Kemanusiaan yang adil dan beradab",
+          "rantai"
+        ],
+        [
+          "Persatuan Indonesia",
+          "pohon beringin"
+        ],
+        [
+          "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan",
+          "kepala banteng"
+        ],
+        [
+          "Keadilan sosial bagi seluruh rakyat Indonesia",
+          "padi dan kapas"
+        ]
+      ],
+      "tanyaB": [
+        "Lambang sila \"{a}\" adalah…"
+      ],
+      "tanyaA": [
+        "Sila yang dilambangkan dengan {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "pandangan hidup",
+          "pedoman bersikap sehari-hari"
+        ],
+        [
+          "ideologi",
+          "cita-cita dan gagasan dasar bangsa"
+        ],
+        [
+          "dasar negara",
+          "landasan penyelenggaraan negara"
+        ]
+      ],
+      "tanyaB": [
+        "Pancasila sebagai {a} artinya…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "nilai Pancasila",
+      "benar": [
+        "Beribadah sesuai agama adalah pengamalan sila pertama.",
+        "Menolong sesama adalah pengamalan sila kedua.",
+        "Mencintai tanah air adalah pengamalan sila ketiga.",
+        "Bermusyawarah adalah pengamalan sila keempat.",
+        "Bersikap adil adalah pengamalan sila kelima."
+      ],
+      "salah": [
+        "Bermusyawarah adalah pengamalan sila pertama.",
+        "Mencintai tanah air adalah pengamalan sila kelima.",
+        "Menolong sesama bertentangan dengan Pancasila.",
+        "Bersikap adil adalah pengamalan sila ketiga.",
+        "Beribadah adalah pengamalan sila keempat."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "MPR",
+          "mengubah dan menetapkan UUD"
+        ],
+        [
+          "DPR",
+          "membentuk undang-undang bersama presiden"
+        ],
+        [
+          "DPD",
+          "mewakili kepentingan daerah"
+        ],
+        [
+          "Presiden",
+          "menjalankan pemerintahan sebagai kepala negara dan kepala pemerintahan"
+        ],
+        [
+          "Mahkamah Agung (MA)",
+          "mengadili pada tingkat kasasi"
+        ],
+        [
+          "Mahkamah Konstitusi (MK)",
+          "menguji undang-undang terhadap UUD"
+        ],
+        [
+          "Badan Pemeriksa Keuangan (BPK)",
+          "memeriksa pengelolaan keuangan negara"
+        ],
+        [
+          "Komisi Yudisial (KY)",
+          "mengusulkan pengangkatan hakim agung"
+        ]
+      ],
+      "tanyaB": [
+        "Tugas {a} adalah…"
+      ],
+      "tanyaA": [
+        "Lembaga negara yang bertugas {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "UUD 1945",
+      "benar": [
+        "UUD 1945 disahkan pada 18 Agustus 1945.",
+        "Pembukaan UUD 1945 terdiri atas empat alinea.",
+        "Rumusan Pancasila terdapat pada alinea keempat Pembukaan UUD 1945.",
+        "UUD 1945 telah diamandemen sebanyak empat kali.",
+        "UUD 1945 adalah hukum dasar tertulis negara Indonesia."
+      ],
+      "salah": [
+        "UUD 1945 disahkan pada 1 Juni 1945.",
+        "Pembukaan UUD 1945 terdiri atas sepuluh alinea.",
+        "Rumusan Pancasila terdapat pada alinea pertama.",
+        "UUD 1945 belum pernah diubah sama sekali.",
+        "UUD 1945 disahkan oleh BPUPKI."
+      ]
+    }
+  ],
+  "jumlahSoal": 15
+}

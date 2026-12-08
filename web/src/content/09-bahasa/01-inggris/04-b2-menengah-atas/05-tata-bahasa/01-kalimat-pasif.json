@@ -1,0 +1,42 @@
+{
+  "judul": "Kalimat pasif",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "be + verb 3. Fokus pada hasil/objek, bukan pelaku.",
+  "tujuan": [
+    "Memahami: Kalimat pasif",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "be + verb 3. Fokus pada hasil/objek, bukan pelaku."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "The bridge was built in 1990.\nEnglish is spoken worldwide."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "The letter ___ yesterday.",
+      "pilihan": [
+        "was sent",
+        "sent",
+        "is send",
+        "was sending"
+      ],
+      "jawaban": 0,
+      "penjelasan": "be + verb 3. Fokus pada hasil/objek, bukan pelaku.",
+      "tanpaSuara": true
+    }
+  ]
+}

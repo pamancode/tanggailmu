@@ -1,0 +1,103 @@
+{
+  "judul": "Hewan",
+  "ikon": "🐾",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨猫⁩, ⁨犬⁩, ⁨鳥⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"hewan\" dalam bahasa Jepang",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jepang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🐾 Hewan",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "猫",
+      "baca": "neko",
+      "arti": "kucing",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "犬",
+      "baca": "inu",
+      "arti": "anjing",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "鳥",
+      "baca": "tori",
+      "arti": "burung",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "魚",
+      "baca": "sakana",
+      "arti": "ikan",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "牛",
+      "baca": "ushi",
+      "arti": "sapi",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "馬",
+      "baca": "uma",
+      "arti": "kuda",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "鶏",
+      "baca": "niwatori",
+      "arti": "ayam",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "象",
+      "baca": "zō",
+      "arti": "gajah",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "猿",
+      "baca": "saru",
+      "arti": "monyet",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "虎",
+      "baca": "tora",
+      "arti": "harimau",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Kuasai hiragana dulu (46 huruf), lalu katakana, baru kanji."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "hewan",
+      "nama": "Jepang",
+      "lang": "ja-JP"
+    }
+  ],
+  "jumlahSoal": 8
+}

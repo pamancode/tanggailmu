@@ -1,0 +1,330 @@
+{
+  "kosakata": [
+    {
+      "id": "penelitian",
+      "en": "research"
+    },
+    {
+      "id": "hipotesis",
+      "en": "hypothesis"
+    },
+    {
+      "id": "variabel",
+      "en": "variable"
+    },
+    {
+      "id": "data",
+      "en": "data"
+    },
+    {
+      "id": "analisis",
+      "en": "analysis"
+    },
+    {
+      "id": "kesimpulan",
+      "en": "conclusion"
+    },
+    {
+      "id": "pendahuluan",
+      "en": "introduction"
+    },
+    {
+      "id": "metode",
+      "en": "method"
+    },
+    {
+      "id": "sampel",
+      "en": "sample"
+    },
+    {
+      "id": "populasi",
+      "en": "population"
+    },
+    {
+      "id": "teori",
+      "en": "theory"
+    },
+    {
+      "id": "bukti",
+      "en": "evidence"
+    },
+    {
+      "id": "sumber",
+      "en": "source"
+    },
+    {
+      "id": "kutipan",
+      "en": "citation"
+    },
+    {
+      "id": "daftar pustaka",
+      "en": "bibliography"
+    },
+    {
+      "id": "abstrak",
+      "en": "abstract"
+    },
+    {
+      "id": "tujuan penelitian",
+      "en": "research objective"
+    },
+    {
+      "id": "rumusan masalah",
+      "en": "problem statement"
+    },
+    {
+      "id": "tinjauan pustaka",
+      "en": "literature review"
+    },
+    {
+      "id": "temuan",
+      "en": "findings"
+    },
+    {
+      "id": "pembahasan",
+      "en": "discussion"
+    },
+    {
+      "id": "saran",
+      "en": "recommendation"
+    },
+    {
+      "id": "keterbatasan",
+      "en": "limitation"
+    },
+    {
+      "id": "kerangka",
+      "en": "framework"
+    },
+    {
+      "id": "kuesioner",
+      "en": "questionnaire"
+    },
+    {
+      "id": "wawancara",
+      "en": "interview"
+    },
+    {
+      "id": "pengamatan",
+      "en": "observation"
+    },
+    {
+      "id": "percobaan",
+      "en": "experiment"
+    },
+    {
+      "id": "kelompok kontrol",
+      "en": "control group"
+    },
+    {
+      "id": "rata-rata",
+      "en": "mean"
+    },
+    {
+      "id": "simpangan baku",
+      "en": "standard deviation"
+    },
+    {
+      "id": "signifikan",
+      "en": "significant"
+    },
+    {
+      "id": "dosen",
+      "en": "lecturer"
+    },
+    {
+      "id": "mahasiswa",
+      "en": "college student"
+    },
+    {
+      "id": "skripsi",
+      "en": "undergraduate thesis"
+    },
+    {
+      "id": "semester",
+      "en": "semester"
+    },
+    {
+      "id": "tugas akhir",
+      "en": "final project"
+    },
+    {
+      "id": "beasiswa",
+      "en": "scholarship"
+    },
+    {
+      "id": "jurusan",
+      "en": "major"
+    },
+    {
+      "id": "mata kuliah",
+      "en": "course"
+    },
+    {
+      "id": "menganalisis",
+      "en": "analyze"
+    },
+    {
+      "id": "membandingkan",
+      "en": "compare"
+    },
+    {
+      "id": "mengevaluasi",
+      "en": "evaluate"
+    },
+    {
+      "id": "menafsirkan",
+      "en": "interpret"
+    },
+    {
+      "id": "merangkum",
+      "en": "summarize"
+    },
+    {
+      "id": "mendefinisikan",
+      "en": "define"
+    },
+    {
+      "id": "memperkirakan",
+      "en": "estimate"
+    },
+    {
+      "id": "mengidentifikasi",
+      "en": "identify"
+    },
+    {
+      "id": "akibatnya",
+      "en": "consequently"
+    },
+    {
+      "id": "namun",
+      "en": "however"
+    },
+    {
+      "id": "selain itu",
+      "en": "moreover"
+    },
+    {
+      "id": "oleh karena itu",
+      "en": "therefore"
+    },
+    {
+      "id": "sebaliknya",
+      "en": "in contrast"
+    },
+    {
+      "id": "misalnya",
+      "en": "for example"
+    },
+    {
+      "id": "secara umum",
+      "en": "in general"
+    },
+    {
+      "id": "pada akhirnya",
+      "en": "ultimately"
+    }
+  ],
+  "fakta": [
+    {
+      "kelompok": "metode",
+      "tanya": "Penelitian yang datanya berupa angka disebut penelitian…",
+      "jawab": "Kuantitatif",
+      "salah": [
+        "Kualitatif",
+        "Naratif",
+        "Etnografi"
+      ]
+    },
+    {
+      "kelompok": "metode",
+      "tanya": "Penelitian yang menggali makna lewat wawancara mendalam disebut…",
+      "jawab": "Kualitatif",
+      "salah": [
+        "Kuantitatif",
+        "Eksperimen",
+        "Survei"
+      ]
+    },
+    {
+      "kelompok": "metode",
+      "tanya": "Dugaan sementara yang akan diuji disebut…",
+      "jawab": "Hipotesis",
+      "salah": [
+        "Kesimpulan",
+        "Variabel",
+        "Populasi"
+      ]
+    },
+    {
+      "kelompok": "metode",
+      "tanya": "Variabel yang memengaruhi disebut variabel…",
+      "jawab": "Independen (bebas)",
+      "salah": [
+        "Dependen (terikat)",
+        "Kontrol",
+        "Moderator"
+      ]
+    },
+    {
+      "kelompok": "metode",
+      "tanya": "Mengambil karya orang lain tanpa menyebut sumber disebut…",
+      "jawab": "Plagiarisme",
+      "salah": [
+        "Parafrase",
+        "Sitasi",
+        "Abstraksi"
+      ]
+    },
+    {
+      "kelompok": "metode",
+      "tanya": "Bagian sebagian anggota populasi yang diteliti disebut…",
+      "jawab": "Sampel",
+      "salah": [
+        "Populasi",
+        "Instrumen",
+        "Variabel"
+      ]
+    },
+    {
+      "kelompok": "metode",
+      "tanya": "Nilai p < 0,05 umumnya dianggap…",
+      "jawab": "Signifikan secara statistik",
+      "salah": [
+        "Tidak bermakna",
+        "Pasti benar 100%",
+        "Data rusak"
+      ]
+    },
+    {
+      "kelompok": "metode",
+      "tanya": "Korelasi tidak sama dengan…",
+      "jawab": "Kausalitas (sebab-akibat)",
+      "salah": [
+        "Hubungan",
+        "Data",
+        "Statistik"
+      ]
+    },
+    {
+      "kelompok": "metode",
+      "tanya": "Gaya sitasi yang umum di psikologi dan pendidikan adalah…",
+      "jawab": "APA",
+      "salah": [
+        "MLA",
+        "IEEE",
+        "Chicago saja"
+      ]
+    },
+    {
+      "kelompok": "metode",
+      "tanya": "Alat ukur penelitian seperti kuesioner disebut…",
+      "jawab": "Instrumen",
+      "salah": [
+        "Populasi",
+        "Hipotesis",
+        "Teori"
+      ]
+    }
+  ]
+}

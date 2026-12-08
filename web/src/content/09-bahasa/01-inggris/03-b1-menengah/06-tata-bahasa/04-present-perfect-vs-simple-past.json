@@ -1,0 +1,68 @@
+{
+  "judul": "Present Perfect vs Simple Past",
+  "ikon": "🧩",
+  "menit": 9,
+  "ringkasan": "Simple past untuk waktu lampau yang jelas (yesterday, in 2020). Present perfe…",
+  "tujuan": [
+    "Memahami: Present Perfect vs Simple Past",
+    "Menjawab 3 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Simple past untuk waktu lampau yang jelas (yesterday, in 2020). Present perfect untuk pengalaman tanpa waktu jelas, atau dengan for/since/already/yet."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "I went to Japan in 2019. (waktu jelas)\nI have been to Japan twice. (pengalaman)\nShe has lived here since 2015."
+    },
+    {
+      "jenis": "tips",
+      "isi": "for + lama waktu (for 3 years); since + titik awal (since 2020)."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "I ___ him yesterday.",
+      "pilihan": [
+        "saw",
+        "have seen",
+        "have saw",
+        "see"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Simple past untuk waktu lampau yang jelas (yesterday, in 2020). Present perfect untuk pengalaman tanpa waktu jelas, atau dengan for/since/already/yet.",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "She ___ here for ten years.",
+      "pilihan": [
+        "has worked",
+        "worked",
+        "works",
+        "is working"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Simple past untuk waktu lampau yang jelas (yesterday, in 2020). Present perfect untuk pengalaman tanpa waktu jelas, atau dengan for/since/already/yet.",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Have you finished your homework ___?",
+      "pilihan": [
+        "yet",
+        "ago",
+        "since",
+        "last"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Simple past untuk waktu lampau yang jelas (yesterday, in 2020). Present perfect untuk pengalaman tanpa waktu jelas, atau dengan for/since/already/yet.",
+      "tanpaSuara": true
+    }
+  ]
+}

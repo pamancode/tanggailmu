@@ -1,0 +1,107 @@
+{
+  "judul": "Berpendapat",
+  "ikon": "🗣️",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨à mon avis⁩, ⁨je suis d'accord⁩, ⁨je ne suis pas d'accord⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"berpendapat\" dalam bahasa Prancis",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Prancis"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🗣️ Berpendapat",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": ang/ong/eng = bunyi sengau lewat hidung (g hampir tidak terdengar). zh = seperti \"s\" pada kata Inggris \"measure\". ü = bibir dibulatkan sambil bilang \"i\"; ö = bibir bulat sambil bilang \"e\". r diucapkan di tenggorokan, seperti berkumur pelan. é seperti \"enak\", e seperti \"emas\". Huruf terakhir kata Prancis sering tidak dibaca."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "à mon avis",
+      "baca": "a mong navi",
+      "arti": "menurut saya",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "je suis d'accord",
+      "baca": "zhe swi dakor",
+      "arti": "saya setuju",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "je ne suis pas d'accord",
+      "baca": "zhe ne swi pa dakor",
+      "arti": "saya tidak setuju",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "d'abord",
+      "baca": "dabor",
+      "arti": "pertama",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "de plus",
+      "baca": "de plüs",
+      "arti": "selain itu",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "cependant",
+      "baca": "sepangdang",
+      "arti": "namun",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "donc",
+      "baca": "dongk",
+      "arti": "oleh karena itu",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "par exemple",
+      "baca": "par égzangpl",
+      "arti": "misalnya",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "en conclusion",
+      "baca": "ang kongklüzyong",
+      "arti": "kesimpulannya",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "d'une part … d'autre part",
+      "baca": "dün par … dotr par",
+      "arti": "di satu sisi … di sisi lain",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Huruf terakhir kata Prancis sering tidak dibaca: \"petit\" dibaca \"peti\"."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "b2",
+      "tema": "opini",
+      "nama": "Prancis",
+      "lang": "fr-FR"
+    }
+  ],
+  "jumlahSoal": 8
+}

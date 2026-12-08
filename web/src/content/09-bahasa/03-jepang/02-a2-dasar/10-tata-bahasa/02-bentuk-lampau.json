@@ -1,0 +1,42 @@
+{
+  "judul": "Bentuk lampau ～ました",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "Ganti ～ます menjadi ～ました untuk lampau sopan.",
+  "tujuan": [
+    "Memahami: Bentuk lampau ～ました",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Ganti ～ます menjadi ～ました untuk lampau sopan."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "きのう えいがを みました。= Kemarin (saya) menonton film."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Bentuk lampau たべます adalah…",
+      "pilihan": [
+        "たべました",
+        "たべません",
+        "たべたい",
+        "たべて"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Ganti ～ます menjadi ～ました untuk lampau sopan.",
+      "tanpaSuara": true
+    }
+  ]
+}

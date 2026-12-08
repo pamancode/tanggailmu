@@ -1,0 +1,118 @@
+{
+  "judul": "Hak dan Kewajiban",
+  "ikon": "⚖️",
+  "menit": 6,
+  "ringkasan": "Hak adalah sesuatu yang patut kita terima; kewajiban adalah sesuatu yang harus kita lakukan.",
+  "tujuan": [
+    "Membedakan hak dan kewajiban",
+    "Melaksanakan kewajiban sebelum menuntut hak"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Di rumah",
+      "butir": [
+        "Hak: mendapat kasih sayang, makanan, dan pendidikan",
+        "Kewajiban: membantu orang tua, menjaga kebersihan kamar"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Di sekolah",
+      "butir": [
+        "Hak: mendapat pelajaran, memakai fasilitas sekolah",
+        "Kewajiban: mematuhi tata tertib, mengerjakan tugas, menjaga kebersihan kelas"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "Laksanakan kewajiban dulu, baru menuntut hak."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Mendapat pelajaran dari guru termasuk…",
+      "pilihan": [
+        "hak siswa",
+        "kewajiban siswa",
+        "hak guru",
+        "kewajiban orang tua"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Hak adalah sesuatu yang patut kita terima; kewajiban adalah sesuatu yang harus kita lakukan."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "mendapat kasih sayang orang tua",
+          "hak"
+        ],
+        [
+          "mendapat pendidikan",
+          "hak"
+        ],
+        [
+          "bermain dan beristirahat",
+          "hak"
+        ],
+        [
+          "memakai fasilitas sekolah",
+          "hak"
+        ],
+        [
+          "mendapat perlindungan",
+          "hak"
+        ],
+        [
+          "mematuhi tata tertib sekolah",
+          "kewajiban"
+        ],
+        [
+          "mengerjakan pekerjaan rumah (PR)",
+          "kewajiban"
+        ],
+        [
+          "menjaga kebersihan kelas",
+          "kewajiban"
+        ],
+        [
+          "membantu orang tua di rumah",
+          "kewajiban"
+        ],
+        [
+          "menjalankan piket kelas",
+          "kewajiban"
+        ]
+      ],
+      "tanyaB": [
+        "Bagi seorang anak, \"{a}\" termasuk…"
+      ],
+      "tanyaA": [
+        "Contoh {b} seorang anak adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "hak dan kewajiban",
+      "benar": [
+        "Kewajiban sebaiknya dilaksanakan sebelum menuntut hak.",
+        "Setiap anak berhak mendapat pendidikan.",
+        "Mematuhi tata tertib adalah kewajiban siswa.",
+        "Hak dan kewajiban harus seimbang.",
+        "Kita wajib menghormati hak orang lain."
+      ],
+      "salah": [
+        "Kita boleh menuntut hak tanpa melakukan kewajiban.",
+        "Mendapat pendidikan adalah kewajiban guru kepada dirinya sendiri.",
+        "Hak orang lain boleh diabaikan.",
+        "Piket kelas adalah hak yang boleh tidak dilakukan.",
+        "Hanya orang dewasa yang memiliki hak."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

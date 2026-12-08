@@ -1,0 +1,354 @@
+{
+  "judul": "Penilaian Akhir Tahun",
+  "ikon": "📝",
+  "menit": 5,
+  "ringkasan": "Soal campuran dari semua bab Bahasa Indonesia semester 2. Kerjakan dengan tenang ya!",
+  "tujuan": [
+    "Mengerjakan soal campuran Bahasa Indonesia semester 2",
+    "Mengetahui bab mana yang perlu diulang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Siap ulangan?",
+      "isi": "Ulangan ini berisi soal dari semua bab Bahasa Indonesia semester 2: Kata Hubung, Puisi dan Pantun."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Baca soal pelan-pelan. Kalau ragu, buka lagi bab yang berhubungan, lalu coba ulangi ulangan ini."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "bahasa-indonesia-s2"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Ibu membeli bayam dan wortel.",
+          "dan"
+        ],
+        [
+          "Adik ingin bermain, tetapi hujan turun deras.",
+          "tetapi"
+        ],
+        [
+          "Ia tidak masuk sekolah karena sakit.",
+          "karena"
+        ],
+        [
+          "Hujan turun deras sehingga jalan tergenang.",
+          "sehingga"
+        ],
+        [
+          "Kamu memilih teh atau susu?",
+          "atau"
+        ],
+        [
+          "Kami berdoa sebelum belajar.",
+          "sebelum"
+        ],
+        [
+          "Kakak tidur sesudah mengerjakan PR.",
+          "sesudah"
+        ],
+        [
+          "Ayah membaca koran sementara ibu memasak.",
+          "sementara"
+        ]
+      ],
+      "tanyaB": [
+        "Kata hubung dalam kalimat \"{a}\" adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Ibu membeli bayam dan wortel.",
+          "penambahan (menggabungkan)"
+        ],
+        [
+          "Adik ingin bermain, tetapi hujan turun deras.",
+          "pertentangan"
+        ],
+        [
+          "Ia tidak masuk sekolah karena sakit.",
+          "sebab"
+        ],
+        [
+          "Hujan turun deras sehingga jalan tergenang.",
+          "akibat"
+        ],
+        [
+          "Kamu memilih teh atau susu?",
+          "pilihan"
+        ],
+        [
+          "Kami berdoa sebelum belajar.",
+          "waktu"
+        ],
+        [
+          "Rani tidak ikut lomba karena kakinya terkilir.",
+          "sebab"
+        ],
+        [
+          "Doni lupa membawa payung sehingga bajunya basah.",
+          "akibat"
+        ],
+        [
+          "Rumahnya jauh, tetapi ia tidak pernah terlambat.",
+          "pertentangan"
+        ],
+        [
+          "Kita bisa naik bus atau kereta.",
+          "pilihan"
+        ]
+      ],
+      "tanyaB": [
+        "Kata hubung dalam kalimat \"{a}\" menyatakan hubungan…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "dan",
+          "menggabungkan"
+        ],
+        [
+          "atau",
+          "memilih"
+        ],
+        [
+          "tetapi",
+          "menyatakan hal berlawanan"
+        ],
+        [
+          "karena",
+          "menyatakan sebab"
+        ],
+        [
+          "sehingga",
+          "menyatakan akibat"
+        ]
+      ],
+      "tanyaB": [
+        "Kata hubung \"{a}\" berguna untuk…"
+      ],
+      "tanyaA": [
+        "Kata hubung untuk {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "larik",
+          "satu baris dalam puisi"
+        ],
+        [
+          "bait",
+          "kumpulan beberapa larik"
+        ],
+        [
+          "rima",
+          "persamaan bunyi dalam puisi"
+        ],
+        [
+          "judul",
+          "nama atau kepala puisi"
+        ],
+        [
+          "lafal",
+          "cara mengucapkan kata"
+        ],
+        [
+          "intonasi",
+          "tinggi rendahnya suara"
+        ],
+        [
+          "ekspresi",
+          "mimik wajah sesuai isi puisi"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam puisi, {a} adalah…"
+      ],
+      "tanyaA": [
+        "Dalam puisi, {b} disebut…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "bulan",
+          "jalan"
+        ],
+        [
+          "sekolah",
+          "sejarah"
+        ],
+        [
+          "pagi",
+          "lagi"
+        ],
+        [
+          "bintang",
+          "datang"
+        ],
+        [
+          "malam",
+          "dalam"
+        ],
+        [
+          "pintu",
+          "waktu"
+        ],
+        [
+          "dengar",
+          "lebar"
+        ],
+        [
+          "bunga",
+          "mata"
+        ]
+      ],
+      "tanyaB": [
+        "Kata yang berima akhir dengan \"{a}\" adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "baris pertama",
+          "sampiran"
+        ],
+        [
+          "baris kedua",
+          "sampiran"
+        ],
+        [
+          "baris ketiga",
+          "isi"
+        ],
+        [
+          "baris keempat",
+          "isi"
+        ]
+      ],
+      "tanyaB": [
+        "Pada pantun, {a} termasuk bagian…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "ciri pantun",
+      "benar": [
+        "Pantun terdiri atas empat baris setiap bait.",
+        "Sampiran pantun ada di baris pertama dan kedua.",
+        "Isi pantun ada di baris ketiga dan keempat.",
+        "Rima pantun adalah a-b-a-b.",
+        "Setiap baris pantun terdiri atas 8–12 suku kata."
+      ],
+      "salah": [
+        "Pantun terdiri atas dua baris setiap bait.",
+        "Isi pantun ada di baris pertama dan kedua.",
+        "Rima pantun adalah a-a-b-b.",
+        "Pantun tidak memiliki sampiran.",
+        "Setiap baris pantun harus terdiri atas 2 suku kata."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Pergi ke pasar membeli tomat",
+          "sampiran"
+        ],
+        [
+          "Tomat dibawa dalam keranjang",
+          "sampiran"
+        ],
+        [
+          "Mari belajar dengan semangat",
+          "isi"
+        ],
+        [
+          "Agar menjadi anak cemerlang",
+          "isi"
+        ],
+        [
+          "Burung camar terbang tinggi",
+          "sampiran"
+        ],
+        [
+          "Hinggap sebentar di atas dahan",
+          "sampiran"
+        ],
+        [
+          "Rajin belajar setiap hari",
+          "isi"
+        ],
+        [
+          "Supaya pintar di masa depan",
+          "isi"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam pantun, baris \"{a}\" termasuk…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "pantun nasihat",
+          "berisi pesan atau petuah"
+        ],
+        [
+          "pantun jenaka",
+          "berisi hal lucu untuk menghibur"
+        ],
+        [
+          "pantun teka-teki",
+          "berisi tebakan"
+        ],
+        [
+          "pantun anak",
+          "berisi perasaan anak-anak, misalnya gembira atau sedih"
+        ]
+      ],
+      "tanyaB": [
+        "{a} adalah pantun yang…"
+      ],
+      "tanyaA": [
+        "Pantun yang {b} disebut…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "pantun nasihat",
+      "benar": [
+        "Pantun adalah puisi lama Melayu.",
+        "Sampiran pantun biasanya menggambarkan alam atau kegiatan sehari-hari.",
+        "Pesan pantun ada pada bagian isi.",
+        "Akhir baris pertama berima dengan akhir baris ketiga.",
+        "Akhir baris kedua berima dengan akhir baris keempat."
+      ],
+      "salah": [
+        "Pesan pantun ada pada bagian sampiran.",
+        "Akhir baris pertama berima dengan akhir baris kedua.",
+        "Pantun adalah puisi modern tanpa aturan.",
+        "Pantun selalu terdiri atas enam baris.",
+        "Isi pantun berada di baris pertama."
+      ]
+    }
+  ],
+  "jumlahSoal": 15
+}

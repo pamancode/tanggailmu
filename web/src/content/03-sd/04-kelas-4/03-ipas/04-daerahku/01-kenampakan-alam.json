@@ -1,0 +1,179 @@
+{
+  "judul": "Kenampakan Alam",
+  "ikon": "⛰️",
+  "menit": 5,
+  "ringkasan": "Gunung, dataran, sungai, danau, pantai, selat, teluk, dan tanjung.",
+  "tujuan": [
+    "Menyebutkan kenampakan alam darat dan perairan beserta contohnya"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Kenampakan alam daratan",
+      "butir": [
+        "Gunung: tanah tinggi lebih dari 600 m",
+        "Dataran rendah: tanah datar dekat pantai",
+        "Dataran tinggi: tanah datar di tempat tinggi",
+        "Lembah: daerah rendah di antara gunung"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Kenampakan alam perairan",
+      "butir": [
+        "Sungai: aliran air dari hulu ke hilir",
+        "Danau: genangan air luas dikelilingi daratan",
+        "Selat: laut sempit di antara dua pulau",
+        "Teluk: laut yang menjorok ke daratan",
+        "Tanjung: daratan yang menjorok ke laut"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Laut sempit yang memisahkan dua pulau disebut…",
+      "pilihan": [
+        "selat",
+        "teluk",
+        "tanjung",
+        "danau"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Gunung, dataran, sungai, danau, pantai, selat, teluk, dan tanjung."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "selat",
+          "laut sempit di antara dua pulau"
+        ],
+        [
+          "teluk",
+          "laut yang menjorok ke daratan"
+        ],
+        [
+          "tanjung",
+          "daratan yang menjorok ke laut"
+        ],
+        [
+          "danau",
+          "genangan air luas yang dikelilingi daratan"
+        ],
+        [
+          "sungai",
+          "aliran air dari hulu ke hilir"
+        ],
+        [
+          "gunung",
+          "bagian bumi yang menjulang tinggi"
+        ],
+        [
+          "lembah",
+          "daerah rendah di antara pegunungan"
+        ],
+        [
+          "pulau",
+          "daratan yang dikelilingi air"
+        ]
+      ],
+      "tanyaB": [
+        "{a} adalah…"
+      ],
+      "tanyaA": [
+        "Kenampakan alam berupa {b} disebut…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Selat Sunda",
+          "selat"
+        ],
+        [
+          "Selat Bali",
+          "selat"
+        ],
+        [
+          "Teluk Jakarta",
+          "teluk"
+        ],
+        [
+          "Teluk Bone",
+          "teluk"
+        ],
+        [
+          "Tanjung Priok",
+          "tanjung"
+        ],
+        [
+          "Danau Toba",
+          "danau"
+        ],
+        [
+          "Danau Sentani",
+          "danau"
+        ],
+        [
+          "Sungai Kapuas",
+          "sungai"
+        ],
+        [
+          "Sungai Musi",
+          "sungai"
+        ],
+        [
+          "Gunung Rinjani",
+          "gunung"
+        ],
+        [
+          "Gunung Semeru",
+          "gunung"
+        ]
+      ],
+      "tanyaB": [
+        "{a} termasuk kenampakan alam…"
+      ],
+      "tanyaA": [
+        "Contoh {b} di Indonesia adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Danau Toba",
+          "Sumatra Utara"
+        ],
+        [
+          "Sungai Kapuas",
+          "Kalimantan Barat"
+        ],
+        [
+          "Gunung Rinjani",
+          "Nusa Tenggara Barat"
+        ],
+        [
+          "Gunung Semeru",
+          "Jawa Timur"
+        ],
+        [
+          "Sungai Musi",
+          "Sumatra Selatan"
+        ],
+        [
+          "Danau Sentani",
+          "Papua"
+        ]
+      ],
+      "tanyaB": [
+        "{a} terletak di provinsi…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

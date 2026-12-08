@@ -1,0 +1,99 @@
+{
+  "menit": 6,
+  "latihan": [
+    {
+      "jenis": "dengar-pilih",
+      "suara": "Mana huruf B?",
+      "pilihan": [
+        "B",
+        "D",
+        "P"
+      ],
+      "jawaban": 0
+    }
+  ],
+  "jumlahSoal": 6,
+  "judul": "Huruf A sampai J",
+  "ikon": "🅰️",
+  "ringkasan": "Sepuluh huruf pertama.",
+  "langkah": [
+    {
+      "jenis": "teks",
+      "isi": "Ayo kenali huruf dan bunyinya!"
+    },
+    {
+      "jenis": "kartu-huruf",
+      "huruf": "A",
+      "gambar": "🐔",
+      "kata": "Ayam"
+    },
+    {
+      "jenis": "kartu-huruf",
+      "huruf": "B",
+      "gambar": "⚽",
+      "kata": "Bola"
+    },
+    {
+      "jenis": "kartu-huruf",
+      "huruf": "C",
+      "gambar": "🌶️",
+      "kata": "Cabai"
+    },
+    {
+      "jenis": "kartu-huruf",
+      "huruf": "D",
+      "gambar": "🎲",
+      "kata": "Dadu"
+    },
+    {
+      "jenis": "kartu-huruf",
+      "huruf": "E",
+      "gambar": "🦅",
+      "kata": "Elang"
+    },
+    {
+      "jenis": "kartu-huruf",
+      "huruf": "F",
+      "gambar": "📷",
+      "kata": "Foto"
+    },
+    {
+      "jenis": "kartu-huruf",
+      "huruf": "G",
+      "gambar": "🐘",
+      "kata": "Gajah"
+    },
+    {
+      "jenis": "kartu-huruf",
+      "huruf": "H",
+      "gambar": "🐯",
+      "kata": "Harimau"
+    },
+    {
+      "jenis": "kartu-huruf",
+      "huruf": "I",
+      "gambar": "🐟",
+      "kata": "Ikan"
+    },
+    {
+      "jenis": "kartu-huruf",
+      "huruf": "J",
+      "gambar": "🍊",
+      "kata": "Jeruk"
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "dengar-huruf",
+      "huruf": "ABCDEFGHIJ"
+    },
+    {
+      "jenis": "huruf-awal",
+      "huruf": "ABCDEGHIJ"
+    }
+  ],
+  "tujuan": [
+    "Mengenali huruf A sampai J",
+    "Menyebut kata yang diawali huruf tersebut"
+  ]
+}

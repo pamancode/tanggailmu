@@ -1,0 +1,55 @@
+{
+  "judul": "Penekanan dengan do/does/did",
+  "ikon": "🧩",
+  "menit": 8,
+  "ringkasan": "Menambahkan do/does/did sebelum kata kerja dasar untuk menegaskan atau memban…",
+  "tujuan": [
+    "Memahami: Penekanan dengan do/does/did",
+    "Menjawab 2 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Menambahkan do/does/did sebelum kata kerja dasar untuk menegaskan atau membantah."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "I do like your idea!\nShe did call you — you just didn't hear."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"You don't care.\" — \"I ___ care!\"",
+      "pilihan": [
+        "do",
+        "am",
+        "does",
+        "did cared"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Menambahkan do/does/did sebelum kata kerja dasar untuk menegaskan atau membantah.",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "He ___ finish the report, I promise.",
+      "pilihan": [
+        "did",
+        "does finished",
+        "was",
+        "done"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Menambahkan do/does/did sebelum kata kerja dasar untuk menegaskan atau membantah.",
+      "tanpaSuara": true
+    }
+  ]
+}

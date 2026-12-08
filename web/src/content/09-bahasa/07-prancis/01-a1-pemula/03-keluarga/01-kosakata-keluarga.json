@@ -1,0 +1,107 @@
+{
+  "judul": "Keluarga",
+  "ikon": "👨‍👩‍👧",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨le père⁩, ⁨la mère⁩, ⁨le frère⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"keluarga\" dalam bahasa Prancis",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Prancis"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "👨‍👩‍👧 Keluarga",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": ang/ong/eng = bunyi sengau lewat hidung (g hampir tidak terdengar). zh = seperti \"s\" pada kata Inggris \"measure\". ü = bibir dibulatkan sambil bilang \"i\"; ö = bibir bulat sambil bilang \"e\". r diucapkan di tenggorokan, seperti berkumur pelan. é seperti \"enak\", e seperti \"emas\". Huruf terakhir kata Prancis sering tidak dibaca."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le père",
+      "baca": "le pér",
+      "arti": "ayah",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la mère",
+      "baca": "la mér",
+      "arti": "ibu",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le frère",
+      "baca": "le frér",
+      "arti": "saudara laki-laki",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la sœur",
+      "baca": "la sör",
+      "arti": "saudara perempuan",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le grand-père",
+      "baca": "le grang pér",
+      "arti": "kakek",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la grand-mère",
+      "baca": "la grang mér",
+      "arti": "nenek",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le fils",
+      "baca": "le fis",
+      "arti": "anak laki-laki",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la fille",
+      "baca": "la fiy",
+      "arti": "anak perempuan",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "l'ami",
+      "baca": "lami",
+      "arti": "teman",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le professeur",
+      "baca": "le profésör",
+      "arti": "guru",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Huruf terakhir kata Prancis sering tidak dibaca: \"petit\" dibaca \"peti\"."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "keluarga",
+      "nama": "Prancis",
+      "lang": "fr-FR"
+    }
+  ],
+  "jumlahSoal": 8
+}

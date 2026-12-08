@@ -1,0 +1,42 @@
+{
+  "judul": "Pola 即使…也…",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "Meskipun/sekalipun …, tetap …",
+  "tujuan": [
+    "Memahami: Pola 即使…也…",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Meskipun/sekalipun …, tetap …"
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "即使下雨,我也要去。= Meskipun hujan, saya tetap pergi."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Pasangan untuk 即使 adalah…",
+      "pilihan": [
+        "也",
+        "就",
+        "才",
+        "还是"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Meskipun/sekalipun …, tetap …",
+      "tanpaSuara": true
+    }
+  ]
+}

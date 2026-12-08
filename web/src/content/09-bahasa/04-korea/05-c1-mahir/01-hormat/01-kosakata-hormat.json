@@ -1,0 +1,89 @@
+{
+  "judul": "Bahasa Hormat (존댓말)",
+  "ikon": "🙇",
+  "menit": 8,
+  "ringkasan": "8 kata & frasa: ⁨드시다⁩, ⁨주무시다⁩, ⁨계시다⁩, …",
+  "tujuan": [
+    "Mengenal 8 kata & frasa bertema \"bahasa hormat (존댓말)\" dalam bahasa Korea",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Korea"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🙇 Bahasa Hormat (존댓말)",
+      "isi": "Di pelajaran ini ada 8 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "드시다",
+      "baca": "deusida",
+      "arti": "makan (hormat)",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "주무시다",
+      "baca": "jumusida",
+      "arti": "tidur (hormat)",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "계시다",
+      "baca": "gyesida",
+      "arti": "ada/berada (hormat)",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "말씀하시다",
+      "baca": "malsseumhasida",
+      "arti": "berkata (hormat)",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "연세",
+      "baca": "yeonse",
+      "arti": "umur (hormat)",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "댁",
+      "baca": "daek",
+      "arti": "rumah (hormat)",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "드리다",
+      "baca": "deurida",
+      "arti": "memberi (merendah)",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "여쭙다",
+      "baca": "yeojjupda",
+      "arti": "bertanya (merendah)",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Hangeul bisa dikuasai dalam beberapa hari: 14 konsonan dan 10 vokal dasar."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "c1",
+      "tema": "hormat",
+      "nama": "Korea",
+      "lang": "ko-KR"
+    }
+  ],
+  "jumlahSoal": 8
+}

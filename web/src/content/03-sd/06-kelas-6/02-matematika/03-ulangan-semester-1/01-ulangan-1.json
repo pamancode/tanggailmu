@@ -1,0 +1,247 @@
+{
+  "judul": "Penilaian Akhir Semester 1",
+  "ikon": "📝",
+  "menit": 5,
+  "ringkasan": "Soal campuran dari semua bab Matematika semester 1. Kerjakan dengan tenang ya!",
+  "tujuan": [
+    "Mengerjakan soal campuran Matematika semester 1",
+    "Mengetahui bab mana yang perlu diulang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Siap ulangan?",
+      "isi": "Ulangan ini berisi soal dari semua bab Matematika semester 1: Bilangan Bulat, Lingkaran."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Baca soal pelan-pelan. Kalau ragu, buka lagi bab yang berhubungan, lalu coba ulangi ulangan ini."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "matematika-s1"
+    },
+    {
+      "jenis": "bilangan-bulat",
+      "maks": 15
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "−3 atau −8",
+          "−3"
+        ],
+        [
+          "−1 atau −10",
+          "−1"
+        ],
+        [
+          "0 atau −2",
+          "0"
+        ],
+        [
+          "−5 atau 2",
+          "2"
+        ],
+        [
+          "−12 atau −7",
+          "−7"
+        ],
+        [
+          "4 atau −20",
+          "4"
+        ]
+      ],
+      "tanyaB": [
+        "Bilangan yang lebih besar: {a}?"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Suhu −3 °C naik 5 °C.",
+          "2 °C"
+        ],
+        [
+          "Suhu 4 °C turun 6 °C.",
+          "−2 °C"
+        ],
+        [
+          "Suhu −2 °C turun 3 °C.",
+          "−5 °C"
+        ],
+        [
+          "Suhu −10 °C naik 10 °C.",
+          "0 °C"
+        ],
+        [
+          "Suhu 1 °C turun 8 °C.",
+          "−7 °C"
+        ],
+        [
+          "Suhu −6 °C naik 9 °C.",
+          "3 °C"
+        ]
+      ],
+      "tanyaB": [
+        "{a} Suhu sekarang…"
+      ]
+    },
+    {
+      "jenis": "akar-kuadrat",
+      "maks": 20
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "1³",
+          "1"
+        ],
+        [
+          "2³",
+          "8"
+        ],
+        [
+          "3³",
+          "27"
+        ],
+        [
+          "4³",
+          "64"
+        ],
+        [
+          "5³",
+          "125"
+        ],
+        [
+          "6³",
+          "216"
+        ],
+        [
+          "7³",
+          "343"
+        ],
+        [
+          "8³",
+          "512"
+        ],
+        [
+          "9³",
+          "729"
+        ],
+        [
+          "10³",
+          "1.000"
+        ]
+      ],
+      "tanyaB": [
+        "{a} = …"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "∛8",
+          "2"
+        ],
+        [
+          "∛27",
+          "3"
+        ],
+        [
+          "∛64",
+          "4"
+        ],
+        [
+          "∛125",
+          "5"
+        ],
+        [
+          "∛216",
+          "6"
+        ],
+        [
+          "∛343",
+          "7"
+        ],
+        [
+          "∛512",
+          "8"
+        ],
+        [
+          "∛729",
+          "9"
+        ],
+        [
+          "∛1.000",
+          "10"
+        ]
+      ],
+      "tanyaB": [
+        "{a} = …"
+      ]
+    },
+    {
+      "jenis": "faktor-kelipatan",
+      "maks": 60,
+      "mode": [
+        "kpk",
+        "fpb",
+        "prima"
+      ]
+    },
+    {
+      "jenis": "terapan",
+      "mode": [
+        "lingkaran"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "titik pusat",
+          "titik tengah lingkaran"
+        ],
+        [
+          "jari-jari",
+          "jarak titik pusat ke tepi lingkaran"
+        ],
+        [
+          "diameter",
+          "garis tengah yang melalui titik pusat"
+        ],
+        [
+          "busur",
+          "garis lengkung bagian dari keliling lingkaran"
+        ],
+        [
+          "tali busur",
+          "garis lurus penghubung dua titik pada lingkaran"
+        ],
+        [
+          "juring",
+          "daerah yang dibatasi dua jari-jari dan busur"
+        ],
+        [
+          "tembereng",
+          "daerah yang dibatasi tali busur dan busur"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam lingkaran, {a} adalah…"
+      ],
+      "tanyaA": [
+        "Unsur lingkaran berupa {b} disebut…"
+      ]
+    }
+  ],
+  "jumlahSoal": 15
+}

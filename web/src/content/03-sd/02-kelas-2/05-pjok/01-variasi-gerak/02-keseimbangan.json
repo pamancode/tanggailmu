@@ -1,0 +1,107 @@
+{
+  "judul": "Gerak Keseimbangan",
+  "ikon": "🧘",
+  "menit": 5,
+  "ringkasan": "Berdiri satu kaki, berjalan di atas garis, dan sikap pesawat terbang.",
+  "tujuan": [
+    "Mempertahankan keseimbangan tubuh"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Latihan keseimbangan",
+      "butir": [
+        "Berdiri dengan satu kaki selama 10 hitungan",
+        "Berjalan di atas garis lurus",
+        "Sikap pesawat terbang: satu kaki diangkat ke belakang, tangan direntangkan",
+        "Berjalan sambil membawa buku di atas kepala"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "Pandangan lurus ke depan membantu tubuh tetap seimbang."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Agar tidak mudah jatuh saat berdiri satu kaki, pandangan sebaiknya…",
+      "pilihan": [
+        "lurus ke depan",
+        "ke atas langit",
+        "menutup mata",
+        "menoleh ke belakang terus"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Berdiri satu kaki, berjalan di atas garis, dan sikap pesawat terbang."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "pernyataan",
+      "topik": "keseimbangan",
+      "benar": [
+        "Berdiri satu kaki melatih keseimbangan.",
+        "Berjalan di atas garis lurus melatih keseimbangan.",
+        "Pandangan lurus ke depan membantu keseimbangan.",
+        "Tangan yang direntangkan membantu menjaga keseimbangan.",
+        "Sikap pesawat terbang melatih keseimbangan."
+      ],
+      "salah": [
+        "Menutup mata membuat keseimbangan lebih mudah.",
+        "Keseimbangan tidak perlu dilatih.",
+        "Berlari cepat adalah latihan keseimbangan utama.",
+        "Melihat ke belakang terus membuat tubuh lebih seimbang.",
+        "Tangan harus dimasukkan saku agar seimbang."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "berdiri satu kaki",
+          "keseimbangan"
+        ],
+        [
+          "berjalan di atas garis",
+          "keseimbangan"
+        ],
+        [
+          "sikap pesawat terbang",
+          "keseimbangan"
+        ],
+        [
+          "lari 50 meter",
+          "kecepatan"
+        ],
+        [
+          "lari bolak-balik cepat",
+          "kecepatan"
+        ],
+        [
+          "push-up",
+          "kekuatan otot lengan"
+        ],
+        [
+          "sit-up",
+          "kekuatan otot perut"
+        ],
+        [
+          "lari jarak jauh pelan",
+          "daya tahan"
+        ],
+        [
+          "membungkuk menyentuh ujung kaki",
+          "kelenturan"
+        ]
+      ],
+      "tanyaB": [
+        "Latihan \"{a}\" melatih…"
+      ],
+      "tanyaA": [
+        "Contoh latihan {b} adalah…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

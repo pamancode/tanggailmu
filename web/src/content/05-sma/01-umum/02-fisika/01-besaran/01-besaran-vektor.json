@@ -1,0 +1,148 @@
+{
+  "menit": 7,
+  "latihan": [],
+  "jumlahSoal": 10,
+  "judul": "Besaran Pokok, Turunan, dan Vektor",
+  "ikon": "📏",
+  "ringkasan": "Dasar semua perhitungan fisika.",
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Apa itu besaran?",
+      "isi": "Besaran adalah sesuatu yang bisa diukur dan dinyatakan dengan angka serta satuan. Ada 7 besaran pokok SI, misalnya panjang (meter), massa (kilogram), dan waktu (sekon)."
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Besaran skalar vs vektor",
+      "butir": [
+        "Skalar: hanya punya besar (massa, suhu, waktu, jarak)",
+        "Vektor: punya besar DAN arah (kecepatan, gaya, perpindahan)"
+      ]
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Jarak vs perpindahan",
+      "isi": "Berjalan 3 m ke timur lalu 3 m ke barat:\nJarak = 6 m (skalar)\nPerpindahan = 0 m (vektor)"
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "besaran"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "perpindahan",
+          "besaran vektor"
+        ],
+        [
+          "kecepatan",
+          "besaran vektor"
+        ],
+        [
+          "percepatan",
+          "besaran vektor"
+        ],
+        [
+          "gaya",
+          "besaran vektor"
+        ],
+        [
+          "momentum",
+          "besaran vektor"
+        ],
+        [
+          "jarak",
+          "besaran skalar"
+        ],
+        [
+          "kelajuan",
+          "besaran skalar"
+        ],
+        [
+          "massa",
+          "besaran skalar"
+        ],
+        [
+          "waktu",
+          "besaran skalar"
+        ],
+        [
+          "energi",
+          "besaran skalar"
+        ],
+        [
+          "suhu",
+          "besaran skalar"
+        ]
+      ],
+      "tanyaB": [
+        "{a} termasuk…"
+      ],
+      "tanyaA": [
+        "Contoh {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "gaya",
+          "[M][L][T]⁻²"
+        ],
+        [
+          "kecepatan",
+          "[L][T]⁻¹"
+        ],
+        [
+          "percepatan",
+          "[L][T]⁻²"
+        ],
+        [
+          "energi",
+          "[M][L]²[T]⁻²"
+        ],
+        [
+          "massa jenis",
+          "[M][L]⁻³"
+        ],
+        [
+          "luas",
+          "[L]²"
+        ]
+      ],
+      "tanyaB": [
+        "Dimensi {a} adalah…"
+      ],
+      "tanyaA": [
+        "Besaran dengan dimensi {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "besaran dan vektor",
+      "benar": [
+        "Vektor memiliki besar dan arah.",
+        "Skalar hanya memiliki besar.",
+        "Dua vektor 3 N dan 4 N yang saling tegak lurus menghasilkan resultan 5 N.",
+        "Dua vektor searah dijumlahkan secara langsung.",
+        "Resultan dua vektor berlawanan arah adalah selisihnya.",
+        "Satuan SI suhu adalah kelvin."
+      ],
+      "salah": [
+        "Skalar memiliki besar dan arah.",
+        "Massa adalah besaran vektor.",
+        "Resultan 3 N dan 4 N yang tegak lurus adalah 7 N.",
+        "Jarak adalah besaran vektor.",
+        "Kecepatan adalah besaran skalar.",
+        "Satuan SI suhu adalah fahrenheit."
+      ]
+    }
+  ],
+  "tujuan": [
+    "Membedakan besaran pokok dan turunan",
+    "Membedakan skalar dan vektor"
+  ]
+}

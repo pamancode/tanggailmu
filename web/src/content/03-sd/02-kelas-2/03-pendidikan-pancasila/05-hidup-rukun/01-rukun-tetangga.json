@@ -1,0 +1,115 @@
+{
+  "judul": "Rukun dengan Tetangga",
+  "ikon": "🏘️",
+  "menit": 5,
+  "ringkasan": "Hidup rukun di lingkungan rumah: saling menolong dan menghormati.",
+  "tujuan": [
+    "Memberi contoh hidup rukun dengan tetangga"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Hidup rukun",
+      "butir": [
+        "Saling menyapa",
+        "Menjenguk tetangga yang sakit",
+        "Ikut kerja bakti",
+        "Tidak membuat keributan",
+        "Menghormati perbedaan"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Contoh hidup rukun dengan tetangga adalah…",
+      "pilihan": [
+        "menjenguk tetangga yang sakit",
+        "menyalakan musik keras tengah malam",
+        "membuang sampah ke halaman tetangga",
+        "tidak pernah menyapa"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Hidup rukun di lingkungan rumah: saling menolong dan menghormati."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "pernyataan",
+      "topik": "hidup rukun bertetangga",
+      "benar": [
+        "Saling menyapa saat bertemu.",
+        "Menjenguk tetangga yang sakit.",
+        "Ikut kerja bakti membersihkan selokan.",
+        "Menghormati tetangga yang berbeda agama.",
+        "Meminjamkan barang kepada tetangga yang membutuhkan.",
+        "Mengucapkan selamat saat tetangga merayakan hari raya."
+      ],
+      "salah": [
+        "Menyalakan musik keras tengah malam.",
+        "Membuang sampah ke halaman tetangga.",
+        "Mengejek tetangga yang berbeda suku.",
+        "Memetik buah tetangga tanpa izin.",
+        "Tidak mau ikut kerja bakti.",
+        "Bermain bola sampai memecahkan kaca lalu kabur."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Saling menyapa saat bertemu.",
+          "sikap yang baik"
+        ],
+        [
+          "Menjenguk tetangga yang sakit.",
+          "sikap yang baik"
+        ],
+        [
+          "Ikut kerja bakti membersihkan selokan.",
+          "sikap yang baik"
+        ],
+        [
+          "Menghormati tetangga yang berbeda agama.",
+          "sikap yang baik"
+        ],
+        [
+          "Meminjamkan barang kepada tetangga yang membutuhkan.",
+          "sikap yang baik"
+        ],
+        [
+          "Mengucapkan selamat saat tetangga merayakan hari raya.",
+          "sikap yang baik"
+        ],
+        [
+          "Menyalakan musik keras tengah malam.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Membuang sampah ke halaman tetangga.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Mengejek tetangga yang berbeda suku.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Memetik buah tetangga tanpa izin.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Tidak mau ikut kerja bakti.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Bermain bola sampai memecahkan kaca lalu kabur.",
+          "sikap yang tidak baik"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" termasuk…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

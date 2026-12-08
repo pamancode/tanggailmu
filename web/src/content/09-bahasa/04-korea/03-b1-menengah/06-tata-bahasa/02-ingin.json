@@ -1,0 +1,42 @@
+{
+  "judul": "Ingin -고 싶어요",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "Batang kata kerja + 고 싶어요 = ingin …",
+  "tujuan": [
+    "Memahami: Ingin -고 싶어요",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Batang kata kerja + 고 싶어요 = ingin …"
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "한국에 가고 싶어요. = Saya ingin pergi ke Korea."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Ingin makan\" = 먹___ 싶어요",
+      "pilihan": [
+        "고",
+        "어",
+        "아",
+        "지"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Batang kata kerja + 고 싶어요 = ingin …",
+      "tanpaSuara": true
+    }
+  ]
+}

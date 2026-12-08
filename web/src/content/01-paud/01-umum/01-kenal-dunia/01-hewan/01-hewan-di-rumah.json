@@ -1,0 +1,76 @@
+{
+  "menit": 4,
+  "latihan": [
+    {
+      "jenis": "pilih-gambar",
+      "tanya": "Mana kucing?",
+      "pilihan": [
+        {
+          "gambar": "🐱"
+        },
+        {
+          "gambar": "🐔"
+        },
+        {
+          "gambar": "🐟"
+        }
+      ],
+      "jawaban": 0
+    }
+  ],
+  "jumlahSoal": 5,
+  "judul": "Hewan di Sekitar Rumah",
+  "ikon": "🐱",
+  "ringkasan": "Kucing, ayam, ikan, dan bebek.",
+  "langkah": [
+    {
+      "jenis": "teks",
+      "isi": "Ayo kenalan dengan hewan di sekitar rumah!"
+    },
+    {
+      "jenis": "kata",
+      "kata": "kucing",
+      "suku": [
+        "ku",
+        "cing"
+      ],
+      "gambar": "🐱"
+    },
+    {
+      "jenis": "kata",
+      "kata": "ayam",
+      "suku": [
+        "a",
+        "yam"
+      ],
+      "gambar": "🐔"
+    },
+    {
+      "jenis": "kata",
+      "kata": "ikan",
+      "suku": [
+        "i",
+        "kan"
+      ],
+      "gambar": "🐟"
+    },
+    {
+      "jenis": "kata",
+      "kata": "bebek",
+      "suku": [
+        "be",
+        "bek"
+      ],
+      "gambar": "🦆"
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "dengar-gambar"
+    }
+  ],
+  "tujuan": [
+    "Menyebut nama hewan di sekitar rumah",
+    "Menunjuk gambar hewan yang disebut"
+  ]
+}

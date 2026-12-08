@@ -1,0 +1,79 @@
+{
+  "judul": "Peribahasa (Proverbes)",
+  "ikon": "📜",
+  "menit": 8,
+  "ringkasan": "6 kata & frasa: ⁨petit à petit, l'oiseau fait son nid⁩, ⁨premier arrivé, premier servi⁩, ⁨il n'y a pas de fumée sans feu⁩, …",
+  "tujuan": [
+    "Mengenal 6 kata & frasa bertema \"peribahasa (proverbes)\" dalam bahasa Prancis",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Prancis"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "📜 Peribahasa (Proverbes)",
+      "isi": "Di pelajaran ini ada 6 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": ang/ong/eng = bunyi sengau lewat hidung (g hampir tidak terdengar). zh = seperti \"s\" pada kata Inggris \"measure\". ü = bibir dibulatkan sambil bilang \"i\"; ö = bibir bulat sambil bilang \"e\". r diucapkan di tenggorokan, seperti berkumur pelan. é seperti \"enak\", e seperti \"emas\". Huruf terakhir kata Prancis sering tidak dibaca."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "petit à petit, l'oiseau fait son nid",
+      "baca": "peti ta peti, lwazo fé song ni",
+      "arti": "sedikit demi sedikit (burung membangun sarang)",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "premier arrivé, premier servi",
+      "baca": "premyé arivé, premyé sérvi",
+      "arti": "siapa cepat dia dapat",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "il n'y a pas de fumée sans feu",
+      "baca": "il nya pa de fümé sang fö",
+      "arti": "tak ada asap tanpa api",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "l'habit ne fait pas le moine",
+      "baca": "labi ne fé pa le mwan",
+      "arti": "pakaian tidak menjadikan biarawan (jangan nilai dari luarnya)",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "mieux vaut tard que jamais",
+      "baca": "myö vo tar ke zhamé",
+      "arti": "lebih baik terlambat daripada tidak sama sekali",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "tel père, tel fils",
+      "baca": "tél pér, tél fis",
+      "arti": "seperti ayah seperti anak",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Huruf terakhir kata Prancis sering tidak dibaca: \"petit\" dibaca \"peti\"."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "c2",
+      "tema": "peribahasa",
+      "nama": "Prancis",
+      "lang": "fr-FR"
+    }
+  ],
+  "jumlahSoal": 8
+}

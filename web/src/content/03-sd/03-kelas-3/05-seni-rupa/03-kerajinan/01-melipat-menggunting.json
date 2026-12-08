@@ -1,0 +1,137 @@
+{
+  "judul": "Melipat, Menggunting, dan Menempel",
+  "ikon": "🦢",
+  "menit": 5,
+  "ringkasan": "Origami (melipat kertas), menggunting pola, dan membuat kolase.",
+  "tujuan": [
+    "Membuat karya origami sederhana",
+    "Menggunting pola dengan aman"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Teknik kerajinan kertas",
+      "butir": [
+        "Melipat (origami): kertas dilipat menjadi bentuk, misalnya burung atau kapal",
+        "Menggunting: memotong kertas sesuai pola",
+        "Menempel: menempel potongan kertas menjadi kolase atau mozaik"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "Gunakan gunting berujung tumpul dan arahkan bilahnya menjauhi tubuh."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Seni melipat kertas disebut…",
+      "pilihan": [
+        "origami",
+        "kolase",
+        "batik",
+        "patung"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Origami (melipat kertas), menggunting pola, dan membuat kolase."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "origami",
+          "melipat kertas menjadi suatu bentuk"
+        ],
+        [
+          "kolase",
+          "menempel potongan berbagai bahan"
+        ],
+        [
+          "mozaik",
+          "menempel kepingan kecil dengan celah"
+        ],
+        [
+          "menggunting pola",
+          "memotong kertas mengikuti garis"
+        ]
+      ],
+      "tanyaB": [
+        "Teknik {a} adalah…"
+      ],
+      "tanyaA": [
+        "Teknik \"{b}\" disebut…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "memakai gunting",
+      "benar": [
+        "Memakai gunting berujung tumpul.",
+        "Mengembalikan gunting ke tempatnya.",
+        "Memberikan gunting dengan pegangan menghadap teman.",
+        "Menggunting sambil duduk.",
+        "Membuang sisa kertas ke tempat sampah."
+      ],
+      "salah": [
+        "Berlari sambil membawa gunting.",
+        "Mengarahkan gunting ke wajah teman.",
+        "Bermain gunting untuk bercanda.",
+        "Meninggalkan gunting terbuka di lantai.",
+        "Menggunting rambut teman tanpa izin."
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "kerajinan kertas",
+      "benar": [
+        "Origami adalah seni melipat kertas.",
+        "Kertas lipat berbentuk persegi.",
+        "Kolase dibuat dengan cara menempel.",
+        "Gunting berujung tumpul lebih aman untuk anak.",
+        "Lem dipakai untuk menempel potongan kertas."
+      ],
+      "salah": [
+        "Origami adalah seni membakar kertas.",
+        "Kolase dibuat dengan cara melipat saja.",
+        "Gunting tajam lebih aman untuk bercanda.",
+        "Origami harus memakai lem dan paku.",
+        "Kertas lipat selalu berbentuk lingkaran."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "burung bangau",
+          "origami"
+        ],
+        [
+          "kapal",
+          "origami"
+        ],
+        [
+          "katak lompat",
+          "origami"
+        ],
+        [
+          "gambar dari sobekan kertas warna",
+          "kolase"
+        ],
+        [
+          "gambar dari daun kering",
+          "kolase"
+        ],
+        [
+          "gambar dari kepingan kertas kecil berjarak rapi",
+          "mozaik"
+        ]
+      ],
+      "tanyaB": [
+        "Karya \"{a}\" dibuat dengan teknik…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

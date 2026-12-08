@@ -1,0 +1,367 @@
+{
+  "judul": "Penilaian Akhir Semester 1",
+  "ikon": "📝",
+  "menit": 5,
+  "ringkasan": "Soal campuran dari semua bab Matematika semester 1. Kerjakan dengan tenang ya!",
+  "tujuan": [
+    "Mengerjakan soal campuran Matematika semester 1",
+    "Mengetahui bab mana yang perlu diulang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Siap ulangan?",
+      "isi": "Ulangan ini berisi soal dari semua bab Matematika semester 1: Bilangan sampai 10.000, Perkalian dan Pembagian, Pecahan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Baca soal pelan-pelan. Kalau ragu, buka lagi bab yang berhubungan, lalu coba ulangi ulangan ini."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "matematika-s1"
+    },
+    {
+      "jenis": "nilai-angka",
+      "maks": 9999
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "1.250",
+          "seribu dua ratus lima puluh"
+        ],
+        [
+          "2.008",
+          "dua ribu delapan"
+        ],
+        [
+          "3.470",
+          "tiga ribu empat ratus tujuh puluh"
+        ],
+        [
+          "4.615",
+          "empat ribu enam ratus lima belas"
+        ],
+        [
+          "5.900",
+          "lima ribu sembilan ratus"
+        ],
+        [
+          "6.031",
+          "enam ribu tiga puluh satu"
+        ],
+        [
+          "7.777",
+          "tujuh ribu tujuh ratus tujuh puluh tujuh"
+        ],
+        [
+          "8.104",
+          "delapan ribu seratus empat"
+        ],
+        [
+          "9.999",
+          "sembilan ribu sembilan ratus sembilan puluh sembilan"
+        ],
+        [
+          "10.000",
+          "sepuluh ribu"
+        ]
+      ],
+      "tanyaB": [
+        "Bilangan {a} dibaca…"
+      ],
+      "tanyaA": [
+        "\"{b}\" ditulis…"
+      ]
+    },
+    {
+      "jenis": "bandingkan",
+      "maks": 9999
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "23",
+          "20"
+        ],
+        [
+          "47",
+          "50"
+        ],
+        [
+          "65",
+          "70"
+        ],
+        [
+          "81",
+          "80"
+        ],
+        [
+          "134",
+          "130"
+        ],
+        [
+          "258",
+          "260"
+        ],
+        [
+          "995",
+          "1.000"
+        ],
+        [
+          "72",
+          "70"
+        ],
+        [
+          "36",
+          "40"
+        ],
+        [
+          "415",
+          "420"
+        ]
+      ],
+      "tanyaB": [
+        "{a} dibulatkan ke puluhan terdekat menjadi…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "342",
+          "300"
+        ],
+        [
+          "368",
+          "400"
+        ],
+        [
+          "750",
+          "800"
+        ],
+        [
+          "1.249",
+          "1.200"
+        ],
+        [
+          "1.650",
+          "1.700"
+        ],
+        [
+          "2.480",
+          "2.500"
+        ],
+        [
+          "5.050",
+          "5.100"
+        ],
+        [
+          "8.320",
+          "8.300"
+        ]
+      ],
+      "tanyaB": [
+        "{a} dibulatkan ke ratusan terdekat menjadi…"
+      ]
+    },
+    {
+      "jenis": "tambah",
+      "maks": 10000
+    },
+    {
+      "jenis": "kurang",
+      "maks": 10000
+    },
+    {
+      "jenis": "cerita",
+      "operasi": "+",
+      "maks": 1000
+    },
+    {
+      "jenis": "cerita",
+      "operasi": "-",
+      "maks": 1000
+    },
+    {
+      "jenis": "kali",
+      "maks": 10
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "perkalian",
+      "benar": [
+        "6 × 7 = 42",
+        "8 × 8 = 64",
+        "9 × 4 = 36",
+        "7 × 5 = 35",
+        "3 × 9 = 27",
+        "10 × 6 = 60",
+        "4 × 8 = 32"
+      ],
+      "salah": [
+        "6 × 7 = 48",
+        "8 × 8 = 68",
+        "9 × 4 = 32",
+        "7 × 5 = 30",
+        "3 × 9 = 24",
+        "10 × 6 = 16",
+        "4 × 8 = 36"
+      ]
+    },
+    {
+      "jenis": "bagi",
+      "maks": 10
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "24 buku dibagi rata ke 6 rak",
+          "4 buku per rak"
+        ],
+        [
+          "45 siswa dibagi menjadi 5 kelompok sama banyak",
+          "9 siswa per kelompok"
+        ],
+        [
+          "32 kelereng dibagi rata untuk 8 anak",
+          "4 kelereng per anak"
+        ],
+        [
+          "63 telur dimasukkan ke 7 wadah sama banyak",
+          "9 telur per wadah"
+        ],
+        [
+          "28 pensil dibagi rata ke 4 kotak",
+          "7 pensil per kotak"
+        ],
+        [
+          "50 permen dibagi rata untuk 10 anak",
+          "5 permen per anak"
+        ],
+        [
+          "18 kursi disusun menjadi 3 baris sama panjang",
+          "6 kursi per baris"
+        ]
+      ],
+      "tanyaB": [
+        "{a}. Hasilnya…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "2/5",
+          "pembilang 2, penyebut 5"
+        ],
+        [
+          "3/4",
+          "pembilang 3, penyebut 4"
+        ],
+        [
+          "1/8",
+          "pembilang 1, penyebut 8"
+        ],
+        [
+          "5/6",
+          "pembilang 5, penyebut 6"
+        ],
+        [
+          "4/7",
+          "pembilang 4, penyebut 7"
+        ],
+        [
+          "7/10",
+          "pembilang 7, penyebut 10"
+        ],
+        [
+          "2/3",
+          "pembilang 2, penyebut 3"
+        ]
+      ],
+      "tanyaB": [
+        "Pecahan {a} memiliki…"
+      ],
+      "tanyaA": [
+        "Pecahan yang memiliki {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "3/5 atau 1/5",
+          "3/5"
+        ],
+        [
+          "2/7 atau 6/7",
+          "6/7"
+        ],
+        [
+          "4/9 atau 7/9",
+          "7/9"
+        ],
+        [
+          "5/8 atau 3/8",
+          "5/8"
+        ],
+        [
+          "1/4 atau 3/4",
+          "3/4"
+        ],
+        [
+          "9/10 atau 4/10",
+          "9/10"
+        ],
+        [
+          "2/6 atau 5/6",
+          "5/6"
+        ]
+      ],
+      "tanyaB": [
+        "Pecahan yang lebih besar: {a}?"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Pizza dipotong 8 sama besar, dimakan 3.",
+          "3/8"
+        ],
+        [
+          "Kue dipotong 4 sama besar, dimakan 1.",
+          "1/4"
+        ],
+        [
+          "Roti dipotong 6 sama besar, dimakan 5.",
+          "5/6"
+        ],
+        [
+          "Semangka dipotong 10 sama besar, dimakan 7.",
+          "7/10"
+        ],
+        [
+          "Martabak dipotong 5 sama besar, dimakan 2.",
+          "2/5"
+        ],
+        [
+          "Cokelat dipotong 3 sama besar, dimakan 2.",
+          "2/3"
+        ]
+      ],
+      "tanyaB": [
+        "{a} Bagian yang dimakan adalah…"
+      ]
+    }
+  ],
+  "jumlahSoal": 15
+}

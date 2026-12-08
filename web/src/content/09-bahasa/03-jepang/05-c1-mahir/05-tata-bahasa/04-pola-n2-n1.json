@@ -1,0 +1,55 @@
+{
+  "judul": "Pola N2–N1: ～に関して・～に対して・～について",
+  "ikon": "🧩",
+  "menit": 8,
+  "ringkasan": "について = tentang (umum). に関して = mengenai (lebih formal). に対して = terhadap (sikap…",
+  "tujuan": [
+    "Memahami: Pola N2–N1: ～に関して・～に対して・～について",
+    "Menjawab 2 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "について = tentang (umum). に関して = mengenai (lebih formal). に対して = terhadap (sikap/arah) atau dibandingkan dengan."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "環境問題に関して 話し合う。= Berdiskusi mengenai masalah lingkungan.\n先生に対して 失礼だ。= Tidak sopan terhadap guru."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Bersikap baik TERHADAP pelanggan\" = お客様 ___ 親切にする。",
+      "pilihan": [
+        "に対して (ni taishite)",
+        "について (ni tsuite)",
+        "によって (ni yotte)",
+        "に関して (ni kanshite)"
+      ],
+      "jawaban": 0,
+      "penjelasan": "について = tentang (umum). に関して = mengenai (lebih formal). に対して = terhadap (sikap/arah) atau dibandingkan dengan.",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Laporan MENGENAI hasil penjualan\" (formal) = 売上 ___ 報告",
+      "pilihan": [
+        "に関する (ni kansuru)",
+        "に対する (ni taisuru)",
+        "にとって (ni totte)",
+        "として (to shite)"
+      ],
+      "jawaban": 0,
+      "penjelasan": "について = tentang (umum). に関して = mengenai (lebih formal). に対して = terhadap (sikap/arah) atau dibandingkan dengan.",
+      "tanpaSuara": true
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "judul": "Perasaan yang Halus",
+  "ikon": "🎐",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨향수⁩, ⁨의심⁩, ⁨감탄⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"perasaan yang halus\" dalam bahasa Korea",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Korea"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🎐 Perasaan yang Halus",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "향수",
+      "baca": "hyangsu",
+      "arti": "nostalgia",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "의심",
+      "baca": "uisim",
+      "arti": "keraguan",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "감탄",
+      "baca": "gamtan",
+      "arti": "kekaguman",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "후회",
+      "baca": "huhoe",
+      "arti": "penyesalan",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "감사",
+      "baca": "gamsa",
+      "arti": "rasa syukur",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "수치심",
+      "baca": "suchisim",
+      "arti": "rasa malu",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "질투",
+      "baca": "jiltu",
+      "arti": "kecemburuan",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "안도",
+      "baca": "ando",
+      "arti": "kelegaan",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "절망",
+      "baca": "jeolmang",
+      "arti": "keputusasaan",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "겸손",
+      "baca": "gyeomson",
+      "arti": "kerendahan hati",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Hangeul bisa dikuasai dalam beberapa hari: 14 konsonan dan 10 vokal dasar."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "c2",
+      "tema": "perasaan-halus",
+      "nama": "Korea",
+      "lang": "ko-KR"
+    }
+  ],
+  "jumlahSoal": 8
+}

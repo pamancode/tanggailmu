@@ -1,0 +1,114 @@
+{
+  "judul": "Lagu Daerah Nusantara",
+  "ikon": "🎶",
+  "menit": 5,
+  "ringkasan": "Setiap daerah punya lagu daerah yang khas.",
+  "tujuan": [
+    "Menyebutkan lagu daerah dan asalnya",
+    "Bangga terhadap budaya Indonesia"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Contoh lagu daerah",
+      "butir": [
+        "Apuse — Papua",
+        "Yamko Rambe Yamko — Papua",
+        "Rasa Sayange — Maluku",
+        "Ampar-Ampar Pisang — Kalimantan Selatan",
+        "Manuk Dadali — Jawa Barat",
+        "Gundul-Gundul Pacul — Jawa Tengah",
+        "Bungong Jeumpa — Aceh",
+        "Ayam Den Lapeh — Sumatra Barat"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "Keberagaman budaya membuat Indonesia kaya. Kita wajib melestarikannya."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Lagu \"Manuk Dadali\" berasal dari…",
+      "pilihan": [
+        "Jawa Barat",
+        "Papua",
+        "Aceh",
+        "Bali"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Setiap daerah punya lagu daerah yang khas."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Apuse",
+          "Papua"
+        ],
+        [
+          "Yamko Rambe Yamko",
+          "Papua"
+        ],
+        [
+          "Rasa Sayange",
+          "Maluku"
+        ],
+        [
+          "Ampar-Ampar Pisang",
+          "Kalimantan Selatan"
+        ],
+        [
+          "Manuk Dadali",
+          "Jawa Barat"
+        ],
+        [
+          "Gundul-Gundul Pacul",
+          "Jawa Tengah"
+        ],
+        [
+          "Bungong Jeumpa",
+          "Aceh"
+        ],
+        [
+          "Ayam Den Lapeh",
+          "Sumatra Barat"
+        ],
+        [
+          "Sinanggar Tulo",
+          "Sumatra Utara"
+        ],
+        [
+          "Kicir-Kicir",
+          "DKI Jakarta"
+        ],
+        [
+          "Si Patokaan",
+          "Sulawesi Utara"
+        ],
+        [
+          "Anging Mammiri",
+          "Sulawesi Selatan"
+        ],
+        [
+          "Bolelebo",
+          "Nusa Tenggara Timur"
+        ],
+        [
+          "Janger",
+          "Bali"
+        ]
+      ],
+      "tanyaB": [
+        "Lagu \"{a}\" berasal dari…"
+      ],
+      "tanyaA": [
+        "Lagu daerah dari {b} adalah…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

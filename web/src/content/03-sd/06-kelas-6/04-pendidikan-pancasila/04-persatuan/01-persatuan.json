@@ -1,0 +1,158 @@
+{
+  "judul": "Menjaga Persatuan dalam Keberagaman",
+  "ikon": "🤝",
+  "menit": 5,
+  "ringkasan": "Persatuan dijaga dengan toleransi, kerja sama, dan menolak perpecahan.",
+  "tujuan": [
+    "Menjelaskan pentingnya persatuan",
+    "Menunjukkan sikap toleransi dan kerja sama"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Cara menjaga persatuan",
+      "butir": [
+        "Menghormati perbedaan suku, agama, ras, dan budaya",
+        "Memakai bahasa Indonesia sebagai bahasa persatuan",
+        "Tidak menyebarkan berita bohong (hoaks)",
+        "Bekerja sama untuk kepentingan bersama"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "Sebelum membagikan berita di media sosial, periksa dulu kebenarannya."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Sikap yang dapat memecah persatuan adalah…",
+      "pilihan": [
+        "menyebarkan berita bohong",
+        "menghormati perbedaan",
+        "bergotong royong",
+        "memakai bahasa Indonesia"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Persatuan dijaga dengan toleransi, kerja sama, dan menolak perpecahan."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "pernyataan",
+      "topik": "menjaga persatuan",
+      "benar": [
+        "Menghormati teman yang berbeda suku dan agama.",
+        "Memeriksa kebenaran berita sebelum membagikannya.",
+        "Bergotong royong membersihkan lingkungan.",
+        "Memakai bahasa Indonesia dalam pergaulan antarsuku.",
+        "Menyelesaikan masalah dengan musyawarah."
+      ],
+      "salah": [
+        "Menyebarkan berita bohong.",
+        "Mengejek suku atau agama lain.",
+        "Membentuk kelompok yang mengucilkan teman berbeda.",
+        "Memprovokasi tawuran antarsekolah.",
+        "Merendahkan budaya daerah lain di media sosial."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Menghormati teman yang berbeda suku dan agama.",
+          "sikap yang baik"
+        ],
+        [
+          "Memeriksa kebenaran berita sebelum membagikannya.",
+          "sikap yang baik"
+        ],
+        [
+          "Bergotong royong membersihkan lingkungan.",
+          "sikap yang baik"
+        ],
+        [
+          "Memakai bahasa Indonesia dalam pergaulan antarsuku.",
+          "sikap yang baik"
+        ],
+        [
+          "Menyelesaikan masalah dengan musyawarah.",
+          "sikap yang baik"
+        ],
+        [
+          "Menyebarkan berita bohong.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Mengejek suku atau agama lain.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Membentuk kelompok yang mengucilkan teman berbeda.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Memprovokasi tawuran antarsekolah.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Merendahkan budaya daerah lain di media sosial.",
+          "sikap yang tidak baik"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" termasuk…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "toleransi",
+          "menghargai perbedaan"
+        ],
+        [
+          "hoaks",
+          "berita bohong"
+        ],
+        [
+          "provokasi",
+          "hasutan untuk berbuat buruk"
+        ],
+        [
+          "gotong royong",
+          "bekerja sama untuk kepentingan bersama"
+        ],
+        [
+          "musyawarah",
+          "berunding untuk mencapai mufakat"
+        ]
+      ],
+      "tanyaB": [
+        "Arti {a} adalah…"
+      ],
+      "tanyaA": [
+        "Istilah untuk {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "persatuan",
+      "benar": [
+        "Bahasa Indonesia adalah bahasa persatuan.",
+        "Hoaks dapat memecah belah persatuan.",
+        "Toleransi berarti menghargai perbedaan.",
+        "Persatuan memperkuat bangsa.",
+        "Masalah sebaiknya diselesaikan dengan musyawarah."
+      ],
+      "salah": [
+        "Hoaks memperkuat persatuan bangsa.",
+        "Toleransi berarti memaksakan pendapat.",
+        "Perbedaan suku harus dihilangkan.",
+        "Tawuran adalah cara menjaga persatuan.",
+        "Berita sebaiknya dibagikan tanpa diperiksa."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

@@ -1,0 +1,26 @@
+{
+  "menit": 7,
+  "latihan": [],
+  "jumlahSoal": 8,
+  "judul": "Mengubah Porsi Resep",
+  "ikon": "⚖️",
+  "ringkasan": "Perbandingan senilai di dapur.",
+  "langkah": [
+    {
+      "jenis": "contoh",
+      "judul": "4 porsi → 10 porsi",
+      "isi": "Faktor = 10 : 4 = 2,5\n200 g tepung × 2,5 = 500 g"
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "resep-skala"
+    },
+    {
+      "jenis": "persen"
+    }
+  ],
+  "tujuan": [
+    "Mengubah takaran resep sesuai jumlah porsi"
+  ]
+}

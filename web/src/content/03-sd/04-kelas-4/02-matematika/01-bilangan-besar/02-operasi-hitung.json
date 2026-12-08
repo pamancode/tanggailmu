@@ -1,0 +1,111 @@
+{
+  "judul": "Operasi Hitung Campuran",
+  "ikon": "🧮",
+  "menit": 5,
+  "ringkasan": "Penjumlahan, pengurangan, perkalian bersusun, dan urutan operasi.",
+  "tujuan": [
+    "Menjumlahkan dan mengurangkan bilangan besar",
+    "Mengerjakan operasi hitung campuran dengan urutan yang benar"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Urutan operasi hitung",
+      "butir": [
+        "Kerjakan yang di dalam kurung lebih dulu",
+        "Perkalian dan pembagian sama kuat: kerjakan dari kiri",
+        "Penjumlahan dan pengurangan sama kuat: kerjakan dari kiri"
+      ]
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "5 + 3 × 4 = 5 + 12 = 17\n(5 + 3) × 4 = 8 × 4 = 32\n20 − 12 : 4 = 20 − 3 = 17"
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "6 + 2 × 5 = …",
+      "pilihan": [
+        "16",
+        "40",
+        "13",
+        "30"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Penjumlahan, pengurangan, perkalian bersusun, dan urutan operasi."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tambah",
+      "maks": 100000
+    },
+    {
+      "jenis": "kurang",
+      "maks": 100000
+    },
+    {
+      "jenis": "kali",
+      "maks": 25
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "5 + 3 × 4",
+          "17"
+        ],
+        [
+          "(5 + 3) × 4",
+          "32"
+        ],
+        [
+          "20 − 12 : 4",
+          "17"
+        ],
+        [
+          "(20 − 12) : 4",
+          "2"
+        ],
+        [
+          "6 × 3 + 2",
+          "20"
+        ],
+        [
+          "6 × (3 + 2)",
+          "30"
+        ],
+        [
+          "18 : 3 × 2",
+          "12"
+        ],
+        [
+          "40 − 4 × 5",
+          "20"
+        ],
+        [
+          "(40 − 4) : 6",
+          "6"
+        ],
+        [
+          "7 + 8 : 2",
+          "11"
+        ],
+        [
+          "9 × 2 − 3 × 4",
+          "6"
+        ],
+        [
+          "100 − 10 × 9",
+          "10"
+        ]
+      ],
+      "tanyaB": [
+        "Hasil {a} = …"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

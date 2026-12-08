@@ -1,0 +1,309 @@
+{
+  "judul": "Penilaian Akhir Tahun",
+  "ikon": "📝",
+  "menit": 5,
+  "ringkasan": "Soal campuran dari semua bab Pendidikan Pancasila semester 2. Kerjakan dengan tenang ya!",
+  "tujuan": [
+    "Mengerjakan soal campuran Pendidikan Pancasila semester 2",
+    "Mengetahui bab mana yang perlu diulang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Siap ulangan?",
+      "isi": "Ulangan ini berisi soal dari semua bab Pendidikan Pancasila semester 2: Aku Istimewa, Gotong Royong."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Baca soal pelan-pelan. Kalau ragu, buka lagi bab yang berhubungan, lalu coba ulangi ulangan ini."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "pendidikan-pancasila-s2"
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "identitas diri",
+      "benar": [
+        "Nama adalah identitas diri.",
+        "Alamat rumah adalah identitas diri.",
+        "Tanggal lahir adalah identitas diri.",
+        "Setiap anak itu istimewa.",
+        "Kita harus menghargai perbedaan teman.",
+        "Kita perlu hafal alamat rumah."
+      ],
+      "salah": [
+        "Warna mobil tetangga adalah identitas diri kita.",
+        "Semua anak harus sama persis.",
+        "Teman yang berbeda boleh diejek.",
+        "Kita tidak perlu tahu nama orang tua.",
+        "Alamat rumah tidak penting.",
+        "Rambut keriting itu jelek."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "nama",
+          "Budi Santoso"
+        ],
+        [
+          "tanggal lahir",
+          "12 Mei 2019"
+        ],
+        [
+          "alamat",
+          "Jalan Melati No. 5"
+        ],
+        [
+          "nama ayah",
+          "Pak Santoso"
+        ],
+        [
+          "nama ibu",
+          "Bu Ani"
+        ],
+        [
+          "hobi",
+          "menggambar"
+        ]
+      ],
+      "tanyaB": [
+        "Kartu identitas Budi. Isian \"{a}\" adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "keberagaman",
+      "benar": [
+        "Berteman dengan semua anak.",
+        "Menghormati teman yang sedang beribadah.",
+        "Mau mencoba makanan khas daerah lain.",
+        "Mendengarkan teman yang berbahasa daerah lain.",
+        "Bermain bersama tanpa memilih-milih.",
+        "Menghargai pendapat teman."
+      ],
+      "salah": [
+        "Mengejek logat bahasa teman.",
+        "Hanya mau berteman dengan yang sama.",
+        "Mengganggu teman yang beribadah.",
+        "Menertawakan pakaian adat teman.",
+        "Memaksa teman mengikuti kebiasaan kita.",
+        "Menjauhi teman dari daerah lain."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Berteman dengan semua anak.",
+          "sikap yang baik"
+        ],
+        [
+          "Menghormati teman yang sedang beribadah.",
+          "sikap yang baik"
+        ],
+        [
+          "Mau mencoba makanan khas daerah lain.",
+          "sikap yang baik"
+        ],
+        [
+          "Mendengarkan teman yang berbahasa daerah lain.",
+          "sikap yang baik"
+        ],
+        [
+          "Bermain bersama tanpa memilih-milih.",
+          "sikap yang baik"
+        ],
+        [
+          "Menghargai pendapat teman.",
+          "sikap yang baik"
+        ],
+        [
+          "Mengejek logat bahasa teman.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Hanya mau berteman dengan yang sama.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Mengganggu teman yang beribadah.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Menertawakan pakaian adat teman.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Memaksa teman mengikuti kebiasaan kita.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Menjauhi teman dari daerah lain.",
+          "sikap yang tidak baik"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" termasuk…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "gotong royong",
+      "benar": [
+        "Piket kelas bersama.",
+        "Kerja bakti membersihkan lingkungan.",
+        "Membersihkan rumah bersama keluarga.",
+        "Membantu teman membawa barang berat.",
+        "Mengerjakan tugas kelompok bersama.",
+        "Menanam pohon bersama warga."
+      ],
+      "salah": [
+        "Membiarkan teman piket sendirian.",
+        "Pulang saat kerja bakti dimulai.",
+        "Hanya menonton teman bekerja.",
+        "Tidak mau ikut tugas kelompok.",
+        "Merusak hasil kerja teman.",
+        "Menyuruh orang lain bekerja sendiri."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Piket kelas bersama.",
+          "sikap yang baik"
+        ],
+        [
+          "Kerja bakti membersihkan lingkungan.",
+          "sikap yang baik"
+        ],
+        [
+          "Membersihkan rumah bersama keluarga.",
+          "sikap yang baik"
+        ],
+        [
+          "Membantu teman membawa barang berat.",
+          "sikap yang baik"
+        ],
+        [
+          "Mengerjakan tugas kelompok bersama.",
+          "sikap yang baik"
+        ],
+        [
+          "Menanam pohon bersama warga.",
+          "sikap yang baik"
+        ],
+        [
+          "Membiarkan teman piket sendirian.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Pulang saat kerja bakti dimulai.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Hanya menonton teman bekerja.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Tidak mau ikut tugas kelompok.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Merusak hasil kerja teman.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Menyuruh orang lain bekerja sendiri.",
+          "sikap yang tidak baik"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" termasuk…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "menjaga lingkungan",
+      "benar": [
+        "Membuang sampah pada tempatnya.",
+        "Menyiram tanaman.",
+        "Mematikan keran air setelah dipakai.",
+        "Mematikan lampu saat siang.",
+        "Memilah sampah plastik dan daun.",
+        "Membawa botol minum sendiri."
+      ],
+      "salah": [
+        "Membuang sampah ke sungai.",
+        "Mencoret-coret dinding.",
+        "Memetik bunga di taman umum.",
+        "Membiarkan air terbuang.",
+        "Membakar sampah plastik.",
+        "Menginjak tanaman di taman."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Membuang sampah pada tempatnya.",
+          "sikap yang baik"
+        ],
+        [
+          "Menyiram tanaman.",
+          "sikap yang baik"
+        ],
+        [
+          "Mematikan keran air setelah dipakai.",
+          "sikap yang baik"
+        ],
+        [
+          "Mematikan lampu saat siang.",
+          "sikap yang baik"
+        ],
+        [
+          "Memilah sampah plastik dan daun.",
+          "sikap yang baik"
+        ],
+        [
+          "Membawa botol minum sendiri.",
+          "sikap yang baik"
+        ],
+        [
+          "Membuang sampah ke sungai.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Mencoret-coret dinding.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Memetik bunga di taman umum.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Membiarkan air terbuang.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Membakar sampah plastik.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Menginjak tanaman di taman.",
+          "sikap yang tidak baik"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" termasuk…"
+      ]
+    }
+  ],
+  "jumlahSoal": 15
+}

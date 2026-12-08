@@ -1,0 +1,11 @@
+{
+  "jenis": "mapel",
+  "nama": "Dasar Tata Boga",
+  "ikon": "🍳",
+  "warna": "#f97316",
+  "keterangan": "Teknik memasak, higiene, resep",
+  "lencana": {
+    "nama": "Koki Muda",
+    "ikon": "👩‍🍳"
+  }
+}

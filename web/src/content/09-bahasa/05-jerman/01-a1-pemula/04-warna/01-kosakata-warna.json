@@ -1,0 +1,107 @@
+{
+  "judul": "Warna",
+  "ikon": "🎨",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨rot⁩, ⁨blau⁩, ⁨gelb⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"warna\" dalam bahasa Jerman",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jerman"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🎨 Warna",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": é dibaca seperti \"enak\", e seperti \"emas\". kh = h kasar dari tenggorokan (seperti \"akhir\"). sy = \"sy\" seperti \"syarat\". ü = bibir dibulatkan seperti mau bilang \"u\" tetapi lidah bilang \"i\"; ö = bibir bulat sambil bilang \"e\". Huruf ganda (aa, ii, éé) dibaca panjang. r di akhir kata hampir tidak terdengar."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "rot",
+      "baca": "rot",
+      "arti": "merah",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "blau",
+      "baca": "blau",
+      "arti": "biru",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "gelb",
+      "baca": "gelp",
+      "arti": "kuning",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "grün",
+      "baca": "grün",
+      "arti": "hijau",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "weiß",
+      "baca": "vais",
+      "arti": "putih",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "schwarz",
+      "baca": "syvarts",
+      "arti": "hitam",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "orange",
+      "baca": "oransye",
+      "arti": "oranye",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "lila",
+      "baca": "lila",
+      "arti": "ungu",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "braun",
+      "baca": "braun",
+      "arti": "cokelat",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "grau",
+      "baca": "grau",
+      "arti": "abu-abu",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Kata benda dalam bahasa Jerman selalu diawali huruf kapital."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "warna",
+      "nama": "Jerman",
+      "lang": "de-DE"
+    }
+  ],
+  "jumlahSoal": 8
+}

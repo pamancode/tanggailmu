@@ -1,0 +1,42 @@
+{
+  "judul": "Sifat mengikuti benda",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "Kata sifat mengikuti jenis (lk/pr) dan ketentuan (ال) kata bendanya.",
+  "tujuan": [
+    "Memahami: Sifat mengikuti benda",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Kata sifat mengikuti jenis (lk/pr) dan ketentuan (ال) kata bendanya."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "البنت الصغيرة (anak perempuan yang kecil)"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Mobil (sayyārah, pr) yang baru\" = السيارة ___",
+      "pilihan": [
+        "الجديدة",
+        "الجديد",
+        "جديد",
+        "جديدة ال"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Kata sifat mengikuti jenis (lk/pr) dan ketentuan (ال) kata bendanya.",
+      "tanpaSuara": true
+    }
+  ]
+}

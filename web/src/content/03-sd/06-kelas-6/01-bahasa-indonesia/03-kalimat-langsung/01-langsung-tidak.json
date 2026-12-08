@@ -1,0 +1,184 @@
+{
+  "judul": "Kalimat Langsung dan Tidak Langsung",
+  "ikon": "💬",
+  "menit": 6,
+  "ringkasan": "Kalimat langsung menirukan ucapan apa adanya dengan tanda petik.",
+  "tujuan": [
+    "Membedakan kalimat langsung dan tidak langsung",
+    "Mengubah kalimat langsung menjadi tidak langsung"
+  ],
+  "langkah": [
+    {
+      "jenis": "contoh",
+      "judul": "Kalimat langsung",
+      "isi": "Ibu berkata, \"Aku akan pergi ke pasar.\""
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Kalimat tidak langsung",
+      "isi": "Ibu berkata bahwa ia akan pergi ke pasar."
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Perbedaan",
+      "butir": [
+        "Langsung: memakai tanda petik, kata ganti orang pertama (aku/saya)",
+        "Tidak langsung: tanpa tanda petik, memakai kata penghubung bahwa/agar/supaya, kata ganti berubah (ia/dia)"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Kalimat yang memakai tanda petik untuk menirukan ucapan disebut kalimat…",
+      "pilihan": [
+        "langsung",
+        "tidak langsung",
+        "tanya",
+        "majemuk"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Kalimat langsung menirukan ucapan apa adanya dengan tanda petik."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Ibu berkata, \"Aku akan pergi ke pasar.\"",
+          "kalimat langsung"
+        ],
+        [
+          "Guru berpesan, \"Kerjakan tugas di rumah.\"",
+          "kalimat langsung"
+        ],
+        [
+          "\"Ayo kita bermain bola,\" ajak Doni.",
+          "kalimat langsung"
+        ],
+        [
+          "Ayah bertanya, \"Siapa yang memakai sepedaku?\"",
+          "kalimat langsung"
+        ],
+        [
+          "Ibu berkata bahwa ia akan pergi ke pasar.",
+          "kalimat tidak langsung"
+        ],
+        [
+          "Guru berpesan agar kami mengerjakan tugas di rumah.",
+          "kalimat tidak langsung"
+        ],
+        [
+          "Doni mengajak kami bermain bola.",
+          "kalimat tidak langsung"
+        ],
+        [
+          "Ayah bertanya siapa yang memakai sepedanya.",
+          "kalimat tidak langsung"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" adalah…"
+      ],
+      "tanyaA": [
+        "Contoh {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Ibu berkata, \"Aku akan pergi ke pasar.\"",
+          "Ibu berkata bahwa ia akan pergi ke pasar."
+        ],
+        [
+          "Guru berpesan, \"Kerjakan tugas di rumah.\"",
+          "Guru berpesan agar kami mengerjakan tugas di rumah."
+        ],
+        [
+          "Rina berkata, \"Saya sudah makan.\"",
+          "Rina berkata bahwa ia sudah makan."
+        ],
+        [
+          "Kakak berkata, \"Aku lulus ujian.\"",
+          "Kakak berkata bahwa ia lulus ujian."
+        ],
+        [
+          "Pak RT berkata, \"Besok ada kerja bakti.\"",
+          "Pak RT berkata bahwa besok ada kerja bakti."
+        ]
+      ],
+      "tanyaB": [
+        "Kalimat tidak langsung dari '{a}' adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "kalimat langsung",
+      "benar": [
+        "Kalimat langsung memakai tanda petik.",
+        "Kalimat tidak langsung tidak memakai tanda petik.",
+        "Kalimat tidak langsung sering memakai kata \"bahwa\".",
+        "Kata ganti \"aku\" berubah menjadi \"ia\" dalam kalimat tidak langsung.",
+        "Huruf pertama petikan langsung ditulis dengan huruf kapital."
+      ],
+      "salah": [
+        "Kalimat tidak langsung selalu memakai tanda petik.",
+        "Kalimat langsung tidak pernah memakai tanda petik.",
+        "Kata \"bahwa\" hanya dipakai dalam kalimat langsung.",
+        "Petikan langsung harus diawali huruf kecil.",
+        "Kalimat tidak langsung menirukan ucapan persis kata demi kata."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Ani berkata, \"Aku suka membaca.\"",
+          "Ani berkata bahwa ia suka membaca."
+        ],
+        [
+          "Ibu berpesan, \"Jangan lupa membawa payung.\"",
+          "Ibu berpesan agar aku tidak lupa membawa payung."
+        ],
+        [
+          "Budi berkata, \"Saya akan datang besok.\"",
+          "Budi berkata bahwa ia akan datang besok."
+        ],
+        [
+          "Dokter berkata, \"Kamu harus banyak istirahat.\"",
+          "Dokter berkata bahwa aku harus banyak istirahat."
+        ]
+      ],
+      "tanyaB": [
+        "Kalimat tidak langsung yang tepat dari '{a}' adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "tanda petik",
+          "kalimat langsung"
+        ],
+        [
+          "kata \"bahwa\"",
+          "kalimat tidak langsung"
+        ],
+        [
+          "kata ganti \"aku\" dari pembicara",
+          "kalimat langsung"
+        ],
+        [
+          "kata \"agar\" untuk menyampaikan pesan",
+          "kalimat tidak langsung"
+        ]
+      ],
+      "tanyaB": [
+        "Ciri {a} biasanya terdapat pada…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

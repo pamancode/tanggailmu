@@ -1,0 +1,103 @@
+{
+  "judul": "Hukum & Kenegaraan",
+  "ikon": "🏛️",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨条约⁩, ⁨法律⁩, ⁨人权⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"hukum & kenegaraan\" dalam bahasa Mandarin",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Mandarin"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🏛️ Hukum & Kenegaraan",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "条约",
+      "baca": "tiáoyuē",
+      "arti": "perjanjian (antarnegara)",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "法律",
+      "baca": "fǎlǜ",
+      "arti": "undang-undang",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "人权",
+      "baca": "rénquán",
+      "arti": "hak asasi manusia",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "主权",
+      "baca": "zhǔquán",
+      "arti": "kedaulatan",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "公民",
+      "baca": "gōngmín",
+      "arti": "warga negara",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "法院",
+      "baca": "fǎyuàn",
+      "arti": "pengadilan",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "证人",
+      "baca": "zhèngrén",
+      "arti": "saksi",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "宪法",
+      "baca": "xiànfǎ",
+      "arti": "konstitusi",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "投票",
+      "baca": "tóupiào",
+      "arti": "pemungutan suara",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "法官",
+      "baca": "fǎguān",
+      "arti": "hakim",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Hafalkan pinyin dan nadanya bersama hanzi-nya."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "c2",
+      "tema": "hukum",
+      "nama": "Mandarin",
+      "lang": "zh-CN"
+    }
+  ],
+  "jumlahSoal": 8
+}

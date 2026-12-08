@@ -1,0 +1,147 @@
+{
+  "judul": "Kata Baku dan Tidak Baku",
+  "ikon": "📘",
+  "menit": 5,
+  "ringkasan": "Kata baku adalah kata yang sesuai kaidah KBBI.",
+  "tujuan": [
+    "Membedakan kata baku dan tidak baku",
+    "Memakai kata baku dalam tulisan resmi"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Kata baku",
+      "isi": "Kata baku adalah kata yang penulisannya sesuai Kamus Besar Bahasa Indonesia (KBBI). Kata baku dipakai dalam tulisan resmi seperti surat dan laporan."
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Contoh (baku – tidak baku)",
+      "butir": [
+        "apotek – apotik",
+        "aktivitas – aktifitas",
+        "jadwal – jadual",
+        "nasihat – nasehat",
+        "izin – ijin",
+        "karier – karir",
+        "kualitas – kwalitas",
+        "risiko – resiko"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Kata baku yang benar adalah…",
+      "pilihan": [
+        "apotek",
+        "apotik",
+        "apothek",
+        "apotiek"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Kata baku adalah kata yang sesuai kaidah KBBI."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "apotek",
+          "apotik"
+        ],
+        [
+          "aktivitas",
+          "aktifitas"
+        ],
+        [
+          "jadwal",
+          "jadual"
+        ],
+        [
+          "nasihat",
+          "nasehat"
+        ],
+        [
+          "izin",
+          "ijin"
+        ],
+        [
+          "karier",
+          "karir"
+        ],
+        [
+          "kualitas",
+          "kwalitas"
+        ],
+        [
+          "risiko",
+          "resiko"
+        ],
+        [
+          "sistem",
+          "sistim"
+        ],
+        [
+          "telur",
+          "telor"
+        ],
+        [
+          "silakan",
+          "silahkan"
+        ],
+        [
+          "cabai",
+          "cabe"
+        ],
+        [
+          "praktik",
+          "praktek"
+        ],
+        [
+          "zaman",
+          "jaman"
+        ],
+        [
+          "Februari",
+          "Pebruari"
+        ],
+        [
+          "hakikat",
+          "hakekat"
+        ]
+      ],
+      "tanyaB": [
+        "Kata \"{a}\" adalah bentuk baku. Bentuk tidak bakunya adalah…"
+      ],
+      "tanyaA": [
+        "Bentuk baku dari kata \"{b}\" adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "kata baku",
+      "benar": [
+        "\"apotek\" adalah kata baku.",
+        "\"aktivitas\" adalah kata baku.",
+        "\"jadwal\" adalah kata baku.",
+        "\"nasihat\" adalah kata baku.",
+        "\"izin\" adalah kata baku.",
+        "\"karier\" adalah kata baku.",
+        "\"kualitas\" adalah kata baku.",
+        "\"risiko\" adalah kata baku."
+      ],
+      "salah": [
+        "\"apotik\" adalah kata baku.",
+        "\"aktifitas\" adalah kata baku.",
+        "\"jadual\" adalah kata baku.",
+        "\"nasehat\" adalah kata baku.",
+        "\"ijin\" adalah kata baku.",
+        "\"karir\" adalah kata baku.",
+        "\"kwalitas\" adalah kata baku.",
+        "\"resiko\" adalah kata baku."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

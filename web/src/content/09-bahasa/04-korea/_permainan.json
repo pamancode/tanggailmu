@@ -1,0 +1,705 @@
+{
+  "permainan": [
+    {
+      "id": "auto-hujan",
+      "jenis": "hujan",
+      "judul": "Hujan Jawaban",
+      "ikon": "🌧️",
+      "keterangan": "Tangkap jawaban yang benar sebelum jatuh!",
+      "resep": [
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "salam",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "angka",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "keluarga",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "warna",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "hari",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "tubuh",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "hewan",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "rumah",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "sekolah",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "kerja-dasar",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "sifat",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "a1"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a2",
+          "tema": "makanan",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a2",
+          "tema": "kegiatan",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a2",
+          "tema": "belanja",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a2",
+          "tema": "pakaian",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a2",
+          "tema": "cuaca",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a2",
+          "tema": "kota",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a2",
+          "tema": "kesehatan",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a2",
+          "tema": "hobi",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a2",
+          "tema": "perasaan",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a2",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "a2"
+        },
+        {
+          "jenis": "kamus",
+          "level": "b1",
+          "tema": "perjalanan",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "b1",
+          "tema": "kerja",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "b1",
+          "tema": "teknologi",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "b1",
+          "tema": "alam",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "b1",
+          "tema": "hubungan",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "b1",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "b1"
+        },
+        {
+          "jenis": "kamus",
+          "level": "b2",
+          "tema": "opini",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "b2",
+          "tema": "masyarakat",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "b2",
+          "tema": "keuangan",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "b2",
+          "tema": "sains",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "b2",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "b2"
+        },
+        {
+          "jenis": "kamus",
+          "level": "c1",
+          "tema": "hormat",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "c1",
+          "tema": "formal",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "c1",
+          "tema": "kerja-lanjut",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "c1",
+          "tema": "abstrak",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "c1",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "c1"
+        },
+        {
+          "jenis": "kamus",
+          "level": "c2",
+          "tema": "sokdam",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "c2",
+          "tema": "nuansa",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "c2",
+          "tema": "perasaan-halus",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "c2",
+          "tema": "hukum",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "c2",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "c2"
+        }
+      ]
+    },
+    {
+      "id": "auto-kilat-a1-pemula",
+      "jenis": "kilat",
+      "judul": "Kuis Kilat A1 · Pemula",
+      "ikon": "⚡",
+      "keterangan": "60 detik · combo · rekor",
+      "resep": [
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "salam",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "angka",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "keluarga",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "warna",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "hari",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "tubuh",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "hewan",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "rumah",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "sekolah",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "kerja-dasar",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "sifat",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "a1"
+        }
+      ]
+    },
+    {
+      "id": "auto-kilat-a2-dasar",
+      "jenis": "kilat",
+      "judul": "Kuis Kilat A2 · Dasar",
+      "ikon": "⚡",
+      "keterangan": "60 detik · combo · rekor",
+      "resep": [
+        {
+          "jenis": "kamus",
+          "level": "a2",
+          "tema": "makanan",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a2",
+          "tema": "kegiatan",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a2",
+          "tema": "belanja",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a2",
+          "tema": "pakaian",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a2",
+          "tema": "cuaca",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a2",
+          "tema": "kota",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a2",
+          "tema": "kesehatan",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a2",
+          "tema": "hobi",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a2",
+          "tema": "perasaan",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a2",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "a2"
+        }
+      ]
+    },
+    {
+      "id": "auto-kilat-b1-menengah",
+      "jenis": "kilat",
+      "judul": "Kuis Kilat B1 · Menengah",
+      "ikon": "⚡",
+      "keterangan": "60 detik · combo · rekor",
+      "resep": [
+        {
+          "jenis": "kamus",
+          "level": "b1",
+          "tema": "perjalanan",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "b1",
+          "tema": "kerja",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "b1",
+          "tema": "teknologi",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "b1",
+          "tema": "alam",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "b1",
+          "tema": "hubungan",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "b1",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "b1"
+        }
+      ]
+    },
+    {
+      "id": "auto-kilat-b2-menengah-atas",
+      "jenis": "kilat",
+      "judul": "Kuis Kilat B2 · Menengah Atas",
+      "ikon": "⚡",
+      "keterangan": "60 detik · combo · rekor",
+      "resep": [
+        {
+          "jenis": "kamus",
+          "level": "b2",
+          "tema": "opini",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "b2",
+          "tema": "masyarakat",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "b2",
+          "tema": "keuangan",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "b2",
+          "tema": "sains",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "b2",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "b2"
+        }
+      ]
+    },
+    {
+      "id": "auto-kilat-c1-mahir",
+      "jenis": "kilat",
+      "judul": "Kuis Kilat C1 · Mahir",
+      "ikon": "⚡",
+      "keterangan": "60 detik · combo · rekor",
+      "resep": [
+        {
+          "jenis": "kamus",
+          "level": "c1",
+          "tema": "hormat",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "c1",
+          "tema": "formal",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "c1",
+          "tema": "kerja-lanjut",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "c1",
+          "tema": "abstrak",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "c1",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "c1"
+        }
+      ]
+    },
+    {
+      "id": "auto-kilat-c2-ahli",
+      "jenis": "kilat",
+      "judul": "Kuis Kilat C2 · Ahli (setara penutur asli)",
+      "ikon": "⚡",
+      "keterangan": "60 detik · combo · rekor",
+      "resep": [
+        {
+          "jenis": "kamus",
+          "level": "c2",
+          "tema": "sokdam",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "c2",
+          "tema": "nuansa",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "c2",
+          "tema": "perasaan-halus",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "c2",
+          "tema": "hukum",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "c2",
+          "nama": "Korea",
+          "lang": "ko-KR"
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "c2"
+        }
+      ]
+    }
+  ]
+}

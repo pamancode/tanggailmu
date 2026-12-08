@@ -1,0 +1,103 @@
+{
+  "judul": "Masyarakat & Berita",
+  "ikon": "📰",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨사회⁩, ⁨정부⁩, ⁨경제⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"masyarakat & berita\" dalam bahasa Korea",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Korea"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "📰 Masyarakat & Berita",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "사회",
+      "baca": "sahoe",
+      "arti": "masyarakat",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "정부",
+      "baca": "jeongbu",
+      "arti": "pemerintah",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "경제",
+      "baca": "gyeongje",
+      "arti": "ekonomi",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "환경",
+      "baca": "hwangyeong",
+      "arti": "lingkungan",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "교육",
+      "baca": "gyoyuk",
+      "arti": "pendidikan",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "기술",
+      "baca": "gisul",
+      "arti": "teknologi",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "뉴스",
+      "baca": "nyuseu",
+      "arti": "berita",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "문제",
+      "baca": "munje",
+      "arti": "masalah",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "문화",
+      "baca": "munhwa",
+      "arti": "budaya",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "젊은 세대",
+      "baca": "jeolmeun sedae",
+      "arti": "generasi muda",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Akhiran -요 membuat kalimat sopan."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "b2",
+      "tema": "masyarakat",
+      "nama": "Korea",
+      "lang": "ko-KR"
+    }
+  ],
+  "jumlahSoal": 8
+}

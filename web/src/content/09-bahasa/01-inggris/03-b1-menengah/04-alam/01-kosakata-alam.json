@@ -1,0 +1,107 @@
+{
+  "judul": "Alam & Lingkungan",
+  "ikon": "🌿",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨mountain⁩, ⁨sea⁩, ⁨river⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"alam & lingkungan\" dalam bahasa Inggris",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Inggris"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🌿 Alam & Lingkungan",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": suku kata dipisah tanda \"-\", dan yang ditulis HURUF BESAR diucapkan lebih keras/panjang. é dibaca seperti \"enak\", e seperti \"emas\". th = ujung lidah di antara gigi. Huruf ganda (ii, uu) dibaca panjang."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "mountain",
+      "baca": "MAUN-ten",
+      "arti": "gunung",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "sea",
+      "baca": "sii",
+      "arti": "laut",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "river",
+      "baca": "RI-ver",
+      "arti": "sungai",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "forest",
+      "baca": "FO-rest",
+      "arti": "hutan",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "beach",
+      "baca": "biich",
+      "arti": "pantai",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "tree",
+      "baca": "trii",
+      "arti": "pohon",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "flower",
+      "baca": "FLAU-er",
+      "arti": "bunga",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "trash",
+      "baca": "trésy",
+      "arti": "sampah",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "pollution",
+      "baca": "pe-LUU-syen",
+      "arti": "polusi",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "to recycle",
+      "baca": "tu rii-SAI-kel",
+      "arti": "mendaur ulang",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Pakai kata baru dalam kalimatmu sendiri hari ini juga."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "b1",
+      "tema": "alam",
+      "nama": "Inggris",
+      "lang": "en-US"
+    }
+  ],
+  "jumlahSoal": 8
+}

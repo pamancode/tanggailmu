@@ -1,0 +1,55 @@
+{
+  "judul": "Alasan: ～から",
+  "ikon": "🧩",
+  "menit": 8,
+  "ringkasan": "Kalimat + から = karena…. Letaknya di akhir anak kalimat alasan.",
+  "tujuan": [
+    "Memahami: Alasan: ～から",
+    "Menjawab 2 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Kalimat + から = karena…. Letaknya di akhir anak kalimat alasan."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "あめですから、うちに います。= Karena hujan, saya di rumah.\nおなかが すいたから、たべます。= Karena lapar, saya makan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Karena sibuk, saya tidak pergi\" = いそがしい ___、いきません。",
+      "pilihan": [
+        "から (kara)",
+        "まで (made)",
+        "より (yori)",
+        "でも (demo)"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Kalimat + から = karena…. Letaknya di akhir anak kalimat alasan.",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Dalam \"AからB\", bagian alasan adalah…",
+      "pilihan": [
+        "A",
+        "B",
+        "keduanya",
+        "tidak ada"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Kalimat + から = karena…. Letaknya di akhir anak kalimat alasan.",
+      "tanpaSuara": true
+    }
+  ]
+}

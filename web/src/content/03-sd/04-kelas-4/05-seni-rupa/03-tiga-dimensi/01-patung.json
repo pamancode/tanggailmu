@@ -1,0 +1,224 @@
+{
+  "judul": "Membuat Patung Sederhana",
+  "ikon": "🗿",
+  "menit": 5,
+  "ringkasan": "Teknik butsir, pahat, cetak, dan konstruksi.",
+  "tujuan": [
+    "Menyebutkan teknik membuat patung",
+    "Membuat patung dari plastisin atau tanah liat"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Teknik membuat patung",
+      "butir": [
+        "Butsir: membentuk bahan lunak (tanah liat, plastisin)",
+        "Pahat: mengurangi bahan keras (kayu, batu)",
+        "Cor/cetak: menuang bahan cair ke cetakan",
+        "Konstruksi: merangkai bagian-bagian"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "Karya tiga dimensi dapat dilihat dari segala arah karena memiliki panjang, lebar, dan tinggi."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Membentuk patung dari tanah liat dengan tangan disebut teknik…",
+      "pilihan": [
+        "butsir",
+        "pahat",
+        "cor",
+        "batik"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Teknik butsir, pahat, cetak, dan konstruksi."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "butsir",
+          "membentuk bahan lunak seperti tanah liat"
+        ],
+        [
+          "pahat",
+          "mengurangi bahan keras seperti kayu atau batu"
+        ],
+        [
+          "cor (cetak)",
+          "menuang bahan cair ke dalam cetakan"
+        ],
+        [
+          "konstruksi",
+          "merangkai bagian-bagian menjadi satu"
+        ]
+      ],
+      "tanyaB": [
+        "Teknik {a} adalah…"
+      ],
+      "tanyaA": [
+        "Teknik \"{b}\" disebut…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "plastisin",
+          "butsir"
+        ],
+        [
+          "tanah liat",
+          "butsir"
+        ],
+        [
+          "kayu jati",
+          "pahat"
+        ],
+        [
+          "batu",
+          "pahat"
+        ],
+        [
+          "gips cair",
+          "cor (cetak)"
+        ],
+        [
+          "logam cair",
+          "cor (cetak)"
+        ]
+      ],
+      "tanyaB": [
+        "Patung dari bahan {a} biasanya dibuat dengan teknik…"
+      ],
+      "tanyaA": [
+        "Contoh bahan untuk teknik {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "karya tiga dimensi",
+      "benar": [
+        "Patung adalah karya tiga dimensi.",
+        "Karya tiga dimensi memiliki panjang, lebar, dan tinggi.",
+        "Karya tiga dimensi dapat dilihat dari segala arah.",
+        "Vas bunga dari tanah liat termasuk karya tiga dimensi."
+      ],
+      "salah": [
+        "Lukisan di kertas adalah karya tiga dimensi.",
+        "Karya tiga dimensi hanya memiliki panjang dan lebar.",
+        "Patung hanya dapat dilihat dari depan.",
+        "Gambar pemandangan di buku adalah karya tiga dimensi."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Patung Garuda Wisnu Kencana",
+          "Bali"
+        ],
+        [
+          "Monumen Nasional (Monas)",
+          "Jakarta"
+        ],
+        [
+          "Patung Sura dan Baya",
+          "Surabaya"
+        ],
+        [
+          "Candi Borobudur",
+          "Magelang, Jawa Tengah"
+        ],
+        [
+          "Candi Prambanan",
+          "perbatasan Yogyakarta dan Jawa Tengah"
+        ]
+      ],
+      "tanyaB": [
+        "{a} terdapat di…"
+      ],
+      "tanyaA": [
+        "Karya yang terdapat di {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "membuat patung",
+      "benar": [
+        "Tanah liat termasuk bahan lunak.",
+        "Kayu dan batu termasuk bahan keras.",
+        "Plastisin dapat dibentuk berulang kali.",
+        "Patung dari tanah liat dapat dibakar agar keras.",
+        "Alat butsir dipakai untuk membentuk tanah liat."
+      ],
+      "salah": [
+        "Batu termasuk bahan lunak untuk butsir.",
+        "Plastisin harus dipahat dengan palu.",
+        "Teknik cor tidak memerlukan cetakan.",
+        "Alat butsir dipakai untuk menuang logam cair.",
+        "Tanah liat termasuk bahan keras seperti batu."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "karya dua dimensi",
+          "memiliki panjang dan lebar saja"
+        ],
+        [
+          "karya tiga dimensi",
+          "memiliki panjang, lebar, dan tinggi (volume)"
+        ]
+      ],
+      "tanyaB": [
+        "{a}…"
+      ],
+      "tanyaA": [
+        "Karya yang {b} disebut…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "lukisan",
+          "karya dua dimensi"
+        ],
+        [
+          "poster",
+          "karya dua dimensi"
+        ],
+        [
+          "gambar ilustrasi",
+          "karya dua dimensi"
+        ],
+        [
+          "patung",
+          "karya tiga dimensi"
+        ],
+        [
+          "vas bunga dari tanah liat",
+          "karya tiga dimensi"
+        ],
+        [
+          "topeng kayu",
+          "karya tiga dimensi"
+        ]
+      ],
+      "tanyaB": [
+        "{a} termasuk…"
+      ],
+      "tanyaA": [
+        "Contoh {b} adalah…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

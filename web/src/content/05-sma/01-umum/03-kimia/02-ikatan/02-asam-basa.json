@@ -1,0 +1,164 @@
+{
+  "menit": 7,
+  "latihan": [],
+  "jumlahSoal": 10,
+  "judul": "Asam dan Basa",
+  "ikon": "🧪",
+  "ringkasan": "pH dan contoh sehari-hari.",
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Skala pH",
+      "butir": [
+        "pH < 7: asam (cuka, jeruk)",
+        "pH = 7: netral (air murni)",
+        "pH > 7: basa (sabun, pasta gigi)"
+      ]
+    },
+    {
+      "jenis": "teks",
+      "isi": "Asam + basa → garam + air. Reaksi ini disebut netralisasi."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "asam-basa"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "HCl",
+          "asam kuat"
+        ],
+        [
+          "H₂SO₄",
+          "asam kuat"
+        ],
+        [
+          "HNO₃",
+          "asam kuat"
+        ],
+        [
+          "CH₃COOH",
+          "asam lemah"
+        ],
+        [
+          "HF",
+          "asam lemah"
+        ],
+        [
+          "NaOH",
+          "basa kuat"
+        ],
+        [
+          "KOH",
+          "basa kuat"
+        ],
+        [
+          "NH₃ (NH₄OH)",
+          "basa lemah"
+        ]
+      ],
+      "tanyaB": [
+        "{a} termasuk…"
+      ],
+      "tanyaA": [
+        "Contoh {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "pH = 1",
+          "asam"
+        ],
+        [
+          "pH = 4",
+          "asam"
+        ],
+        [
+          "pH = 7",
+          "netral"
+        ],
+        [
+          "pH = 9",
+          "basa"
+        ],
+        [
+          "pH = 13",
+          "basa"
+        ],
+        [
+          "[H⁺] = 10⁻³ M",
+          "asam"
+        ],
+        [
+          "[OH⁻] = 10⁻² M (25°C)",
+          "basa"
+        ]
+      ],
+      "tanyaB": [
+        "Larutan dengan {a} bersifat…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "[H⁺] = 10⁻² M",
+          "pH = 2"
+        ],
+        [
+          "[H⁺] = 10⁻⁵ M",
+          "pH = 5"
+        ],
+        [
+          "[H⁺] = 10⁻⁷ M",
+          "pH = 7"
+        ],
+        [
+          "[OH⁻] = 10⁻³ M (25°C)",
+          "pH = 11"
+        ],
+        [
+          "[OH⁻] = 10⁻¹ M (25°C)",
+          "pH = 13"
+        ],
+        [
+          "[H⁺] = 10⁻⁴ M",
+          "pH = 4"
+        ]
+      ],
+      "tanyaB": [
+        "Larutan dengan {a} memiliki…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "asam dan basa",
+      "benar": [
+        "Asam mengubah lakmus biru menjadi merah.",
+        "Basa mengubah lakmus merah menjadi biru.",
+        "Menurut Arrhenius, asam menghasilkan ion H⁺ dalam air.",
+        "Menurut Arrhenius, basa menghasilkan ion OH⁻ dalam air.",
+        "Reaksi asam dan basa menghasilkan garam dan air.",
+        "Larutan netral pada 25°C memiliki pH 7."
+      ],
+      "salah": [
+        "Asam mengubah lakmus merah menjadi biru.",
+        "Basa menghasilkan ion H⁺ dalam air.",
+        "pH lebih dari 7 bersifat asam.",
+        "Reaksi asam dan basa menghasilkan gas oksigen.",
+        "Larutan netral pada 25°C memiliki pH 1.",
+        "NaOH adalah asam kuat."
+      ]
+    }
+  ],
+  "tujuan": [
+    "Menentukan sifat larutan dari pH",
+    "Menjelaskan reaksi netralisasi"
+  ]
+}

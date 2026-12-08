@@ -1,0 +1,190 @@
+{
+  "judul": "Urutan Kejadian",
+  "ikon": "🔢",
+  "menit": 5,
+  "ringkasan": "Cerita yang baik urut: pertama, kemudian, setelah itu, akhirnya.",
+  "tujuan": [
+    "Mengurutkan kejadian",
+    "Memakai kata urutan saat bercerita"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Kata urutan",
+      "butir": [
+        "Pertama / mula-mula",
+        "Kemudian / lalu",
+        "Setelah itu",
+        "Akhirnya"
+      ]
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Cerita membuat teh",
+      "isi": "Pertama, siapkan gelas.\nKemudian, masukkan teh celup dan gula.\nSetelah itu, tuang air panas dengan bantuan orang dewasa.\nAkhirnya, aduk dan teh siap diminum."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Kata yang dipakai untuk kejadian terakhir adalah…",
+      "pilihan": [
+        "akhirnya",
+        "pertama",
+        "mula-mula",
+        "kemudian"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Cerita yang baik urut: pertama, kemudian, setelah itu, akhirnya."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "siapkan gelas",
+          "langkah pertama"
+        ],
+        [
+          "masukkan teh celup dan gula",
+          "langkah kedua"
+        ],
+        [
+          "tuang air panas",
+          "langkah ketiga"
+        ],
+        [
+          "aduk lalu teh siap diminum",
+          "langkah terakhir"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam membuat teh, \"{a}\" adalah…"
+      ],
+      "tanyaA": [
+        "Dalam membuat teh, {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "bangun tidur",
+          "pertama"
+        ],
+        [
+          "mandi",
+          "kedua"
+        ],
+        [
+          "sarapan",
+          "ketiga"
+        ],
+        [
+          "berangkat sekolah",
+          "keempat"
+        ]
+      ],
+      "tanyaB": [
+        "Urutan pagi hari: \"{a}\" adalah kegiatan ke…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "menceritakan pengalaman",
+      "benar": [
+        "Cerita yang baik disampaikan secara urut.",
+        "Kata \"akhirnya\" dipakai untuk kejadian terakhir.",
+        "Kata \"pertama\" dipakai untuk kejadian awal.",
+        "Saat bercerita, suara harus jelas.",
+        "Pengalaman bisa diceritakan dengan kata urutan."
+      ],
+      "salah": [
+        "Kata \"akhirnya\" dipakai untuk kejadian pertama.",
+        "Cerita boleh diacak urutannya agar seru.",
+        "Saat bercerita, kita membelakangi pendengar.",
+        "Kata \"pertama\" dipakai di akhir cerita.",
+        "Bercerita harus dengan berbisik."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "menyiapkan pot berisi tanah",
+          "langkah pertama"
+        ],
+        [
+          "menanam biji di tanah",
+          "langkah kedua"
+        ],
+        [
+          "menyiram setiap hari",
+          "langkah ketiga"
+        ],
+        [
+          "biji tumbuh menjadi tunas",
+          "kejadian terakhir"
+        ]
+      ],
+      "tanyaB": [
+        "Menanam biji: \"{a}\" adalah…"
+      ],
+      "tanyaA": [
+        "Menanam biji: {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "pertama",
+          "awal cerita"
+        ],
+        [
+          "mula-mula",
+          "awal cerita"
+        ],
+        [
+          "kemudian",
+          "tengah cerita"
+        ],
+        [
+          "lalu",
+          "tengah cerita"
+        ],
+        [
+          "setelah itu",
+          "tengah cerita"
+        ],
+        [
+          "akhirnya",
+          "akhir cerita"
+        ]
+      ],
+      "tanyaB": [
+        "Kata \"{a}\" biasa dipakai di bagian…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "kata urutan",
+      "benar": [
+        "\"Pertama\" dipakai untuk kejadian awal.",
+        "\"Kemudian\" dipakai untuk kejadian berikutnya.",
+        "\"Akhirnya\" dipakai untuk kejadian terakhir.",
+        "\"Setelah itu\" menunjukkan kejadian sesudahnya.",
+        "\"Mula-mula\" sama artinya dengan \"pertama\"."
+      ],
+      "salah": [
+        "\"Akhirnya\" dipakai untuk kejadian awal.",
+        "\"Pertama\" dipakai untuk kejadian terakhir.",
+        "\"Mula-mula\" artinya terakhir.",
+        "\"Kemudian\" dipakai sebelum kejadian pertama.",
+        "Kata urutan tidak berguna dalam cerita."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

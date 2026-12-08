@@ -1,0 +1,145 @@
+{
+  "menit": 7,
+  "latihan": [],
+  "jumlahSoal": 10,
+  "judul": "Metode Penelitian",
+  "ikon": "🔎",
+  "ringkasan": "Kuantitatif, kualitatif, sampel, hipotesis.",
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Alur penelitian",
+      "butir": [
+        "Rumusan masalah",
+        "Tinjauan pustaka",
+        "Hipotesis",
+        "Pengumpulan data",
+        "Analisis",
+        "Kesimpulan"
+      ]
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "metode"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "populasi",
+          "seluruh objek yang menjadi sasaran penelitian"
+        ],
+        [
+          "sampel",
+          "sebagian dari populasi yang diteliti"
+        ],
+        [
+          "variabel bebas (independen)",
+          "variabel yang memengaruhi"
+        ],
+        [
+          "variabel terikat (dependen)",
+          "variabel yang dipengaruhi"
+        ],
+        [
+          "hipotesis",
+          "dugaan sementara yang akan diuji"
+        ],
+        [
+          "validitas",
+          "ketepatan alat ukur mengukur yang seharusnya diukur"
+        ],
+        [
+          "reliabilitas",
+          "konsistensi hasil pengukuran bila diulang"
+        ]
+      ],
+      "tanyaB": [
+        "{a} adalah…"
+      ],
+      "tanyaA": [
+        "Istilah untuk {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "jenis kelamin",
+          "skala nominal"
+        ],
+        [
+          "golongan darah",
+          "skala nominal"
+        ],
+        [
+          "peringkat juara kelas",
+          "skala ordinal"
+        ],
+        [
+          "tingkat pendidikan (SD, SMP, SMA)",
+          "skala ordinal"
+        ],
+        [
+          "suhu dalam °C",
+          "skala interval"
+        ],
+        [
+          "tahun kalender",
+          "skala interval"
+        ],
+        [
+          "berat badan",
+          "skala rasio"
+        ],
+        [
+          "pendapatan bulanan",
+          "skala rasio"
+        ]
+      ],
+      "tanyaB": [
+        "Data \"{a}\" diukur dengan…"
+      ],
+      "tanyaA": [
+        "Contoh data yang diukur dengan {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "simple random sampling",
+          "setiap anggota populasi punya peluang sama untuk terpilih"
+        ],
+        [
+          "stratified sampling",
+          "populasi dibagi menjadi lapisan, lalu diambil dari tiap lapisan"
+        ],
+        [
+          "cluster sampling",
+          "yang dipilih acak adalah kelompok/wilayah"
+        ],
+        [
+          "purposive sampling",
+          "sampel dipilih berdasarkan kriteria tertentu"
+        ],
+        [
+          "systematic sampling",
+          "sampel diambil setiap urutan ke-k"
+        ]
+      ],
+      "tanyaB": [
+        "Teknik {a} adalah…"
+      ],
+      "tanyaA": [
+        "Teknik sampling di mana {b} disebut…"
+      ]
+    }
+  ],
+  "tujuan": [
+    "Membedakan penelitian kuantitatif dan kualitatif",
+    "Memahami alur penelitian"
+  ]
+}

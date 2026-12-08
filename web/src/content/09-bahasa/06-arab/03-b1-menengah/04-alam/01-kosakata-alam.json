@@ -1,0 +1,103 @@
+{
+  "judul": "Alam & Lingkungan",
+  "ikon": "🌿",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨جبل⁩, ⁨بحر⁩, ⁨نهر⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"alam & lingkungan\" dalam bahasa Arab",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Arab"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🌿 Alam & Lingkungan",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "جبل",
+      "baca": "jabal",
+      "arti": "gunung",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "بحر",
+      "baca": "baḥr",
+      "arti": "laut",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "نهر",
+      "baca": "nahr",
+      "arti": "sungai",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "غابة",
+      "baca": "ghābah",
+      "arti": "hutan",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "شاطئ",
+      "baca": "shāṭiʾ",
+      "arti": "pantai",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "شجرة",
+      "baca": "shajarah",
+      "arti": "pohon",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "زهرة",
+      "baca": "zahrah",
+      "arti": "bunga",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "قمامة",
+      "baca": "qumāmah",
+      "arti": "sampah",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "تلوث",
+      "baca": "talawwuth",
+      "arti": "polusi",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "أعاد التدوير",
+      "baca": "aʿāda at-tadwīr",
+      "arti": "mendaur ulang",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Banyak kata Indonesia berasal dari bahasa Arab (kitab, ilmu, waktu) — manfaatkan itu!"
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "b1",
+      "tema": "alam",
+      "nama": "Arab",
+      "lang": "ar-SA"
+    }
+  ],
+  "jumlahSoal": 8
+}

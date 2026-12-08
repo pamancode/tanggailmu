@@ -1,0 +1,103 @@
+{
+  "judul": "Cuaca",
+  "ikon": "🌦️",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨날씨⁩, ⁨비⁩, ⁨해⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"cuaca\" dalam bahasa Korea",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Korea"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🌦️ Cuaca",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "날씨",
+      "baca": "nalssi",
+      "arti": "cuaca",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "비",
+      "baca": "bi",
+      "arti": "hujan",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "해",
+      "baca": "hae",
+      "arti": "matahari",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "구름",
+      "baca": "gureum",
+      "arti": "awan",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "바람",
+      "baca": "baram",
+      "arti": "angin",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "눈",
+      "baca": "nun",
+      "arti": "salju",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "맑다",
+      "baca": "makda",
+      "arti": "cerah",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "흐리다",
+      "baca": "heurida",
+      "arti": "berawan",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "폭풍",
+      "baca": "pokpung",
+      "arti": "badai",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "기온",
+      "baca": "gion",
+      "arti": "suhu",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Hangeul bisa dikuasai dalam beberapa hari: 14 konsonan dan 10 vokal dasar."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a2",
+      "tema": "cuaca",
+      "nama": "Korea",
+      "lang": "ko-KR"
+    }
+  ],
+  "jumlahSoal": 8
+}

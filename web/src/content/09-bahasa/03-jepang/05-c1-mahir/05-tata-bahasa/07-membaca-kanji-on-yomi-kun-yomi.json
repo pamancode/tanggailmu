@@ -1,0 +1,55 @@
+{
+  "judul": "Membaca kanji: on'yomi & kun'yomi",
+  "ikon": "🧩",
+  "menit": 8,
+  "ringkasan": "Kanji punya bacaan Tiongkok (on'yomi, dipakai di kata gabungan) dan bacaan Je…",
+  "tujuan": [
+    "Memahami: Membaca kanji: on'yomi & kun'yomi",
+    "Menjawab 2 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Kanji punya bacaan Tiongkok (on'yomi, dipakai di kata gabungan) dan bacaan Jepang (kun'yomi, dipakai saat berdiri sendiri/dengan hiragana)."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "山: やま (yama, kun) — 富士山 ふじさん (san, on)\n生: いきる (ikiru, kun) — 学生 がくせい (sei, on)"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Target JLPT N1: ±2.000 kanji. Belajar kanji lewat kata, bukan satu per satu."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Pada kata \"学生\" (gakusei), kanji 生 dibaca dengan…",
+      "pilihan": [
+        "on'yomi (sei)",
+        "kun'yomi (ikiru)",
+        "romaji",
+        "katakana"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Kanji punya bacaan Tiongkok (on'yomi, dipakai di kata gabungan) dan bacaan Jepang (kun'yomi, dipakai saat berdiri sendiri/dengan hiragana).",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Kanji yang berdiri sendiri seperti 山 biasanya dibaca…",
+      "pilihan": [
+        "kun'yomi (yama)",
+        "on'yomi (san)",
+        "dua-duanya sekaligus",
+        "tidak dibaca"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Kanji punya bacaan Tiongkok (on'yomi, dipakai di kata gabungan) dan bacaan Jepang (kun'yomi, dipakai saat berdiri sendiri/dengan hiragana).",
+      "tanpaSuara": true
+    }
+  ]
+}

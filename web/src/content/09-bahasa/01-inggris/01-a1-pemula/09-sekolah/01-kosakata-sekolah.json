@@ -1,0 +1,114 @@
+{
+  "judul": "Sekolah & Alat Tulis",
+  "ikon": "🎒",
+  "menit": 8,
+  "ringkasan": "11 kata & frasa: ⁨book⁩, ⁨pen⁩, ⁨pencil⁩, …",
+  "tujuan": [
+    "Mengenal 11 kata & frasa bertema \"sekolah & alat tulis\" dalam bahasa Inggris",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Inggris"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🎒 Sekolah & Alat Tulis",
+      "isi": "Di pelajaran ini ada 11 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": suku kata dipisah tanda \"-\", dan yang ditulis HURUF BESAR diucapkan lebih keras/panjang. é dibaca seperti \"enak\", e seperti \"emas\". th = ujung lidah di antara gigi. Huruf ganda (ii, uu) dibaca panjang."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "book",
+      "baca": "buk",
+      "arti": "buku",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "pen",
+      "baca": "pén",
+      "arti": "pena",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "pencil",
+      "baca": "PÉN-sel",
+      "arti": "pensil",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "bag",
+      "baca": "bég",
+      "arti": "tas",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "school",
+      "baca": "skuul",
+      "arti": "sekolah",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "student",
+      "baca": "STYU-dent",
+      "arti": "murid",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "classroom",
+      "baca": "KLÉS-ruum",
+      "arti": "ruang kelas",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "eraser",
+      "baca": "i-RÉI-ser",
+      "arti": "penghapus",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "lesson",
+      "baca": "LÉ-sen",
+      "arti": "pelajaran",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "homework",
+      "baca": "HOUM-werk",
+      "arti": "pekerjaan rumah (PR)",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "paper",
+      "baca": "PÉI-per",
+      "arti": "kertas",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Dengarkan pengucapan lalu tirukan keras-keras."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "sekolah",
+      "nama": "Inggris",
+      "lang": "en-US"
+    }
+  ],
+  "jumlahSoal": 8
+}

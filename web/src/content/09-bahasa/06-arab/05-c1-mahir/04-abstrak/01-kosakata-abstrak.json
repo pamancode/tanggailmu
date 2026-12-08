@@ -1,0 +1,103 @@
+{
+  "judul": "Konsep Abstrak",
+  "ikon": "⚖️",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨حرية⁩, ⁨عدالة⁩, ⁨مسؤولية⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"konsep abstrak\" dalam bahasa Arab",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Arab"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "⚖️ Konsep Abstrak",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "حرية",
+      "baca": "ḥurriyyah",
+      "arti": "kebebasan",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "عدالة",
+      "baca": "ʿadālah",
+      "arti": "keadilan",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "مسؤولية",
+      "baca": "masʾūliyyah",
+      "arti": "tanggung jawab",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "فرصة",
+      "baca": "furṣah",
+      "arti": "kesempatan",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "تحدّ",
+      "baca": "taḥaddin",
+      "arti": "tantangan",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "تقدم",
+      "baca": "taqaddum",
+      "arti": "kemajuan",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "استدامة",
+      "baca": "istidāmah",
+      "arti": "keberlanjutan",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "مساواة",
+      "baca": "musāwāh",
+      "arti": "kesetaraan",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ثقة",
+      "baca": "thiqah",
+      "arti": "kepercayaan",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "حكمة",
+      "baca": "ḥikmah",
+      "arti": "kebijaksanaan",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Banyak kata Indonesia berasal dari bahasa Arab (kitab, ilmu, waktu) — manfaatkan itu!"
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "c1",
+      "tema": "abstrak",
+      "nama": "Arab",
+      "lang": "ar-SA"
+    }
+  ],
+  "jumlahSoal": 8
+}

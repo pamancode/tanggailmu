@@ -1,0 +1,11 @@
+{
+  "jenis": "mapel",
+  "nama": "Matematika",
+  "ikon": "📈",
+  "warna": "#8b5cf6",
+  "keterangan": "Aljabar, statistika, kalkulus",
+  "lencana": {
+    "nama": "Pakar Kalkulus",
+    "ikon": "📈"
+  }
+}

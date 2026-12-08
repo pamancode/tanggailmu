@@ -1,0 +1,136 @@
+{
+  "judul": "Hello! Sapaan dan Perkenalan",
+  "ikon": "👋",
+  "menit": 12,
+  "ringkasan": "Menyapa, berkenalan, dan menanyakan kabar dalam bahasa Inggris.",
+  "tujuan": [
+    "Menyapa sesuai waktu",
+    "Memperkenalkan diri dalam bahasa Inggris"
+  ],
+  "langkah": [
+    {
+      "jenis": "frasa",
+      "asing": "Hello!",
+      "baca": "he-LOU!",
+      "arti": "Halo!",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "Good morning!",
+      "baca": "gud MOR-ning!",
+      "arti": "Selamat pagi!",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "Good afternoon!",
+      "baca": "gud éf-ter-NUUN!",
+      "arti": "Selamat siang/sore!",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "Good evening!",
+      "baca": "gud IIV-ning!",
+      "arti": "Selamat malam! (saat bertemu)",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "Good night!",
+      "baca": "gud nait!",
+      "arti": "Selamat tidur! (saat berpisah malam)",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "My name is Dina.",
+      "baca": "mai néim iz DII-na",
+      "arti": "Nama saya Dina.",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "How are you?",
+      "baca": "hau ar yuu?",
+      "arti": "Apa kabar?",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "I am fine, thank you.",
+      "baca": "ai ém fain, théngk yuu",
+      "arti": "Saya baik, terima kasih.",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "Goodbye!",
+      "baca": "gud-BAI!",
+      "arti": "Selamat tinggal!",
+      "lang": "en-US"
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Saat bertemu guru pada pagi hari, kita berkata…",
+      "pilihan": [
+        "Good morning!",
+        "Good night!",
+        "Goodbye!",
+        "Good evening!"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Menyapa, berkenalan, dan menanyakan kabar dalam bahasa Inggris."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Good morning",
+          "Selamat pagi"
+        ],
+        [
+          "Good afternoon",
+          "Selamat siang/sore"
+        ],
+        [
+          "Good evening",
+          "Selamat malam (saat bertemu)"
+        ],
+        [
+          "Good night",
+          "Selamat tidur (saat berpisah malam)"
+        ],
+        [
+          "Goodbye",
+          "Selamat tinggal"
+        ],
+        [
+          "Thank you",
+          "Terima kasih"
+        ],
+        [
+          "How are you?",
+          "Apa kabar?"
+        ],
+        [
+          "My name is…",
+          "Nama saya…"
+        ]
+      ],
+      "tanyaB": [
+        "Arti \"{a}\" adalah…"
+      ],
+      "tanyaA": [
+        "Bahasa Inggris dari \"{b}\" adalah…"
+      ],
+      "tanpaSuara": true
+    }
+  ],
+  "jumlahSoal": 6
+}

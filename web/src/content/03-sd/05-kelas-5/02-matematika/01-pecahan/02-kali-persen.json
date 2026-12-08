@@ -1,0 +1,50 @@
+{
+  "judul": "Perkalian Pecahan dan Persen",
+  "ikon": "💯",
+  "menit": 5,
+  "ringkasan": "Kalikan pembilang dengan pembilang, penyebut dengan penyebut. Persen berarti per seratus.",
+  "tujuan": [
+    "Mengalikan pecahan",
+    "Mengubah pecahan menjadi persen dan sebaliknya",
+    "Menghitung persen dari suatu bilangan"
+  ],
+  "langkah": [
+    {
+      "jenis": "contoh",
+      "judul": "Perkalian pecahan",
+      "isi": "2/3 × 3/4 = 6/12 = 1/2"
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Persen",
+      "isi": "25% = 25/100 = 1/4\n3/5 = 60/100 = 60%\n10% dari Rp50.000 = Rp5.000"
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "50% sama dengan…",
+      "pilihan": [
+        "1/2",
+        "1/5",
+        "2/5",
+        "1/50"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Kalikan pembilang dengan pembilang, penyebut dengan penyebut. Persen berarti per seratus."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "pecahan",
+      "mode": [
+        "kali",
+        "persen"
+      ]
+    },
+    {
+      "jenis": "persen"
+    }
+  ],
+  "jumlahSoal": 6
+}

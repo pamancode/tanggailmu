@@ -1,0 +1,55 @@
+{
+  "judul": "Kata hubung tingkat lanjut",
+  "ikon": "🧩",
+  "menit": 8,
+  "ringkasan": "whereas (sedangkan), notwithstanding (meskipun), provided that (asalkan), in …",
+  "tujuan": [
+    "Memahami: Kata hubung tingkat lanjut",
+    "Menjawab 2 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "whereas (sedangkan), notwithstanding (meskipun), provided that (asalkan), in so far as (sejauh), lest (agar tidak)."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "You can go out provided that you finish your work.\nSome like tea, whereas others prefer coffee."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "I'll lend you the money ___ you pay me back next week.",
+      "pilihan": [
+        "provided that",
+        "whereas",
+        "despite",
+        "unless that"
+      ],
+      "jawaban": 0,
+      "penjelasan": "whereas (sedangkan), notwithstanding (meskipun), provided that (asalkan), in so far as (sejauh), lest (agar tidak).",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "My brother loves sport, ___ I prefer reading.",
+      "pilihan": [
+        "whereas",
+        "provided",
+        "so that",
+        "in case"
+      ],
+      "jawaban": 0,
+      "penjelasan": "whereas (sedangkan), notwithstanding (meskipun), provided that (asalkan), in so far as (sejauh), lest (agar tidak).",
+      "tanpaSuara": true
+    }
+  ]
+}

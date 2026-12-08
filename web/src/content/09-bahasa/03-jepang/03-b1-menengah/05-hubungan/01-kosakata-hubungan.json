@@ -1,0 +1,103 @@
+{
+  "judul": "Hubungan & Kepribadian",
+  "ikon": "🤝",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨親切⁩, ⁨正直⁩, ⁨辛抱強い⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"hubungan & kepribadian\" dalam bahasa Jepang",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jepang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🤝 Hubungan & Kepribadian",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "親切",
+      "baca": "shinsetsu",
+      "arti": "ramah",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "正直",
+      "baca": "shōjiki",
+      "arti": "jujur",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "辛抱強い",
+      "baca": "shinbōzuyoi",
+      "arti": "sabar",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "怠け者",
+      "baca": "namakemono",
+      "arti": "malas",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "勤勉",
+      "baca": "kinben",
+      "arti": "rajin",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "恥ずかしがり屋",
+      "baca": "hazukashigariya",
+      "arti": "pemalu",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "結婚する",
+      "baca": "kekkon suru",
+      "arti": "menikah",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "隣人",
+      "baca": "rinjin",
+      "arti": "tetangga",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "信じる",
+      "baca": "shinjiru",
+      "arti": "memercayai",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "喧嘩する",
+      "baca": "kenka suru",
+      "arti": "bertengkar",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Kuasai hiragana dulu (46 huruf), lalu katakana, baru kanji."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "b1",
+      "tema": "hubungan",
+      "nama": "Jepang",
+      "lang": "ja-JP"
+    }
+  ],
+  "jumlahSoal": 8
+}

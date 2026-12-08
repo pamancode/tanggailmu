@@ -1,0 +1,55 @@
+{
+  "judul": "Syarat: ～たら・～と",
+  "ikon": "🧩",
+  "menit": 8,
+  "ringkasan": "～たら = kalau/setelah (paling umum). ～と = setiap kali/pasti (hasil alami, tidak…",
+  "tujuan": [
+    "Memahami: Syarat: ～たら・～と",
+    "Menjawab 2 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "～たら = kalau/setelah (paling umum). ～と = setiap kali/pasti (hasil alami, tidak untuk permintaan)."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "あめが ふったら、いきません。= Kalau hujan, tidak pergi.\nこの ボタンを おすと、みずが でます。= Kalau tombol ini ditekan, air keluar."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Kalau sudah sampai, tolong telepon\" = ついた ___、でんわしてください。",
+      "pilihan": [
+        "ら (ra)",
+        "と (to)",
+        "から (kara)",
+        "のに (noni)"
+      ],
+      "jawaban": 0,
+      "penjelasan": "～たら = kalau/setelah (paling umum). ～と = setiap kali/pasti (hasil alami, tidak untuk permintaan).",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Musim semi tiba, (pasti) bunga sakura mekar\" = はるに なる ___、さくらが さきます。",
+      "pilihan": [
+        "と (to)",
+        "たら (tara)",
+        "ので (node)",
+        "のに (noni)"
+      ],
+      "jawaban": 0,
+      "penjelasan": "～たら = kalau/setelah (paling umum). ～と = setiap kali/pasti (hasil alami, tidak untuk permintaan).",
+      "tanpaSuara": true
+    }
+  ]
+}

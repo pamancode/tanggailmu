@@ -1,0 +1,133 @@
+{
+  "judul": "Rata-Rata, Median, Modus, dan Jangkauan",
+  "ikon": "📊",
+  "menit": 5,
+  "ringkasan": "Ukuran pemusatan data dan jangkauan.",
+  "tujuan": [
+    "Menghitung rata-rata, median, modus, dan jangkauan"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Pengertian",
+      "butir": [
+        "Rata-rata (mean): jumlah data : banyak data",
+        "Median: nilai tengah setelah data diurutkan",
+        "Modus: data yang paling sering muncul",
+        "Jangkauan: data terbesar − data terkecil"
+      ]
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "Data: 4, 7, 5, 7, 2\nUrut: 2, 4, 5, 7, 7\nRata-rata = 25 : 5 = 5\nMedian = 5, modus = 7, jangkauan = 7 − 2 = 5"
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Median dari 3, 9, 5 adalah…",
+      "pilihan": [
+        "5",
+        "9",
+        "3",
+        "17"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Ukuran pemusatan data dan jangkauan."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "statistik"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "rata-rata (mean)",
+          "jumlah semua data dibagi banyak data"
+        ],
+        [
+          "median",
+          "nilai tengah setelah data diurutkan"
+        ],
+        [
+          "modus",
+          "data yang paling sering muncul"
+        ],
+        [
+          "jangkauan",
+          "data terbesar dikurangi data terkecil"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam statistika, {a} adalah…"
+      ],
+      "tanyaA": [
+        "Dalam statistika, {b} disebut…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "2, 3, 3, 5, 7",
+          "3"
+        ],
+        [
+          "1, 4, 6, 8, 9",
+          "6"
+        ],
+        [
+          "5, 7, 9",
+          "7"
+        ],
+        [
+          "10, 12, 15, 20, 30",
+          "15"
+        ],
+        [
+          "8, 2, 5",
+          "5"
+        ],
+        [
+          "9, 1, 4, 7, 3",
+          "4"
+        ]
+      ],
+      "tanyaB": [
+        "Median dari data {a} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "4, 4, 6, 8, 8, 8",
+          "8"
+        ],
+        [
+          "2, 9, 9, 3",
+          "9"
+        ],
+        [
+          "5, 5, 1, 2",
+          "5"
+        ],
+        [
+          "7, 3, 3, 3, 7",
+          "3"
+        ],
+        [
+          "1, 6, 6, 2, 6",
+          "6"
+        ]
+      ],
+      "tanyaB": [
+        "Modus dari data {a} adalah…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

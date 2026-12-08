@@ -1,0 +1,236 @@
+{
+  "judul": "Penilaian Akhir Tahun",
+  "ikon": "📝",
+  "menit": 5,
+  "ringkasan": "Soal campuran dari semua bab Matematika semester 2. Kerjakan dengan tenang ya!",
+  "tujuan": [
+    "Mengerjakan soal campuran Matematika semester 2",
+    "Mengetahui bab mana yang perlu diulang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Siap ulangan?",
+      "isi": "Ulangan ini berisi soal dari semua bab Matematika semester 2: Bangun Ruang dan Volume, Pengolahan Data."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Baca soal pelan-pelan. Kalau ragu, buka lagi bab yang berhubungan, lalu coba ulangi ulangan ini."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "matematika-s2"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "kubus",
+          "6 sisi, 12 rusuk, 8 titik sudut"
+        ],
+        [
+          "balok",
+          "6 sisi, 12 rusuk, 8 titik sudut"
+        ],
+        [
+          "prisma segitiga",
+          "5 sisi, 9 rusuk, 6 titik sudut"
+        ],
+        [
+          "limas segiempat",
+          "5 sisi, 8 rusuk, 5 titik sudut"
+        ],
+        [
+          "limas segitiga",
+          "4 sisi, 6 rusuk, 4 titik sudut"
+        ],
+        [
+          "tabung",
+          "3 sisi, 2 rusuk, tanpa titik sudut"
+        ],
+        [
+          "kerucut",
+          "2 sisi, 1 rusuk, 1 titik puncak"
+        ],
+        [
+          "bola",
+          "1 sisi lengkung, tanpa rusuk"
+        ]
+      ],
+      "tanyaB": [
+        "Bangun {a} memiliki…"
+      ],
+      "tanyaA": [
+        "Bangun ruang yang memiliki {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "dadu",
+          "kubus"
+        ],
+        [
+          "kardus mi",
+          "balok"
+        ],
+        [
+          "batu bata",
+          "balok"
+        ],
+        [
+          "kaleng susu",
+          "tabung"
+        ],
+        [
+          "pipa air",
+          "tabung"
+        ],
+        [
+          "topi ulang tahun",
+          "kerucut"
+        ],
+        [
+          "bola sepak",
+          "bola"
+        ],
+        [
+          "tenda pramuka",
+          "prisma segitiga"
+        ],
+        [
+          "piramida di Mesir",
+          "limas segiempat"
+        ]
+      ],
+      "tanyaB": [
+        "Benda {a} berbentuk…"
+      ],
+      "tanyaA": [
+        "Contoh benda berbentuk {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "terapan",
+      "mode": [
+        "volume"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "volume kubus",
+          "s × s × s"
+        ],
+        [
+          "volume balok",
+          "p × l × t"
+        ],
+        [
+          "luas persegi",
+          "s × s"
+        ],
+        [
+          "keliling persegi",
+          "4 × s"
+        ]
+      ],
+      "tanyaB": [
+        "Rumus {a} adalah…"
+      ],
+      "tanyaA": [
+        "Rumus {b} dipakai untuk menghitung…"
+      ]
+    },
+    {
+      "jenis": "data",
+      "maks": 15
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "4, 6, 8",
+          "6"
+        ],
+        [
+          "5, 7, 9",
+          "7"
+        ],
+        [
+          "2, 4, 6, 8",
+          "5"
+        ],
+        [
+          "10, 20, 30",
+          "20"
+        ],
+        [
+          "7, 7, 8, 10",
+          "8"
+        ],
+        [
+          "3, 5, 7, 9, 11",
+          "7"
+        ],
+        [
+          "6, 6, 6, 6",
+          "6"
+        ],
+        [
+          "9, 8, 10, 9",
+          "9"
+        ],
+        [
+          "12, 15, 18",
+          "15"
+        ],
+        [
+          "1, 2, 3, 4, 5, 6, 7",
+          "4"
+        ]
+      ],
+      "tanyaB": [
+        "Rata-rata dari data {a} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "5, 6, 6, 7, 8",
+          "6"
+        ],
+        [
+          "3, 3, 3, 4, 5",
+          "3"
+        ],
+        [
+          "9, 8, 9, 7, 9",
+          "9"
+        ],
+        [
+          "2, 4, 4, 5, 2, 4",
+          "4"
+        ],
+        [
+          "10, 7, 7, 8",
+          "7"
+        ],
+        [
+          "1, 5, 5, 5, 2",
+          "5"
+        ]
+      ],
+      "tanyaB": [
+        "Modus dari data {a} adalah…"
+      ]
+    }
+  ],
+  "jumlahSoal": 15
+}

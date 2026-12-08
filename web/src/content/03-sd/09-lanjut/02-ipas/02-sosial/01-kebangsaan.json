@@ -1,0 +1,121 @@
+{
+  "menit": 7,
+  "latihan": [],
+  "jumlahSoal": 10,
+  "judul": "Sejarah dan Kebangsaan",
+  "ikon": "🇮🇩",
+  "ringkasan": "Kemerdekaan, Pancasila, lambang negara.",
+  "langkah": [
+    {
+      "jenis": "teks",
+      "isi": "Indonesia merdeka pada 17 Agustus 1945. Dasar negara kita adalah Pancasila, dengan lambang Garuda Pancasila."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Bhinneka Tunggal Ika artinya \"berbeda-beda tetapi tetap satu\"."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "kebangsaan"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Proklamasi Kemerdekaan",
+          "17 Agustus 1945"
+        ],
+        [
+          "Hari Sumpah Pemuda",
+          "28 Oktober 1928"
+        ],
+        [
+          "Hari Kebangkitan Nasional",
+          "20 Mei"
+        ],
+        [
+          "Hari Pahlawan",
+          "10 November"
+        ],
+        [
+          "Hari Lahir Pancasila",
+          "1 Juni"
+        ],
+        [
+          "Hari Pendidikan Nasional",
+          "2 Mei"
+        ],
+        [
+          "Hari Kartini",
+          "21 April"
+        ]
+      ],
+      "tanyaB": [
+        "{a} diperingati pada tanggal…"
+      ],
+      "tanyaA": [
+        "Tanggal {b} diperingati sebagai…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Ir. Soekarno",
+          "presiden pertama Republik Indonesia"
+        ],
+        [
+          "Mohammad Hatta",
+          "wakil presiden pertama Republik Indonesia"
+        ],
+        [
+          "Ki Hajar Dewantara",
+          "Bapak Pendidikan Nasional"
+        ],
+        [
+          "R.A. Kartini",
+          "pelopor emansipasi perempuan"
+        ],
+        [
+          "W.R. Supratman",
+          "pencipta lagu Indonesia Raya"
+        ],
+        [
+          "Fatmawati",
+          "penjahit bendera pusaka Merah Putih"
+        ]
+      ],
+      "tanyaB": [
+        "{a} dikenal sebagai…"
+      ],
+      "tanyaA": [
+        "Tokoh yang dikenal sebagai {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "kebangsaan Indonesia",
+      "benar": [
+        "Dasar negara Indonesia adalah Pancasila.",
+        "Lagu kebangsaan Indonesia adalah Indonesia Raya.",
+        "Bendera Indonesia berwarna merah dan putih.",
+        "Teks proklamasi dibacakan oleh Ir. Soekarno.",
+        "Bhinneka Tunggal Ika artinya berbeda-beda tetapi tetap satu."
+      ],
+      "salah": [
+        "Dasar negara Indonesia adalah UUD Hindia Belanda.",
+        "Indonesia merdeka pada tahun 1928.",
+        "Bendera Indonesia berwarna merah dan biru.",
+        "Lagu kebangsaan Indonesia adalah Garuda Pancasila.",
+        "Pancasila memiliki tujuh sila.",
+        "Bhinneka Tunggal Ika artinya semua harus sama."
+      ]
+    }
+  ],
+  "tujuan": [
+    "Mengetahui tanggal kemerdekaan",
+    "Memahami Pancasila dan semboyan negara"
+  ]
+}

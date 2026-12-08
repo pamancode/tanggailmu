@@ -1,0 +1,42 @@
+{
+  "judul": "Honne & tatemae",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "Orang Jepang sering menolak secara tidak langsung, mis. \"ちょっと…\" berarti \"kura…",
+  "tujuan": [
+    "Memahami: Honne & tatemae",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Orang Jepang sering menolak secara tidak langsung, mis. \"ちょっと…\" berarti \"kurang bisa\"."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "A: 明日、来られますか。B: 明日はちょっと…(= tidak bisa)"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Jawaban \"明日はちょっと…\" biasanya berarti…",
+      "pilihan": [
+        "menolak dengan halus",
+        "setuju sekali",
+        "tidak mengerti",
+        "meminta waktu satu jam"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Orang Jepang sering menolak secara tidak langsung, mis. \"ちょっと…\" berarti \"kurang bisa\".",
+      "tanpaSuara": true
+    }
+  ]
+}

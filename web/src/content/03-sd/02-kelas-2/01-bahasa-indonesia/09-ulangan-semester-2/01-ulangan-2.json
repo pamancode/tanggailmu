@@ -1,0 +1,729 @@
+{
+  "judul": "Penilaian Akhir Tahun",
+  "ikon": "📝",
+  "menit": 5,
+  "ringkasan": "Soal campuran dari semua bab Bahasa Indonesia semester 2. Kerjakan dengan tenang ya!",
+  "tujuan": [
+    "Mengerjakan soal campuran Bahasa Indonesia semester 2",
+    "Mengetahui bab mana yang perlu diulang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Siap ulangan?",
+      "isi": "Ulangan ini berisi soal dari semua bab Bahasa Indonesia semester 2: Menulis dengan Benar, Puisi Anak, Dongeng dan Fabel, Bercerita Pengalaman."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Baca soal pelan-pelan. Kalau ragu, buka lagi bab yang berhubungan, lalu coba ulangi ulangan ini."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "bahasa-indonesia-s2"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "siti pergi ke pasar.",
+          "Siti pergi ke pasar."
+        ],
+        [
+          "kami tinggal di bandung.",
+          "Kami tinggal di Bandung."
+        ],
+        [
+          "hari ini hari rabu.",
+          "Hari ini hari Rabu."
+        ],
+        [
+          "aku lahir bulan mei.",
+          "Aku lahir bulan Mei."
+        ],
+        [
+          "paman tinggal di pulau lombok.",
+          "Paman tinggal di Pulau Lombok."
+        ],
+        [
+          "budi dan andi bermain bola.",
+          "Budi dan Andi bermain bola."
+        ],
+        [
+          "sungai musi ada di palembang.",
+          "Sungai Musi ada di Palembang."
+        ],
+        [
+          "kemarin hari jumat.",
+          "Kemarin hari Jumat."
+        ]
+      ],
+      "tanyaB": [
+        "Perbaikan penulisan \"{a}\" yang benar adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "huruf kapital",
+      "benar": [
+        "Nama hari ditulis dengan huruf kapital di awal.",
+        "Nama bulan ditulis dengan huruf kapital di awal.",
+        "Nama kota ditulis dengan huruf kapital di awal.",
+        "Awal kalimat memakai huruf kapital.",
+        "Nama orang memakai huruf kapital di awal.",
+        "Nama pulau memakai huruf kapital di awal."
+      ],
+      "salah": [
+        "Nama bulan ditulis dengan huruf kecil semua.",
+        "Nama kota boleh ditulis huruf kecil.",
+        "Awal kalimat memakai huruf kecil.",
+        "Huruf kapital hanya untuk akhir kalimat.",
+        "Nama orang ditulis huruf kecil semua.",
+        "Nama hari tidak perlu huruf kapital."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Di tasku ada buku pensil dan penghapus.",
+          "Di tasku ada buku, pensil, dan penghapus."
+        ],
+        [
+          "Rina membeli gula telur dan tepung.",
+          "Rina membeli gula, telur, dan tepung."
+        ],
+        [
+          "Hewan di kebun ada ayam bebek dan kambing.",
+          "Hewan di kebun ada ayam, bebek, dan kambing."
+        ],
+        [
+          "Warna pelangi ada merah kuning dan hijau.",
+          "Warna pelangi ada merah, kuning, dan hijau."
+        ],
+        [
+          "Ayah menanam cabai tomat dan terong.",
+          "Ayah menanam cabai, tomat, dan terong."
+        ],
+        [
+          "Aku punya kakak adik dan sepupu.",
+          "Aku punya kakak, adik, dan sepupu."
+        ]
+      ],
+      "tanyaB": [
+        "Penulisan yang benar untuk \"{a}\" adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "tanda koma",
+      "benar": [
+        "Koma dipakai untuk memisahkan perincian benda.",
+        "Sebelum benda terakhir biasanya ditulis kata \"dan\".",
+        "Saat membaca, berhenti sebentar di tanda koma.",
+        "Koma ditulis menempel pada kata sebelumnya."
+      ],
+      "salah": [
+        "Koma dipakai di akhir kalimat berita.",
+        "Koma ditulis sebelum setiap kata dalam kalimat.",
+        "Saat membaca, tanda koma dilewati tanpa berhenti.",
+        "Koma dipakai untuk mengakhiri kalimat tanya."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Ibu menjemur baju celana dan selimut.",
+          "Ibu menjemur baju, celana, dan selimut."
+        ],
+        [
+          "Di kebun ada mawar melati dan anggrek.",
+          "Di kebun ada mawar, melati, dan anggrek."
+        ],
+        [
+          "Adik suka susu roti dan keju.",
+          "Adik suka susu, roti, dan keju."
+        ],
+        [
+          "Kami bermain petak umpet lompat tali dan kelereng.",
+          "Kami bermain petak umpet, lompat tali, dan kelereng."
+        ],
+        [
+          "Paman memelihara sapi kerbau dan domba.",
+          "Paman memelihara sapi, kerbau, dan domba."
+        ],
+        [
+          "Budi membawa topi botol minum dan bekal.",
+          "Budi membawa topi, botol minum, dan bekal."
+        ]
+      ],
+      "tanyaB": [
+        "Penulisan yang benar untuk \"{a}\" adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "penulisan kalimat \"Ibu membeli bayam wortel tomat\"",
+      "benar": [
+        "Ibu membeli bayam, wortel, dan tomat."
+      ],
+      "salah": [
+        "Ibu membeli bayam wortel dan tomat.",
+        "Ibu membeli, bayam wortel, dan tomat.",
+        "Ibu membeli bayam, wortel, dan, tomat.",
+        "Ibu membeli bayam, wortel dan tomat,",
+        "Ibu membeli bayam ,wortel , dan tomat.",
+        "Ibu membeli bayam, wortel, dan tomat",
+        "Ibu membeli bayam. wortel. dan tomat."
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "penulisan kalimat \"Di kelas ada meja kursi lemari\"",
+      "benar": [
+        "Di kelas ada meja, kursi, dan lemari."
+      ],
+      "salah": [
+        "Di kelas ada meja kursi dan lemari.",
+        "Di kelas ada, meja kursi, dan lemari.",
+        "Di kelas ada meja, kursi, dan, lemari.",
+        "Di kelas ada meja, kursi dan lemari,",
+        "Di kelas ada meja ,kursi , dan lemari.",
+        "Di kelas ada meja, kursi, dan lemari",
+        "Di kelas ada meja. kursi. dan lemari."
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "penulisan kalimat \"Aku suka apel jeruk pisang\"",
+      "benar": [
+        "Aku suka apel, jeruk, dan pisang."
+      ],
+      "salah": [
+        "Aku suka apel jeruk dan pisang.",
+        "Aku suka, apel jeruk, dan pisang.",
+        "Aku suka apel, jeruk, dan, pisang.",
+        "Aku suka apel, jeruk dan pisang,",
+        "Aku suka apel ,jeruk , dan pisang.",
+        "Aku suka apel, jeruk, dan pisang",
+        "Aku suka apel. jeruk. dan pisang."
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "penulisan kalimat \"Kakek memelihara ayam bebek kambing\"",
+      "benar": [
+        "Kakek memelihara ayam, bebek, dan kambing."
+      ],
+      "salah": [
+        "Kakek memelihara ayam bebek dan kambing.",
+        "Kakek memelihara, ayam bebek, dan kambing.",
+        "Kakek memelihara ayam, bebek, dan, kambing.",
+        "Kakek memelihara ayam, bebek dan kambing,",
+        "Kakek memelihara ayam ,bebek , dan kambing.",
+        "Kakek memelihara ayam, bebek, dan kambing",
+        "Kakek memelihara ayam. bebek. dan kambing."
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "penulisan kalimat \"Rani membawa buku pensil penggaris\"",
+      "benar": [
+        "Rani membawa buku, pensil, dan penggaris."
+      ],
+      "salah": [
+        "Rani membawa buku pensil dan penggaris.",
+        "Rani membawa, buku pensil, dan penggaris.",
+        "Rani membawa buku, pensil, dan, penggaris.",
+        "Rani membawa buku, pensil dan penggaris,",
+        "Rani membawa buku ,pensil , dan penggaris.",
+        "Rani membawa buku, pensil, dan penggaris",
+        "Rani membawa buku. pensil. dan penggaris."
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "penulisan kalimat \"Kami menanam cabai terong kacang\"",
+      "benar": [
+        "Kami menanam cabai, terong, dan kacang."
+      ],
+      "salah": [
+        "Kami menanam cabai terong dan kacang.",
+        "Kami menanam, cabai terong, dan kacang.",
+        "Kami menanam cabai, terong, dan, kacang.",
+        "Kami menanam cabai, terong dan kacang,",
+        "Kami menanam cabai ,terong , dan kacang.",
+        "Kami menanam cabai, terong, dan kacang",
+        "Kami menanam cabai. terong. dan kacang."
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "penulisan kalimat \"Ayah memperbaiki meja pintu jendela\"",
+      "benar": [
+        "Ayah memperbaiki meja, pintu, dan jendela."
+      ],
+      "salah": [
+        "Ayah memperbaiki meja pintu dan jendela.",
+        "Ayah memperbaiki, meja pintu, dan jendela.",
+        "Ayah memperbaiki meja, pintu, dan, jendela.",
+        "Ayah memperbaiki meja, pintu dan jendela,",
+        "Ayah memperbaiki meja ,pintu , dan jendela.",
+        "Ayah memperbaiki meja, pintu, dan jendela",
+        "Ayah memperbaiki meja. pintu. dan jendela."
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "penulisan kalimat \"Nenek memasak sayur asem ikan goreng sambal\"",
+      "benar": [
+        "Nenek memasak sayur asem, ikan goreng, dan sambal."
+      ],
+      "salah": [
+        "Nenek memasak sayur asem ikan goreng dan sambal.",
+        "Nenek memasak, sayur asem ikan goreng, dan sambal.",
+        "Nenek memasak sayur asem, ikan goreng, dan, sambal.",
+        "Nenek memasak sayur asem, ikan goreng dan sambal,",
+        "Nenek memasak sayur asem ,ikan goreng , dan sambal.",
+        "Nenek memasak sayur asem, ikan goreng, dan sambal",
+        "Nenek memasak sayur asem. ikan goreng. dan sambal."
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "penulisan kalimat \"Di pantai ada pasir kerang ombak\"",
+      "benar": [
+        "Di pantai ada pasir, kerang, dan ombak."
+      ],
+      "salah": [
+        "Di pantai ada pasir kerang dan ombak.",
+        "Di pantai ada, pasir kerang, dan ombak.",
+        "Di pantai ada pasir, kerang, dan, ombak.",
+        "Di pantai ada pasir, kerang dan ombak,",
+        "Di pantai ada pasir ,kerang , dan ombak.",
+        "Di pantai ada pasir, kerang, dan ombak",
+        "Di pantai ada pasir. kerang. dan ombak."
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "penulisan kalimat \"Adik menggambar rumah pohon matahari\"",
+      "benar": [
+        "Adik menggambar rumah, pohon, dan matahari."
+      ],
+      "salah": [
+        "Adik menggambar rumah pohon dan matahari.",
+        "Adik menggambar, rumah pohon, dan matahari.",
+        "Adik menggambar rumah, pohon, dan, matahari.",
+        "Adik menggambar rumah, pohon dan matahari,",
+        "Adik menggambar rumah ,pohon , dan matahari.",
+        "Adik menggambar rumah, pohon, dan matahari",
+        "Adik menggambar rumah. pohon. dan matahari."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Berapa bait puisi \"Pelangi\"?",
+          "2 bait"
+        ],
+        [
+          "Berapa baris dalam satu bait?",
+          "4 baris"
+        ],
+        [
+          "Berapa baris seluruh puisi?",
+          "8 baris"
+        ],
+        [
+          "Kapan pelangi datang menurut puisi?",
+          "setelah hujan reda"
+        ],
+        [
+          "Apa perasaan penulis?",
+          "gembira"
+        ],
+        [
+          "Di mana pelangi berada?",
+          "di langit biru"
+        ],
+        [
+          "Warna apa yang disebut di baris ketiga?",
+          "merah kuning hijau ungu"
+        ]
+      ],
+      "tanyaB": [
+        "Puisi \"Pelangi\": {a}"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "baris",
+          "satu deret kalimat dalam puisi"
+        ],
+        [
+          "bait",
+          "kumpulan beberapa baris puisi"
+        ],
+        [
+          "rima",
+          "persamaan bunyi di akhir baris"
+        ],
+        [
+          "judul",
+          "nama atau kepala puisi"
+        ],
+        [
+          "penyair",
+          "orang yang menulis puisi"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam puisi, \"{a}\" adalah…"
+      ],
+      "tanyaA": [
+        "Dalam puisi, {b} disebut…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "biru",
+          "selalu"
+        ],
+        [
+          "reda",
+          "menyapa"
+        ],
+        [
+          "ungu",
+          "pilu"
+        ],
+        [
+          "gembira",
+          "semua"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam puisi \"Pelangi\", kata yang berima dengan \"{a}\" adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "puisi",
+      "benar": [
+        "Puisi terdiri atas bait dan baris.",
+        "Rima adalah persamaan bunyi di akhir baris.",
+        "Puisi dibaca dengan ekspresi sesuai isinya.",
+        "Satu bait berisi beberapa baris.",
+        "Penulis puisi disebut penyair.",
+        "Judul puisi biasanya menggambarkan isinya."
+      ],
+      "salah": [
+        "Puisi tidak memiliki baris.",
+        "Rima adalah jumlah bait puisi.",
+        "Puisi harus dibaca tanpa ekspresi.",
+        "Satu baris berisi beberapa bait.",
+        "Penulis puisi disebut wasit.",
+        "Puisi selalu terdiri atas satu kata."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Siapa tokoh yang cerdik?",
+          "kancil"
+        ],
+        [
+          "Apa yang ingin dimakan kancil?",
+          "mentimun"
+        ],
+        [
+          "Di mana cerita terjadi?",
+          "di tepi sungai"
+        ],
+        [
+          "Siapa yang disuruh berbaris?",
+          "para buaya"
+        ],
+        [
+          "Apa alasan palsu kancil?",
+          "disuruh raja menghitung buaya"
+        ],
+        [
+          "Bagaimana kancil sampai di seberang?",
+          "melompati punggung buaya"
+        ],
+        [
+          "Apa jenis cerita ini?",
+          "fabel"
+        ]
+      ],
+      "tanyaB": [
+        "Fabel \"Kancil dan Buaya\": {a}"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "fabel \"Kancil dan Buaya\"",
+      "benar": [
+        "Kancil ingin ke seberang sungai.",
+        "Buaya-buaya sedang lapar.",
+        "Kancil berpura-pura disuruh raja.",
+        "Kancil melompati punggung buaya.",
+        "Tokoh fabel adalah hewan.",
+        "Kancil sampai di seberang dengan selamat."
+      ],
+      "salah": [
+        "Kancil menyeberang dengan perahu.",
+        "Buaya-buaya sedang kenyang dan tidur.",
+        "Kancil dimakan buaya.",
+        "Tokoh fabel ini adalah manusia.",
+        "Kancil ingin makan daging.",
+        "Buaya membantu kancil dengan tulus."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Semut rajin mengumpulkan makanan sebelum musim hujan.",
+          "rajin dan bersiap sebelum kesulitan"
+        ],
+        [
+          "Kura-kura terus berjalan pelan tanpa berhenti dan menang lomba.",
+          "tekun dan pantang menyerah"
+        ],
+        [
+          "Kelinci tidur saat lomba karena merasa pasti menang.",
+          "jangan sombong"
+        ],
+        [
+          "Anak gembala berbohong ada serigala sampai tidak dipercaya.",
+          "jangan berbohong"
+        ],
+        [
+          "Tikus kecil menolong singa yang terjerat jaring.",
+          "saling menolong walau kecil"
+        ],
+        [
+          "Burung gagak memasukkan batu ke kendi agar airnya naik.",
+          "berpikir cerdas saat ada masalah"
+        ]
+      ],
+      "tanyaB": [
+        "Cerita: \"{a}\" Pesannya adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Tokoh mengembalikan dompet yang ditemukan.",
+          "jujur"
+        ],
+        [
+          "Tokoh membantu nenek menyeberang jalan.",
+          "suka menolong"
+        ],
+        [
+          "Tokoh berlatih setiap hari sampai bisa.",
+          "tekun"
+        ],
+        [
+          "Tokoh membagi bekalnya kepada teman yang lupa membawa bekal.",
+          "suka berbagi"
+        ],
+        [
+          "Tokoh meminta maaf setelah berbuat salah.",
+          "berani mengakui kesalahan"
+        ],
+        [
+          "Tokoh menyelesaikan tugas tepat waktu.",
+          "disiplin"
+        ],
+        [
+          "Tokoh tidak mengejek teman yang kalah.",
+          "menghargai orang lain"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam cerita, \"{a}\" Sifat baik tokoh itu adalah…"
+      ],
+      "tanyaA": [
+        "Contoh perbuatan yang menunjukkan sifat {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "pesan cerita",
+      "benar": [
+        "Pesan cerita adalah pelajaran baik yang bisa kita tiru.",
+        "Sifat baik tokoh cerita patut dicontoh.",
+        "Sifat buruk tokoh cerita sebaiknya dihindari.",
+        "Satu cerita bisa memiliki lebih dari satu pesan."
+      ],
+      "salah": [
+        "Pesan cerita selalu tentang hal buruk.",
+        "Sifat sombong tokoh patut ditiru.",
+        "Berbohong adalah pesan baik dari cerita.",
+        "Cerita tidak pernah memiliki pesan."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "siapkan gelas",
+          "langkah pertama"
+        ],
+        [
+          "masukkan teh celup dan gula",
+          "langkah kedua"
+        ],
+        [
+          "tuang air panas",
+          "langkah ketiga"
+        ],
+        [
+          "aduk lalu teh siap diminum",
+          "langkah terakhir"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam membuat teh, \"{a}\" adalah…"
+      ],
+      "tanyaA": [
+        "Dalam membuat teh, {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "bangun tidur",
+          "pertama"
+        ],
+        [
+          "mandi",
+          "kedua"
+        ],
+        [
+          "sarapan",
+          "ketiga"
+        ],
+        [
+          "berangkat sekolah",
+          "keempat"
+        ]
+      ],
+      "tanyaB": [
+        "Urutan pagi hari: \"{a}\" adalah kegiatan ke…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "menceritakan pengalaman",
+      "benar": [
+        "Cerita yang baik disampaikan secara urut.",
+        "Kata \"akhirnya\" dipakai untuk kejadian terakhir.",
+        "Kata \"pertama\" dipakai untuk kejadian awal.",
+        "Saat bercerita, suara harus jelas.",
+        "Pengalaman bisa diceritakan dengan kata urutan."
+      ],
+      "salah": [
+        "Kata \"akhirnya\" dipakai untuk kejadian pertama.",
+        "Cerita boleh diacak urutannya agar seru.",
+        "Saat bercerita, kita membelakangi pendengar.",
+        "Kata \"pertama\" dipakai di akhir cerita.",
+        "Bercerita harus dengan berbisik."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "menyiapkan pot berisi tanah",
+          "langkah pertama"
+        ],
+        [
+          "menanam biji di tanah",
+          "langkah kedua"
+        ],
+        [
+          "menyiram setiap hari",
+          "langkah ketiga"
+        ],
+        [
+          "biji tumbuh menjadi tunas",
+          "kejadian terakhir"
+        ]
+      ],
+      "tanyaB": [
+        "Menanam biji: \"{a}\" adalah…"
+      ],
+      "tanyaA": [
+        "Menanam biji: {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "pertama",
+          "awal cerita"
+        ],
+        [
+          "mula-mula",
+          "awal cerita"
+        ],
+        [
+          "kemudian",
+          "tengah cerita"
+        ],
+        [
+          "lalu",
+          "tengah cerita"
+        ],
+        [
+          "setelah itu",
+          "tengah cerita"
+        ],
+        [
+          "akhirnya",
+          "akhir cerita"
+        ]
+      ],
+      "tanyaB": [
+        "Kata \"{a}\" biasa dipakai di bagian…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "kata urutan",
+      "benar": [
+        "\"Pertama\" dipakai untuk kejadian awal.",
+        "\"Kemudian\" dipakai untuk kejadian berikutnya.",
+        "\"Akhirnya\" dipakai untuk kejadian terakhir.",
+        "\"Setelah itu\" menunjukkan kejadian sesudahnya.",
+        "\"Mula-mula\" sama artinya dengan \"pertama\"."
+      ],
+      "salah": [
+        "\"Akhirnya\" dipakai untuk kejadian awal.",
+        "\"Pertama\" dipakai untuk kejadian terakhir.",
+        "\"Mula-mula\" artinya terakhir.",
+        "\"Kemudian\" dipakai sebelum kejadian pertama.",
+        "Kata urutan tidak berguna dalam cerita."
+      ]
+    }
+  ],
+  "jumlahSoal": 15
+}

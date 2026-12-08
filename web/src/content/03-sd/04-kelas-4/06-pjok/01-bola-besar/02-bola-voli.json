@@ -1,0 +1,158 @@
+{
+  "judul": "Teknik Dasar Bola Voli",
+  "ikon": "🏐",
+  "menit": 5,
+  "ringkasan": "Passing bawah, passing atas, servis, dan smes.",
+  "tujuan": [
+    "Menyebutkan teknik dasar bola voli",
+    "Melakukan passing bawah dan atas"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Teknik dasar",
+      "butir": [
+        "Servis: pukulan pertama untuk memulai permainan",
+        "Passing bawah: menerima bola rendah dengan lengan bawah",
+        "Passing atas: memantulkan bola dengan jari-jari tangan di atas dahi",
+        "Smes: pukulan keras menukik ke daerah lawan",
+        "Blok (bendungan): menghalangi smes lawan di depan net"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Pukulan pertama untuk memulai permainan bola voli disebut…",
+      "pilihan": [
+        "servis",
+        "smes",
+        "blok",
+        "passing"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Passing bawah, passing atas, servis, dan smes."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "servis",
+          "pukulan pertama untuk memulai permainan"
+        ],
+        [
+          "passing bawah",
+          "menerima bola rendah dengan lengan bawah"
+        ],
+        [
+          "passing atas",
+          "memantulkan bola dengan jari-jari di atas dahi"
+        ],
+        [
+          "smes",
+          "pukulan keras menukik ke daerah lawan"
+        ],
+        [
+          "blok",
+          "menghalangi smes lawan di dekat net"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam bola voli, {a} adalah…"
+      ],
+      "tanyaA": [
+        "Dalam bola voli, {b} disebut…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "bola voli",
+      "benar": [
+        "Satu regu bola voli terdiri atas 6 pemain.",
+        "Bola voli dimainkan melewati net.",
+        "Passing bawah memakai lengan bawah.",
+        "Servis adalah pukulan pembuka.",
+        "Smes adalah pukulan menyerang."
+      ],
+      "salah": [
+        "Bola voli dimainkan dengan menendang bola.",
+        "Satu regu bola voli terdiri atas 11 pemain.",
+        "Passing atas memakai kaki.",
+        "Smes adalah pukulan pertama untuk memulai permainan.",
+        "Bola voli tidak memakai net."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "servis",
+          "serve"
+        ],
+        [
+          "passing bawah",
+          "forearm pass"
+        ],
+        [
+          "smes",
+          "spike"
+        ],
+        [
+          "blok",
+          "block"
+        ]
+      ],
+      "tanyaB": [
+        "Istilah bahasa Inggris untuk {a} dalam bola voli adalah…"
+      ],
+      "tanyaA": [
+        "Dalam bola voli, \"{b}\" disebut juga…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "bola voli",
+          "net"
+        ],
+        [
+          "sepak bola",
+          "gawang"
+        ],
+        [
+          "bola basket",
+          "ring (keranjang)"
+        ],
+        [
+          "bulu tangkis",
+          "net dan raket"
+        ]
+      ],
+      "tanyaB": [
+        "Perlengkapan khas lapangan atau permainan {a} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "teknik bola voli",
+      "benar": [
+        "Saat passing bawah, kedua lengan dirapatkan dan diluruskan.",
+        "Passing atas memakai jari-jari kedua tangan.",
+        "Servis dilakukan dari belakang garis lapangan.",
+        "Smes dilakukan sambil melompat di dekat net.",
+        "Blok dilakukan di depan net."
+      ],
+      "salah": [
+        "Saat passing bawah, bola ditendang dengan kaki.",
+        "Passing atas memakai siku.",
+        "Servis dilakukan dari bawah net.",
+        "Blok dilakukan di garis belakang lapangan.",
+        "Smes dilakukan sambil duduk."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

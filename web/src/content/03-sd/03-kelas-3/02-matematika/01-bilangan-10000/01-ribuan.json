@@ -1,0 +1,93 @@
+{
+  "judul": "Ribuan, Ratusan, Puluhan, Satuan",
+  "ikon": "🧱",
+  "menit": 5,
+  "ringkasan": "Bilangan empat angka, misalnya 4.256 = 4 ribuan + 2 ratusan + 5 puluhan + 6 satuan.",
+  "tujuan": [
+    "Membaca dan menulis bilangan sampai 10.000",
+    "Menentukan nilai tempat"
+  ],
+  "langkah": [
+    {
+      "jenis": "contoh",
+      "judul": "Uraian",
+      "isi": "4.256 = 4.000 + 200 + 50 + 6\nDibaca: empat ribu dua ratus lima puluh enam"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Bilangan ribuan ditulis dengan titik: 4.256 (bukan 4,256)."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Nilai angka 3 pada 3.482 adalah…",
+      "pilihan": [
+        "3.000",
+        "300",
+        "30",
+        "3"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Bilangan empat angka, misalnya 4.256 = 4 ribuan + 2 ratusan + 5 puluhan + 6 satuan."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "nilai-angka",
+      "maks": 9999
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "1.250",
+          "seribu dua ratus lima puluh"
+        ],
+        [
+          "2.008",
+          "dua ribu delapan"
+        ],
+        [
+          "3.470",
+          "tiga ribu empat ratus tujuh puluh"
+        ],
+        [
+          "4.615",
+          "empat ribu enam ratus lima belas"
+        ],
+        [
+          "5.900",
+          "lima ribu sembilan ratus"
+        ],
+        [
+          "6.031",
+          "enam ribu tiga puluh satu"
+        ],
+        [
+          "7.777",
+          "tujuh ribu tujuh ratus tujuh puluh tujuh"
+        ],
+        [
+          "8.104",
+          "delapan ribu seratus empat"
+        ],
+        [
+          "9.999",
+          "sembilan ribu sembilan ratus sembilan puluh sembilan"
+        ],
+        [
+          "10.000",
+          "sepuluh ribu"
+        ]
+      ],
+      "tanyaB": [
+        "Bilangan {a} dibaca…"
+      ],
+      "tanyaA": [
+        "\"{b}\" ditulis…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

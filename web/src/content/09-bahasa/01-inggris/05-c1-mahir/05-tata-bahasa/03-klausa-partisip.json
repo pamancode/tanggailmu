@@ -1,0 +1,55 @@
+{
+  "judul": "Klausa partisip",
+  "ikon": "🧩",
+  "menit": 8,
+  "ringkasan": "Mempersingkat kalimat dengan -ing (aktif) atau verb 3 (pasif) sebagai penggan…",
+  "tujuan": [
+    "Memahami: Klausa partisip",
+    "Menjawab 2 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Mempersingkat kalimat dengan -ing (aktif) atau verb 3 (pasif) sebagai pengganti klausa lengkap."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "Feeling tired, she went to bed early.\nBuilt in 1890, the bridge is still in use."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "___ the news, he called his mother.",
+      "pilihan": [
+        "Having heard",
+        "Heard",
+        "Have heard",
+        "To hearing"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Mempersingkat kalimat dengan -ing (aktif) atau verb 3 (pasif) sebagai pengganti klausa lengkap.",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "___ in simple English, the book is easy to read.",
+      "pilihan": [
+        "Written",
+        "Writing",
+        "Wrote",
+        "Having writing"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Mempersingkat kalimat dengan -ing (aktif) atau verb 3 (pasif) sebagai pengganti klausa lengkap.",
+      "tanpaSuara": true
+    }
+  ]
+}

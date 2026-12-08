@@ -1,0 +1,103 @@
+{
+  "judul": "Kata Kerja Dasar",
+  "ikon": "🏃",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨吃⁩, ⁨喝⁩, ⁨睡觉⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"kata kerja dasar\" dalam bahasa Mandarin",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Mandarin"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🏃 Kata Kerja Dasar",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "吃",
+      "baca": "chī",
+      "arti": "makan",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "喝",
+      "baca": "hē",
+      "arti": "minum",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "睡觉",
+      "baca": "shuìjiào",
+      "arti": "tidur",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "去",
+      "baca": "qù",
+      "arti": "pergi",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "来",
+      "baca": "lái",
+      "arti": "datang",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "看",
+      "baca": "kàn",
+      "arti": "melihat",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "听",
+      "baca": "tīng",
+      "arti": "mendengar",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "说",
+      "baca": "shuō",
+      "arti": "berbicara",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "读",
+      "baca": "dú",
+      "arti": "membaca",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "写",
+      "baca": "xiě",
+      "arti": "menulis",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Hafalkan pinyin dan nadanya bersama hanzi-nya."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "kerja-dasar",
+      "nama": "Mandarin",
+      "lang": "zh-CN"
+    }
+  ],
+  "jumlahSoal": 8
+}

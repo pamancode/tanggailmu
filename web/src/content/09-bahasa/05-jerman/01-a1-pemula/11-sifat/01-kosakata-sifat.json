@@ -1,0 +1,114 @@
+{
+  "judul": "Kata Sifat",
+  "ikon": "✨",
+  "menit": 8,
+  "ringkasan": "11 kata & frasa: ⁨groß⁩, ⁨klein⁩, ⁨lang⁩, …",
+  "tujuan": [
+    "Mengenal 11 kata & frasa bertema \"kata sifat\" dalam bahasa Jerman",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jerman"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "✨ Kata Sifat",
+      "isi": "Di pelajaran ini ada 11 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": é dibaca seperti \"enak\", e seperti \"emas\". kh = h kasar dari tenggorokan (seperti \"akhir\"). sy = \"sy\" seperti \"syarat\". ü = bibir dibulatkan seperti mau bilang \"u\" tetapi lidah bilang \"i\"; ö = bibir bulat sambil bilang \"e\". Huruf ganda (aa, ii, éé) dibaca panjang. r di akhir kata hampir tidak terdengar."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "groß",
+      "baca": "gros",
+      "arti": "besar",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "klein",
+      "baca": "klain",
+      "arti": "kecil",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "lang",
+      "baca": "lang",
+      "arti": "panjang",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "kurz",
+      "baca": "kurts",
+      "arti": "pendek",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "heiß",
+      "baca": "hais",
+      "arti": "panas (cuaca)",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "kalt",
+      "baca": "kalt",
+      "arti": "dingin (cuaca)",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "neu",
+      "baca": "noi",
+      "arti": "baru",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "alt",
+      "baca": "alt",
+      "arti": "lama, tua (barang)",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "schön",
+      "baca": "syön",
+      "arti": "cantik",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "einfach",
+      "baca": "ainfakh",
+      "arti": "mudah",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "schwierig",
+      "baca": "syviirikh",
+      "arti": "sulit",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Setiap kata benda punya artikel: der (maskulin), die (feminin), das (netral). Hafalkan bersama katanya."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "sifat",
+      "nama": "Jerman",
+      "lang": "de-DE"
+    }
+  ],
+  "jumlahSoal": 8
+}

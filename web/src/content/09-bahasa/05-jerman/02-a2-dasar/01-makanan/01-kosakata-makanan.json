@@ -1,0 +1,107 @@
+{
+  "judul": "Makanan & Minuman",
+  "ikon": "🥨",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨das Brot⁩, ⁨das Wasser⁩, ⁨der Kaffee⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"makanan & minuman\" dalam bahasa Jerman",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jerman"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🥨 Makanan & Minuman",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": é dibaca seperti \"enak\", e seperti \"emas\". kh = h kasar dari tenggorokan (seperti \"akhir\"). sy = \"sy\" seperti \"syarat\". ü = bibir dibulatkan seperti mau bilang \"u\" tetapi lidah bilang \"i\"; ö = bibir bulat sambil bilang \"e\". Huruf ganda (aa, ii, éé) dibaca panjang. r di akhir kata hampir tidak terdengar."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "das Brot",
+      "baca": "das brot",
+      "arti": "roti",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "das Wasser",
+      "baca": "das vasa",
+      "arti": "air",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "der Kaffee",
+      "baca": "dér kafe",
+      "arti": "kopi",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "das Fleisch",
+      "baca": "das flaisy",
+      "arti": "daging",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "das Gemüse",
+      "baca": "das gemüze",
+      "arti": "sayuran",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "essen",
+      "baca": "esen",
+      "arti": "makan",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "trinken",
+      "baca": "tringken",
+      "arti": "minum",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "lecker",
+      "baca": "leka",
+      "arti": "enak",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "das Frühstück",
+      "baca": "das früüstük",
+      "arti": "sarapan",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "die Rechnung, bitte",
+      "baca": "dii rekhnung, bite",
+      "arti": "tagihan, tolong",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Setiap kata benda punya artikel: der (maskulin), die (feminin), das (netral). Hafalkan bersama katanya."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a2",
+      "tema": "makanan",
+      "nama": "Jerman",
+      "lang": "de-DE"
+    }
+  ],
+  "jumlahSoal": 8
+}

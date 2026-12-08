@@ -1,0 +1,99 @@
+{
+  "menit": 6,
+  "latihan": [
+    {
+      "jenis": "dengar-pilih",
+      "suara": "Mana huruf M?",
+      "pilihan": [
+        "M",
+        "N",
+        "W"
+      ],
+      "jawaban": 0
+    }
+  ],
+  "jumlahSoal": 6,
+  "judul": "Huruf K sampai T",
+  "ikon": "🔠",
+  "ringkasan": "Sepuluh huruf berikutnya.",
+  "langkah": [
+    {
+      "jenis": "teks",
+      "isi": "Kita lanjutkan ke huruf berikutnya!"
+    },
+    {
+      "jenis": "kartu-huruf",
+      "huruf": "K",
+      "gambar": "🐱",
+      "kata": "Kucing"
+    },
+    {
+      "jenis": "kartu-huruf",
+      "huruf": "L",
+      "gambar": "🍋",
+      "kata": "Lemon"
+    },
+    {
+      "jenis": "kartu-huruf",
+      "huruf": "M",
+      "gambar": "🚗",
+      "kata": "Mobil"
+    },
+    {
+      "jenis": "kartu-huruf",
+      "huruf": "N",
+      "gambar": "🍍",
+      "kata": "Nanas"
+    },
+    {
+      "jenis": "kartu-huruf",
+      "huruf": "O",
+      "gambar": "🍳",
+      "kata": "Omelet"
+    },
+    {
+      "jenis": "kartu-huruf",
+      "huruf": "P",
+      "gambar": "🍌",
+      "kata": "Pisang"
+    },
+    {
+      "jenis": "kartu-huruf",
+      "huruf": "Q",
+      "gambar": "📖",
+      "kata": "Quran"
+    },
+    {
+      "jenis": "kartu-huruf",
+      "huruf": "R",
+      "gambar": "🏠",
+      "kata": "Rumah"
+    },
+    {
+      "jenis": "kartu-huruf",
+      "huruf": "S",
+      "gambar": "🐄",
+      "kata": "Sapi"
+    },
+    {
+      "jenis": "kartu-huruf",
+      "huruf": "T",
+      "gambar": "🎩",
+      "kata": "Topi"
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "dengar-huruf",
+      "huruf": "KLMNOPQRST"
+    },
+    {
+      "jenis": "huruf-awal",
+      "huruf": "KLMNPRST"
+    }
+  ],
+  "tujuan": [
+    "Mengenali huruf K sampai T",
+    "Menyebut kata yang diawali huruf tersebut"
+  ]
+}

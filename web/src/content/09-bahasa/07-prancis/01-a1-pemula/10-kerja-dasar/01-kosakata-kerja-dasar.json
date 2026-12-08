@@ -1,0 +1,107 @@
+{
+  "judul": "Kata Kerja Dasar",
+  "ikon": "🏃",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨manger⁩, ⁨boire⁩, ⁨dormir⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"kata kerja dasar\" dalam bahasa Prancis",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Prancis"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🏃 Kata Kerja Dasar",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": ang/ong/eng = bunyi sengau lewat hidung (g hampir tidak terdengar). zh = seperti \"s\" pada kata Inggris \"measure\". ü = bibir dibulatkan sambil bilang \"i\"; ö = bibir bulat sambil bilang \"e\". r diucapkan di tenggorokan, seperti berkumur pelan. é seperti \"enak\", e seperti \"emas\". Huruf terakhir kata Prancis sering tidak dibaca."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "manger",
+      "baca": "mangzhé",
+      "arti": "makan",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "boire",
+      "baca": "bwar",
+      "arti": "minum",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "dormir",
+      "baca": "dormir",
+      "arti": "tidur",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "aller",
+      "baca": "alé",
+      "arti": "pergi",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "venir",
+      "baca": "venir",
+      "arti": "datang",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "voir",
+      "baca": "vwar",
+      "arti": "melihat",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "entendre",
+      "baca": "angtangdr",
+      "arti": "mendengar",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "parler",
+      "baca": "parlé",
+      "arti": "berbicara",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "lire",
+      "baca": "lir",
+      "arti": "membaca",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "écrire",
+      "baca": "ékrir",
+      "arti": "menulis",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Kata benda punya jenis: le (maskulin), la (feminin)."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "kerja-dasar",
+      "nama": "Prancis",
+      "lang": "fr-FR"
+    }
+  ],
+  "jumlahSoal": 8
+}

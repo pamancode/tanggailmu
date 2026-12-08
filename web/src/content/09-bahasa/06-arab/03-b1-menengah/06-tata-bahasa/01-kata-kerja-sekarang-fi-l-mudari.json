@@ -1,0 +1,42 @@
+{
+  "judul": "Kata kerja sekarang (fiʿl muḍāriʿ)",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "Awalan ي (ya-) untuk dia (lk), أ (a-) untuk saya, ت (ta-) untuk kamu/dia (pr).",
+  "tujuan": [
+    "Memahami: Kata kerja sekarang (fiʿl muḍāriʿ)",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Awalan ي (ya-) untuk dia (lk), أ (a-) untuk saya, ت (ta-) untuk kamu/dia (pr)."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "يكتب (yaktubu) = ia menulis\nأكتب (aktubu) = saya menulis"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Saya belajar (sekarang)\" = …",
+      "pilihan": [
+        "أدرس (adrusu)",
+        "يدرس (yadrusu)",
+        "درس (darasa)",
+        "ادرس (udrus)"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Awalan ي (ya-) untuk dia (lk), أ (a-) untuk saya, ت (ta-) untuk kamu/dia (pr).",
+      "tanpaSuara": true
+    }
+  ]
+}

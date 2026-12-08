@@ -1,0 +1,114 @@
+{
+  "judul": "Hari & Waktu",
+  "ikon": "📅",
+  "menit": 8,
+  "ringkasan": "11 kata & frasa: ⁨lundi⁩, ⁨mardi⁩, ⁨mercredi⁩, …",
+  "tujuan": [
+    "Mengenal 11 kata & frasa bertema \"hari & waktu\" dalam bahasa Prancis",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Prancis"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "📅 Hari & Waktu",
+      "isi": "Di pelajaran ini ada 11 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": ang/ong/eng = bunyi sengau lewat hidung (g hampir tidak terdengar). zh = seperti \"s\" pada kata Inggris \"measure\". ü = bibir dibulatkan sambil bilang \"i\"; ö = bibir bulat sambil bilang \"e\". r diucapkan di tenggorokan, seperti berkumur pelan. é seperti \"enak\", e seperti \"emas\". Huruf terakhir kata Prancis sering tidak dibaca."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "lundi",
+      "baca": "lengdi",
+      "arti": "Senin",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "mardi",
+      "baca": "mardi",
+      "arti": "Selasa",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "mercredi",
+      "baca": "mérkredi",
+      "arti": "Rabu",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "jeudi",
+      "baca": "zhödi",
+      "arti": "Kamis",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "vendredi",
+      "baca": "vangdredi",
+      "arti": "Jumat",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "samedi",
+      "baca": "samdi",
+      "arti": "Sabtu",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "dimanche",
+      "baca": "dimangsy",
+      "arti": "hari Minggu",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le matin",
+      "baca": "le mateng",
+      "arti": "pagi",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la nuit",
+      "baca": "la nwi",
+      "arti": "malam",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la semaine",
+      "baca": "la semén",
+      "arti": "minggu (7 hari)",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "l'heure",
+      "baca": "lör",
+      "arti": "jam (60 menit)",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Huruf terakhir kata Prancis sering tidak dibaca: \"petit\" dibaca \"peti\"."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "hari",
+      "nama": "Prancis",
+      "lang": "fr-FR"
+    }
+  ],
+  "jumlahSoal": 8
+}

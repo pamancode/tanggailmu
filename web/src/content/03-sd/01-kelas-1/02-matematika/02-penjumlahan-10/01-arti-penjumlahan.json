@@ -1,0 +1,101 @@
+{
+  "judul": "Apa Itu Penjumlahan?",
+  "ikon": "➕",
+  "menit": 8,
+  "ringkasan": "Penjumlahan artinya menggabungkan dua kelompok benda.",
+  "tujuan": [
+    "Memahami arti penjumlahan",
+    "Menjumlahkan dengan bantuan gambar benda"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Menggabungkan",
+      "isi": "Penjumlahan artinya menggabungkan. Tandanya \"+\" dibaca \"tambah\"."
+    },
+    {
+      "jenis": "hitung-benda",
+      "benda": "🍎",
+      "kiri": 2,
+      "operasi": "+",
+      "kanan": 1
+    },
+    {
+      "jenis": "hitung-benda",
+      "benda": "🐥",
+      "kiri": 3,
+      "operasi": "+",
+      "kanan": 2
+    },
+    {
+      "jenis": "hitung-benda",
+      "benda": "⭐",
+      "kiri": 4,
+      "operasi": "+",
+      "kanan": 4
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "2 + 3 = 5\nDibaca: dua tambah tiga sama dengan lima."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "3 + 2 = …",
+      "pilihan": [
+        "5",
+        "4",
+        "6",
+        "1"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Penjumlahan artinya menggabungkan dua kelompok benda."
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Tanda \"+\" dibaca…",
+      "pilihan": [
+        "tambah",
+        "kurang",
+        "kali",
+        "bagi"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Penjumlahan artinya menggabungkan dua kelompok benda."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tambah",
+      "maks": 10,
+      "benda": true
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "penjumlahan",
+      "benar": [
+        "2 + 3 = 5",
+        "4 + 4 = 8",
+        "1 + 6 = 7",
+        "5 + 5 = 10",
+        "3 + 3 = 6",
+        "0 + 7 = 7",
+        "6 + 2 = 8",
+        "1 + 1 = 2"
+      ],
+      "salah": [
+        "2 + 3 = 6",
+        "4 + 4 = 7",
+        "1 + 6 = 5",
+        "5 + 5 = 9",
+        "3 + 3 = 5",
+        "0 + 7 = 0",
+        "6 + 2 = 9",
+        "1 + 1 = 3"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

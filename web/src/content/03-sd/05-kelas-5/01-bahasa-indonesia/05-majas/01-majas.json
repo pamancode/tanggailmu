@@ -1,0 +1,119 @@
+{
+  "judul": "Personifikasi, Hiperbola, dan Perumpamaan",
+  "ikon": "✨",
+  "menit": 5,
+  "ringkasan": "Majas membuat tulisan lebih indah dan hidup.",
+  "tujuan": [
+    "Mengenali majas personifikasi, hiperbola, dan perumpamaan"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Tiga majas",
+      "butir": [
+        "Personifikasi: benda mati digambarkan seperti manusia → \"Daun nyiur melambai-lambai.\"",
+        "Hiperbola: melebih-lebihkan → \"Tangisnya membanjiri seluruh rumah.\"",
+        "Perumpamaan (simile): membandingkan dengan kata seperti, bagai, bak, laksana → \"Wajahnya bagai bulan purnama.\""
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Angin berbisik di telingaku.\" Kalimat ini memakai majas…",
+      "pilihan": [
+        "personifikasi",
+        "hiperbola",
+        "perumpamaan",
+        "pantun"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Majas membuat tulisan lebih indah dan hidup."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Daun nyiur melambai-lambai.",
+          "personifikasi"
+        ],
+        [
+          "Angin berbisik di telingaku.",
+          "personifikasi"
+        ],
+        [
+          "Mentari tersenyum di pagi hari.",
+          "personifikasi"
+        ],
+        [
+          "Ombak berkejaran di tepi pantai.",
+          "personifikasi"
+        ],
+        [
+          "Tangisnya membanjiri seluruh rumah.",
+          "hiperbola"
+        ],
+        [
+          "Aku sudah menunggumu seribu tahun.",
+          "hiperbola"
+        ],
+        [
+          "Suaranya membelah bumi.",
+          "hiperbola"
+        ],
+        [
+          "Tumpukan tugasnya setinggi gunung.",
+          "hiperbola"
+        ],
+        [
+          "Wajahnya bagai bulan purnama.",
+          "perumpamaan"
+        ],
+        [
+          "Larinya cepat seperti kilat.",
+          "perumpamaan"
+        ],
+        [
+          "Hatinya lembut bak sutra.",
+          "perumpamaan"
+        ],
+        [
+          "Kedua anak itu seperti pinang dibelah dua.",
+          "perumpamaan"
+        ]
+      ],
+      "tanyaB": [
+        "Kalimat \"{a}\" memakai majas…"
+      ],
+      "tanyaA": [
+        "Contoh majas {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "personifikasi",
+          "benda mati digambarkan seperti manusia"
+        ],
+        [
+          "hiperbola",
+          "melebih-lebihkan sesuatu"
+        ],
+        [
+          "perumpamaan",
+          "membandingkan dengan kata seperti, bagai, atau bak"
+        ]
+      ],
+      "tanyaB": [
+        "Majas {a} adalah majas yang…"
+      ],
+      "tanyaA": [
+        "Majas yang {b} disebut…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

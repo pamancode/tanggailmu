@@ -1,0 +1,86 @@
+{
+  "menit": 7,
+  "latihan": [],
+  "jumlahSoal": 10,
+  "judul": "Kebutuhan dan Kegiatan Ekonomi",
+  "ikon": "💹",
+  "ringkasan": "Kelangkaan, kebutuhan, badan usaha.",
+  "langkah": [
+    {
+      "jenis": "teks",
+      "isi": "Ilmu ekonomi lahir karena kelangkaan: kebutuhan manusia tidak terbatas, sedangkan sumber daya terbatas."
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Kebutuhan",
+      "butir": [
+        "Primer: sandang, pangan, papan",
+        "Sekunder: pelengkap (televisi, sepeda)",
+        "Tersier: kemewahan"
+      ]
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "ekonomi"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "produksi",
+          "kegiatan menghasilkan atau menambah nilai guna barang"
+        ],
+        [
+          "distribusi",
+          "kegiatan menyalurkan barang dari produsen ke konsumen"
+        ],
+        [
+          "konsumsi",
+          "kegiatan menggunakan atau menghabiskan nilai guna barang"
+        ],
+        [
+          "permintaan",
+          "jumlah barang yang ingin dibeli pada berbagai harga"
+        ],
+        [
+          "penawaran",
+          "jumlah barang yang ingin dijual pada berbagai harga"
+        ],
+        [
+          "inflasi",
+          "kenaikan harga barang secara umum dan terus-menerus"
+        ]
+      ],
+      "tanyaB": [
+        "{a} adalah…"
+      ],
+      "tanyaA": [
+        "Istilah untuk {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "hukum permintaan dan penawaran",
+      "benar": [
+        "Jika harga naik, jumlah barang yang diminta cenderung turun.",
+        "Jika harga naik, jumlah barang yang ditawarkan cenderung naik.",
+        "Harga keseimbangan terjadi saat permintaan sama dengan penawaran.",
+        "Kelangkaan terjadi karena kebutuhan tidak terbatas sedangkan sumber daya terbatas.",
+        "Koperasi berasaskan kekeluargaan."
+      ],
+      "salah": [
+        "Jika harga naik, jumlah barang yang diminta selalu naik.",
+        "Jika harga naik, penjual mengurangi penawaran.",
+        "Kelangkaan terjadi karena sumber daya tidak terbatas.",
+        "Inflasi adalah turunnya harga secara umum.",
+        "Koperasi berasaskan persaingan bebas."
+      ]
+    }
+  ],
+  "tujuan": [
+    "Memahami kelangkaan",
+    "Membedakan kebutuhan primer, sekunder, tersier"
+  ]
+}

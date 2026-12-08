@@ -1,0 +1,42 @@
+{
+  "judul": "Anak kalimat dengan weil",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "Setelah weil (karena), kata kerja pindah ke akhir kalimat.",
+  "tujuan": [
+    "Memahami: Anak kalimat dengan weil",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Setelah weil (karena), kata kerja pindah ke akhir kalimat."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "Ich bleibe zu Hause, weil ich krank bin."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Ich lerne Deutsch, weil ich in Deutschland ___ möchte.",
+      "pilihan": [
+        "arbeiten",
+        "arbeite",
+        "arbeitet",
+        "gearbeitet"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Setelah weil (karena), kata kerja pindah ke akhir kalimat.",
+      "tanpaSuara": true
+    }
+  ]
+}

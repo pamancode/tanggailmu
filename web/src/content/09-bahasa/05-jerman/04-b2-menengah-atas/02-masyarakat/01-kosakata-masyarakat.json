@@ -1,0 +1,107 @@
+{
+  "judul": "Masyarakat & Berita",
+  "ikon": "📰",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨die Regierung⁩, ⁨die Wirtschaft⁩, ⁨die Umwelt⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"masyarakat & berita\" dalam bahasa Jerman",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jerman"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "📰 Masyarakat & Berita",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": é dibaca seperti \"enak\", e seperti \"emas\". kh = h kasar dari tenggorokan (seperti \"akhir\"). sy = \"sy\" seperti \"syarat\". ü = bibir dibulatkan seperti mau bilang \"u\" tetapi lidah bilang \"i\"; ö = bibir bulat sambil bilang \"e\". Huruf ganda (aa, ii, éé) dibaca panjang. r di akhir kata hampir tidak terdengar."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "die Regierung",
+      "baca": "dii regiirung",
+      "arti": "pemerintah",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "die Wirtschaft",
+      "baca": "dii virtsyaft",
+      "arti": "ekonomi",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "die Umwelt",
+      "baca": "dii umvelt",
+      "arti": "lingkungan",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "die Bildung",
+      "baca": "dii bildung",
+      "arti": "pendidikan",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "der Klimawandel",
+      "baca": "dér klimavandel",
+      "arti": "perubahan iklim",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "erneuerbare Energien",
+      "baca": "ernoierbare energiin",
+      "arti": "energi terbarukan",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "die Arbeitslosigkeit",
+      "baca": "dii arbaitslozigkait",
+      "arti": "pengangguran",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "die Politik",
+      "baca": "dii politiik",
+      "arti": "politik/kebijakan",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "die Gesellschaft",
+      "baca": "dii gezelsyaft",
+      "arti": "masyarakat",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "die Technologie",
+      "baca": "dii téknologii",
+      "arti": "teknologi",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Kata benda dalam bahasa Jerman selalu diawali huruf kapital."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "b2",
+      "tema": "masyarakat",
+      "nama": "Jerman",
+      "lang": "de-DE"
+    }
+  ],
+  "jumlahSoal": 8
+}

@@ -1,0 +1,107 @@
+{
+  "judul": "Kata Kerja Tingkat Lanjut",
+  "ikon": "🧠",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨berücksichtigen⁩, ⁨betonen⁩, ⁨vorschlagen⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"kata kerja tingkat lanjut\" dalam bahasa Jerman",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jerman"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🧠 Kata Kerja Tingkat Lanjut",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": é dibaca seperti \"enak\", e seperti \"emas\". kh = h kasar dari tenggorokan (seperti \"akhir\"). sy = \"sy\" seperti \"syarat\". ü = bibir dibulatkan seperti mau bilang \"u\" tetapi lidah bilang \"i\"; ö = bibir bulat sambil bilang \"e\". Huruf ganda (aa, ii, éé) dibaca panjang. r di akhir kata hampir tidak terdengar."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "berücksichtigen",
+      "baca": "berüksikhtigen",
+      "arti": "mempertimbangkan",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "betonen",
+      "baca": "betonen",
+      "arti": "menekankan",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "vorschlagen",
+      "baca": "forsylagen",
+      "arti": "mengusulkan",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "erreichen",
+      "baca": "eraikhen",
+      "arti": "mencapai",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "überwinden",
+      "baca": "übervinden",
+      "arti": "mengatasi",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "unterstützen",
+      "baca": "untersytütsen",
+      "arti": "mendukung",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ablehnen",
+      "baca": "abléénen",
+      "arti": "menolak",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "vergleichen",
+      "baca": "ferglaikhen",
+      "arti": "membandingkan",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "entwickeln",
+      "baca": "entvikeln",
+      "arti": "mengembangkan",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "beeinflussen",
+      "baca": "be-ainflusen",
+      "arti": "memengaruhi",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Setiap kata benda punya artikel: der (maskulin), die (feminin), das (netral). Hafalkan bersama katanya."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "c1",
+      "tema": "kerja-lanjut",
+      "nama": "Jerman",
+      "lang": "de-DE"
+    }
+  ],
+  "jumlahSoal": 8
+}

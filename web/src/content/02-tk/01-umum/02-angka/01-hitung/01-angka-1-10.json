@@ -1,0 +1,48 @@
+{
+  "menit": 6,
+  "latihan": [],
+  "jumlahSoal": 6,
+  "judul": "Angka 1 sampai 10",
+  "ikon": "🔟",
+  "ringkasan": "Menghitung benda sampai sepuluh.",
+  "langkah": [
+    {
+      "jenis": "teks",
+      "isi": "Ayo hitung sampai sepuluh!"
+    },
+    {
+      "jenis": "kartu-angka",
+      "angka": 6,
+      "benda": "🍓"
+    },
+    {
+      "jenis": "kartu-angka",
+      "angka": 8,
+      "benda": "🐠"
+    },
+    {
+      "jenis": "kartu-angka",
+      "angka": 10,
+      "benda": "⭐"
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "hitung-benda",
+      "min": 1,
+      "maks": 10
+    },
+    {
+      "jenis": "dengar-angka",
+      "maks": 10
+    },
+    {
+      "jenis": "urutan",
+      "maks": 10
+    }
+  ],
+  "tujuan": [
+    "Menghitung benda sampai 10",
+    "Menyebut angka sebelum dan sesudah"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "judul": "Nuansa akhir kalimat: ね・よ・な・わ・ぞ",
+  "ikon": "🧩",
+  "menit": 8,
+  "ringkasan": "Partikel akhir mengubah rasa kalimat: ね (minta persetujuan), よ (memberi info …",
+  "tujuan": [
+    "Memahami: Nuansa akhir kalimat: ね・よ・な・わ・ぞ",
+    "Menjawab 2 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Partikel akhir mengubah rasa kalimat: ね (minta persetujuan), よ (memberi info baru), な (gumaman/akrab), わ (lembut), ぞ/ぜ (tegas, kasar-akrab)."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "いい天気ですね。= Cuacanya bagus, ya.\nあした テストですよ。= Besok ujian, lho (kamu mungkin belum tahu)."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Memberi tahu info yang mungkin belum diketahui lawan bicara memakai…",
+      "pilihan": [
+        "よ (yo)",
+        "ね (ne)",
+        "か (ka)",
+        "の (no)"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Partikel akhir mengubah rasa kalimat: ね (minta persetujuan), よ (memberi info baru), な (gumaman/akrab), わ (lembut), ぞ/ぜ (tegas, kasar-akrab).",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Mengajak lawan bicara setuju (\"…kan?\") memakai…",
+      "pilihan": [
+        "ね (ne)",
+        "よ (yo)",
+        "ぞ (zo)",
+        "さ (sa)"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Partikel akhir mengubah rasa kalimat: ね (minta persetujuan), よ (memberi info baru), な (gumaman/akrab), わ (lembut), ぞ/ぜ (tegas, kasar-akrab).",
+      "tanpaSuara": true
+    }
+  ]
+}

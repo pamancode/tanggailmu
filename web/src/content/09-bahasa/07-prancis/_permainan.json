@@ -1,0 +1,705 @@
+{
+  "permainan": [
+    {
+      "id": "auto-hujan",
+      "jenis": "hujan",
+      "judul": "Hujan Jawaban",
+      "ikon": "🌧️",
+      "keterangan": "Tangkap jawaban yang benar sebelum jatuh!",
+      "resep": [
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "salam",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "angka",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "keluarga",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "warna",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "hari",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "tubuh",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "hewan",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "rumah",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "sekolah",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "kerja-dasar",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "sifat",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "a1"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a2",
+          "tema": "makanan",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a2",
+          "tema": "kegiatan",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a2",
+          "tema": "belanja",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a2",
+          "tema": "pakaian",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a2",
+          "tema": "cuaca",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a2",
+          "tema": "kota",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a2",
+          "tema": "kesehatan",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a2",
+          "tema": "hobi",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a2",
+          "tema": "perasaan",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a2",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "a2"
+        },
+        {
+          "jenis": "kamus",
+          "level": "b1",
+          "tema": "perjalanan",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "b1",
+          "tema": "kerja",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "b1",
+          "tema": "teknologi",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "b1",
+          "tema": "alam",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "b1",
+          "tema": "hubungan",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "b1",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "b1"
+        },
+        {
+          "jenis": "kamus",
+          "level": "b2",
+          "tema": "opini",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "b2",
+          "tema": "masyarakat",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "b2",
+          "tema": "keuangan",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "b2",
+          "tema": "sains",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "b2",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "b2"
+        },
+        {
+          "jenis": "kamus",
+          "level": "c1",
+          "tema": "ekspresi",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "c1",
+          "tema": "formal",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "c1",
+          "tema": "kerja-lanjut",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "c1",
+          "tema": "abstrak",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "c1",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "c1"
+        },
+        {
+          "jenis": "kamus",
+          "level": "c2",
+          "tema": "peribahasa",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "c2",
+          "tema": "nuansa",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "c2",
+          "tema": "perasaan-halus",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "c2",
+          "tema": "hukum",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "c2",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "c2"
+        }
+      ]
+    },
+    {
+      "id": "auto-kilat-a1-pemula",
+      "jenis": "kilat",
+      "judul": "Kuis Kilat A1 · Pemula",
+      "ikon": "⚡",
+      "keterangan": "60 detik · combo · rekor",
+      "resep": [
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "salam",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "angka",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "keluarga",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "warna",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "hari",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "tubuh",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "hewan",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "rumah",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "sekolah",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "kerja-dasar",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "sifat",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "a1"
+        }
+      ]
+    },
+    {
+      "id": "auto-kilat-a2-dasar",
+      "jenis": "kilat",
+      "judul": "Kuis Kilat A2 · Dasar",
+      "ikon": "⚡",
+      "keterangan": "60 detik · combo · rekor",
+      "resep": [
+        {
+          "jenis": "kamus",
+          "level": "a2",
+          "tema": "makanan",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a2",
+          "tema": "kegiatan",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a2",
+          "tema": "belanja",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a2",
+          "tema": "pakaian",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a2",
+          "tema": "cuaca",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a2",
+          "tema": "kota",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a2",
+          "tema": "kesehatan",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a2",
+          "tema": "hobi",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a2",
+          "tema": "perasaan",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a2",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "a2"
+        }
+      ]
+    },
+    {
+      "id": "auto-kilat-b1-menengah",
+      "jenis": "kilat",
+      "judul": "Kuis Kilat B1 · Menengah",
+      "ikon": "⚡",
+      "keterangan": "60 detik · combo · rekor",
+      "resep": [
+        {
+          "jenis": "kamus",
+          "level": "b1",
+          "tema": "perjalanan",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "b1",
+          "tema": "kerja",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "b1",
+          "tema": "teknologi",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "b1",
+          "tema": "alam",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "b1",
+          "tema": "hubungan",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "b1",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "b1"
+        }
+      ]
+    },
+    {
+      "id": "auto-kilat-b2-menengah-atas",
+      "jenis": "kilat",
+      "judul": "Kuis Kilat B2 · Menengah Atas",
+      "ikon": "⚡",
+      "keterangan": "60 detik · combo · rekor",
+      "resep": [
+        {
+          "jenis": "kamus",
+          "level": "b2",
+          "tema": "opini",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "b2",
+          "tema": "masyarakat",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "b2",
+          "tema": "keuangan",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "b2",
+          "tema": "sains",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "b2",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "b2"
+        }
+      ]
+    },
+    {
+      "id": "auto-kilat-c1-mahir",
+      "jenis": "kilat",
+      "judul": "Kuis Kilat C1 · Mahir",
+      "ikon": "⚡",
+      "keterangan": "60 detik · combo · rekor",
+      "resep": [
+        {
+          "jenis": "kamus",
+          "level": "c1",
+          "tema": "ekspresi",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "c1",
+          "tema": "formal",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "c1",
+          "tema": "kerja-lanjut",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "c1",
+          "tema": "abstrak",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "c1",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "c1"
+        }
+      ]
+    },
+    {
+      "id": "auto-kilat-c2-ahli",
+      "jenis": "kilat",
+      "judul": "Kuis Kilat C2 · Ahli (setara penutur asli)",
+      "ikon": "⚡",
+      "keterangan": "60 detik · combo · rekor",
+      "resep": [
+        {
+          "jenis": "kamus",
+          "level": "c2",
+          "tema": "peribahasa",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "c2",
+          "tema": "nuansa",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "c2",
+          "tema": "perasaan-halus",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "c2",
+          "tema": "hukum",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "kamus",
+          "level": "c2",
+          "nama": "Prancis",
+          "lang": "fr-FR"
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "c2"
+        }
+      ]
+    }
+  ]
+}

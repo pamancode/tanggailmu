@@ -1,0 +1,146 @@
+{
+  "judul": "Huruf Kapital dan Tanda Titik",
+  "ikon": "🔠",
+  "menit": 8,
+  "ringkasan": "Kalimat diawali huruf kapital dan diakhiri tanda titik (.).",
+  "tujuan": [
+    "Menulis kalimat dengan huruf kapital di awal",
+    "Memakai tanda titik di akhir kalimat"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Huruf besar",
+      "isi": "Huruf kapital adalah huruf besar, misalnya A, B, C. Huruf kapital dipakai di awal kalimat dan di awal nama orang atau tempat."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Benar ✅",
+      "isi": "Siti pergi ke pasar."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Salah ❌",
+      "isi": "siti pergi ke pasar"
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Pakai huruf kapital untuk…",
+      "butir": [
+        "Awal kalimat",
+        "Nama orang: Budi, Siti",
+        "Nama tempat: Jakarta, Bali",
+        "Nama hari: Senin, Selasa"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "Ingat: awal kalimat huruf besar, akhir kalimat titik!"
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Penulisan kalimat yang benar adalah…",
+      "pilihan": [
+        "Rina suka apel.",
+        "rina suka apel",
+        "Rina suka apel",
+        "rina suka Apel."
+      ],
+      "jawaban": 0,
+      "penjelasan": "Kalimat diawali huruf kapital dan diakhiri tanda titik (.)."
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Di akhir kalimat berita kita memakai tanda…",
+      "pilihan": [
+        "titik (.)",
+        "tanya (?)",
+        "koma (,)",
+        "seru (!)"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Kalimat diawali huruf kapital dan diakhiri tanda titik (.)."
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Nama orang ditulis dengan huruf awal…",
+      "pilihan": [
+        "kapital",
+        "kecil",
+        "miring",
+        "angka"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Kalimat diawali huruf kapital dan diakhiri tanda titik (.)."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "pernyataan",
+      "topik": "penulisan kalimat",
+      "benar": [
+        "Kalimat diawali huruf kapital.",
+        "Kalimat berita diakhiri tanda titik.",
+        "Nama orang diawali huruf kapital.",
+        "Nama kota diawali huruf kapital.",
+        "Nama hari diawali huruf kapital.",
+        "Kata \"Budi\" ditulis dengan B besar.",
+        "Kata \"Jakarta\" ditulis dengan J besar.",
+        "Huruf kapital disebut juga huruf besar."
+      ],
+      "salah": [
+        "Kalimat diawali huruf kecil.",
+        "Nama orang ditulis dengan huruf kecil semua.",
+        "Kalimat berita diakhiri tanda tanya.",
+        "Nama hari tidak perlu huruf kapital.",
+        "Tanda titik ditaruh di awal kalimat.",
+        "Kata \"jakarta\" sudah benar ditulis kecil.",
+        "Huruf kapital disebut huruf kecil.",
+        "Kalimat tidak perlu tanda baca."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Ani makan roti.",
+          "benar"
+        ],
+        [
+          "ani makan roti.",
+          "salah: awal kalimat harus kapital"
+        ],
+        [
+          "Ani makan roti",
+          "salah: kurang tanda titik"
+        ],
+        [
+          "Ayah pergi ke bandung.",
+          "salah: nama kota harus kapital"
+        ],
+        [
+          "Ayah pergi ke Bandung.",
+          "benar"
+        ],
+        [
+          "adik tidur.",
+          "salah: awal kalimat harus kapital"
+        ],
+        [
+          "Hari ini hari Senin.",
+          "benar"
+        ],
+        [
+          "Hari ini hari senin.",
+          "salah: nama hari harus kapital"
+        ]
+      ],
+      "tanyaB": [
+        "Penulisan \"{a}\" itu…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

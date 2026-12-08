@@ -1,0 +1,129 @@
+{
+  "judul": "Bagian Bunga dan Penyerbukan",
+  "ikon": "🌺",
+  "menit": 5,
+  "ringkasan": "Benang sari dan putik adalah alat perkembangbiakan bunga.",
+  "tujuan": [
+    "Menyebutkan bagian bunga dan fungsinya",
+    "Menjelaskan penyerbukan"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Bagian bunga",
+      "butir": [
+        "Kelopak: melindungi kuncup bunga",
+        "Mahkota: menarik serangga dengan warnanya",
+        "Benang sari: alat kelamin jantan, menghasilkan serbuk sari",
+        "Putik: alat kelamin betina",
+        "Tangkai: menopang bunga"
+      ]
+    },
+    {
+      "jenis": "teks",
+      "judul": "Penyerbukan",
+      "isi": "Penyerbukan adalah menempelnya serbuk sari di kepala putik. Penyerbukan dapat dibantu angin, serangga, air, atau manusia."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Alat kelamin jantan pada bunga adalah…",
+      "pilihan": [
+        "benang sari",
+        "putik",
+        "kelopak",
+        "mahkota"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Benang sari dan putik adalah alat perkembangbiakan bunga."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "kelopak bunga",
+          "melindungi kuncup bunga"
+        ],
+        [
+          "mahkota bunga",
+          "menarik serangga"
+        ],
+        [
+          "benang sari",
+          "menghasilkan serbuk sari (alat kelamin jantan)"
+        ],
+        [
+          "putik",
+          "alat kelamin betina"
+        ],
+        [
+          "tangkai bunga",
+          "menopang bunga"
+        ]
+      ],
+      "tanyaB": [
+        "Fungsi {a} adalah…"
+      ],
+      "tanyaA": [
+        "Bagian bunga yang berfungsi {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "jagung",
+          "angin"
+        ],
+        [
+          "rumput",
+          "angin"
+        ],
+        [
+          "bunga matahari",
+          "serangga"
+        ],
+        [
+          "mawar",
+          "serangga"
+        ],
+        [
+          "vanili",
+          "manusia"
+        ]
+      ],
+      "tanyaB": [
+        "Penyerbukan {a} biasanya dibantu oleh…"
+      ],
+      "tanyaA": [
+        "Contoh tumbuhan yang penyerbukannya dibantu {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "bunga dan penyerbukan",
+      "benar": [
+        "Benang sari menghasilkan serbuk sari.",
+        "Putik adalah alat kelamin betina pada bunga.",
+        "Penyerbukan adalah menempelnya serbuk sari di kepala putik.",
+        "Mahkota bunga yang berwarna cerah menarik serangga.",
+        "Kelopak bunga melindungi bunga saat masih kuncup.",
+        "Setelah penyerbukan dan pembuahan, bakal buah dapat menjadi buah.",
+        "Lebah membantu penyerbukan saat mengisap nektar."
+      ],
+      "salah": [
+        "Putik menghasilkan serbuk sari.",
+        "Benang sari adalah alat kelamin betina.",
+        "Mahkota bunga berfungsi menyerap air dari tanah.",
+        "Penyerbukan adalah jatuhnya daun ke tanah.",
+        "Kelopak bunga menghasilkan biji.",
+        "Lebah merusak semua bunga yang dihinggapinya.",
+        "Penyerbukan hanya bisa dibantu oleh manusia."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

@@ -1,0 +1,140 @@
+{
+  "judul": "Makanan Bergizi Seimbang",
+  "ikon": "🥗",
+  "menit": 5,
+  "ringkasan": "Isi Piringku: makanan pokok, lauk pauk, sayur, dan buah.",
+  "tujuan": [
+    "Menyebutkan zat gizi dan sumbernya",
+    "Menyusun menu Isi Piringku"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Zat gizi dan sumbernya",
+      "butir": [
+        "Karbohidrat (sumber tenaga): nasi, jagung, ubi, roti",
+        "Protein (pertumbuhan): telur, ikan, tempe, tahu, daging",
+        "Lemak (cadangan tenaga): minyak, mentega, alpukat",
+        "Vitamin dan mineral (menjaga kesehatan): sayur dan buah"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Isi Piringku",
+      "butir": [
+        "Makanan pokok",
+        "Lauk pauk",
+        "Sayur-sayuran (porsi terbanyak bersama makanan pokok)",
+        "Buah-buahan",
+        "Minum air putih yang cukup"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Tempe merupakan sumber…",
+      "pilihan": [
+        "protein",
+        "karbohidrat",
+        "vitamin C",
+        "lemak saja"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Isi Piringku: makanan pokok, lauk pauk, sayur, dan buah."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "nasi",
+          "karbohidrat"
+        ],
+        [
+          "jagung",
+          "karbohidrat"
+        ],
+        [
+          "ubi",
+          "karbohidrat"
+        ],
+        [
+          "roti",
+          "karbohidrat"
+        ],
+        [
+          "telur",
+          "protein"
+        ],
+        [
+          "ikan",
+          "protein"
+        ],
+        [
+          "tempe",
+          "protein"
+        ],
+        [
+          "tahu",
+          "protein"
+        ],
+        [
+          "minyak goreng",
+          "lemak"
+        ],
+        [
+          "mentega",
+          "lemak"
+        ],
+        [
+          "jeruk",
+          "vitamin C"
+        ],
+        [
+          "wortel",
+          "vitamin A"
+        ]
+      ],
+      "tanyaB": [
+        "{a} merupakan sumber utama…"
+      ],
+      "tanyaA": [
+        "Makanan sumber {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "karbohidrat",
+          "sumber tenaga"
+        ],
+        [
+          "protein",
+          "pertumbuhan dan mengganti sel yang rusak"
+        ],
+        [
+          "vitamin A",
+          "menjaga kesehatan mata"
+        ],
+        [
+          "kalsium",
+          "menguatkan tulang dan gigi"
+        ],
+        [
+          "zat besi",
+          "mencegah kurang darah (anemia)"
+        ]
+      ],
+      "tanyaB": [
+        "Zat gizi {a} berguna untuk…"
+      ],
+      "tanyaA": [
+        "Zat gizi yang berguna untuk {b} adalah…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

@@ -1,0 +1,89 @@
+{
+  "judul": "Balāghah (Keindahan Bahasa)",
+  "ikon": "🎭",
+  "menit": 8,
+  "ringkasan": "8 kata & frasa: ⁨تشبيه⁩, ⁨استعارة⁩, ⁨كناية⁩, …",
+  "tujuan": [
+    "Mengenal 8 kata & frasa bertema \"balāghah (keindahan bahasa)\" dalam bahasa Arab",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Arab"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🎭 Balāghah (Keindahan Bahasa)",
+      "isi": "Di pelajaran ini ada 8 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "تشبيه",
+      "baca": "tashbīh",
+      "arti": "perumpamaan",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "استعارة",
+      "baca": "istiʿārah",
+      "arti": "kiasan",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "كناية",
+      "baca": "kināyah",
+      "arti": "sindiran",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "فصاحة",
+      "baca": "faṣāḥah",
+      "arti": "kefasihan",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "أدب",
+      "baca": "adab",
+      "arti": "sastra",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "شعر",
+      "baca": "shiʿr",
+      "arti": "syair",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "نثر",
+      "baca": "nathr",
+      "arti": "prosa",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "خطابة",
+      "baca": "khiṭābah",
+      "arti": "pidato",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Banyak kata Indonesia berasal dari bahasa Arab (kitab, ilmu, waktu) — manfaatkan itu!"
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "c2",
+      "tema": "balagah",
+      "nama": "Arab",
+      "lang": "ar-SA"
+    }
+  ],
+  "jumlahSoal": 8
+}

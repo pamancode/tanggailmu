@@ -1,0 +1,129 @@
+{
+  "judul": "Gambar Perspektif",
+  "ikon": "🛤️",
+  "menit": 5,
+  "ringkasan": "Perspektif membuat gambar tampak jauh dan dekat seperti aslinya.",
+  "tujuan": [
+    "Menjelaskan titik hilang dan garis cakrawala",
+    "Menggambar perspektif satu titik hilang"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Istilah perspektif",
+      "butir": [
+        "Garis cakrawala (horizon): garis batas pandangan mata, sejajar tinggi mata",
+        "Titik hilang: titik pertemuan garis-garis yang menjauh",
+        "Benda yang dekat digambar lebih besar, benda yang jauh lebih kecil"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "Contoh: rel kereta tampak bertemu di satu titik di kejauhan."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Titik pertemuan garis-garis yang menjauh dalam gambar perspektif disebut…",
+      "pilihan": [
+        "titik hilang",
+        "titik awal",
+        "garis tepi",
+        "bidang gambar"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Perspektif membuat gambar tampak jauh dan dekat seperti aslinya."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "garis cakrawala",
+          "garis batas pandangan mata yang sejajar tinggi mata"
+        ],
+        [
+          "titik hilang",
+          "titik pertemuan garis-garis yang menjauh"
+        ],
+        [
+          "perspektif satu titik hilang",
+          "semua garis menjauh bertemu di satu titik"
+        ],
+        [
+          "perspektif dua titik hilang",
+          "garis menjauh bertemu di dua titik di kiri dan kanan"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam gambar perspektif, {a} adalah…"
+      ],
+      "tanyaA": [
+        "Dalam gambar perspektif, {b} disebut…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "gambar perspektif",
+      "benar": [
+        "Benda yang dekat digambar lebih besar.",
+        "Benda yang jauh digambar lebih kecil.",
+        "Rel kereta tampak bertemu di kejauhan.",
+        "Titik hilang terletak pada garis cakrawala.",
+        "Gambar perspektif membuat kesan ruang dan jarak."
+      ],
+      "salah": [
+        "Benda yang jauh digambar lebih besar.",
+        "Benda yang dekat digambar paling kecil.",
+        "Titik hilang selalu terletak di bawah kertas.",
+        "Gambar perspektif membuat gambar tampak datar.",
+        "Rel kereta tampak makin lebar di kejauhan."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "rel kereta api yang lurus",
+          "tampak menyempit dan bertemu di kejauhan"
+        ],
+        [
+          "tiang listrik berderet",
+          "tampak makin pendek di kejauhan"
+        ],
+        [
+          "pohon yang dekat",
+          "digambar lebih besar"
+        ],
+        [
+          "gunung yang jauh",
+          "digambar lebih kecil dan samar"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam gambar perspektif, {a}…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "arah pandang",
+      "benar": [
+        "Gambar perspektif meniru cara mata melihat benda.",
+        "Garis cakrawala sejajar dengan tinggi mata pengamat.",
+        "Garis-garis yang sejajar pada benda tampak menyatu di titik hilang.",
+        "Perspektif sering dipakai untuk menggambar jalan dan bangunan.",
+        "Benda di kejauhan tampak lebih samar."
+      ],
+      "salah": [
+        "Garis cakrawala selalu berada di atas kertas paling atas.",
+        "Garis sejajar pada benda harus digambar makin melebar ke kejauhan.",
+        "Gambar perspektif tidak dapat dipakai untuk menggambar bangunan.",
+        "Benda di kejauhan tampak lebih jelas dan besar.",
+        "Titik hilang selalu berada di luar garis cakrawala."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

@@ -1,0 +1,186 @@
+{
+  "judul": "ASEAN",
+  "ikon": "🤝",
+  "menit": 5,
+  "ringkasan": "ASEAN adalah perhimpunan bangsa-bangsa Asia Tenggara yang berdiri pada 8 Agustus 1967.",
+  "tujuan": [
+    "Menyebutkan negara ASEAN dan ibu kotanya",
+    "Menjelaskan sejarah berdirinya ASEAN"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Sejarah ASEAN",
+      "butir": [
+        "Berdiri 8 Agustus 1967 di Bangkok melalui Deklarasi Bangkok",
+        "Lima negara pendiri: Indonesia, Malaysia, Singapura, Thailand, Filipina",
+        "Wakil Indonesia: Adam Malik",
+        "Sekretariat ASEAN berada di Jakarta",
+        "Timor Leste menjadi anggota ke-11 pada Oktober 2025"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Negara dan ibu kota",
+      "butir": [
+        "Indonesia — Jakarta",
+        "Malaysia — Kuala Lumpur",
+        "Thailand — Bangkok",
+        "Filipina — Manila",
+        "Brunei Darussalam — Bandar Seri Begawan"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "ASEAN didirikan pada tanggal…",
+      "pilihan": [
+        "8 Agustus 1967",
+        "17 Agustus 1945",
+        "1 Juni 1945",
+        "28 Oktober 1928"
+      ],
+      "jawaban": 0,
+      "penjelasan": "ASEAN adalah perhimpunan bangsa-bangsa Asia Tenggara yang berdiri pada 8 Agustus 1967."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Indonesia",
+          "Jakarta"
+        ],
+        [
+          "Malaysia",
+          "Kuala Lumpur"
+        ],
+        [
+          "Thailand",
+          "Bangkok"
+        ],
+        [
+          "Filipina",
+          "Manila"
+        ],
+        [
+          "Brunei Darussalam",
+          "Bandar Seri Begawan"
+        ],
+        [
+          "Vietnam",
+          "Hanoi"
+        ],
+        [
+          "Laos",
+          "Vientiane"
+        ],
+        [
+          "Kamboja",
+          "Phnom Penh"
+        ],
+        [
+          "Myanmar",
+          "Naypyidaw"
+        ],
+        [
+          "Timor Leste",
+          "Dili"
+        ]
+      ],
+      "tanyaB": [
+        "Ibu kota negara {a} adalah…"
+      ],
+      "tanyaA": [
+        "{b} adalah ibu kota negara…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Indonesia",
+          "Adam Malik"
+        ],
+        [
+          "Malaysia",
+          "Tun Abdul Razak"
+        ],
+        [
+          "Singapura",
+          "S. Rajaratnam"
+        ],
+        [
+          "Thailand",
+          "Thanat Khoman"
+        ],
+        [
+          "Filipina",
+          "Narciso Ramos"
+        ]
+      ],
+      "tanyaB": [
+        "Tokoh pendiri ASEAN dari {a} adalah…"
+      ],
+      "tanyaA": [
+        "{b} adalah tokoh pendiri ASEAN dari…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "ASEAN",
+      "benar": [
+        "ASEAN berdiri pada 8 Agustus 1967.",
+        "ASEAN didirikan di Bangkok.",
+        "Sekretariat ASEAN berada di Jakarta.",
+        "Indonesia termasuk negara pendiri ASEAN.",
+        "ASEAN bekerja sama di bidang ekonomi, sosial, dan budaya."
+      ],
+      "salah": [
+        "ASEAN berdiri pada 17 Agustus 1945.",
+        "Sekretariat ASEAN berada di Tokyo.",
+        "Indonesia bukan anggota ASEAN.",
+        "ASEAN didirikan oleh negara-negara Eropa.",
+        "Jepang adalah negara pendiri ASEAN."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Indonesia",
+          "Rupiah"
+        ],
+        [
+          "Malaysia",
+          "Ringgit"
+        ],
+        [
+          "Thailand",
+          "Baht"
+        ],
+        [
+          "Filipina",
+          "Peso"
+        ],
+        [
+          "Vietnam",
+          "Dong"
+        ],
+        [
+          "Singapura",
+          "Dolar Singapura"
+        ]
+      ],
+      "tanyaB": [
+        "Mata uang negara {a} adalah…"
+      ],
+      "tanyaA": [
+        "{b} adalah mata uang negara…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

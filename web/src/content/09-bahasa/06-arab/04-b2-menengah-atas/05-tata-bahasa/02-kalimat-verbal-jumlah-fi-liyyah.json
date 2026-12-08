@@ -1,0 +1,42 @@
+{
+  "judul": "Kalimat verbal (jumlah fiʿliyyah)",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "Dalam fusha, kalimat sering diawali kata kerja.",
+  "tujuan": [
+    "Memahami: Kalimat verbal (jumlah fiʿliyyah)",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Dalam fusha, kalimat sering diawali kata kerja."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "ذهب الطالب إلى المدرسة = Murid itu pergi ke sekolah."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Kalimat yang diawali kata kerja disebut…",
+      "pilihan": [
+        "jumlah fiʿliyyah",
+        "jumlah ismiyyah",
+        "iḍāfah",
+        "naʿt"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Dalam fusha, kalimat sering diawali kata kerja.",
+      "tanpaSuara": true
+    }
+  ]
+}

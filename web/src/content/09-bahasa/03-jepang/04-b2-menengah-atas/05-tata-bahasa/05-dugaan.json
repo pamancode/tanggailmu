@@ -1,0 +1,55 @@
+{
+  "judul": "Dugaan: ～はず・～わけ・～ようだ・～らしい",
+  "ikon": "🧩",
+  "menit": 8,
+  "ringkasan": "はずだ = seharusnya (berdasarkan logika). ようだ = sepertinya (dari pengamatan send…",
+  "tujuan": [
+    "Memahami: Dugaan: ～はず・～わけ・～ようだ・～らしい",
+    "Menjawab 2 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "はずだ = seharusnya (berdasarkan logika). ようだ = sepertinya (dari pengamatan sendiri). らしい = katanya/kelihatannya (dari info orang lain). わけだ = pantas saja/jadi begitu."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "かれは もう ついた はずです。= Dia seharusnya sudah sampai.\nだれも いない ようです。= Sepertinya tidak ada orang.\nあした あめが ふる らしい。= Katanya besok hujan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Menurut berita, dia akan menikah: かれは けっこんする ___。",
+      "pilihan": [
+        "らしい (rashii)",
+        "はずだ (hazu da)",
+        "つもりだ (tsumori da)",
+        "べきだ (beki da)"
+      ],
+      "jawaban": 0,
+      "penjelasan": "はずだ = seharusnya (berdasarkan logika). ようだ = sepertinya (dari pengamatan sendiri). らしい = katanya/kelihatannya (dari info orang lain). わけだ = pantas saja/jadi begitu.",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Tiket sudah dikirim kemarin, jadi hari ini ___ sampai: きょう つく ___ です。",
+      "pilihan": [
+        "はず (hazu)",
+        "らしい (rashii)",
+        "ため (tame)",
+        "つもり (tsumori)"
+      ],
+      "jawaban": 0,
+      "penjelasan": "はずだ = seharusnya (berdasarkan logika). ようだ = sepertinya (dari pengamatan sendiri). らしい = katanya/kelihatannya (dari info orang lain). わけだ = pantas saja/jadi begitu.",
+      "tanpaSuara": true
+    }
+  ]
+}

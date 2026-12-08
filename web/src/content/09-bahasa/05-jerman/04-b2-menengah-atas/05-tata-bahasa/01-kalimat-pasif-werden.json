@@ -1,0 +1,42 @@
+{
+  "judul": "Kalimat pasif werden",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "werden + Partizip II.",
+  "tujuan": [
+    "Memahami: Kalimat pasif werden",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "werden + Partizip II."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "Das Haus wird gebaut. = Rumah itu sedang dibangun."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Das Auto ___ repariert. (sedang diperbaiki)",
+      "pilihan": [
+        "wird",
+        "ist",
+        "hat",
+        "werdet"
+      ],
+      "jawaban": 0,
+      "penjelasan": "werden + Partizip II.",
+      "tanpaSuara": true
+    }
+  ]
+}

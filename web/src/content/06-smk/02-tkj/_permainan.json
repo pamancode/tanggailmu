@@ -1,0 +1,286 @@
+{
+  "permainan": [
+    {
+      "id": "auto-hujan",
+      "jenis": "hujan",
+      "judul": "Hujan Jawaban",
+      "ikon": "🌧️",
+      "keterangan": "Tangkap jawaban yang benar sebelum jatuh!",
+      "resep": [
+        {
+          "jenis": "biner"
+        },
+        {
+          "jenis": "subnet"
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "jaringan"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Physical",
+              "lapisan 1"
+            ],
+            [
+              "Data Link",
+              "lapisan 2"
+            ],
+            [
+              "Network",
+              "lapisan 3"
+            ],
+            [
+              "Transport",
+              "lapisan 4"
+            ],
+            [
+              "Session",
+              "lapisan 5"
+            ],
+            [
+              "Presentation",
+              "lapisan 6"
+            ],
+            [
+              "Application",
+              "lapisan 7"
+            ]
+          ],
+          "tanyaB": [
+            "Lapisan OSI \"{a}\" adalah…"
+          ],
+          "tanyaA": [
+            "Nama {b} pada model OSI adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "HTTP",
+              "80"
+            ],
+            [
+              "HTTPS",
+              "443"
+            ],
+            [
+              "FTP (kontrol)",
+              "21"
+            ],
+            [
+              "SSH",
+              "22"
+            ],
+            [
+              "Telnet",
+              "23"
+            ],
+            [
+              "SMTP",
+              "25"
+            ],
+            [
+              "DNS",
+              "53"
+            ],
+            [
+              "POP3",
+              "110"
+            ],
+            [
+              "IMAP",
+              "143"
+            ],
+            [
+              "RDP",
+              "3389"
+            ]
+          ],
+          "tanyaB": [
+            "Port standar layanan {a} adalah…"
+          ],
+          "tanyaA": [
+            "Port {b} secara standar dipakai oleh…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "hub",
+              "Physical"
+            ],
+            [
+              "switch",
+              "Data Link"
+            ],
+            [
+              "router",
+              "Network"
+            ],
+            [
+              "alamat MAC",
+              "Data Link"
+            ],
+            [
+              "alamat IP",
+              "Network"
+            ],
+            [
+              "TCP dan UDP",
+              "Transport"
+            ]
+          ],
+          "tanyaB": [
+            "{a} bekerja di lapisan OSI…"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "auto-kilat-jaringan-dasar",
+      "jenis": "kilat",
+      "judul": "Kuis Kilat Jaringan Dasar",
+      "ikon": "⚡",
+      "keterangan": "60 detik · combo · rekor",
+      "resep": [
+        {
+          "jenis": "biner"
+        },
+        {
+          "jenis": "subnet"
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "jaringan"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Physical",
+              "lapisan 1"
+            ],
+            [
+              "Data Link",
+              "lapisan 2"
+            ],
+            [
+              "Network",
+              "lapisan 3"
+            ],
+            [
+              "Transport",
+              "lapisan 4"
+            ],
+            [
+              "Session",
+              "lapisan 5"
+            ],
+            [
+              "Presentation",
+              "lapisan 6"
+            ],
+            [
+              "Application",
+              "lapisan 7"
+            ]
+          ],
+          "tanyaB": [
+            "Lapisan OSI \"{a}\" adalah…"
+          ],
+          "tanyaA": [
+            "Nama {b} pada model OSI adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "HTTP",
+              "80"
+            ],
+            [
+              "HTTPS",
+              "443"
+            ],
+            [
+              "FTP (kontrol)",
+              "21"
+            ],
+            [
+              "SSH",
+              "22"
+            ],
+            [
+              "Telnet",
+              "23"
+            ],
+            [
+              "SMTP",
+              "25"
+            ],
+            [
+              "DNS",
+              "53"
+            ],
+            [
+              "POP3",
+              "110"
+            ],
+            [
+              "IMAP",
+              "143"
+            ],
+            [
+              "RDP",
+              "3389"
+            ]
+          ],
+          "tanyaB": [
+            "Port standar layanan {a} adalah…"
+          ],
+          "tanyaA": [
+            "Port {b} secara standar dipakai oleh…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "hub",
+              "Physical"
+            ],
+            [
+              "switch",
+              "Data Link"
+            ],
+            [
+              "router",
+              "Network"
+            ],
+            [
+              "alamat MAC",
+              "Data Link"
+            ],
+            [
+              "alamat IP",
+              "Network"
+            ],
+            [
+              "TCP dan UDP",
+              "Transport"
+            ]
+          ],
+          "tanyaB": [
+            "{a} bekerja di lapisan OSI…"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "judul": "Bahasa hati-hati (hedging)",
+  "ikon": "🧩",
+  "menit": 8,
+  "ringkasan": "Tulisan akademik menghindari klaim mutlak dengan kata seperti may, might, ten…",
+  "tujuan": [
+    "Memahami: Bahasa hati-hati (hedging)",
+    "Menjawab 2 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Tulisan akademik menghindari klaim mutlak dengan kata seperti may, might, tend to, appear to, it seems that, arguably."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "The results suggest that…\nThis may be due to…\nIt appears that young people tend to…"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Kalimat akademik yang paling hati-hati adalah…",
+      "pilihan": [
+        "The data suggest that sleep may improve memory.",
+        "Sleep improves memory 100%.",
+        "Everyone knows sleep improves memory.",
+        "Sleep definitely always improves memory."
+      ],
+      "jawaban": 0,
+      "penjelasan": "Tulisan akademik menghindari klaim mutlak dengan kata seperti may, might, tend to, appear to, it seems that, arguably.",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Kata yang dipakai untuk melunakkan klaim adalah…",
+      "pilihan": [
+        "arguably",
+        "obviously",
+        "undoubtedly",
+        "certainly"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Tulisan akademik menghindari klaim mutlak dengan kata seperti may, might, tend to, appear to, it seems that, arguably.",
+      "tanpaSuara": true
+    }
+  ]
+}

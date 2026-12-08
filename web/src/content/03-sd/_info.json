@@ -1,0 +1,10 @@
+{
+  "jenis": "jenjang",
+  "nama": "SD",
+  "ikon": "🎒",
+  "keterangan": "Kelas 1–6",
+  "status": "aktif",
+  "gaya": "anak",
+  "warna": "#ef4444",
+  "labelJalur": "Pilih tingkat"
+}

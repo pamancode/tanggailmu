@@ -1,0 +1,11 @@
+{
+  "jenis": "mapel",
+  "nama": "Angka Kecil",
+  "ikon": "🔢",
+  "warna": "#10b981",
+  "keterangan": "Berhitung 1 sampai 5 dengan benda",
+  "lencana": {
+    "nama": "Jago Hitung Cilik",
+    "ikon": "🔢"
+  }
+}

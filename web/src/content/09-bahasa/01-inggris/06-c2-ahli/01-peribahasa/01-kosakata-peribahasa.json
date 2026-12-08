@@ -1,0 +1,93 @@
+{
+  "judul": "Peribahasa & Ungkapan",
+  "ikon": "📜",
+  "menit": 8,
+  "ringkasan": "8 kata & frasa: ⁨the apple doesn't fall far from the tree⁩, ⁨empty vessels make the most noise⁩, ⁨no use crying over spilt milk⁩, …",
+  "tujuan": [
+    "Mengenal 8 kata & frasa bertema \"peribahasa & ungkapan\" dalam bahasa Inggris",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Inggris"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "📜 Peribahasa & Ungkapan",
+      "isi": "Di pelajaran ini ada 8 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": suku kata dipisah tanda \"-\", dan yang ditulis HURUF BESAR diucapkan lebih keras/panjang. é dibaca seperti \"enak\", e seperti \"emas\". th = ujung lidah di antara gigi. Huruf ganda (ii, uu) dibaca panjang."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "the apple doesn't fall far from the tree",
+      "baca": "dhe É-pel DA-zent fool far from dhe trii",
+      "arti": "buah jatuh tak jauh dari pohonnya",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "empty vessels make the most noise",
+      "baca": "ÉMP-ti VÉ-selz méik dhe moust noiz",
+      "arti": "tong kosong nyaring bunyinya",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "no use crying over spilt milk",
+      "baca": "nou yuuz KRAI-ing OU-ver spilt milk",
+      "arti": "nasi sudah menjadi bubur",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "to have an ulterior motive",
+      "baca": "tu hév én al-TI-ri-er MOU-tiv",
+      "arti": "ada udang di balik batu",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "still waters run deep",
+      "baca": "stil WO-terz ran diip",
+      "arti": "air tenang menghanyutkan",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "united we stand",
+      "baca": "yu-NAI-tid wii sténd",
+      "arti": "bersatu kita teguh",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "where there's a will there's a way",
+      "baca": "wér dhérz e wil dhérz e wéi",
+      "arti": "di mana ada kemauan di situ ada jalan",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "don't judge a book by its cover",
+      "baca": "dount jaj e buk bai its KA-ver",
+      "arti": "jangan menilai buku dari sampulnya",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Dengarkan pengucapan lalu tirukan keras-keras."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "c2",
+      "tema": "peribahasa",
+      "nama": "Inggris",
+      "lang": "en-US"
+    }
+  ],
+  "jumlahSoal": 8
+}

@@ -1,0 +1,114 @@
+{
+  "judul": "Sekolah & Alat Tulis",
+  "ikon": "🎒",
+  "menit": 8,
+  "ringkasan": "11 kata & frasa: ⁨le livre⁩, ⁨le stylo⁩, ⁨le crayon⁩, …",
+  "tujuan": [
+    "Mengenal 11 kata & frasa bertema \"sekolah & alat tulis\" dalam bahasa Prancis",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Prancis"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🎒 Sekolah & Alat Tulis",
+      "isi": "Di pelajaran ini ada 11 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": ang/ong/eng = bunyi sengau lewat hidung (g hampir tidak terdengar). zh = seperti \"s\" pada kata Inggris \"measure\". ü = bibir dibulatkan sambil bilang \"i\"; ö = bibir bulat sambil bilang \"e\". r diucapkan di tenggorokan, seperti berkumur pelan. é seperti \"enak\", e seperti \"emas\". Huruf terakhir kata Prancis sering tidak dibaca."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le livre",
+      "baca": "le livr",
+      "arti": "buku",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le stylo",
+      "baca": "le stilo",
+      "arti": "pena",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le crayon",
+      "baca": "le kréyong",
+      "arti": "pensil",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le sac",
+      "baca": "le sak",
+      "arti": "tas",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "l'école",
+      "baca": "lékol",
+      "arti": "sekolah",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "l'élève",
+      "baca": "lélév",
+      "arti": "murid",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la salle de classe",
+      "baca": "la sal de klas",
+      "arti": "ruang kelas",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la gomme",
+      "baca": "la gom",
+      "arti": "penghapus",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le cours",
+      "baca": "le kur",
+      "arti": "pelajaran",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "les devoirs",
+      "baca": "lé devwar",
+      "arti": "pekerjaan rumah (PR)",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le papier",
+      "baca": "le papyé",
+      "arti": "kertas",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Huruf terakhir kata Prancis sering tidak dibaca: \"petit\" dibaca \"peti\"."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "sekolah",
+      "nama": "Prancis",
+      "lang": "fr-FR"
+    }
+  ],
+  "jumlahSoal": 8
+}

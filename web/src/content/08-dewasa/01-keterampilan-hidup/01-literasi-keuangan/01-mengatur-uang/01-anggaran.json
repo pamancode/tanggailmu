@@ -1,0 +1,32 @@
+{
+  "menit": 7,
+  "latihan": [],
+  "jumlahSoal": 8,
+  "judul": "Anggaran 50/30/20 & Menabung",
+  "ikon": "📒",
+  "ringkasan": "Cara sederhana membagi penghasilan.",
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Aturan 50/30/20",
+      "butir": [
+        "50% kebutuhan pokok (makan, sewa, transport)",
+        "30% keinginan (hiburan, nongkrong)",
+        "20% tabungan & dana darurat"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "Sisihkan tabungan di awal bulan begitu gajian, bukan dari sisa di akhir bulan."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "anggaran"
+    }
+  ],
+  "tujuan": [
+    "Membagi penghasilan dengan aturan 50/30/20",
+    "Menghitung bunga dan target tabungan"
+  ]
+}

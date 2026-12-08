@@ -1,0 +1,11 @@
+{
+  "jenis": "mapel",
+  "nama": "Akuntansi Dasar",
+  "ikon": "🧾",
+  "warna": "#f59e0b",
+  "keterangan": "Persamaan dasar, debit-kredit, BEP",
+  "lencana": {
+    "nama": "Akuntan Muda",
+    "ikon": "🧾"
+  }
+}

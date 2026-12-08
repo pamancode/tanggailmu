@@ -1,0 +1,171 @@
+{
+  "judul": "Bangun Ruang",
+  "ikon": "🧊",
+  "menit": 5,
+  "ringkasan": "Mengenal kubus, balok, tabung, dan bola.",
+  "tujuan": [
+    "Menyebutkan nama bangun ruang",
+    "Mencocokkan bangun ruang dengan benda"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Bangun ruang",
+      "butir": [
+        "🎲 Kubus: seperti dadu",
+        "📦 Balok: seperti kardus atau lemari",
+        "🥫 Tabung: seperti kaleng susu",
+        "⚽ Bola: seperti bola sepak"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "Bangun ruang bisa dipegang dan punya isi, berbeda dengan gambar bangun datar."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Dadu berbentuk…",
+      "pilihan": [
+        "kubus",
+        "tabung",
+        "bola",
+        "balok"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Mengenal kubus, balok, tabung, dan bola."
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Kaleng susu berbentuk…",
+      "pilihan": [
+        "tabung",
+        "kubus",
+        "bola",
+        "segitiga"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Mengenal kubus, balok, tabung, dan bola."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "dadu",
+          "kubus"
+        ],
+        [
+          "kotak kubus rubik",
+          "kubus"
+        ],
+        [
+          "kardus",
+          "balok"
+        ],
+        [
+          "lemari",
+          "balok"
+        ],
+        [
+          "batu bata",
+          "balok"
+        ],
+        [
+          "kotak pensil",
+          "balok"
+        ],
+        [
+          "kaleng susu",
+          "tabung"
+        ],
+        [
+          "pipa paralon",
+          "tabung"
+        ],
+        [
+          "drum",
+          "tabung"
+        ],
+        [
+          "bola sepak",
+          "bola"
+        ],
+        [
+          "kelereng",
+          "bola"
+        ],
+        [
+          "jeruk",
+          "bola"
+        ]
+      ],
+      "tanyaB": [
+        "Bentuk {a} seperti bangun…",
+        "{a} berbentuk…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "bangun ruang",
+      "benar": [
+        "Dadu berbentuk kubus.",
+        "Kardus berbentuk balok.",
+        "Kaleng susu berbentuk tabung.",
+        "Bola sepak berbentuk bola.",
+        "Bangun ruang bisa dipegang.",
+        "Kubus punya 6 sisi sama besar.",
+        "Bola tidak punya sudut.",
+        "Tabung bisa menggelinding."
+      ],
+      "salah": [
+        "Dadu berbentuk tabung.",
+        "Kaleng susu berbentuk kubus.",
+        "Bola punya banyak sudut tajam.",
+        "Lemari berbentuk bola.",
+        "Kubus punya 3 sisi.",
+        "Kelereng berbentuk balok.",
+        "Bangun ruang tidak bisa dipegang.",
+        "Batu bata berbentuk bola."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "kubus",
+          "semua sisinya persegi sama besar"
+        ],
+        [
+          "balok",
+          "sisinya persegi panjang"
+        ],
+        [
+          "tabung",
+          "alas dan tutupnya lingkaran"
+        ],
+        [
+          "bola",
+          "bulat tanpa sudut"
+        ],
+        [
+          "kerucut",
+          "alasnya lingkaran dan ujungnya runcing"
+        ],
+        [
+          "limas",
+          "alasnya segi empat dan ujungnya runcing"
+        ]
+      ],
+      "tanyaB": [
+        "Ciri bangun {a} adalah…"
+      ],
+      "tanyaA": [
+        "Bangun yang {b} adalah…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

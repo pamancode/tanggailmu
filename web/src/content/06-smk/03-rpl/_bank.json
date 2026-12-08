@@ -1,0 +1,164 @@
+{
+  "fakta": [
+    {
+      "kelompok": "pemrograman",
+      "tanya": "Tipe data untuk nilai benar/salah adalah…",
+      "jawab": "Boolean",
+      "salah": [
+        "Integer",
+        "String",
+        "Float"
+      ]
+    },
+    {
+      "kelompok": "pemrograman",
+      "tanya": "Tipe data untuk teks adalah…",
+      "jawab": "String",
+      "salah": [
+        "Boolean",
+        "Integer",
+        "Char array saja"
+      ]
+    },
+    {
+      "kelompok": "pemrograman",
+      "tanya": "Struktur perulangan ditandai kata kunci…",
+      "jawab": "for / while",
+      "salah": [
+        "if / else",
+        "switch",
+        "return"
+      ]
+    },
+    {
+      "kelompok": "pemrograman",
+      "tanya": "Struktur percabangan ditandai kata kunci…",
+      "jawab": "if / else",
+      "salah": [
+        "for",
+        "while",
+        "import"
+      ]
+    },
+    {
+      "kelompok": "pemrograman",
+      "tanya": "Hasil dari 7 % 3 (modulus) adalah…",
+      "jawab": "1",
+      "salah": [
+        "2",
+        "0",
+        "3"
+      ]
+    },
+    {
+      "kelompok": "pemrograman",
+      "tanya": "Indeks elemen pertama array di kebanyakan bahasa adalah…",
+      "jawab": "0",
+      "salah": [
+        "1",
+        "−1",
+        "Tergantung panjangnya"
+      ]
+    },
+    {
+      "kelompok": "pemrograman",
+      "tanya": "Bahasa untuk menyusun struktur halaman web adalah…",
+      "jawab": "HTML",
+      "salah": [
+        "CSS",
+        "SQL",
+        "Python"
+      ]
+    },
+    {
+      "kelompok": "pemrograman",
+      "tanya": "Bahasa untuk mengatur tampilan halaman web adalah…",
+      "jawab": "CSS",
+      "salah": [
+        "HTML",
+        "SQL",
+        "Bash"
+      ]
+    },
+    {
+      "kelompok": "pemrograman",
+      "tanya": "Perintah SQL untuk mengambil data adalah…",
+      "jawab": "SELECT",
+      "salah": [
+        "INSERT",
+        "DELETE",
+        "DROP"
+      ]
+    },
+    {
+      "kelompok": "pemrograman",
+      "tanya": "Perintah SQL untuk menambah data adalah…",
+      "jawab": "INSERT",
+      "salah": [
+        "SELECT",
+        "UPDATE",
+        "ALTER"
+      ]
+    },
+    {
+      "kelompok": "pemrograman",
+      "tanya": "Kunci unik setiap baris tabel disebut…",
+      "jawab": "Primary key",
+      "salah": [
+        "Foreign key",
+        "Index biasa",
+        "View"
+      ]
+    },
+    {
+      "kelompok": "pemrograman",
+      "tanya": "Git dipakai untuk…",
+      "jawab": "Mengelola versi kode",
+      "salah": [
+        "Menggambar desain",
+        "Mengedit video",
+        "Membuat basis data"
+      ]
+    },
+    {
+      "kelompok": "pemrograman",
+      "tanya": "Perintah Git untuk menyimpan perubahan ke riwayat adalah…",
+      "jawab": "git commit",
+      "salah": [
+        "git clone",
+        "git status",
+        "git init"
+      ]
+    },
+    {
+      "kelompok": "pemrograman",
+      "tanya": "Konsep OOP yang menyembunyikan detail data disebut…",
+      "jawab": "Enkapsulasi",
+      "salah": [
+        "Pewarisan",
+        "Polimorfisme",
+        "Rekursi"
+      ]
+    },
+    {
+      "kelompok": "pemrograman",
+      "tanya": "Fungsi yang memanggil dirinya sendiri disebut…",
+      "jawab": "Rekursif",
+      "salah": [
+        "Iteratif",
+        "Anonim",
+        "Konstruktor"
+      ]
+    },
+    {
+      "kelompok": "pemrograman",
+      "tanya": "Kesalahan logika program disebut…",
+      "jawab": "Bug",
+      "salah": [
+        "Fitur",
+        "Patch",
+        "Commit"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "judul": "Hobi & Waktu Luang",
+  "ikon": "⚽",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨음악⁩, ⁨운동⁩, ⁨노래하다⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"hobi & waktu luang\" dalam bahasa Korea",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Korea"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "⚽ Hobi & Waktu Luang",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "음악",
+      "baca": "eumak",
+      "arti": "musik",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "운동",
+      "baca": "undong",
+      "arti": "olahraga",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "노래하다",
+      "baca": "noraehada",
+      "arti": "menyanyi",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "춤추다",
+      "baca": "chumchuda",
+      "arti": "menari",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "수영하다",
+      "baca": "suyeonghada",
+      "arti": "berenang",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "요리하다",
+      "baca": "yorihada",
+      "arti": "memasak",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "영화",
+      "baca": "yeonghwa",
+      "arti": "film",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "그리다",
+      "baca": "geurida",
+      "arti": "menggambar",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "축구",
+      "baca": "chukgu",
+      "arti": "sepak bola",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "놀다",
+      "baca": "nolda",
+      "arti": "bermain",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Akhiran -요 membuat kalimat sopan."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a2",
+      "tema": "hobi",
+      "nama": "Korea",
+      "lang": "ko-KR"
+    }
+  ],
+  "jumlahSoal": 8
+}

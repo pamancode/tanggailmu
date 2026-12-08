@@ -1,0 +1,90 @@
+{
+  "judul": "Indonesia Negara Kepulauan",
+  "ikon": "🏝️",
+  "menit": 5,
+  "ringkasan": "Indonesia adalah negara kepulauan terbesar dengan batas darat dan laut dengan negara tetangga.",
+  "tujuan": [
+    "Menyebutkan negara yang berbatasan darat dengan Indonesia",
+    "Menjelaskan sikap menjaga keutuhan NKRI"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Batas darat Indonesia",
+      "butir": [
+        "Malaysia: di Pulau Kalimantan",
+        "Papua Nugini: di Pulau Papua",
+        "Timor Leste: di Pulau Timor"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Fakta wilayah",
+      "butir": [
+        "Indonesia terletak di antara dua benua: Asia dan Australia",
+        "Di antara dua samudra: Hindia dan Pasifik",
+        "Dilalui garis khatulistiwa sehingga beriklim tropis"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Indonesia berbatasan darat dengan Papua Nugini di Pulau…",
+      "pilihan": [
+        "Papua",
+        "Kalimantan",
+        "Timor",
+        "Sumatra"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Indonesia adalah negara kepulauan terbesar dengan batas darat dan laut dengan negara tetangga."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Malaysia",
+          "Pulau Kalimantan"
+        ],
+        [
+          "Papua Nugini",
+          "Pulau Papua"
+        ],
+        [
+          "Timor Leste",
+          "Pulau Timor"
+        ]
+      ],
+      "tanyaB": [
+        "Indonesia berbatasan darat dengan {a} di…"
+      ],
+      "tanyaA": [
+        "Di {b}, Indonesia berbatasan darat dengan…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "wilayah Indonesia",
+      "benar": [
+        "Indonesia terletak di antara Benua Asia dan Benua Australia.",
+        "Indonesia terletak di antara Samudra Hindia dan Samudra Pasifik.",
+        "Indonesia dilalui garis khatulistiwa.",
+        "Indonesia beriklim tropis.",
+        "Indonesia adalah negara kepulauan.",
+        "Indonesia memiliki dua musim: kemarau dan hujan."
+      ],
+      "salah": [
+        "Indonesia terletak di antara Benua Eropa dan Benua Afrika.",
+        "Indonesia memiliki empat musim.",
+        "Indonesia tidak dilalui garis khatulistiwa.",
+        "Indonesia hanya terdiri atas satu pulau.",
+        "Indonesia terletak di antara Samudra Atlantik dan Samudra Arktik.",
+        "Indonesia tidak berbatasan darat dengan negara mana pun."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

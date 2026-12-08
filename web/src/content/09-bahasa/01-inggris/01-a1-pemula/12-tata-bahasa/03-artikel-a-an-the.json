@@ -1,0 +1,68 @@
+{
+  "judul": "Artikel a, an, the",
+  "ikon": "🧩",
+  "menit": 9,
+  "ringkasan": "a dipakai sebelum bunyi konsonan, an sebelum bunyi vokal, the untuk benda yan…",
+  "tujuan": [
+    "Memahami: Artikel a, an, the",
+    "Menjawab 3 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "a dipakai sebelum bunyi konsonan, an sebelum bunyi vokal, the untuk benda yang sudah jelas/disebut sebelumnya."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "a cat, a book, an apple, an hour\nI have a dog. The dog is black."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Yang dilihat bunyinya, bukan hurufnya: \"an hour\" (h tidak dibaca), \"a university\" (dibaca \"yu\")."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "She is ___ engineer.",
+      "pilihan": [
+        "an",
+        "a",
+        "the",
+        "(tanpa artikel)"
+      ],
+      "jawaban": 0,
+      "penjelasan": "a dipakai sebelum bunyi konsonan, an sebelum bunyi vokal, the untuk benda yang sudah jelas/disebut sebelumnya.",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "I saw a bird. ___ bird was blue.",
+      "pilihan": [
+        "The",
+        "A",
+        "An",
+        "Some"
+      ],
+      "jawaban": 0,
+      "penjelasan": "a dipakai sebelum bunyi konsonan, an sebelum bunyi vokal, the untuk benda yang sudah jelas/disebut sebelumnya.",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "He has ___ umbrella.",
+      "pilihan": [
+        "an",
+        "a",
+        "two",
+        "many"
+      ],
+      "jawaban": 0,
+      "penjelasan": "a dipakai sebelum bunyi konsonan, an sebelum bunyi vokal, the untuk benda yang sudah jelas/disebut sebelumnya.",
+      "tanpaSuara": true
+    }
+  ]
+}

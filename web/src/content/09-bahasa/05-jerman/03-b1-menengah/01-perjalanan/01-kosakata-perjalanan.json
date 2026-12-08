@@ -1,0 +1,107 @@
+{
+  "judul": "Perjalanan",
+  "ikon": "✈️",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨der Flughafen⁩, ⁨die Fahrkarte⁩, ⁨das Hotel⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"perjalanan\" dalam bahasa Jerman",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jerman"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "✈️ Perjalanan",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": é dibaca seperti \"enak\", e seperti \"emas\". kh = h kasar dari tenggorokan (seperti \"akhir\"). sy = \"sy\" seperti \"syarat\". ü = bibir dibulatkan seperti mau bilang \"u\" tetapi lidah bilang \"i\"; ö = bibir bulat sambil bilang \"e\". Huruf ganda (aa, ii, éé) dibaca panjang. r di akhir kata hampir tidak terdengar."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "der Flughafen",
+      "baca": "dér flughafen",
+      "arti": "bandara",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "die Fahrkarte",
+      "baca": "dii faarkarte",
+      "arti": "tiket (kereta/bus)",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "das Hotel",
+      "baca": "das hotél",
+      "arti": "hotel",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "der Reisepass",
+      "baca": "dér raizepas",
+      "arti": "paspor",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "die Reservierung",
+      "baca": "dii rézerviirung",
+      "arti": "reservasi",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "das Gepäck",
+      "baca": "das gepék",
+      "arti": "bagasi",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "verspätet",
+      "baca": "fersypéétet",
+      "arti": "terlambat",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "die Reise",
+      "baca": "dii raize",
+      "arti": "perjalanan",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "die Landkarte",
+      "baca": "dii landkarte",
+      "arti": "peta",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "der Urlaub",
+      "baca": "dér urlaup",
+      "arti": "liburan",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Setiap kata benda punya artikel: der (maskulin), die (feminin), das (netral). Hafalkan bersama katanya."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "b1",
+      "tema": "perjalanan",
+      "nama": "Jerman",
+      "lang": "de-DE"
+    }
+  ],
+  "jumlahSoal": 8
+}

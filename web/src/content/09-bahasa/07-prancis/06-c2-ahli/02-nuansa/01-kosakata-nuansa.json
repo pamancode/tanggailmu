@@ -1,0 +1,93 @@
+{
+  "judul": "Nuansa & Gaya",
+  "ikon": "🎭",
+  "menit": 8,
+  "ringkasan": "8 kata & frasa: ⁨la joie de vivre⁩, ⁨le déjà-vu⁩, ⁨le savoir-faire⁩, …",
+  "tujuan": [
+    "Mengenal 8 kata & frasa bertema \"nuansa & gaya\" dalam bahasa Prancis",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Prancis"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🎭 Nuansa & Gaya",
+      "isi": "Di pelajaran ini ada 8 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": ang/ong/eng = bunyi sengau lewat hidung (g hampir tidak terdengar). zh = seperti \"s\" pada kata Inggris \"measure\". ü = bibir dibulatkan sambil bilang \"i\"; ö = bibir bulat sambil bilang \"e\". r diucapkan di tenggorokan, seperti berkumur pelan. é seperti \"enak\", e seperti \"emas\". Huruf terakhir kata Prancis sering tidak dibaca."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la joie de vivre",
+      "baca": "la zhwa de vivr",
+      "arti": "kenikmatan hidup",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le déjà-vu",
+      "baca": "le dézha vü",
+      "arti": "rasa pernah mengalami",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le savoir-faire",
+      "baca": "le savwar fér",
+      "arti": "pandai berperilaku dalam situasi sosial",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le bon mot",
+      "baca": "le bong mo",
+      "arti": "ucapan cerdas",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "l'ironie",
+      "baca": "lironi",
+      "arti": "ironi",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la métaphore",
+      "baca": "la métafor",
+      "arti": "bahasa kiasan",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "l'euphémisme",
+      "baca": "löfémism",
+      "arti": "gaya bahasa halus",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "l'éloquence",
+      "baca": "lélokangs",
+      "arti": "kefasihan",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Kata benda punya jenis: le (maskulin), la (feminin)."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "c2",
+      "tema": "nuansa",
+      "nama": "Prancis",
+      "lang": "fr-FR"
+    }
+  ],
+  "jumlahSoal": 8
+}

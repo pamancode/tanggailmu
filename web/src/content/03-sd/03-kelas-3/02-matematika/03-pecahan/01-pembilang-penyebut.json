@@ -1,0 +1,150 @@
+{
+  "judul": "Pembilang dan Penyebut",
+  "ikon": "🍰",
+  "menit": 6,
+  "ringkasan": "Pada pecahan ¾, angka 3 adalah pembilang dan 4 adalah penyebut.",
+  "tujuan": [
+    "Menyebutkan pembilang dan penyebut",
+    "Membandingkan pecahan berpenyebut sama"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Bagian pecahan",
+      "isi": "Penyebut (angka bawah) = banyak bagian sama besar. Pembilang (angka atas) = banyak bagian yang diambil."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "Kue dipotong 8 sama besar, dimakan 3 → 3/8\nPembilang 3, penyebut 8"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Jika penyebutnya sama, pecahan dengan pembilang lebih besar nilainya lebih besar: 5/8 > 3/8."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Pada pecahan 5/6, penyebutnya adalah…",
+      "pilihan": [
+        "6",
+        "5",
+        "11",
+        "1"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Pada pecahan ¾, angka 3 adalah pembilang dan 4 adalah penyebut."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "2/5",
+          "pembilang 2, penyebut 5"
+        ],
+        [
+          "3/4",
+          "pembilang 3, penyebut 4"
+        ],
+        [
+          "1/8",
+          "pembilang 1, penyebut 8"
+        ],
+        [
+          "5/6",
+          "pembilang 5, penyebut 6"
+        ],
+        [
+          "4/7",
+          "pembilang 4, penyebut 7"
+        ],
+        [
+          "7/10",
+          "pembilang 7, penyebut 10"
+        ],
+        [
+          "2/3",
+          "pembilang 2, penyebut 3"
+        ]
+      ],
+      "tanyaB": [
+        "Pecahan {a} memiliki…"
+      ],
+      "tanyaA": [
+        "Pecahan yang memiliki {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "3/5 atau 1/5",
+          "3/5"
+        ],
+        [
+          "2/7 atau 6/7",
+          "6/7"
+        ],
+        [
+          "4/9 atau 7/9",
+          "7/9"
+        ],
+        [
+          "5/8 atau 3/8",
+          "5/8"
+        ],
+        [
+          "1/4 atau 3/4",
+          "3/4"
+        ],
+        [
+          "9/10 atau 4/10",
+          "9/10"
+        ],
+        [
+          "2/6 atau 5/6",
+          "5/6"
+        ]
+      ],
+      "tanyaB": [
+        "Pecahan yang lebih besar: {a}?"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Pizza dipotong 8 sama besar, dimakan 3.",
+          "3/8"
+        ],
+        [
+          "Kue dipotong 4 sama besar, dimakan 1.",
+          "1/4"
+        ],
+        [
+          "Roti dipotong 6 sama besar, dimakan 5.",
+          "5/6"
+        ],
+        [
+          "Semangka dipotong 10 sama besar, dimakan 7.",
+          "7/10"
+        ],
+        [
+          "Martabak dipotong 5 sama besar, dimakan 2.",
+          "2/5"
+        ],
+        [
+          "Cokelat dipotong 3 sama besar, dimakan 2.",
+          "2/3"
+        ]
+      ],
+      "tanyaB": [
+        "{a} Bagian yang dimakan adalah…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

@@ -1,0 +1,55 @@
+{
+  "judul": "Kata sifat い dan な",
+  "ikon": "🧩",
+  "menit": 8,
+  "ringkasan": "Kata sifat Jepang ada dua: berakhiran い (おおきい ōkii = besar) dan jenis な (しずか …",
+  "tujuan": [
+    "Memahami: Kata sifat い dan な",
+    "Menjawab 2 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Kata sifat Jepang ada dua: berakhiran い (おおきい ōkii = besar) dan jenis な (しずか shizuka = tenang). Sebelum kata benda: おおきい いえ, しずかな へや."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "たかい やま (takai yama) = gunung tinggi\nきれいな はな (kirei na hana) = bunga cantik"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Hati-hati: きれい (cantik) dan ゆうめい (terkenal) berakhiran \"i\" tetapi termasuk jenis な."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Kota yang ramai\" (にぎやか = ramai, jenis な) adalah…",
+      "pilihan": [
+        "にぎやかな まち",
+        "にぎやかい まち",
+        "にぎやか まち",
+        "にぎやかの まち"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Kata sifat Jepang ada dua: berakhiran い (おおきい ōkii = besar) dan jenis な (しずか shizuka = tenang). Sebelum kata benda: おおきい いえ, しずかな へや.",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Buku baru\" (あたらしい = baru) adalah…",
+      "pilihan": [
+        "あたらしい ほん",
+        "あたらしいな ほん",
+        "あたらしな ほん",
+        "あたらしの ほん"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Kata sifat Jepang ada dua: berakhiran い (おおきい ōkii = besar) dan jenis な (しずか shizuka = tenang). Sebelum kata benda: おおきい いえ, しずかな へや.",
+      "tanpaSuara": true
+    }
+  ]
+}

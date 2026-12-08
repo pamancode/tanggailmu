@@ -1,0 +1,138 @@
+{
+  "judul": "Panjang-Pendek dan Berat-Ringan",
+  "ikon": "📏",
+  "menit": 6,
+  "ringkasan": "Membandingkan panjang dan berat benda; mengukur dengan jengkal.",
+  "tujuan": [
+    "Membandingkan panjang dan berat dua benda",
+    "Mengukur memakai satuan tidak baku (jengkal, langkah)"
+  ],
+  "langkah": [
+    {
+      "jenis": "contoh",
+      "judul": "Panjang",
+      "isi": "✏️ Pensil lebih pendek daripada 📏 penggaris."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Berat",
+      "isi": "🐘 Gajah lebih berat daripada 🐁 tikus."
+    },
+    {
+      "jenis": "teks",
+      "judul": "Mengukur",
+      "isi": "Kita bisa mengukur panjang meja dengan jengkal tangan, atau panjang kelas dengan langkah kaki."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Mana yang lebih berat?",
+      "pilihan": [
+        "sapi",
+        "ayam",
+        "kucing",
+        "burung"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Membandingkan panjang dan berat benda; mengukur dengan jengkal."
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Alat yang bisa dipakai mengukur panjang meja adalah…",
+      "pilihan": [
+        "jengkal tangan",
+        "gelas",
+        "jam",
+        "timbangan"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Membandingkan panjang dan berat benda; mengukur dengan jengkal."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "gajah atau semut",
+          "gajah"
+        ],
+        [
+          "sapi atau ayam",
+          "sapi"
+        ],
+        [
+          "kerbau atau kucing",
+          "kerbau"
+        ],
+        [
+          "meja atau pensil",
+          "meja"
+        ],
+        [
+          "karung beras atau bulu ayam",
+          "karung beras"
+        ],
+        [
+          "batu besar atau kertas",
+          "batu besar"
+        ]
+      ],
+      "tanyaB": [
+        "Mana yang lebih berat: {a}?"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "jerapah atau kelinci",
+          "jerapah"
+        ],
+        [
+          "penggaris atau penghapus",
+          "penggaris"
+        ],
+        [
+          "tiang listrik atau pensil",
+          "tiang listrik"
+        ],
+        [
+          "ular atau cacing kecil",
+          "ular"
+        ],
+        [
+          "kereta atau sepeda",
+          "kereta"
+        ],
+        [
+          "pohon kelapa atau rumput",
+          "pohon kelapa"
+        ]
+      ],
+      "tanyaB": [
+        "Mana yang lebih panjang/tinggi: {a}?"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "mengukur",
+      "benar": [
+        "Jengkal tangan bisa untuk mengukur meja.",
+        "Langkah kaki bisa untuk mengukur kelas.",
+        "Timbangan untuk mengukur berat.",
+        "Gajah lebih berat dari kucing.",
+        "Penggaris untuk mengukur panjang."
+      ],
+      "salah": [
+        "Jam untuk mengukur berat.",
+        "Gelas untuk mengukur panjang meja.",
+        "Semut lebih berat dari gajah.",
+        "Timbangan untuk mengukur waktu.",
+        "Pensil lebih panjang dari tiang listrik."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

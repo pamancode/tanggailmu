@@ -1,0 +1,80 @@
+{
+  "judul": "Keliling dan Luas Persegi dan Persegi Panjang",
+  "ikon": "⬛",
+  "menit": 6,
+  "ringkasan": "Keliling = jumlah panjang sisi; luas = banyak persegi satuan yang menutupi bangun.",
+  "tujuan": [
+    "Menghitung keliling persegi dan persegi panjang",
+    "Menghitung luas persegi dan persegi panjang"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Rumus persegi (sisi s)",
+      "butir": [
+        "Keliling = 4 × s",
+        "Luas = s × s"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Rumus persegi panjang (panjang p, lebar l)",
+      "butir": [
+        "Keliling = 2 × (p + l)",
+        "Luas = p × l"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "Satuan luas memakai pangkat dua: cm², m²."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Persegi panjang dengan panjang 8 cm dan lebar 5 cm. Luasnya…",
+      "pilihan": [
+        "40 cm²",
+        "26 cm²",
+        "13 cm²",
+        "80 cm²"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Keliling = jumlah panjang sisi; luas = banyak persegi satuan yang menutupi bangun."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "keliling-luas",
+      "maks": 15
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "keliling persegi",
+          "4 × sisi"
+        ],
+        [
+          "luas persegi",
+          "sisi × sisi"
+        ],
+        [
+          "keliling persegi panjang",
+          "2 × (panjang + lebar)"
+        ],
+        [
+          "luas persegi panjang",
+          "panjang × lebar"
+        ]
+      ],
+      "tanyaB": [
+        "Rumus {a} adalah…"
+      ],
+      "tanyaA": [
+        "Rumus \"{b}\" dipakai untuk menghitung…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

@@ -1,0 +1,55 @@
+{
+  "judul": "Present Continuous vs Simple Present",
+  "ikon": "🧩",
+  "menit": 8,
+  "ringkasan": "Simple present untuk kebiasaan/fakta; present continuous untuk yang sedang te…",
+  "tujuan": [
+    "Memahami: Present Continuous vs Simple Present",
+    "Menjawab 2 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Simple present untuk kebiasaan/fakta; present continuous untuk yang sedang terjadi sekarang."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "I usually walk to school. (kebiasaan)\nToday I am taking the bus. (sekarang)"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Kata kunci: always, usually, every day → simple present. now, right now, Look!, Listen! → continuous."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Every Sunday, my father ___ the car.",
+      "pilihan": [
+        "washes",
+        "is washing",
+        "wash",
+        "washing"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Simple present untuk kebiasaan/fakta; present continuous untuk yang sedang terjadi sekarang.",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Shh! The teacher ___.",
+      "pilihan": [
+        "is talking",
+        "talks",
+        "talk",
+        "talked"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Simple present untuk kebiasaan/fakta; present continuous untuk yang sedang terjadi sekarang.",
+      "tanpaSuara": true
+    }
+  ]
+}

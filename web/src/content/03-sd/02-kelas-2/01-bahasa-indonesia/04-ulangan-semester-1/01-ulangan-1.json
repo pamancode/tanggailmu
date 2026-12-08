@@ -1,0 +1,552 @@
+{
+  "judul": "Penilaian Akhir Semester 1",
+  "ikon": "📝",
+  "menit": 5,
+  "ringkasan": "Soal campuran dari semua bab Bahasa Indonesia semester 1. Kerjakan dengan tenang ya!",
+  "tujuan": [
+    "Mengerjakan soal campuran Bahasa Indonesia semester 1",
+    "Mengetahui bab mana yang perlu diulang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Siap ulangan?",
+      "isi": "Ulangan ini berisi soal dari semua bab Bahasa Indonesia semester 1: Membaca Lancar, Kaya Kosakata, Kalimat Sederhana."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Baca soal pelan-pelan. Kalau ragu, buka lagi bab yang berhubungan, lalu coba ulangi ulangan ini."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "bahasa-indonesia-s1"
+    },
+    {
+      "jenis": "baca-kalimat"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          ".",
+          "nada turun di akhir kalimat"
+        ],
+        [
+          "?",
+          "nada naik di akhir kalimat"
+        ],
+        [
+          "!",
+          "nada tinggi dan tegas"
+        ],
+        [
+          ",",
+          "berhenti sebentar lalu lanjut"
+        ]
+      ],
+      "tanyaB": [
+        "Saat membaca, tanda \"{a}\" berarti…"
+      ],
+      "tanyaA": [
+        "Tanda baca yang berarti {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "membaca nyaring",
+      "benar": [
+        "Membaca nyaring berarti membaca dengan suara keras dan jelas.",
+        "Kalimat tanya dibaca dengan nada naik.",
+        "Duduk tegak saat membaca itu baik.",
+        "Jarak mata dan buku sekitar 30 cm.",
+        "Lafal harus jelas agar pendengar paham."
+      ],
+      "salah": [
+        "Membaca nyaring dilakukan dengan berbisik.",
+        "Kalimat tanya dibaca dengan nada turun.",
+        "Membaca sambil berbaring di tempat gelap itu baik.",
+        "Tanda koma tidak perlu diperhatikan.",
+        "Buku sebaiknya ditempelkan ke mata."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "meja",
+          "kata benda"
+        ],
+        [
+          "buku",
+          "kata benda"
+        ],
+        [
+          "sepeda",
+          "kata benda"
+        ],
+        [
+          "pohon",
+          "kata benda"
+        ],
+        [
+          "sendok",
+          "kata benda"
+        ],
+        [
+          "jendela",
+          "kata benda"
+        ],
+        [
+          "bola",
+          "kata benda"
+        ],
+        [
+          "makan",
+          "kata kerja"
+        ],
+        [
+          "berlari",
+          "kata kerja"
+        ],
+        [
+          "menulis",
+          "kata kerja"
+        ],
+        [
+          "membaca",
+          "kata kerja"
+        ],
+        [
+          "menyapu",
+          "kata kerja"
+        ],
+        [
+          "bernyanyi",
+          "kata kerja"
+        ],
+        [
+          "melompat",
+          "kata kerja"
+        ],
+        [
+          "merah",
+          "kata sifat"
+        ],
+        [
+          "tinggi",
+          "kata sifat"
+        ],
+        [
+          "manis",
+          "kata sifat"
+        ],
+        [
+          "rajin",
+          "kata sifat"
+        ],
+        [
+          "bersih",
+          "kata sifat"
+        ],
+        [
+          "dingin",
+          "kata sifat"
+        ]
+      ],
+      "tanyaB": [
+        "Kata \"{a}\" termasuk…",
+        "Jenis kata \"{a}\" adalah…"
+      ],
+      "tanyaA": [
+        "Contoh {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "pandai",
+          "pintar"
+        ],
+        [
+          "senang",
+          "gembira"
+        ],
+        [
+          "indah",
+          "cantik"
+        ],
+        [
+          "sulit",
+          "sukar"
+        ],
+        [
+          "cepat",
+          "lekas"
+        ],
+        [
+          "sedih",
+          "duka"
+        ],
+        [
+          "melihat",
+          "memandang"
+        ],
+        [
+          "berbicara",
+          "berkata"
+        ],
+        [
+          "bohong",
+          "dusta"
+        ],
+        [
+          "awal",
+          "mula"
+        ],
+        [
+          "hadiah",
+          "kado"
+        ],
+        [
+          "baju",
+          "pakaian"
+        ],
+        [
+          "rumah",
+          "tempat tinggal"
+        ],
+        [
+          "murid",
+          "siswa"
+        ],
+        [
+          "ibu",
+          "bunda"
+        ],
+        [
+          "ayah",
+          "bapak"
+        ]
+      ],
+      "tanyaB": [
+        "Persamaan kata \"{a}\" adalah…",
+        "Kata yang artinya sama dengan \"{a}\" adalah…"
+      ],
+      "tanyaA": [
+        "Persamaan kata \"{b}\" adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "besar",
+          "kecil"
+        ],
+        [
+          "tinggi",
+          "pendek"
+        ],
+        [
+          "panas",
+          "dingin"
+        ],
+        [
+          "siang",
+          "malam"
+        ],
+        [
+          "naik",
+          "turun"
+        ],
+        [
+          "masuk",
+          "keluar"
+        ],
+        [
+          "buka",
+          "tutup"
+        ],
+        [
+          "senang",
+          "sedih"
+        ],
+        [
+          "cepat",
+          "lambat"
+        ],
+        [
+          "tebal",
+          "tipis"
+        ],
+        [
+          "berat",
+          "ringan"
+        ],
+        [
+          "kaya",
+          "miskin"
+        ],
+        [
+          "atas",
+          "bawah"
+        ],
+        [
+          "datang",
+          "pergi"
+        ],
+        [
+          "bersih",
+          "kotor"
+        ],
+        [
+          "basah",
+          "kering"
+        ],
+        [
+          "terang",
+          "gelap"
+        ]
+      ],
+      "tanyaB": [
+        "Lawan kata \"{a}\" adalah…",
+        "Antonim dari \"{a}\" adalah…"
+      ],
+      "tanyaA": [
+        "Lawan kata \"{b}\" adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Ibu memasak sayur.",
+          "Ibu"
+        ],
+        [
+          "Adik minum susu.",
+          "Adik"
+        ],
+        [
+          "Ayah membaca koran.",
+          "Ayah"
+        ],
+        [
+          "Rina menyiram bunga.",
+          "Rina"
+        ],
+        [
+          "Kakak menulis surat.",
+          "Kakak"
+        ],
+        [
+          "Pak tani menanam padi.",
+          "Pak tani"
+        ],
+        [
+          "Kucing mengejar tikus.",
+          "Kucing"
+        ],
+        [
+          "Budi menendang bola.",
+          "Budi"
+        ],
+        [
+          "Nenek menjahit baju.",
+          "Nenek"
+        ],
+        [
+          "Guru menulis soal.",
+          "Guru"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam kalimat \"{a}\", siapa pelakunya?"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Ibu memasak sayur.",
+          "memasak"
+        ],
+        [
+          "Adik minum susu.",
+          "minum"
+        ],
+        [
+          "Ayah membaca koran.",
+          "membaca"
+        ],
+        [
+          "Rina menyiram bunga.",
+          "menyiram"
+        ],
+        [
+          "Kakak menulis surat.",
+          "menulis"
+        ],
+        [
+          "Pak tani menanam padi.",
+          "menanam"
+        ],
+        [
+          "Kucing mengejar tikus.",
+          "mengejar"
+        ],
+        [
+          "Budi menendang bola.",
+          "menendang"
+        ],
+        [
+          "Nenek menjahit baju.",
+          "menjahit"
+        ],
+        [
+          "Guru menulis soal.",
+          "menulis"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam kalimat \"{a}\", apa kegiatannya?"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Ibu memasak sayur.",
+          "sayur"
+        ],
+        [
+          "Adik minum susu.",
+          "susu"
+        ],
+        [
+          "Ayah membaca koran.",
+          "koran"
+        ],
+        [
+          "Rina menyiram bunga.",
+          "bunga"
+        ],
+        [
+          "Kakak menulis surat.",
+          "surat"
+        ],
+        [
+          "Pak tani menanam padi.",
+          "padi"
+        ],
+        [
+          "Kucing mengejar tikus.",
+          "tikus"
+        ],
+        [
+          "Budi menendang bola.",
+          "bola"
+        ],
+        [
+          "Nenek menjahit baju.",
+          "baju"
+        ],
+        [
+          "Guru menulis soal.",
+          "soal"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam kalimat \"{a}\", benda apa yang dikenai kegiatan?"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Siapa",
+          "orang"
+        ],
+        [
+          "Di mana",
+          "tempat"
+        ],
+        [
+          "Kapan",
+          "waktu"
+        ],
+        [
+          "Mengapa",
+          "alasan"
+        ],
+        [
+          "Bagaimana",
+          "cara atau keadaan"
+        ],
+        [
+          "Berapa",
+          "jumlah"
+        ]
+      ],
+      "tanyaB": [
+        "Kata tanya \"{a}\" dipakai untuk menanyakan…"
+      ],
+      "tanyaA": [
+        "Kata tanya untuk menanyakan {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Di mana rumahmu?",
+          "tempat"
+        ],
+        [
+          "Kapan kamu berulang tahun?",
+          "waktu"
+        ],
+        [
+          "Berapa umurmu?",
+          "jumlah"
+        ],
+        [
+          "Mengapa kamu terlambat?",
+          "alasan"
+        ],
+        [
+          "Bagaimana cara membuat layang-layang?",
+          "cara"
+        ],
+        [
+          "Siapa nama gurumu?",
+          "orang"
+        ],
+        [
+          "Di mana kamu bersekolah?",
+          "tempat"
+        ],
+        [
+          "Kapan kita libur?",
+          "waktu"
+        ],
+        [
+          "Berapa kakimu?",
+          "jumlah"
+        ],
+        [
+          "Mengapa daun berwarna hijau?",
+          "alasan"
+        ]
+      ],
+      "tanyaB": [
+        "Kalimat \"{a}\" menanyakan…"
+      ]
+    }
+  ],
+  "jumlahSoal": 15
+}

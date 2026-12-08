@@ -1,0 +1,151 @@
+{
+  "judul": "Pekerjaan: Barang dan Jasa",
+  "ikon": "👩‍⚕️",
+  "menit": 6,
+  "ringkasan": "Ada pekerjaan yang menghasilkan barang dan ada yang menghasilkan jasa.",
+  "tujuan": [
+    "Membedakan pekerjaan penghasil barang dan jasa",
+    "Menghargai semua pekerjaan"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Penghasil barang",
+      "butir": [
+        "Petani: padi, sayur",
+        "Nelayan: ikan",
+        "Penjahit: pakaian",
+        "Peternak: susu, telur, daging"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Penghasil jasa",
+      "butir": [
+        "Dokter: memeriksa kesehatan",
+        "Guru: mengajar",
+        "Sopir: mengantar penumpang",
+        "Polisi: menjaga keamanan"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "Semua pekerjaan yang halal patut dihargai."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Guru termasuk pekerjaan penghasil…",
+      "pilihan": [
+        "jasa",
+        "barang",
+        "makanan",
+        "pakaian"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Ada pekerjaan yang menghasilkan barang dan ada yang menghasilkan jasa."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "petani",
+          "barang"
+        ],
+        [
+          "nelayan",
+          "barang"
+        ],
+        [
+          "penjahit",
+          "barang"
+        ],
+        [
+          "peternak",
+          "barang"
+        ],
+        [
+          "perajin gerabah",
+          "barang"
+        ],
+        [
+          "tukang roti",
+          "barang"
+        ],
+        [
+          "dokter",
+          "jasa"
+        ],
+        [
+          "guru",
+          "jasa"
+        ],
+        [
+          "sopir",
+          "jasa"
+        ],
+        [
+          "polisi",
+          "jasa"
+        ],
+        [
+          "tukang cukur",
+          "jasa"
+        ],
+        [
+          "pemadam kebakaran",
+          "jasa"
+        ]
+      ],
+      "tanyaB": [
+        "{a} termasuk pekerjaan penghasil…"
+      ],
+      "tanyaA": [
+        "Contoh pekerjaan penghasil {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "petani",
+          "sawah atau ladang"
+        ],
+        [
+          "nelayan",
+          "laut"
+        ],
+        [
+          "dokter",
+          "rumah sakit"
+        ],
+        [
+          "guru",
+          "sekolah"
+        ],
+        [
+          "pilot",
+          "pesawat"
+        ],
+        [
+          "koki",
+          "dapur restoran"
+        ],
+        [
+          "pustakawan",
+          "perpustakaan"
+        ]
+      ],
+      "tanyaB": [
+        "{a} biasanya bekerja di…"
+      ],
+      "tanyaA": [
+        "Orang yang bekerja di {b} adalah…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

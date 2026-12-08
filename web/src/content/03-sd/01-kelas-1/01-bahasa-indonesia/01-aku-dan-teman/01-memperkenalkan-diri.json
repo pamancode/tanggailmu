@@ -1,0 +1,153 @@
+{
+  "judul": "Memperkenalkan Diri",
+  "ikon": "🙋",
+  "menit": 9,
+  "ringkasan": "Menyebutkan nama, umur, dan hal yang disukai dengan kalimat sopan.",
+  "tujuan": [
+    "Memperkenalkan diri dengan kalimat lengkap",
+    "Menyapa teman dengan sopan"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Ayo berkenalan",
+      "isi": "Di sekolah, kita bertemu teman baru. Ayo berkenalan! Saat berkenalan, sebutkan nama, umur, dan kesukaanmu."
+    },
+    {
+      "jenis": "kalimat",
+      "kalimat": "Halo, namaku Dina.",
+      "gambar": "👧"
+    },
+    {
+      "jenis": "kalimat",
+      "kalimat": "Umurku tujuh tahun.",
+      "gambar": "🎂"
+    },
+    {
+      "jenis": "kalimat",
+      "kalimat": "Aku suka menggambar.",
+      "gambar": "🎨"
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Kata sapaan yang sopan",
+      "butir": [
+        "Selamat pagi",
+        "Halo",
+        "Terima kasih",
+        "Maaf",
+        "Tolong"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "Saat berkenalan, tatap mata temanmu dan tersenyum ya. 😊"
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Kalimat untuk memperkenalkan nama adalah…",
+      "pilihan": [
+        "Namaku Budi.",
+        "Aku lapar.",
+        "Ini buku.",
+        "Ayo main."
+      ],
+      "jawaban": 0,
+      "penjelasan": "Menyebutkan nama, umur, dan hal yang disukai dengan kalimat sopan."
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Saat bertemu guru di pagi hari, kita mengucapkan…",
+      "pilihan": [
+        "Selamat pagi, Bu Guru.",
+        "Selamat tidur.",
+        "Sampai jumpa.",
+        "Selamat makan."
+      ],
+      "jawaban": 0,
+      "penjelasan": "Menyebutkan nama, umur, dan hal yang disukai dengan kalimat sopan."
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Jika dibantu teman, kita mengucapkan…",
+      "pilihan": [
+        "Terima kasih",
+        "Maaf",
+        "Permisi",
+        "Halo"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Menyebutkan nama, umur, dan hal yang disukai dengan kalimat sopan."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "pernyataan",
+      "topik": "berkenalan",
+      "benar": [
+        "Saat berkenalan, kita menyebutkan nama.",
+        "Kita tersenyum saat berkenalan.",
+        "Kita menatap mata teman saat berbicara.",
+        "Kita berkata \"terima kasih\" saat dibantu.",
+        "Kita berkata \"maaf\" saat berbuat salah.",
+        "Kita menyapa guru dengan sopan.",
+        "Kita boleh menyebutkan hobi saat berkenalan.",
+        "Kita mendengarkan teman yang sedang berbicara."
+      ],
+      "salah": [
+        "Saat berkenalan, kita berteriak keras.",
+        "Kita memalingkan muka saat diajak bicara.",
+        "Kita mengejek nama teman baru.",
+        "Kita diam saja saat ditanya nama.",
+        "Kita memotong pembicaraan teman.",
+        "Kita tidak perlu berterima kasih.",
+        "Kita menyapa guru sambil berlari pergi.",
+        "Kita marah saat diajak berkenalan."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Selamat pagi",
+          "bertemu orang di pagi hari"
+        ],
+        [
+          "Terima kasih",
+          "mendapat bantuan atau hadiah"
+        ],
+        [
+          "Maaf",
+          "berbuat salah"
+        ],
+        [
+          "Tolong",
+          "meminta bantuan"
+        ],
+        [
+          "Permisi",
+          "lewat di depan orang"
+        ],
+        [
+          "Selamat tidur",
+          "akan tidur malam"
+        ],
+        [
+          "Sampai jumpa",
+          "berpisah dengan teman"
+        ]
+      ],
+      "tanyaB": [
+        "Kata \"{a}\" diucapkan saat…",
+        "Kapan kita mengucapkan \"{a}\"?"
+      ],
+      "tanyaA": [
+        "Saat {b}, kita mengucapkan…",
+        "Kata yang tepat saat {b} adalah…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

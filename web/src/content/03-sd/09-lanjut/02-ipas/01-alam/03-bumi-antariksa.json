@@ -1,0 +1,126 @@
+{
+  "menit": 7,
+  "latihan": [],
+  "jumlahSoal": 10,
+  "judul": "Bumi dan Tata Surya",
+  "ikon": "🪐",
+  "ringkasan": "Matahari dan planet-planet.",
+  "langkah": [
+    {
+      "jenis": "teks",
+      "isi": "Tata surya terdiri atas Matahari dan 8 planet: Merkurius, Venus, Bumi, Mars, Jupiter, Saturnus, Uranus, Neptunus."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Jembatan keledai: \"Mari Volunteer Bumi Mau Jaga Satwa Untuk Negeri\"."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "antariksa"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Merkurius",
+          "planet pertama (paling dekat dengan Matahari)"
+        ],
+        [
+          "Venus",
+          "planet kedua"
+        ],
+        [
+          "Bumi",
+          "planet ketiga"
+        ],
+        [
+          "Mars",
+          "planet keempat"
+        ],
+        [
+          "Jupiter",
+          "planet kelima"
+        ],
+        [
+          "Saturnus",
+          "planet keenam"
+        ],
+        [
+          "Uranus",
+          "planet ketujuh"
+        ],
+        [
+          "Neptunus",
+          "planet kedelapan (paling jauh dari Matahari)"
+        ]
+      ],
+      "tanyaB": [
+        "Urutan {a} dari Matahari adalah…"
+      ],
+      "tanyaA": [
+        "Nama {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Jupiter",
+          "planet terbesar"
+        ],
+        [
+          "Merkurius",
+          "planet terkecil"
+        ],
+        [
+          "Mars",
+          "dijuluki planet merah"
+        ],
+        [
+          "Saturnus",
+          "terkenal dengan cincinnya yang besar dan terang"
+        ],
+        [
+          "Bumi",
+          "satu-satunya planet yang diketahui memiliki kehidupan"
+        ],
+        [
+          "Venus",
+          "planet terpanas"
+        ]
+      ],
+      "tanyaB": [
+        "{a} dikenal sebagai…"
+      ],
+      "tanyaA": [
+        "Planet yang {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "Bumi dan tata surya",
+      "benar": [
+        "Bumi berotasi sekali dalam sekitar 24 jam.",
+        "Rotasi Bumi menyebabkan siang dan malam.",
+        "Bumi mengelilingi Matahari sekitar 365 hari sekali.",
+        "Bulan adalah satelit alami Bumi.",
+        "Matahari adalah sebuah bintang.",
+        "Tata surya memiliki 8 planet."
+      ],
+      "salah": [
+        "Matahari mengelilingi Bumi.",
+        "Bulan adalah sebuah planet.",
+        "Rotasi Bumi berlangsung satu tahun.",
+        "Tata surya memiliki 12 planet.",
+        "Matahari adalah sebuah planet.",
+        "Revolusi Bumi menyebabkan siang dan malam."
+      ]
+    }
+  ],
+  "tujuan": [
+    "Menyebut 8 planet secara urut",
+    "Menjelaskan peran Matahari"
+  ]
+}

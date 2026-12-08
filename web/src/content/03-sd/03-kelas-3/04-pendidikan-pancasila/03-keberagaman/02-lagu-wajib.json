@@ -1,0 +1,119 @@
+{
+  "judul": "Cinta Tanah Air dan Lagu Wajib Nasional",
+  "ikon": "🇮🇩",
+  "menit": 5,
+  "ringkasan": "Lagu wajib nasional dan penciptanya; sikap cinta tanah air.",
+  "tujuan": [
+    "Menyebutkan lagu wajib nasional dan penciptanya",
+    "Memberi contoh sikap cinta tanah air"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Lagu wajib nasional",
+      "butir": [
+        "Indonesia Raya — W.R. Supratman",
+        "Hari Merdeka — H. Mutahar",
+        "Tanah Airku — Ibu Sud",
+        "Garuda Pancasila — Sudharnoto",
+        "Bagimu Negeri — Kusbini"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Cinta tanah air",
+      "butir": [
+        "Memakai produk dalam negeri",
+        "Mengikuti upacara dengan khidmat",
+        "Menjaga kebersihan lingkungan",
+        "Belajar dengan rajin"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Pencipta lagu Indonesia Raya adalah…",
+      "pilihan": [
+        "W.R. Supratman",
+        "Ibu Sud",
+        "H. Mutahar",
+        "Kusbini"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Lagu wajib nasional dan penciptanya; sikap cinta tanah air."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Indonesia Raya",
+          "W.R. Supratman"
+        ],
+        [
+          "Hari Merdeka",
+          "H. Mutahar"
+        ],
+        [
+          "Syukur",
+          "H. Mutahar"
+        ],
+        [
+          "Tanah Airku",
+          "Ibu Sud"
+        ],
+        [
+          "Berkibarlah Benderaku",
+          "Ibu Sud"
+        ],
+        [
+          "Garuda Pancasila",
+          "Sudharnoto"
+        ],
+        [
+          "Bagimu Negeri",
+          "Kusbini"
+        ],
+        [
+          "Maju Tak Gentar",
+          "Cornel Simanjuntak"
+        ],
+        [
+          "Satu Nusa Satu Bangsa",
+          "L. Manik"
+        ],
+        [
+          "Indonesia Pusaka",
+          "Ismail Marzuki"
+        ]
+      ],
+      "tanyaB": [
+        "Lagu \"{a}\" diciptakan oleh…"
+      ],
+      "tanyaA": [
+        "Lagu ciptaan {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "cinta tanah air",
+      "benar": [
+        "Memakai produk buatan Indonesia.",
+        "Mengikuti upacara bendera dengan khidmat.",
+        "Mempelajari tarian daerah.",
+        "Menjaga kebersihan lingkungan.",
+        "Belajar rajin agar bisa membangun negeri."
+      ],
+      "salah": [
+        "Bercanda saat upacara bendera.",
+        "Malu memakai batik.",
+        "Mencoret-coret fasilitas umum.",
+        "Merendahkan budaya daerah lain.",
+        "Membuang sampah ke sungai."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

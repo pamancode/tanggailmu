@@ -1,0 +1,122 @@
+{
+  "judul": "Pakaian dan Rumah Adat",
+  "ikon": "👘",
+  "menit": 5,
+  "ringkasan": "Pakaian adat dan rumah adat dari berbagai daerah.",
+  "tujuan": [
+    "Mencocokkan pakaian dan rumah adat dengan daerahnya"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Rumah adat",
+      "butir": [
+        "Rumah Gadang — Sumatra Barat",
+        "Joglo — Jawa Tengah",
+        "Honai — Papua",
+        "Tongkonan — Sulawesi Selatan"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Pakaian adat",
+      "butir": [
+        "Ulos — Sumatra Utara (kain khas Batak)",
+        "Kebaya — banyak daerah, misalnya Jawa",
+        "Baju Bodo — Sulawesi Selatan",
+        "Ulee Balang — Aceh"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Rumah adat Honai berasal dari…",
+      "pilihan": [
+        "Papua",
+        "Jawa Tengah",
+        "Bali",
+        "Aceh"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Pakaian adat dan rumah adat dari berbagai daerah."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Rumah Gadang",
+          "Sumatra Barat"
+        ],
+        [
+          "Joglo",
+          "Jawa Tengah"
+        ],
+        [
+          "Honai",
+          "Papua"
+        ],
+        [
+          "Tongkonan",
+          "Sulawesi Selatan"
+        ],
+        [
+          "Krong Bade",
+          "Aceh"
+        ],
+        [
+          "Bolon",
+          "Sumatra Utara"
+        ],
+        [
+          "Betang",
+          "Kalimantan Tengah"
+        ]
+      ],
+      "tanyaB": [
+        "Rumah adat {a} berasal dari…"
+      ],
+      "tanyaA": [
+        "Rumah adat dari {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Baju Bodo",
+          "Sulawesi Selatan"
+        ],
+        [
+          "Ulee Balang",
+          "Aceh"
+        ],
+        [
+          "Kain Ulos",
+          "Sumatra Utara"
+        ],
+        [
+          "Payas Agung",
+          "Bali"
+        ],
+        [
+          "Baju Kurung Basiba",
+          "Sumatra Barat"
+        ],
+        [
+          "King Baba dan King Bibinge",
+          "Kalimantan Barat"
+        ]
+      ],
+      "tanyaB": [
+        "Pakaian adat {a} berasal dari…"
+      ],
+      "tanyaA": [
+        "Pakaian adat dari {b} adalah…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

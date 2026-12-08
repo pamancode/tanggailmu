@@ -1,0 +1,151 @@
+{
+  "judul": "Padat, Cair, Gas dan Perubahannya",
+  "ikon": "💧",
+  "menit": 5,
+  "ringkasan": "Benda padat bentuknya tetap; benda cair mengikuti wadah; gas memenuhi ruang.",
+  "tujuan": [
+    "Membedakan sifat benda padat, cair, dan gas",
+    "Menyebutkan perubahan wujud benda"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Sifat wujud benda",
+      "butir": [
+        "Padat: bentuk dan volume tetap (batu, kayu)",
+        "Cair: bentuk mengikuti wadah, volume tetap (air, minyak)",
+        "Gas: bentuk dan volume mengikuti ruang (udara, uap)"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Perubahan wujud",
+      "butir": [
+        "Mencair: es → air",
+        "Membeku: air → es",
+        "Menguap: air → uap",
+        "Mengembun: uap → air",
+        "Menyublim: kapur barus padat → gas"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Air dimasukkan ke freezer menjadi es. Peristiwa ini disebut…",
+      "pilihan": [
+        "membeku",
+        "mencair",
+        "menguap",
+        "mengembun"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Benda padat bentuknya tetap; benda cair mengikuti wadah; gas memenuhi ruang."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "batu",
+          "padat"
+        ],
+        [
+          "kayu",
+          "padat"
+        ],
+        [
+          "kelereng",
+          "padat"
+        ],
+        [
+          "es batu",
+          "padat"
+        ],
+        [
+          "air",
+          "cair"
+        ],
+        [
+          "minyak goreng",
+          "cair"
+        ],
+        [
+          "susu",
+          "cair"
+        ],
+        [
+          "kecap",
+          "cair"
+        ],
+        [
+          "udara",
+          "gas"
+        ],
+        [
+          "uap air",
+          "gas"
+        ],
+        [
+          "oksigen",
+          "gas"
+        ]
+      ],
+      "tanyaB": [
+        "{a} termasuk benda…"
+      ],
+      "tanyaA": [
+        "Contoh benda {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "es krim meleleh",
+          "mencair"
+        ],
+        [
+          "mentega dipanaskan",
+          "mencair"
+        ],
+        [
+          "air menjadi es di freezer",
+          "membeku"
+        ],
+        [
+          "lilin cair mengeras kembali",
+          "membeku"
+        ],
+        [
+          "air mendidih berkurang",
+          "menguap"
+        ],
+        [
+          "jemuran menjadi kering",
+          "menguap"
+        ],
+        [
+          "embun pagi di daun",
+          "mengembun"
+        ],
+        [
+          "gelas es basah di luarnya",
+          "mengembun"
+        ],
+        [
+          "kapur barus mengecil",
+          "menyublim"
+        ]
+      ],
+      "tanyaB": [
+        "Peristiwa \"{a}\" disebut…"
+      ],
+      "tanyaA": [
+        "Contoh peristiwa {b} adalah…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

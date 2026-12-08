@@ -1,0 +1,103 @@
+{
+  "judul": "Anggota Tubuh",
+  "ikon": "🧍",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨頭⁩, ⁨目⁩, ⁨耳⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"anggota tubuh\" dalam bahasa Jepang",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jepang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🧍 Anggota Tubuh",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "頭",
+      "baca": "atama",
+      "arti": "kepala",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "目",
+      "baca": "me",
+      "arti": "mata",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "耳",
+      "baca": "mimi",
+      "arti": "telinga",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "鼻",
+      "baca": "hana",
+      "arti": "hidung",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "口",
+      "baca": "kuchi",
+      "arti": "mulut",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "手",
+      "baca": "te",
+      "arti": "tangan",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "足",
+      "baca": "ashi",
+      "arti": "kaki",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "髪",
+      "baca": "kami",
+      "arti": "rambut",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "歯",
+      "baca": "ha",
+      "arti": "gigi",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "お腹",
+      "baca": "onaka",
+      "arti": "perut",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Partikel (wa, ga, o, ni) adalah kunci tata bahasa Jepang."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "tubuh",
+      "nama": "Jepang",
+      "lang": "ja-JP"
+    }
+  ],
+  "jumlahSoal": 8
+}

@@ -1,0 +1,104 @@
+{
+  "menit": 7,
+  "latihan": [],
+  "jumlahSoal": 10,
+  "judul": "Struktur Bumi & Atmosfer",
+  "ikon": "🌍",
+  "ringkasan": "Lapisan bumi, rotasi, efek rumah kaca.",
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Ringkasan",
+      "butir": [
+        "Rotasi: siang dan malam",
+        "Revolusi: pergantian musim",
+        "Troposfer: lapisan tempat cuaca",
+        "Efek rumah kaca: CO₂ menahan panas"
+      ]
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "bumi"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "troposfer",
+          "lapisan terbawah tempat terjadinya cuaca"
+        ],
+        [
+          "stratosfer",
+          "lapisan yang mengandung ozon"
+        ],
+        [
+          "mesosfer",
+          "lapisan tempat meteor terbakar"
+        ],
+        [
+          "termosfer",
+          "lapisan tempat terjadinya aurora"
+        ]
+      ],
+      "tanyaB": [
+        "{a} adalah…"
+      ],
+      "tanyaA": [
+        "Lapisan atmosfer yang merupakan {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "kerak bumi",
+          "lapisan terluar Bumi yang padat"
+        ],
+        [
+          "mantel bumi",
+          "lapisan tebal di bawah kerak yang sebagian meleleh (magma)"
+        ],
+        [
+          "inti luar",
+          "lapisan cair yang terbuat dari besi dan nikel"
+        ],
+        [
+          "inti dalam",
+          "lapisan terdalam yang padat dan sangat panas"
+        ]
+      ],
+      "tanyaB": [
+        "{a} adalah…"
+      ],
+      "tanyaA": [
+        "Lapisan Bumi berupa {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "Bumi",
+      "benar": [
+        "Rotasi Bumi menyebabkan siang dan malam.",
+        "Revolusi Bumi menyebabkan pergantian musim.",
+        "Gempa bumi tektonik disebabkan pergeseran lempeng.",
+        "Indonesia berada di pertemuan beberapa lempeng.",
+        "Gerhana Matahari terjadi saat Bulan berada di antara Bumi dan Matahari.",
+        "Lapisan ozon melindungi Bumi dari sinar ultraviolet."
+      ],
+      "salah": [
+        "Rotasi Bumi menyebabkan pergantian musim tahunan.",
+        "Gerhana Bulan terjadi saat Bulan berada di antara Bumi dan Matahari.",
+        "Indonesia jauh dari pertemuan lempeng.",
+        "Inti bumi adalah lapisan terluar.",
+        "Lapisan ozon ada di troposfer saja.",
+        "Gempa tektonik disebabkan angin kencang."
+      ]
+    }
+  ],
+  "tujuan": [
+    "Menjelaskan rotasi dan revolusi bumi",
+    "Memahami efek rumah kaca"
+  ]
+}

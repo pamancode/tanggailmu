@@ -1,0 +1,107 @@
+{
+  "id": "dewasa",
+  "name": "Dewasa",
+  "tagline": "Belajar seumur hidup",
+  "description": "Keterampilan hidup untuk orang dewasa: keuangan, keamanan digital, dan kesehatan keluarga.",
+  "icon": "🌳",
+  "color": "#d946ef",
+  "order": 7,
+  "subjects": [
+    {
+      "id": "dewasa-keuangan",
+      "name": "Literasi Keuangan",
+      "icon": "💰",
+      "lessons": [
+        {
+          "id": "dewasa-uang-anggaran",
+          "title": "Mengatur Anggaran dan Dana Darurat",
+          "summary": "Cara membagi penghasilan dan menyiapkan dana tak terduga.",
+          "minutes": 10,
+          "blocks": [
+            { "type": "paragraph", "text": "Mengatur uang bukan soal besar kecilnya penghasilan, tetapi soal kebiasaan. Langkah pertama: catat semua pemasukan dan pengeluaran selama satu bulan." },
+            { "type": "heading", "text": "Contoh pembagian 50/30/20" },
+            { "type": "list", "items": ["50% kebutuhan: makan, sewa rumah, listrik, transportasi, sekolah anak.", "30% keinginan: hiburan, jajan, barang yang tidak mendesak.", "20% tabungan dan cicilan utang."] },
+            { "type": "tip", "text": "Persentase boleh disesuaikan. Jika penghasilan pas-pasan, mulai dari menabung 5–10% dulu. Yang penting rutin dan disisihkan di awal, bukan dari sisa." },
+            { "type": "heading", "text": "Dana darurat" },
+            { "type": "paragraph", "text": "Dana darurat adalah uang cadangan untuk kejadian tak terduga, seperti sakit, kehilangan pekerjaan, atau kendaraan rusak. Idealnya 3–6 kali pengeluaran bulanan, disimpan terpisah dan mudah dicairkan." },
+            { "type": "example", "title": "Hitung", "text": "Pengeluaran bulanan Rp3.000.000 → dana darurat ideal Rp9.000.000 – Rp18.000.000." }
+          ],
+          "quiz": [
+            { "question": "Dalam aturan 50/30/20, porsi 20% untuk…", "options": ["Hiburan", "Tabungan dan cicilan utang", "Makan"], "answer": 1 },
+            { "question": "Pengeluaran bulanan Rp2.000.000. Dana darurat minimal (3 bulan) adalah…", "options": ["Rp2.000.000", "Rp6.000.000", "Rp12.000.000"], "answer": 1 },
+            { "question": "Kapan sebaiknya menabung?", "options": ["Di awal saat menerima penghasilan", "Kalau ada sisa di akhir bulan", "Hanya saat dapat bonus"], "answer": 0 }
+          ]
+        },
+        {
+          "id": "dewasa-uang-pinjol",
+          "title": "Waspada Pinjol Ilegal dan Investasi Bodong",
+          "summary": "Ciri-ciri jebakan keuangan dan cara menghindarinya.",
+          "minutes": 8,
+          "blocks": [
+            { "type": "paragraph", "text": "Banyak orang terjerat utang atau kehilangan tabungan karena pinjaman online (pinjol) ilegal dan investasi bodong. Kenali cirinya." },
+            { "type": "heading", "text": "Ciri pinjol ilegal" },
+            { "type": "list", "items": ["Tidak terdaftar/berizin di OJK.", "Menawarkan lewat SMS atau WhatsApp tanpa diminta.", "Bunga dan denda sangat tinggi serta tidak jelas.", "Meminta akses ke semua kontak dan galeri ponsel.", "Menagih dengan ancaman atau menyebarkan data pribadi."] },
+            { "type": "heading", "text": "Ciri investasi bodong" },
+            { "type": "list", "items": ["Menjanjikan untung besar, pasti, dan cepat tanpa risiko.", "Untung didapat dari merekrut anggota baru.", "Tidak jelas usaha apa yang dijalankan.", "Tidak punya izin dari OJK atau lembaga berwenang."] },
+            { "type": "tip", "text": "Ingat prinsip 2L: Legal (berizin) dan Logis (keuntungannya masuk akal). Cek legalitas di kontak resmi OJK sebelum meminjam atau berinvestasi." }
+          ],
+          "quiz": [
+            { "question": "Tawaran investasi \"untung 30% per bulan, dijamin tanpa risiko\" kemungkinan besar…", "options": ["Investasi bagus", "Investasi bodong", "Tabungan biasa"], "answer": 1 },
+            { "question": "Lembaga yang memberi izin pinjol dan investasi di Indonesia adalah…", "options": ["OJK", "KPU", "BMKG"], "answer": 0 },
+            { "question": "Pinjol yang meminta akses ke semua kontak ponsel sebaiknya…", "options": ["Diizinkan saja", "Dihindari", "Diberi kontak keluarga"], "answer": 1 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dewasa-digital",
+      "name": "Literasi Digital",
+      "icon": "📱",
+      "lessons": [
+        {
+          "id": "dewasa-digital-aman",
+          "title": "Menjaga Akun dan Mengenali Penipuan",
+          "summary": "Kata sandi kuat, kode OTP, dan modus penipuan yang sering terjadi.",
+          "minutes": 10,
+          "blocks": [
+            { "type": "paragraph", "text": "Ponsel menyimpan banyak hal penting: rekening, percakapan, dan foto keluarga. Menjaga keamanannya sama pentingnya dengan mengunci pintu rumah." },
+            { "type": "heading", "text": "Kebiasaan aman" },
+            { "type": "list", "items": ["Pakai kata sandi panjang yang berbeda untuk tiap akun, misalnya gabungan beberapa kata acak.", "Aktifkan verifikasi dua langkah di WhatsApp, email, dan media sosial.", "Jangan pernah memberikan kode OTP kepada siapa pun, termasuk yang mengaku petugas bank.", "Perbarui aplikasi dan sistem ponsel secara rutin."] },
+            { "type": "heading", "text": "Modus penipuan yang sering terjadi" },
+            { "type": "list", "items": ["File undangan atau resi berbentuk aplikasi (.apk) di WhatsApp — jangan dibuka.", "Mengaku keluarga yang kecelakaan dan butuh transfer segera.", "Pemberitahuan menang undian atau hadiah yang meminta biaya.", "Link palsu yang mirip situs bank atau toko online."] },
+            { "type": "tip", "text": "Jika ragu, berhenti dulu. Hubungi langsung orang atau lembaga yang bersangkutan lewat nomor resmi. Penipu selalu membuat kita terburu-buru." }
+          ],
+          "quiz": [
+            { "question": "Ada yang mengaku petugas bank dan meminta kode OTP. Sebaiknya…", "options": ["Berikan agar cepat selesai", "Jangan berikan dan tutup teleponnya", "Berikan setengahnya saja"], "answer": 1 },
+            { "question": "Anda menerima file \"Undangan_Pernikahan.apk\" dari nomor tak dikenal. Sebaiknya…", "options": ["Dibuka untuk melihat isinya", "Dihapus dan tidak dibuka", "Diteruskan ke teman"], "answer": 1 },
+            { "question": "Kata sandi yang paling kuat adalah…", "options": ["123456", "tanggal lahir", "kopi-pagi-sepeda-hujan"], "answer": 2 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dewasa-kesehatan",
+      "name": "Kesehatan Keluarga",
+      "icon": "❤️",
+      "lessons": [
+        {
+          "id": "dewasa-sehat-isi-piringku",
+          "title": "Gizi Seimbang: Isi Piringku",
+          "summary": "Panduan porsi makan sehat sehari-hari dari Kementerian Kesehatan.",
+          "minutes": 8,
+          "blocks": [
+            { "type": "paragraph", "text": "\"Isi Piringku\" adalah panduan makan sehat dari Kementerian Kesehatan RI. Bayangkan satu piring makan dibagi menjadi beberapa bagian." },
+            { "type": "list", "items": ["Sayuran: porsi terbanyak dari separuh piring.", "Buah-buahan: sisa dari separuh piring.", "Makanan pokok (nasi, jagung, ubi, roti): sepertiga dari separuh piring lainnya.", "Lauk pauk (ikan, telur, tempe, tahu, daging): sisanya."] },
+            { "type": "tip", "text": "Lengkapi dengan minum air putih yang cukup, cuci tangan sebelum makan, dan aktif bergerak minimal 30 menit sehari. Batasi gula, garam, dan lemak." },
+            { "type": "example", "title": "Contoh piring hemat", "text": "Nasi secukupnya + tempe bacem + sayur bayam bening + sepotong pepaya. Murah, mudah, dan bergizi." }
+          ],
+          "quiz": [
+            { "question": "Dalam Isi Piringku, separuh piring diisi…", "options": ["Nasi", "Sayur dan buah", "Lauk pauk"], "answer": 1 },
+            { "question": "Tempe dan tahu termasuk kelompok…", "options": ["Makanan pokok", "Lauk pauk", "Buah"], "answer": 1 },
+            { "question": "Aktivitas fisik yang dianjurkan minimal…", "options": ["30 menit sehari", "30 menit sebulan", "Tidak perlu"], "answer": 0 }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1026 @@
+{
+  "nama": [
+    "Raka",
+    "Nadia",
+    "Bima",
+    "Kirana",
+    "Dimas",
+    "Salsa",
+    "Fajar",
+    "Aulia",
+    "Rizky",
+    "Putri",
+    "Arif",
+    "Maya",
+    "Yoga",
+    "Intan",
+    "Galih",
+    "Tiara"
+  ],
+  "barang": [
+    {
+      "nama": "stiker",
+      "gambar": "🌟"
+    },
+    {
+      "nama": "robot mainan",
+      "gambar": "🤖"
+    },
+    {
+      "nama": "kartu koleksi",
+      "gambar": "🃏"
+    },
+    {
+      "nama": "kelereng",
+      "gambar": "🔵"
+    },
+    {
+      "nama": "donat",
+      "gambar": "🍩"
+    },
+    {
+      "nama": "layangan",
+      "gambar": "🪁"
+    },
+    {
+      "nama": "krayon",
+      "gambar": "🖍️"
+    },
+    {
+      "nama": "balon",
+      "gambar": "🎈"
+    },
+    {
+      "nama": "buku cerita",
+      "gambar": "📚"
+    },
+    {
+      "nama": "mobil mainan",
+      "gambar": "🚗"
+    },
+    {
+      "nama": "permen",
+      "gambar": "🍬"
+    },
+    {
+      "nama": "kue",
+      "gambar": "🧁"
+    }
+  ],
+  "kosakata": [
+    {
+      "id": "buku",
+      "en": "book"
+    },
+    {
+      "id": "pensil",
+      "en": "pencil"
+    },
+    {
+      "id": "meja",
+      "en": "table"
+    },
+    {
+      "id": "kursi",
+      "en": "chair"
+    },
+    {
+      "id": "pintu",
+      "en": "door"
+    },
+    {
+      "id": "jendela",
+      "en": "window"
+    },
+    {
+      "id": "rumah",
+      "en": "house"
+    },
+    {
+      "id": "sekolah",
+      "en": "school"
+    },
+    {
+      "id": "guru",
+      "en": "teacher"
+    },
+    {
+      "id": "murid",
+      "en": "student"
+    },
+    {
+      "id": "teman",
+      "en": "friend"
+    },
+    {
+      "id": "keluarga",
+      "en": "family"
+    },
+    {
+      "id": "ayah",
+      "en": "father"
+    },
+    {
+      "id": "ibu",
+      "en": "mother"
+    },
+    {
+      "id": "kakak",
+      "en": "older sibling"
+    },
+    {
+      "id": "adik",
+      "en": "younger sibling"
+    },
+    {
+      "id": "kucing",
+      "en": "cat"
+    },
+    {
+      "id": "anjing",
+      "en": "dog"
+    },
+    {
+      "id": "burung",
+      "en": "bird"
+    },
+    {
+      "id": "ikan",
+      "en": "fish"
+    },
+    {
+      "id": "sapi",
+      "en": "cow"
+    },
+    {
+      "id": "kuda",
+      "en": "horse"
+    },
+    {
+      "id": "gajah",
+      "en": "elephant"
+    },
+    {
+      "id": "harimau",
+      "en": "tiger"
+    },
+    {
+      "id": "merah",
+      "en": "red"
+    },
+    {
+      "id": "biru",
+      "en": "blue"
+    },
+    {
+      "id": "hijau",
+      "en": "green"
+    },
+    {
+      "id": "kuning",
+      "en": "yellow"
+    },
+    {
+      "id": "hitam",
+      "en": "black"
+    },
+    {
+      "id": "putih",
+      "en": "white"
+    },
+    {
+      "id": "ungu",
+      "en": "purple"
+    },
+    {
+      "id": "cokelat",
+      "en": "brown"
+    },
+    {
+      "id": "satu",
+      "en": "one"
+    },
+    {
+      "id": "dua",
+      "en": "two"
+    },
+    {
+      "id": "tiga",
+      "en": "three"
+    },
+    {
+      "id": "empat",
+      "en": "four"
+    },
+    {
+      "id": "lima",
+      "en": "five"
+    },
+    {
+      "id": "enam",
+      "en": "six"
+    },
+    {
+      "id": "tujuh",
+      "en": "seven"
+    },
+    {
+      "id": "delapan",
+      "en": "eight"
+    },
+    {
+      "id": "sembilan",
+      "en": "nine"
+    },
+    {
+      "id": "sepuluh",
+      "en": "ten"
+    },
+    {
+      "id": "makan",
+      "en": "eat"
+    },
+    {
+      "id": "minum",
+      "en": "drink"
+    },
+    {
+      "id": "tidur",
+      "en": "sleep"
+    },
+    {
+      "id": "berlari",
+      "en": "run"
+    },
+    {
+      "id": "berjalan",
+      "en": "walk"
+    },
+    {
+      "id": "membaca",
+      "en": "read"
+    },
+    {
+      "id": "menulis",
+      "en": "write"
+    },
+    {
+      "id": "bermain",
+      "en": "play"
+    },
+    {
+      "id": "berenang",
+      "en": "swim"
+    },
+    {
+      "id": "bernyanyi",
+      "en": "sing"
+    },
+    {
+      "id": "menari",
+      "en": "dance"
+    },
+    {
+      "id": "memasak",
+      "en": "cook"
+    },
+    {
+      "id": "besar",
+      "en": "big"
+    },
+    {
+      "id": "kecil",
+      "en": "small"
+    },
+    {
+      "id": "panas",
+      "en": "hot"
+    },
+    {
+      "id": "dingin",
+      "en": "cold"
+    },
+    {
+      "id": "senang",
+      "en": "happy"
+    },
+    {
+      "id": "sedih",
+      "en": "sad"
+    },
+    {
+      "id": "lapar",
+      "en": "hungry"
+    },
+    {
+      "id": "haus",
+      "en": "thirsty"
+    },
+    {
+      "id": "lelah",
+      "en": "tired"
+    },
+    {
+      "id": "cantik",
+      "en": "beautiful"
+    },
+    {
+      "id": "cepat",
+      "en": "fast"
+    },
+    {
+      "id": "lambat",
+      "en": "slow"
+    },
+    {
+      "id": "air",
+      "en": "water"
+    },
+    {
+      "id": "nasi",
+      "en": "rice"
+    },
+    {
+      "id": "roti",
+      "en": "bread"
+    },
+    {
+      "id": "susu",
+      "en": "milk"
+    },
+    {
+      "id": "telur",
+      "en": "egg"
+    },
+    {
+      "id": "buah",
+      "en": "fruit"
+    },
+    {
+      "id": "sayur",
+      "en": "vegetable"
+    },
+    {
+      "id": "apel",
+      "en": "apple"
+    },
+    {
+      "id": "pisang",
+      "en": "banana"
+    },
+    {
+      "id": "jeruk",
+      "en": "orange"
+    },
+    {
+      "id": "matahari",
+      "en": "sun"
+    },
+    {
+      "id": "bulan",
+      "en": "moon"
+    },
+    {
+      "id": "bintang",
+      "en": "star"
+    },
+    {
+      "id": "hujan",
+      "en": "rain"
+    },
+    {
+      "id": "langit",
+      "en": "sky"
+    },
+    {
+      "id": "laut",
+      "en": "sea"
+    },
+    {
+      "id": "gunung",
+      "en": "mountain"
+    },
+    {
+      "id": "sungai",
+      "en": "river"
+    },
+    {
+      "id": "pohon",
+      "en": "tree"
+    },
+    {
+      "id": "bunga",
+      "en": "flower"
+    },
+    {
+      "id": "mata",
+      "en": "eye"
+    },
+    {
+      "id": "telinga",
+      "en": "ear"
+    },
+    {
+      "id": "hidung",
+      "en": "nose"
+    },
+    {
+      "id": "mulut",
+      "en": "mouth"
+    },
+    {
+      "id": "tangan",
+      "en": "hand"
+    },
+    {
+      "id": "kaki",
+      "en": "foot"
+    },
+    {
+      "id": "kepala",
+      "en": "head"
+    },
+    {
+      "id": "rambut",
+      "en": "hair"
+    },
+    {
+      "id": "baju",
+      "en": "shirt"
+    },
+    {
+      "id": "sepatu",
+      "en": "shoes"
+    },
+    {
+      "id": "topi",
+      "en": "hat"
+    },
+    {
+      "id": "tas",
+      "en": "bag"
+    },
+    {
+      "id": "mobil",
+      "en": "car"
+    },
+    {
+      "id": "sepeda",
+      "en": "bicycle"
+    },
+    {
+      "id": "kereta",
+      "en": "train"
+    },
+    {
+      "id": "pesawat",
+      "en": "airplane"
+    },
+    {
+      "id": "kapal",
+      "en": "ship"
+    },
+    {
+      "id": "jalan",
+      "en": "road"
+    },
+    {
+      "id": "kota",
+      "en": "city"
+    },
+    {
+      "id": "desa",
+      "en": "village"
+    },
+    {
+      "id": "pagi",
+      "en": "morning"
+    },
+    {
+      "id": "siang",
+      "en": "afternoon"
+    },
+    {
+      "id": "malam",
+      "en": "night"
+    },
+    {
+      "id": "hari",
+      "en": "day"
+    },
+    {
+      "id": "minggu",
+      "en": "week"
+    },
+    {
+      "id": "tahun",
+      "en": "year"
+    },
+    {
+      "id": "hari ini",
+      "en": "today"
+    },
+    {
+      "id": "besok",
+      "en": "tomorrow"
+    },
+    {
+      "id": "kemarin",
+      "en": "yesterday"
+    },
+    {
+      "id": "dapur",
+      "en": "kitchen"
+    },
+    {
+      "id": "kamar tidur",
+      "en": "bedroom"
+    },
+    {
+      "id": "kamar mandi",
+      "en": "bathroom"
+    },
+    {
+      "id": "taman",
+      "en": "garden"
+    },
+    {
+      "id": "pasar",
+      "en": "market"
+    },
+    {
+      "id": "rumah sakit",
+      "en": "hospital"
+    },
+    {
+      "id": "perpustakaan",
+      "en": "library"
+    },
+    {
+      "id": "dokter",
+      "en": "doctor"
+    },
+    {
+      "id": "polisi",
+      "en": "police"
+    },
+    {
+      "id": "petani",
+      "en": "farmer"
+    },
+    {
+      "id": "ponsel",
+      "en": "mobile phone"
+    },
+    {
+      "id": "komputer",
+      "en": "computer"
+    },
+    {
+      "id": "permainan",
+      "en": "game"
+    },
+    {
+      "id": "musik",
+      "en": "music"
+    },
+    {
+      "id": "film",
+      "en": "movie"
+    },
+    {
+      "id": "bola",
+      "en": "ball"
+    },
+    {
+      "id": "payung",
+      "en": "umbrella"
+    },
+    {
+      "id": "jam",
+      "en": "clock"
+    },
+    {
+      "id": "uang",
+      "en": "money"
+    },
+    {
+      "id": "hadiah",
+      "en": "gift"
+    },
+    {
+      "id": "ulang tahun",
+      "en": "birthday"
+    },
+    {
+      "id": "liburan",
+      "en": "holiday"
+    },
+    {
+      "id": "pantai",
+      "en": "beach"
+    }
+  ],
+  "fakta": [
+    {
+      "kelompok": "kimia",
+      "tanya": "Perubahan yang menghasilkan zat baru disebut perubahan…",
+      "jawab": "Kimia",
+      "salah": [
+        "Fisika",
+        "Wujud",
+        "Bentuk"
+      ]
+    },
+    {
+      "kelompok": "kimia",
+      "tanya": "Contoh perubahan kimia adalah…",
+      "jawab": "Kertas terbakar",
+      "salah": [
+        "Es mencair",
+        "Air menguap",
+        "Kaca pecah"
+      ]
+    },
+    {
+      "kelompok": "kimia",
+      "tanya": "Zat yang tersusun dari satu jenis atom disebut…",
+      "jawab": "Unsur",
+      "salah": [
+        "Senyawa",
+        "Campuran",
+        "Larutan"
+      ]
+    },
+    {
+      "kelompok": "kimia",
+      "tanya": "Air laut adalah contoh…",
+      "jawab": "Campuran",
+      "salah": [
+        "Unsur",
+        "Senyawa murni",
+        "Atom"
+      ]
+    },
+    {
+      "kelompok": "bumi",
+      "tanya": "Lapisan bumi paling luar disebut…",
+      "jawab": "Kerak bumi",
+      "salah": [
+        "Mantel",
+        "Inti luar",
+        "Inti dalam"
+      ]
+    },
+    {
+      "kelompok": "bumi",
+      "tanya": "Gempa bumi akibat pergeseran lempeng disebut gempa…",
+      "jawab": "Tektonik",
+      "salah": [
+        "Vulkanik",
+        "Runtuhan",
+        "Meteor"
+      ]
+    },
+    {
+      "kelompok": "bumi",
+      "tanya": "Lapisan ozon melindungi bumi dari sinar…",
+      "jawab": "Ultraviolet",
+      "salah": [
+        "Inframerah",
+        "Gamma",
+        "Radio"
+      ]
+    },
+    {
+      "kelompok": "bumi",
+      "tanya": "Bumi berputar pada porosnya disebut…",
+      "jawab": "Rotasi",
+      "salah": [
+        "Revolusi",
+        "Gravitasi",
+        "Evolusi"
+      ]
+    },
+    {
+      "kelompok": "bumi",
+      "tanya": "Akibat revolusi bumi adalah terjadinya…",
+      "jawab": "Pergantian musim",
+      "salah": [
+        "Siang dan malam",
+        "Gerhana",
+        "Pasang surut"
+      ]
+    },
+    {
+      "kelompok": "sejarah",
+      "tanya": "Proklamasi kemerdekaan dibacakan oleh…",
+      "jawab": "Soekarno-Hatta",
+      "salah": [
+        "Sutan Sjahrir",
+        "Ki Hajar Dewantara",
+        "Tan Malaka"
+      ]
+    },
+    {
+      "kelompok": "sejarah",
+      "tanya": "Budi Utomo berdiri pada tahun…",
+      "jawab": "1908",
+      "salah": [
+        "1928",
+        "1945",
+        "1912"
+      ]
+    },
+    {
+      "kelompok": "sejarah",
+      "tanya": "Kerajaan Hindu tertua di Indonesia adalah…",
+      "jawab": "Kutai",
+      "salah": [
+        "Majapahit",
+        "Sriwijaya",
+        "Mataram"
+      ]
+    },
+    {
+      "kelompok": "sejarah",
+      "tanya": "Kerajaan maritim besar di Sumatra abad ke-7 adalah…",
+      "jawab": "Sriwijaya",
+      "salah": [
+        "Singasari",
+        "Demak",
+        "Kediri"
+      ]
+    },
+    {
+      "kelompok": "geografi",
+      "tanya": "Indonesia terletak di antara dua benua, yaitu…",
+      "jawab": "Asia dan Australia",
+      "salah": [
+        "Asia dan Afrika",
+        "Eropa dan Asia",
+        "Amerika dan Australia"
+      ]
+    },
+    {
+      "kelompok": "geografi",
+      "tanya": "Garis bujur 0° melewati kota…",
+      "jawab": "Greenwich",
+      "salah": [
+        "Jakarta",
+        "Tokyo",
+        "New York"
+      ]
+    },
+    {
+      "kelompok": "ekonomi",
+      "tanya": "Kegiatan menghasilkan barang atau jasa disebut…",
+      "jawab": "Produksi",
+      "salah": [
+        "Konsumsi",
+        "Distribusi",
+        "Investasi"
+      ]
+    },
+    {
+      "kelompok": "ekonomi",
+      "tanya": "Badan usaha berasaskan kekeluargaan adalah…",
+      "jawab": "Koperasi",
+      "salah": [
+        "PT",
+        "CV",
+        "Firma"
+      ]
+    },
+    {
+      "kelompok": "fisika",
+      "tanya": "Satuan gaya dalam SI adalah…",
+      "jawab": "Newton",
+      "salah": [
+        "Joule",
+        "Watt",
+        "Pascal"
+      ]
+    },
+    {
+      "kelompok": "fisika",
+      "tanya": "Satuan energi dalam SI adalah…",
+      "jawab": "Joule",
+      "salah": [
+        "Newton",
+        "Watt",
+        "Volt"
+      ]
+    },
+    {
+      "kelompok": "biologi",
+      "tanya": "Bagian sel yang mengatur seluruh kegiatan sel adalah…",
+      "jawab": "Inti sel (nukleus)",
+      "salah": [
+        "Mitokondria",
+        "Ribosom",
+        "Vakuola"
+      ]
+    },
+    {
+      "kelompok": "fisika",
+      "tanya": "Organel penghasil energi pada sel disebut…",
+      "jawab": "Mitokondria",
+      "salah": [
+        "Kloroplas",
+        "Ribosom",
+        "Lisosom"
+      ]
+    },
+    {
+      "kelompok": "kimia",
+      "tanya": "Zat yang pH-nya kurang dari 7 bersifat…",
+      "jawab": "Asam",
+      "salah": [
+        "Basa",
+        "Netral",
+        "Garam"
+      ]
+    },
+    {
+      "kelompok": "kimia",
+      "tanya": "Rumus kimia air adalah…",
+      "jawab": "H₂O",
+      "salah": [
+        "CO₂",
+        "O₂",
+        "NaCl"
+      ]
+    },
+    {
+      "kelompok": "fisika",
+      "tanya": "Perpindahan kalor tanpa zat perantara disebut…",
+      "jawab": "Radiasi",
+      "salah": [
+        "Konduksi",
+        "Konveksi",
+        "Isolasi"
+      ]
+    },
+    {
+      "kelompok": "fisika",
+      "tanya": "Lensa yang dipakai penderita rabun jauh (miopi) adalah…",
+      "jawab": "Lensa cekung",
+      "salah": [
+        "Lensa cembung",
+        "Lensa silinder",
+        "Cermin datar"
+      ]
+    },
+    {
+      "kelompok": "biologi",
+      "tanya": "Enzim di mulut yang mencerna karbohidrat adalah…",
+      "jawab": "Amilase (ptialin)",
+      "salah": [
+        "Pepsin",
+        "Lipase",
+        "Tripsin"
+      ]
+    },
+    {
+      "kelompok": "bumi",
+      "tanya": "Lapisan atmosfer tempat terjadinya cuaca adalah…",
+      "jawab": "Troposfer",
+      "salah": [
+        "Stratosfer",
+        "Mesosfer",
+        "Termosfer"
+      ]
+    },
+    {
+      "kelompok": "bumi",
+      "tanya": "Efek rumah kaca terutama disebabkan oleh meningkatnya gas…",
+      "jawab": "Karbon dioksida",
+      "salah": [
+        "Oksigen",
+        "Nitrogen",
+        "Helium"
+      ]
+    },
+    {
+      "kelompok": "fisika",
+      "tanya": "Rumus kelajuan adalah…",
+      "jawab": "Jarak : waktu",
+      "salah": [
+        "Waktu : jarak",
+        "Jarak × waktu",
+        "Massa × waktu"
+      ]
+    },
+    {
+      "kelompok": "fisika",
+      "tanya": "Tekanan dirumuskan sebagai…",
+      "jawab": "Gaya : luas",
+      "salah": [
+        "Luas : gaya",
+        "Massa × volume",
+        "Gaya × jarak"
+      ]
+    },
+    {
+      "kelompok": "fisika",
+      "tanya": "Massa jenis air kira-kira…",
+      "jawab": "1 g/cm³",
+      "salah": [
+        "10 g/cm³",
+        "0,1 g/cm³",
+        "100 g/cm³"
+      ]
+    },
+    {
+      "kelompok": "biologi",
+      "tanya": "Pembuluh darah yang membawa darah dari jantung adalah…",
+      "jawab": "Arteri",
+      "salah": [
+        "Vena",
+        "Kapiler",
+        "Limfa"
+      ]
+    },
+    {
+      "kelompok": "fisika",
+      "tanya": "Gaya yang menyebabkan benda jatuh ke bawah adalah…",
+      "jawab": "Gravitasi",
+      "salah": [
+        "Gesekan",
+        "Magnet",
+        "Pegas"
+      ]
+    },
+    {
+      "kelompok": "geografi",
+      "tanya": "Organisasi negara-negara Asia Tenggara disebut…",
+      "jawab": "ASEAN",
+      "salah": [
+        "PBB",
+        "APEC",
+        "OPEC"
+      ]
+    },
+    {
+      "kelompok": "sejarah",
+      "tanya": "Sumpah Pemuda diikrarkan pada tahun…",
+      "jawab": "1928",
+      "salah": [
+        "1908",
+        "1945",
+        "1998"
+      ]
+    },
+    {
+      "kelompok": "ekonomi",
+      "tanya": "Kebutuhan pokok manusia (primer) adalah…",
+      "jawab": "Sandang, pangan, papan",
+      "salah": [
+        "Mobil dan ponsel",
+        "Liburan dan hiburan",
+        "Perhiasan"
+      ]
+    },
+    {
+      "kelompok": "ekonomi",
+      "tanya": "Kelangkaan terjadi karena kebutuhan manusia…",
+      "jawab": "Tidak terbatas, sumber daya terbatas",
+      "salah": [
+        "Terbatas, sumber daya melimpah",
+        "Selalu sama",
+        "Tidak pernah berubah"
+      ]
+    },
+    {
+      "kelompok": "biologi",
+      "tanya": "Garis khayal yang membagi Bumi menjadi utara dan selatan adalah…",
+      "jawab": "Khatulistiwa",
+      "salah": [
+        "Garis bujur",
+        "Garis balik utara",
+        "Meridian"
+      ]
+    },
+    {
+      "kelompok": "geografi",
+      "tanya": "Peta yang menggambarkan ketinggian tempat disebut peta…",
+      "jawab": "Topografi",
+      "salah": [
+        "Politik",
+        "Penduduk",
+        "Cuaca"
+      ]
+    },
+    {
+      "kelompok": "ekonomi",
+      "tanya": "Badan Usaha Milik Negara disingkat…",
+      "jawab": "BUMN",
+      "salah": [
+        "BUMD",
+        "CV",
+        "PT"
+      ]
+    }
+  ]
+}

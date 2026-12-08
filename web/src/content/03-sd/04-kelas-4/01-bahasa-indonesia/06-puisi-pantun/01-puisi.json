@@ -1,0 +1,126 @@
+{
+  "judul": "Bait, Larik, dan Rima Puisi",
+  "ikon": "🖋️",
+  "menit": 6,
+  "ringkasan": "Puisi tersusun atas bait dan larik, dan sering memakai rima (persamaan bunyi).",
+  "tujuan": [
+    "Menyebutkan bait, larik, dan rima",
+    "Membaca puisi dengan ekspresi"
+  ],
+  "langkah": [
+    {
+      "jenis": "contoh",
+      "judul": "Puisi \"Ibu\"",
+      "isi": "Ibu, engkau pelita hatiku\nCahaya di setiap langkahku\nKasihmu tak pernah layu\nSepanjang waktu selalu baru"
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Istilah puisi",
+      "butir": [
+        "Larik: satu baris puisi",
+        "Bait: kumpulan larik",
+        "Rima: persamaan bunyi di akhir larik (hatiku – langkahku)"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "Saat membaca puisi, perhatikan lafal, intonasi, dan ekspresi wajah."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Satu baris dalam puisi disebut…",
+      "pilihan": [
+        "larik",
+        "bait",
+        "rima",
+        "judul"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Puisi tersusun atas bait dan larik, dan sering memakai rima (persamaan bunyi)."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "larik",
+          "satu baris dalam puisi"
+        ],
+        [
+          "bait",
+          "kumpulan beberapa larik"
+        ],
+        [
+          "rima",
+          "persamaan bunyi dalam puisi"
+        ],
+        [
+          "judul",
+          "nama atau kepala puisi"
+        ],
+        [
+          "lafal",
+          "cara mengucapkan kata"
+        ],
+        [
+          "intonasi",
+          "tinggi rendahnya suara"
+        ],
+        [
+          "ekspresi",
+          "mimik wajah sesuai isi puisi"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam puisi, {a} adalah…"
+      ],
+      "tanyaA": [
+        "Dalam puisi, {b} disebut…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "bulan",
+          "jalan"
+        ],
+        [
+          "sekolah",
+          "sejarah"
+        ],
+        [
+          "pagi",
+          "lagi"
+        ],
+        [
+          "bintang",
+          "datang"
+        ],
+        [
+          "malam",
+          "dalam"
+        ],
+        [
+          "pintu",
+          "waktu"
+        ],
+        [
+          "dengar",
+          "lebar"
+        ],
+        [
+          "bunga",
+          "mata"
+        ]
+      ],
+      "tanyaB": [
+        "Kata yang berima akhir dengan \"{a}\" adalah…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

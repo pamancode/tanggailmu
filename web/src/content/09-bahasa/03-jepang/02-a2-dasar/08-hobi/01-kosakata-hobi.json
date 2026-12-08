@@ -1,0 +1,103 @@
+{
+  "judul": "Hobi & Waktu Luang",
+  "ikon": "⚽",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨音楽⁩, ⁨スポーツ⁩, ⁨歌う⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"hobi & waktu luang\" dalam bahasa Jepang",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jepang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "⚽ Hobi & Waktu Luang",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "音楽",
+      "baca": "ongaku",
+      "arti": "musik",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "スポーツ",
+      "baca": "supōtsu",
+      "arti": "olahraga",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "歌う",
+      "baca": "utau",
+      "arti": "menyanyi",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "踊る",
+      "baca": "odoru",
+      "arti": "menari",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "泳ぐ",
+      "baca": "oyogu",
+      "arti": "berenang",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "料理する",
+      "baca": "ryōri suru",
+      "arti": "memasak",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "映画",
+      "baca": "eiga",
+      "arti": "film",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "描く",
+      "baca": "kaku",
+      "arti": "menggambar",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "サッカー",
+      "baca": "sakkā",
+      "arti": "sepak bola",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "遊ぶ",
+      "baca": "asobu",
+      "arti": "bermain",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Partikel (wa, ga, o, ni) adalah kunci tata bahasa Jepang."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a2",
+      "tema": "hobi",
+      "nama": "Jepang",
+      "lang": "ja-JP"
+    }
+  ],
+  "jumlahSoal": 8
+}

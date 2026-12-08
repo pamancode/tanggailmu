@@ -1,0 +1,185 @@
+{
+  "judul": "Fungsi dan Kedudukan Pancasila",
+  "ikon": "⭐",
+  "menit": 5,
+  "ringkasan": "Pancasila adalah dasar negara, pandangan hidup, dan ideologi bangsa Indonesia.",
+  "tujuan": [
+    "Menjelaskan fungsi Pancasila",
+    "Menerapkan nilai Pancasila dalam kehidupan"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Fungsi Pancasila",
+      "butir": [
+        "Dasar negara: landasan penyelenggaraan negara",
+        "Pandangan hidup bangsa: pedoman bersikap dan bertingkah laku",
+        "Ideologi negara: cita-cita bangsa",
+        "Sumber dari segala sumber hukum",
+        "Pemersatu bangsa"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Pancasila sebagai pedoman bersikap sehari-hari disebut fungsi Pancasila sebagai…",
+      "pilihan": [
+        "pandangan hidup bangsa",
+        "lagu kebangsaan",
+        "semboyan negara",
+        "bendera negara"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Pancasila adalah dasar negara, pandangan hidup, dan ideologi bangsa Indonesia."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "dasar negara",
+          "landasan penyelenggaraan negara"
+        ],
+        [
+          "pandangan hidup bangsa",
+          "pedoman bersikap dan bertingkah laku sehari-hari"
+        ],
+        [
+          "sumber dari segala sumber hukum",
+          "semua peraturan tidak boleh bertentangan dengan Pancasila"
+        ],
+        [
+          "pemersatu bangsa",
+          "mempersatukan masyarakat yang beragam"
+        ]
+      ],
+      "tanyaB": [
+        "Pancasila sebagai {a} berarti…"
+      ],
+      "tanyaA": [
+        "Fungsi Pancasila yang berarti \"{b}\" adalah Pancasila sebagai…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "sila pertama",
+          "Ketuhanan Yang Maha Esa"
+        ],
+        [
+          "sila kedua",
+          "Kemanusiaan yang adil dan beradab"
+        ],
+        [
+          "sila ketiga",
+          "Persatuan Indonesia"
+        ],
+        [
+          "sila keempat",
+          "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan"
+        ],
+        [
+          "sila kelima",
+          "Keadilan sosial bagi seluruh rakyat Indonesia"
+        ]
+      ],
+      "tanyaB": [
+        "Bunyi {a} Pancasila adalah…"
+      ],
+      "tanyaA": [
+        "\"{b}\" adalah bunyi…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "kedudukan Pancasila",
+      "benar": [
+        "Pancasila adalah dasar negara Indonesia.",
+        "Pancasila adalah pandangan hidup bangsa Indonesia.",
+        "Peraturan perundang-undangan tidak boleh bertentangan dengan Pancasila.",
+        "Rumusan Pancasila terdapat pada Pembukaan UUD 1945.",
+        "Pancasila mempersatukan bangsa yang beragam."
+      ],
+      "salah": [
+        "Pancasila hanya berlaku untuk pejabat negara.",
+        "Pancasila boleh diganti setiap tahun.",
+        "Peraturan boleh bertentangan dengan Pancasila.",
+        "Rumusan Pancasila terdapat pada lagu Indonesia Raya.",
+        "Pancasila hanya berlaku di Pulau Jawa."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Ketuhanan Yang Maha Esa",
+          "bintang"
+        ],
+        [
+          "Kemanusiaan yang adil dan beradab",
+          "rantai"
+        ],
+        [
+          "Persatuan Indonesia",
+          "pohon beringin"
+        ],
+        [
+          "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan",
+          "kepala banteng"
+        ],
+        [
+          "Keadilan sosial bagi seluruh rakyat Indonesia",
+          "padi dan kapas"
+        ]
+      ],
+      "tanyaB": [
+        "Lambang sila \"{a}\" adalah…"
+      ],
+      "tanyaA": [
+        "Sila yang dilambangkan dengan {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "pandangan hidup",
+          "pedoman bersikap sehari-hari"
+        ],
+        [
+          "ideologi",
+          "cita-cita dan gagasan dasar bangsa"
+        ],
+        [
+          "dasar negara",
+          "landasan penyelenggaraan negara"
+        ]
+      ],
+      "tanyaB": [
+        "Pancasila sebagai {a} artinya…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "nilai Pancasila",
+      "benar": [
+        "Beribadah sesuai agama adalah pengamalan sila pertama.",
+        "Menolong sesama adalah pengamalan sila kedua.",
+        "Mencintai tanah air adalah pengamalan sila ketiga.",
+        "Bermusyawarah adalah pengamalan sila keempat.",
+        "Bersikap adil adalah pengamalan sila kelima."
+      ],
+      "salah": [
+        "Bermusyawarah adalah pengamalan sila pertama.",
+        "Mencintai tanah air adalah pengamalan sila kelima.",
+        "Menolong sesama bertentangan dengan Pancasila.",
+        "Bersikap adil adalah pengamalan sila ketiga.",
+        "Beribadah adalah pengamalan sila keempat."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

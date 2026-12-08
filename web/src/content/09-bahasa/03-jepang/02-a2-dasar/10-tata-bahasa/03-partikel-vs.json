@@ -1,0 +1,55 @@
+{
+  "judul": "Partikel は vs が",
+  "ikon": "🧩",
+  "menit": 8,
+  "ringkasan": "は (wa) menandai topik (yang sedang dibicarakan, sudah diketahui). が (ga) mena…",
+  "tujuan": [
+    "Memahami: Partikel は vs が",
+    "Menjawab 2 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "は (wa) menandai topik (yang sedang dibicarakan, sudah diketahui). が (ga) menandai subjek baru/informasi penting, dan dipakai dengan すき, わかる, ある/いる."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "わたしは がくせいです。= Saya (topik) murid.\nだれが きましたか。— たなかさんが きました。= Siapa yang datang? — Tanaka (yang datang).\nねこが すきです。= Saya suka kucing."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Kata tanya (だれ, なに, どれ) sebagai subjek selalu memakai が, tidak pernah は."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "だれ ___ きましたか。(Siapa yang datang?)",
+      "pilihan": [
+        "が (ga)",
+        "は (wa)",
+        "を (o)",
+        "で (de)"
+      ],
+      "jawaban": 0,
+      "penjelasan": "は (wa) menandai topik (yang sedang dibicarakan, sudah diketahui). が (ga) menandai subjek baru/informasi penting, dan dipakai dengan すき, わかる, ある/いる.",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "わたしは すし ___ すきです。(Saya suka sushi)",
+      "pilihan": [
+        "が (ga)",
+        "を (o)",
+        "に (ni)",
+        "で (de)"
+      ],
+      "jawaban": 0,
+      "penjelasan": "は (wa) menandai topik (yang sedang dibicarakan, sudah diketahui). が (ga) menandai subjek baru/informasi penting, dan dipakai dengan すき, わかる, ある/いる.",
+      "tanpaSuara": true
+    }
+  ]
+}

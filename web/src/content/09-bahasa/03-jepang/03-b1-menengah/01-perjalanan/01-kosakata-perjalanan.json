@@ -1,0 +1,103 @@
+{
+  "judul": "Perjalanan",
+  "ikon": "✈️",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨くうこう⁩, ⁨きっぷ⁩, ⁨ホテル⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"perjalanan\" dalam bahasa Jepang",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jepang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "✈️ Perjalanan",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "くうこう",
+      "baca": "kūkō",
+      "arti": "bandara",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "きっぷ",
+      "baca": "kippu",
+      "arti": "tiket",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ホテル",
+      "baca": "hoteru",
+      "arti": "hotel",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "パスポート",
+      "baca": "pasupōto",
+      "arti": "paspor",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "しんかんせん",
+      "baca": "shinkansen",
+      "arti": "kereta cepat",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "よやく",
+      "baca": "yoyaku",
+      "arti": "reservasi",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "にもつ",
+      "baca": "nimotsu",
+      "arti": "bagasi",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "りょこう",
+      "baca": "ryokō",
+      "arti": "perjalanan",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ちず",
+      "baca": "chizu",
+      "arti": "peta",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "かんこうち",
+      "baca": "kankōchi",
+      "arti": "tempat wisata",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Kuasai hiragana dulu (46 huruf), lalu katakana, baru kanji."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "b1",
+      "tema": "perjalanan",
+      "nama": "Jepang",
+      "lang": "ja-JP"
+    }
+  ],
+  "jumlahSoal": 8
+}

@@ -1,0 +1,103 @@
+{
+  "judul": "Kegiatan & Waktu",
+  "ikon": "⏰",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨اليوم⁩, ⁨غدا⁩, ⁨أمس⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"kegiatan & waktu\" dalam bahasa Arab",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Arab"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "⏰ Kegiatan & Waktu",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "اليوم",
+      "baca": "al-yawm",
+      "arti": "hari ini",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "غدا",
+      "baca": "ghadan",
+      "arti": "besok",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "أمس",
+      "baca": "ams",
+      "arti": "kemarin",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ذهب",
+      "baca": "dhahaba",
+      "arti": "pergi",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "درس",
+      "baca": "darasa",
+      "arti": "belajar",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "كتب",
+      "baca": "kataba",
+      "arti": "menulis",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "قرأ",
+      "baca": "qaraʾa",
+      "arti": "membaca",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "نام",
+      "baca": "nāma",
+      "arti": "tidur",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "مدرسة",
+      "baca": "madrasah",
+      "arti": "sekolah",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "بيت",
+      "baca": "bayt",
+      "arti": "rumah",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Banyak kata Indonesia berasal dari bahasa Arab (kitab, ilmu, waktu) — manfaatkan itu!"
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a2",
+      "tema": "kegiatan",
+      "nama": "Arab",
+      "lang": "ar-SA"
+    }
+  ],
+  "jumlahSoal": 8
+}

@@ -1,0 +1,11 @@
+{
+  "jenis": "mapel",
+  "nama": "Matematika",
+  "ikon": "➗",
+  "warna": "#ef4444",
+  "keterangan": "Perkalian, pembagian, soal cerita",
+  "lencana": {
+    "nama": "Jagoan Matematika",
+    "ikon": "➗"
+  }
+}

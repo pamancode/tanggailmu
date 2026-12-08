@@ -1,0 +1,74 @@
+{
+  "judul": "Volume Kubus dan Balok",
+  "ikon": "📦",
+  "menit": 5,
+  "ringkasan": "Volume kubus = s × s × s; volume balok = p × l × t.",
+  "tujuan": [
+    "Menghitung volume kubus dan balok"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Rumus volume",
+      "butir": [
+        "Kubus: V = s × s × s",
+        "Balok: V = p × l × t"
+      ]
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "Balok 5 cm × 4 cm × 3 cm → V = 60 cm³\nKubus rusuk 4 cm → V = 64 cm³"
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Volume kubus dengan rusuk 3 cm adalah…",
+      "pilihan": [
+        "27 cm³",
+        "9 cm³",
+        "18 cm³",
+        "12 cm³"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Volume kubus = s × s × s; volume balok = p × l × t."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "terapan",
+      "mode": [
+        "volume"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "volume kubus",
+          "s × s × s"
+        ],
+        [
+          "volume balok",
+          "p × l × t"
+        ],
+        [
+          "luas persegi",
+          "s × s"
+        ],
+        [
+          "keliling persegi",
+          "4 × s"
+        ]
+      ],
+      "tanyaB": [
+        "Rumus {a} adalah…"
+      ],
+      "tanyaA": [
+        "Rumus {b} dipakai untuk menghitung…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

@@ -1,0 +1,218 @@
+{
+  "judul": "Penilaian Akhir Semester 1",
+  "ikon": "📝",
+  "menit": 5,
+  "ringkasan": "Soal campuran dari semua bab Bahasa Inggris semester 1. Kerjakan dengan tenang ya!",
+  "tujuan": [
+    "Mengerjakan soal campuran Bahasa Inggris semester 1",
+    "Mengetahui bab mana yang perlu diulang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Siap ulangan?",
+      "isi": "Ulangan ini berisi soal dari semua bab Bahasa Inggris semester 1: Greetings — Sapaan, Numbers and Colors."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Baca soal pelan-pelan. Kalau ragu, buka lagi bab yang berhubungan, lalu coba ulangi ulangan ini."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "bahasa-inggris-s1"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Good morning",
+          "Selamat pagi"
+        ],
+        [
+          "Good afternoon",
+          "Selamat siang/sore"
+        ],
+        [
+          "Good evening",
+          "Selamat malam (saat bertemu)"
+        ],
+        [
+          "Good night",
+          "Selamat tidur (saat berpisah malam)"
+        ],
+        [
+          "Goodbye",
+          "Selamat tinggal"
+        ],
+        [
+          "Thank you",
+          "Terima kasih"
+        ],
+        [
+          "How are you?",
+          "Apa kabar?"
+        ],
+        [
+          "My name is…",
+          "Nama saya…"
+        ]
+      ],
+      "tanyaB": [
+        "Arti \"{a}\" adalah…"
+      ],
+      "tanyaA": [
+        "Bahasa Inggris dari \"{b}\" adalah…"
+      ],
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "one",
+          "1"
+        ],
+        [
+          "two",
+          "2"
+        ],
+        [
+          "three",
+          "3"
+        ],
+        [
+          "four",
+          "4"
+        ],
+        [
+          "five",
+          "5"
+        ],
+        [
+          "six",
+          "6"
+        ],
+        [
+          "seven",
+          "7"
+        ],
+        [
+          "eight",
+          "8"
+        ],
+        [
+          "nine",
+          "9"
+        ],
+        [
+          "ten",
+          "10"
+        ],
+        [
+          "eleven",
+          "11"
+        ],
+        [
+          "twelve",
+          "12"
+        ],
+        [
+          "thirteen",
+          "13"
+        ],
+        [
+          "fourteen",
+          "14"
+        ],
+        [
+          "fifteen",
+          "15"
+        ],
+        [
+          "sixteen",
+          "16"
+        ],
+        [
+          "seventeen",
+          "17"
+        ],
+        [
+          "eighteen",
+          "18"
+        ],
+        [
+          "nineteen",
+          "19"
+        ],
+        [
+          "twenty",
+          "20"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" adalah angka…"
+      ],
+      "tanyaA": [
+        "Angka {b} dalam bahasa Inggris adalah…"
+      ],
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "red",
+          "merah"
+        ],
+        [
+          "blue",
+          "biru"
+        ],
+        [
+          "green",
+          "hijau"
+        ],
+        [
+          "yellow",
+          "kuning"
+        ],
+        [
+          "black",
+          "hitam"
+        ],
+        [
+          "white",
+          "putih"
+        ],
+        [
+          "pink",
+          "merah muda"
+        ],
+        [
+          "orange",
+          "oranye"
+        ],
+        [
+          "purple",
+          "ungu"
+        ],
+        [
+          "brown",
+          "cokelat"
+        ]
+      ],
+      "tanyaB": [
+        "Arti kata \"{a}\" adalah…",
+        "\"{a}\" dalam bahasa Indonesia adalah…"
+      ],
+      "tanyaA": [
+        "Bahasa Inggris dari \"{b}\" adalah…"
+      ],
+      "tanpaSuara": true
+    }
+  ],
+  "jumlahSoal": 15
+}

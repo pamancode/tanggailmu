@@ -1,0 +1,216 @@
+{
+  "judul": "Places in Town",
+  "ikon": "🏙️",
+  "menit": 16,
+  "ringkasan": "Nama-nama tempat umum dalam bahasa Inggris.",
+  "tujuan": [
+    "Menyebutkan tempat umum dalam bahasa Inggris"
+  ],
+  "langkah": [
+    {
+      "jenis": "frasa",
+      "asing": "hospital",
+      "baca": "HOS-pi-tel",
+      "arti": "rumah sakit",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "school",
+      "baca": "skuul",
+      "arti": "sekolah",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "market",
+      "baca": "MAR-ket",
+      "arti": "pasar",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "library",
+      "baca": "LAI-bré-ri",
+      "arti": "perpustakaan",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "mosque",
+      "baca": "mosk",
+      "arti": "masjid",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "church",
+      "baca": "cerc",
+      "arti": "gereja",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "bank",
+      "baca": "béngk",
+      "arti": "bank",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "post office",
+      "baca": "poust O-fis",
+      "arti": "kantor pos",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "police station",
+      "baca": "pe-LIIS STÉI-syen",
+      "arti": "kantor polisi",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "park",
+      "baca": "park",
+      "arti": "taman",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "restaurant",
+      "baca": "RÉS-te-ront",
+      "arti": "restoran",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "zoo",
+      "baca": "zuu",
+      "arti": "kebun binatang",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "Where is the library?",
+      "baca": "wér iz dhe LAI-bré-ri?",
+      "arti": "Di mana perpustakaannya?",
+      "lang": "en-US"
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Library\" artinya…",
+      "pilihan": [
+        "perpustakaan",
+        "pasar",
+        "rumah sakit",
+        "taman"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Nama-nama tempat umum dalam bahasa Inggris."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "hospital",
+          "rumah sakit"
+        ],
+        [
+          "school",
+          "sekolah"
+        ],
+        [
+          "market",
+          "pasar"
+        ],
+        [
+          "library",
+          "perpustakaan"
+        ],
+        [
+          "mosque",
+          "masjid"
+        ],
+        [
+          "church",
+          "gereja"
+        ],
+        [
+          "bank",
+          "bank"
+        ],
+        [
+          "post office",
+          "kantor pos"
+        ],
+        [
+          "police station",
+          "kantor polisi"
+        ],
+        [
+          "park",
+          "taman"
+        ],
+        [
+          "restaurant",
+          "restoran"
+        ],
+        [
+          "zoo",
+          "kebun binatang"
+        ]
+      ],
+      "tanyaB": [
+        "Arti \"{a}\" adalah…",
+        "\"{a}\" dalam bahasa Indonesia adalah…"
+      ],
+      "tanyaA": [
+        "Bahasa Inggris dari \"{b}\" adalah…"
+      ],
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "borrow books",
+          "library"
+        ],
+        [
+          "buy vegetables",
+          "market"
+        ],
+        [
+          "see a doctor",
+          "hospital"
+        ],
+        [
+          "see animals",
+          "zoo"
+        ],
+        [
+          "send a letter",
+          "post office"
+        ],
+        [
+          "save money",
+          "bank"
+        ]
+      ],
+      "tanyaB": [
+        "We go to the … to {a}."
+      ],
+      "tanyaA": [
+        "We go to the {b} to…"
+      ],
+      "tanpaSuara": true
+    }
+  ],
+  "jumlahSoal": 6
+}

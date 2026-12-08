@@ -1,0 +1,310 @@
+{
+  "judul": "Penilaian Akhir Semester 1",
+  "ikon": "📝",
+  "menit": 5,
+  "ringkasan": "Soal campuran dari semua bab PJOK semester 1. Kerjakan dengan tenang ya!",
+  "tujuan": [
+    "Mengerjakan soal campuran PJOK semester 1",
+    "Mengetahui bab mana yang perlu diulang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Siap ulangan?",
+      "isi": "Ulangan ini berisi soal dari semua bab PJOK semester 1: Gerak Dasar."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Baca soal pelan-pelan. Kalau ragu, buka lagi bab yang berhubungan, lalu coba ulangi ulangan ini."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "pjok-s1"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "berjalan",
+          "lokomotor (berpindah tempat)"
+        ],
+        [
+          "berlari",
+          "lokomotor (berpindah tempat)"
+        ],
+        [
+          "melompat",
+          "lokomotor (berpindah tempat)"
+        ],
+        [
+          "meloncat",
+          "lokomotor (berpindah tempat)"
+        ],
+        [
+          "merangkak",
+          "lokomotor (berpindah tempat)"
+        ],
+        [
+          "membungkuk",
+          "non-lokomotor (di tempat)"
+        ],
+        [
+          "memutar pinggang",
+          "non-lokomotor (di tempat)"
+        ],
+        [
+          "mengayun lengan",
+          "non-lokomotor (di tempat)"
+        ],
+        [
+          "menekuk lutut",
+          "non-lokomotor (di tempat)"
+        ],
+        [
+          "menoleh",
+          "non-lokomotor (di tempat)"
+        ],
+        [
+          "melempar bola",
+          "manipulatif (memakai alat)"
+        ],
+        [
+          "menangkap bola",
+          "manipulatif (memakai alat)"
+        ],
+        [
+          "menendang bola",
+          "manipulatif (memakai alat)"
+        ],
+        [
+          "memantulkan bola",
+          "manipulatif (memakai alat)"
+        ],
+        [
+          "berjingkat",
+          "lokomotor (berpindah tempat)"
+        ],
+        [
+          "berlari zig-zag",
+          "lokomotor (berpindah tempat)"
+        ],
+        [
+          "meregangkan tangan",
+          "non-lokomotor (di tempat)"
+        ],
+        [
+          "mengangguk",
+          "non-lokomotor (di tempat)"
+        ],
+        [
+          "memukul bola kasti",
+          "manipulatif (memakai alat)"
+        ],
+        [
+          "menggiring bola",
+          "manipulatif (memakai alat)"
+        ]
+      ],
+      "tanyaB": [
+        "Gerak {a} termasuk gerak…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "gerak dan olahraga",
+      "benar": [
+        "Pemanasan dilakukan sebelum olahraga.",
+        "Berlari termasuk gerak berpindah tempat.",
+        "Melompat memakai tumpuan satu kaki.",
+        "Meloncat memakai tumpuan dua kaki.",
+        "Olahraga membuat tubuh sehat."
+      ],
+      "salah": [
+        "Pemanasan tidak perlu dilakukan.",
+        "Berlari termasuk gerak di tempat.",
+        "Olahraga membuat tubuh sakit.",
+        "Berjalan tidak berpindah tempat.",
+        "Lebih baik olahraga tanpa minum seharian."
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "gerak tubuh",
+      "benar": [
+        "Berjalan termasuk gerak lokomotor.",
+        "Berlari termasuk gerak lokomotor.",
+        "Merangkak termasuk gerak lokomotor.",
+        "Membungkuk termasuk gerak non-lokomotor.",
+        "Memutar pinggang dilakukan di tempat.",
+        "Menoleh dilakukan di tempat.",
+        "Menendang bola termasuk gerak manipulatif.",
+        "Gerak manipulatif memakai alat seperti bola.",
+        "Meloncat memakai tumpuan dua kaki."
+      ],
+      "salah": [
+        "Berjalan termasuk gerak di tempat.",
+        "Membungkuk membuat kita berpindah tempat.",
+        "Menendang bola termasuk gerak non-lokomotor.",
+        "Merangkak dilakukan tanpa berpindah tempat.",
+        "Gerak manipulatif tidak memakai alat.",
+        "Menoleh termasuk gerak lokomotor.",
+        "Meloncat memakai tumpuan satu tangan.",
+        "Berlari termasuk gerak manipulatif.",
+        "Memutar pinggang membuat kita berpindah tempat."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "berjalan",
+          "lokomotor (berpindah tempat)"
+        ],
+        [
+          "berlari",
+          "lokomotor (berpindah tempat)"
+        ],
+        [
+          "melompat",
+          "lokomotor (berpindah tempat)"
+        ],
+        [
+          "meloncat",
+          "lokomotor (berpindah tempat)"
+        ],
+        [
+          "merangkak",
+          "lokomotor (berpindah tempat)"
+        ],
+        [
+          "membungkuk",
+          "non-lokomotor (di tempat)"
+        ],
+        [
+          "memutar pinggang",
+          "non-lokomotor (di tempat)"
+        ],
+        [
+          "mengayun lengan",
+          "non-lokomotor (di tempat)"
+        ],
+        [
+          "menekuk lutut",
+          "non-lokomotor (di tempat)"
+        ],
+        [
+          "menoleh",
+          "non-lokomotor (di tempat)"
+        ],
+        [
+          "melempar bola",
+          "manipulatif (memakai alat)"
+        ],
+        [
+          "menangkap bola",
+          "manipulatif (memakai alat)"
+        ],
+        [
+          "menendang bola",
+          "manipulatif (memakai alat)"
+        ],
+        [
+          "memantulkan bola",
+          "manipulatif (memakai alat)"
+        ],
+        [
+          "berjingkat",
+          "lokomotor (berpindah tempat)"
+        ],
+        [
+          "berlari zig-zag",
+          "lokomotor (berpindah tempat)"
+        ],
+        [
+          "meregangkan tangan",
+          "non-lokomotor (di tempat)"
+        ],
+        [
+          "mengangguk",
+          "non-lokomotor (di tempat)"
+        ],
+        [
+          "memukul bola kasti",
+          "manipulatif (memakai alat)"
+        ],
+        [
+          "menggiring bola",
+          "manipulatif (memakai alat)"
+        ]
+      ],
+      "tanyaB": [
+        "Gerak {a} termasuk gerak…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "gerak tubuh",
+      "benar": [
+        "Berjalan termasuk gerak lokomotor.",
+        "Berlari termasuk gerak lokomotor.",
+        "Merangkak termasuk gerak lokomotor.",
+        "Membungkuk termasuk gerak non-lokomotor.",
+        "Memutar pinggang dilakukan di tempat.",
+        "Menoleh dilakukan di tempat.",
+        "Menendang bola termasuk gerak manipulatif.",
+        "Gerak manipulatif memakai alat seperti bola.",
+        "Meloncat memakai tumpuan dua kaki."
+      ],
+      "salah": [
+        "Berjalan termasuk gerak di tempat.",
+        "Membungkuk membuat kita berpindah tempat.",
+        "Menendang bola termasuk gerak non-lokomotor.",
+        "Merangkak dilakukan tanpa berpindah tempat.",
+        "Gerak manipulatif tidak memakai alat.",
+        "Menoleh termasuk gerak lokomotor.",
+        "Meloncat memakai tumpuan satu tangan.",
+        "Berlari termasuk gerak manipulatif.",
+        "Memutar pinggang membuat kita berpindah tempat."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "membungkuk",
+          "badan condong ke depan"
+        ],
+        [
+          "memutar pinggang",
+          "pinggang berputar ke kiri dan kanan"
+        ],
+        [
+          "mengayun lengan",
+          "lengan bergerak maju-mundur"
+        ],
+        [
+          "menekuk lutut",
+          "lutut dilipat lalu diluruskan"
+        ],
+        [
+          "menoleh",
+          "kepala bergerak ke kiri dan kanan"
+        ],
+        [
+          "meliukkan badan",
+          "badan melengkung ke samping"
+        ]
+      ],
+      "tanyaB": [
+        "Gerak \"{a}\" dilakukan dengan cara…"
+      ],
+      "tanyaA": [
+        "Gerakan \"{b}\" disebut…"
+      ]
+    }
+  ],
+  "jumlahSoal": 15
+}

@@ -1,0 +1,188 @@
+{
+  "judul": "Penilaian Akhir Semester 1",
+  "ikon": "📝",
+  "menit": 5,
+  "ringkasan": "Soal campuran dari semua bab Pendidikan Pancasila semester 1. Kerjakan dengan tenang ya!",
+  "tujuan": [
+    "Mengerjakan soal campuran Pendidikan Pancasila semester 1",
+    "Mengetahui bab mana yang perlu diulang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Siap ulangan?",
+      "isi": "Ulangan ini berisi soal dari semua bab Pendidikan Pancasila semester 1: Pancasila dalam Kehidupanku."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Baca soal pelan-pelan. Kalau ragu, buka lagi bab yang berhubungan, lalu coba ulangi ulangan ini."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "pendidikan-pancasila-s1"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "berdoa sebelum belajar",
+          "sila pertama"
+        ],
+        [
+          "menghormati teman yang beribadah",
+          "sila pertama"
+        ],
+        [
+          "menjenguk teman yang sakit",
+          "sila kedua"
+        ],
+        [
+          "menyumbang untuk korban bencana",
+          "sila kedua"
+        ],
+        [
+          "tidak membeda-bedakan teman",
+          "sila kedua"
+        ],
+        [
+          "bangga memakai batik",
+          "sila ketiga"
+        ],
+        [
+          "mengikuti upacara bendera dengan khidmat",
+          "sila ketiga"
+        ],
+        [
+          "bermusyawarah memilih ketua kelas",
+          "sila keempat"
+        ],
+        [
+          "menerima hasil musyawarah dengan lapang dada",
+          "sila keempat"
+        ],
+        [
+          "membagi makanan dengan adil",
+          "sila kelima"
+        ],
+        [
+          "menghargai hasil karya orang lain",
+          "sila kelima"
+        ],
+        [
+          "tidak boros dan suka bekerja keras",
+          "sila kelima"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" adalah pengamalan…"
+      ],
+      "tanyaA": [
+        "Contoh pengamalan {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Ketuhanan Yang Maha Esa",
+          "sila pertama"
+        ],
+        [
+          "Kemanusiaan yang adil dan beradab",
+          "sila kedua"
+        ],
+        [
+          "Persatuan Indonesia",
+          "sila ketiga"
+        ],
+        [
+          "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan",
+          "sila keempat"
+        ],
+        [
+          "Keadilan sosial bagi seluruh rakyat Indonesia",
+          "sila kelima"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" adalah bunyi…"
+      ],
+      "tanyaA": [
+        "Bunyi {b} Pancasila adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "mendapat kasih sayang orang tua",
+          "hak"
+        ],
+        [
+          "mendapat pendidikan",
+          "hak"
+        ],
+        [
+          "bermain dan beristirahat",
+          "hak"
+        ],
+        [
+          "memakai fasilitas sekolah",
+          "hak"
+        ],
+        [
+          "mendapat perlindungan",
+          "hak"
+        ],
+        [
+          "mematuhi tata tertib sekolah",
+          "kewajiban"
+        ],
+        [
+          "mengerjakan pekerjaan rumah (PR)",
+          "kewajiban"
+        ],
+        [
+          "menjaga kebersihan kelas",
+          "kewajiban"
+        ],
+        [
+          "membantu orang tua di rumah",
+          "kewajiban"
+        ],
+        [
+          "menjalankan piket kelas",
+          "kewajiban"
+        ]
+      ],
+      "tanyaB": [
+        "Bagi seorang anak, \"{a}\" termasuk…"
+      ],
+      "tanyaA": [
+        "Contoh {b} seorang anak adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "hak dan kewajiban",
+      "benar": [
+        "Kewajiban sebaiknya dilaksanakan sebelum menuntut hak.",
+        "Setiap anak berhak mendapat pendidikan.",
+        "Mematuhi tata tertib adalah kewajiban siswa.",
+        "Hak dan kewajiban harus seimbang.",
+        "Kita wajib menghormati hak orang lain."
+      ],
+      "salah": [
+        "Kita boleh menuntut hak tanpa melakukan kewajiban.",
+        "Mendapat pendidikan adalah kewajiban guru kepada dirinya sendiri.",
+        "Hak orang lain boleh diabaikan.",
+        "Piket kelas adalah hak yang boleh tidak dilakukan.",
+        "Hanya orang dewasa yang memiliki hak."
+      ]
+    }
+  ],
+  "jumlahSoal": 15
+}

@@ -1,0 +1,52 @@
+{
+  "judul": "Penjumlahan sampai 100",
+  "ikon": "➕",
+  "menit": 6,
+  "ringkasan": "Menjumlahkan dengan cara bersusun, termasuk menyimpan.",
+  "tujuan": [
+    "Menjumlahkan bilangan dua angka",
+    "Memakai cara bersusun dengan menyimpan"
+  ],
+  "langkah": [
+    {
+      "jenis": "contoh",
+      "judul": "Tanpa menyimpan",
+      "isi": "  23\n+ 45\n----\n  68"
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Dengan menyimpan",
+      "isi": "  38\n+ 27\n----\n  65\nSatuan: 8 + 7 = 15 → tulis 5, simpan 1 puluhan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Jumlahkan satuan dulu, baru puluhan."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "47 + 35 = …",
+      "pilihan": [
+        "82",
+        "72",
+        "712",
+        "81"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Menjumlahkan dengan cara bersusun, termasuk menyimpan."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tambah",
+      "maks": 100
+    },
+    {
+      "jenis": "cerita",
+      "operasi": "+",
+      "maks": 100
+    }
+  ],
+  "jumlahSoal": 6
+}

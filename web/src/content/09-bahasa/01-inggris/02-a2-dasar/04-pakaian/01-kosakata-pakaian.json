@@ -1,0 +1,107 @@
+{
+  "judul": "Pakaian",
+  "ikon": "👕",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨shirt⁩, ⁨trousers⁩, ⁨shoes⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"pakaian\" dalam bahasa Inggris",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Inggris"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "👕 Pakaian",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": suku kata dipisah tanda \"-\", dan yang ditulis HURUF BESAR diucapkan lebih keras/panjang. é dibaca seperti \"enak\", e seperti \"emas\". th = ujung lidah di antara gigi. Huruf ganda (ii, uu) dibaca panjang."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "shirt",
+      "baca": "syert",
+      "arti": "kemeja",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "trousers",
+      "baca": "TRAU-zerz",
+      "arti": "celana",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "shoes",
+      "baca": "syuuz",
+      "arti": "sepatu",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "hat",
+      "baca": "hét",
+      "arti": "topi",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "skirt",
+      "baca": "skert",
+      "arti": "rok",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "jacket",
+      "baca": "JÉ-ket",
+      "arti": "jaket",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "socks",
+      "baca": "soks",
+      "arti": "kaus kaki",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "dress",
+      "baca": "drés",
+      "arti": "gaun",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "to wear",
+      "baca": "tu wér",
+      "arti": "memakai (pakaian)",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "size",
+      "baca": "saiz",
+      "arti": "ukuran",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Pakai kata baru dalam kalimatmu sendiri hari ini juga."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a2",
+      "tema": "pakaian",
+      "nama": "Inggris",
+      "lang": "en-US"
+    }
+  ],
+  "jumlahSoal": 8
+}

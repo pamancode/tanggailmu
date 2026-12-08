@@ -1,0 +1,103 @@
+{
+  "judul": "Anggota Tubuh",
+  "ikon": "🧍",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨头⁩, ⁨眼睛⁩, ⁨耳朵⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"anggota tubuh\" dalam bahasa Mandarin",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Mandarin"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🧍 Anggota Tubuh",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "头",
+      "baca": "tóu",
+      "arti": "kepala",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "眼睛",
+      "baca": "yǎnjing",
+      "arti": "mata",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "耳朵",
+      "baca": "ěrduo",
+      "arti": "telinga",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "鼻子",
+      "baca": "bízi",
+      "arti": "hidung",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "嘴",
+      "baca": "zuǐ",
+      "arti": "mulut",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "手",
+      "baca": "shǒu",
+      "arti": "tangan",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "脚",
+      "baca": "jiǎo",
+      "arti": "kaki",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "头发",
+      "baca": "tóufa",
+      "arti": "rambut",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "牙齿",
+      "baca": "yáchǐ",
+      "arti": "gigi",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "肚子",
+      "baca": "dùzi",
+      "arti": "perut",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Hafalkan pinyin dan nadanya bersama hanzi-nya."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "tubuh",
+      "nama": "Mandarin",
+      "lang": "zh-CN"
+    }
+  ],
+  "jumlahSoal": 8
+}

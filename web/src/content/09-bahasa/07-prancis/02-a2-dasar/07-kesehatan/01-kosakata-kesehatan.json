@@ -1,0 +1,107 @@
+{
+  "judul": "Kesehatan",
+  "ikon": "🩺",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨malade⁩, ⁨le médecin⁩, ⁨le médicament⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"kesehatan\" dalam bahasa Prancis",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Prancis"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🩺 Kesehatan",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": ang/ong/eng = bunyi sengau lewat hidung (g hampir tidak terdengar). zh = seperti \"s\" pada kata Inggris \"measure\". ü = bibir dibulatkan sambil bilang \"i\"; ö = bibir bulat sambil bilang \"e\". r diucapkan di tenggorokan, seperti berkumur pelan. é seperti \"enak\", e seperti \"emas\". Huruf terakhir kata Prancis sering tidak dibaca."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "malade",
+      "baca": "malad",
+      "arti": "sakit",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le médecin",
+      "baca": "le médseng",
+      "arti": "dokter",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le médicament",
+      "baca": "le médikamang",
+      "arti": "obat",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la fièvre",
+      "baca": "la fyévr",
+      "arti": "demam",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le mal de tête",
+      "baca": "le mal de tét",
+      "arti": "sakit kepala",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la toux",
+      "baca": "la tu",
+      "arti": "batuk",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "se reposer",
+      "baca": "se repozé",
+      "arti": "beristirahat",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "en bonne santé",
+      "baca": "ang bon sangté",
+      "arti": "sehat",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la pharmacie",
+      "baca": "la farmasi",
+      "arti": "apotek",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la blessure",
+      "baca": "la blésür",
+      "arti": "luka",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Huruf terakhir kata Prancis sering tidak dibaca: \"petit\" dibaca \"peti\"."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a2",
+      "tema": "kesehatan",
+      "nama": "Prancis",
+      "lang": "fr-FR"
+    }
+  ],
+  "jumlahSoal": 8
+}

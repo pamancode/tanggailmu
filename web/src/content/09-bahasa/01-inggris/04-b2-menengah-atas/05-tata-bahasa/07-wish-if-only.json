@@ -1,0 +1,55 @@
+{
+  "judul": "Wish & If only",
+  "ikon": "🧩",
+  "menit": 8,
+  "ringkasan": "wish + past simple untuk keinginan tentang sekarang; wish + past perfect untu…",
+  "tujuan": [
+    "Memahami: Wish & If only",
+    "Menjawab 2 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "wish + past simple untuk keinginan tentang sekarang; wish + past perfect untuk penyesalan masa lalu."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "I wish I had more time. (sekarang)\nI wish I hadn't said that. (masa lalu)"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "I wish I ___ speak French. (sekarang tidak bisa)",
+      "pilihan": [
+        "could",
+        "can",
+        "will",
+        "have"
+      ],
+      "jawaban": 0,
+      "penjelasan": "wish + past simple untuk keinginan tentang sekarang; wish + past perfect untuk penyesalan masa lalu.",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "She wishes she ___ harder last year.",
+      "pilihan": [
+        "had studied",
+        "studied",
+        "has studied",
+        "would study"
+      ],
+      "jawaban": 0,
+      "penjelasan": "wish + past simple untuk keinginan tentang sekarang; wish + past perfect untuk penyesalan masa lalu.",
+      "tanpaSuara": true
+    }
+  ]
+}

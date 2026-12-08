@@ -1,0 +1,103 @@
+{
+  "judul": "Hubungan & Kepribadian",
+  "ikon": "🤝",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨ودود⁩, ⁨صادق⁩, ⁨صبور⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"hubungan & kepribadian\" dalam bahasa Arab",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Arab"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🤝 Hubungan & Kepribadian",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ودود",
+      "baca": "wadūd",
+      "arti": "ramah",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "صادق",
+      "baca": "ṣādiq",
+      "arti": "jujur",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "صبور",
+      "baca": "ṣabūr",
+      "arti": "sabar",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "كسول",
+      "baca": "kasūl",
+      "arti": "malas",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "مجتهد",
+      "baca": "mujtahid",
+      "arti": "rajin",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "خجول",
+      "baca": "khajūl",
+      "arti": "pemalu",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "تزوج",
+      "baca": "tazawwaja",
+      "arti": "menikah",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "جار",
+      "baca": "jār",
+      "arti": "tetangga",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "وثق",
+      "baca": "wathiqa",
+      "arti": "memercayai",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "تشاجر",
+      "baca": "tashājara",
+      "arti": "bertengkar",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Bahasa Arab ditulis dari kanan ke kiri."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "b1",
+      "tema": "hubungan",
+      "nama": "Arab",
+      "lang": "ar-SA"
+    }
+  ],
+  "jumlahSoal": 8
+}

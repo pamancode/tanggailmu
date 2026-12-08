@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Tangga Ilmu</string>
+    <string name="title_activity_main">Tangga Ilmu</string>
+    <string name="package_name">id.tanggailmu.app</string>
+    <string name="custom_url_scheme">id.tanggailmu.app</string>
+</resources>

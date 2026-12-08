@@ -1,0 +1,55 @@
+{
+  "judul": "Tujuan: ～ために・～ように",
+  "ikon": "🧩",
+  "menit": 8,
+  "ringkasan": "ために = supaya/demi (aksi yang dikendalikan sendiri). ように = supaya (keadaan/kem…",
+  "tujuan": [
+    "Memahami: Tujuan: ～ために・～ように",
+    "Menjawab 2 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "ために = supaya/demi (aksi yang dikendalikan sendiri). ように = supaya (keadaan/kemampuan, kata kerja potensial atau negatif)."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "にほんで はたらく ために、にほんごを べんきょうします。= Belajar bahasa Jepang demi bekerja di Jepang.\nかんじが よめる ように、まいにち れんしゅうします。= Latihan tiap hari supaya bisa membaca kanji."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "かぜを ひかない ___、てを あらいます。(Supaya tidak masuk angin, cuci tangan)",
+      "pilihan": [
+        "ように (yō ni)",
+        "ために (tame ni)",
+        "から (kara)",
+        "のに (noni)"
+      ],
+      "jawaban": 0,
+      "penjelasan": "ために = supaya/demi (aksi yang dikendalikan sendiri). ように = supaya (keadaan/kemampuan, kata kerja potensial atau negatif).",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "いえを かう ___、ちょきんしています。(Menabung demi membeli rumah)",
+      "pilihan": [
+        "ために (tame ni)",
+        "ように (yō ni)",
+        "ので (node)",
+        "と (to)"
+      ],
+      "jawaban": 0,
+      "penjelasan": "ために = supaya/demi (aksi yang dikendalikan sendiri). ように = supaya (keadaan/kemampuan, kata kerja potensial atau negatif).",
+      "tanpaSuara": true
+    }
+  ]
+}

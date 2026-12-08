@@ -1,0 +1,167 @@
+{
+  "judul": "Menganyam",
+  "ikon": "🧺",
+  "menit": 6,
+  "ringkasan": "Menganyam adalah menyilangkan bahan lungsin dan pakan secara bergantian.",
+  "tujuan": [
+    "Menyebutkan bahan dan pola anyaman",
+    "Membuat anyaman kertas"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Bahan anyaman",
+      "butir": [
+        "Bahan alam: bambu, rotan, pandan, daun kelapa (janur), mendong",
+        "Bahan buatan: kertas, plastik, pita"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Istilah",
+      "butir": [
+        "Lungsin: bahan anyaman yang dipasang tegak (diam)",
+        "Pakan: bahan yang disisipkan menyilang",
+        "Pola anyaman: tunggal, ganda, dan kepang"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "Contoh hasil anyaman: tikar, bakul, topi, ketupat."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Bahan anyaman yang disisipkan secara menyilang disebut…",
+      "pilihan": [
+        "pakan",
+        "lungsin",
+        "pola",
+        "bingkai"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Menganyam adalah menyilangkan bahan lungsin dan pakan secara bergantian."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "bambu",
+          "bahan alam"
+        ],
+        [
+          "rotan",
+          "bahan alam"
+        ],
+        [
+          "daun pandan",
+          "bahan alam"
+        ],
+        [
+          "janur (daun kelapa muda)",
+          "bahan alam"
+        ],
+        [
+          "mendong",
+          "bahan alam"
+        ],
+        [
+          "kertas warna",
+          "bahan buatan"
+        ],
+        [
+          "tali plastik",
+          "bahan buatan"
+        ],
+        [
+          "pita",
+          "bahan buatan"
+        ]
+      ],
+      "tanyaB": [
+        "Bahan anyaman {a} termasuk…"
+      ],
+      "tanyaA": [
+        "Contoh {b} untuk anyaman adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "lungsin",
+          "bahan anyaman yang dipasang tegak"
+        ],
+        [
+          "pakan",
+          "bahan anyaman yang disisipkan menyilang"
+        ],
+        [
+          "anyaman tunggal",
+          "menyilang satu-satu secara bergantian"
+        ],
+        [
+          "anyaman ganda",
+          "menyilang dua-dua secara bergantian"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam menganyam, {a} adalah…"
+      ],
+      "tanyaA": [
+        "Dalam menganyam, {b} disebut…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "tikar",
+          "pandan atau mendong"
+        ],
+        [
+          "ketupat",
+          "janur"
+        ],
+        [
+          "bakul nasi",
+          "bambu"
+        ],
+        [
+          "kursi anyam",
+          "rotan"
+        ]
+      ],
+      "tanyaB": [
+        "{a} biasanya dianyam dari…"
+      ],
+      "tanyaA": [
+        "Benda yang biasa dianyam dari {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "anyaman",
+      "benar": [
+        "Menganyam adalah menyilangkan bahan secara bergantian.",
+        "Tikar dapat dibuat dari daun pandan.",
+        "Ketupat dianyam dari janur.",
+        "Rotan adalah bahan anyaman dari alam.",
+        "Kertas warna dapat dipakai untuk latihan menganyam.",
+        "Lungsin dipasang tegak, pakan disisipkan menyilang."
+      ],
+      "salah": [
+        "Menganyam adalah melelehkan bahan dengan api.",
+        "Ketupat dianyam dari kawat besi.",
+        "Pakan dipasang tegak dan tidak bergerak.",
+        "Anyaman hanya bisa dibuat dari logam.",
+        "Rotan adalah bahan buatan pabrik plastik.",
+        "Lungsin disisipkan menyilang di antara pakan."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

@@ -1,0 +1,42 @@
+{
+  "judul": "Pengandaian ～ば",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "Jika …: いく → いけば, たかい → たかければ.",
+  "tujuan": [
+    "Memahami: Pengandaian ～ば",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Jika …: いく → いけば, たかい → たかければ."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "じかんが あれば、いきます。= Kalau ada waktu, (saya) pergi."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Bentuk ～ば dari ある adalah…",
+      "pilihan": [
+        "あれば",
+        "あったら",
+        "あると",
+        "あるなら"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Jika …: いく → いけば, たかい → たかければ.",
+      "tanpaSuara": true
+    }
+  ]
+}

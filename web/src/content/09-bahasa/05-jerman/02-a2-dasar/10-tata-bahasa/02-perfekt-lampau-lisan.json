@@ -1,0 +1,42 @@
+{
+  "judul": "Perfekt (lampau lisan)",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "haben/sein + Partizip II di akhir kalimat.",
+  "tujuan": [
+    "Memahami: Perfekt (lampau lisan)",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "haben/sein + Partizip II di akhir kalimat."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "Ich habe Pizza gegessen.\nWir sind nach Hause gegangen."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Ich ___ ein Buch gelesen.",
+      "pilihan": [
+        "habe",
+        "bin",
+        "ist",
+        "hat"
+      ],
+      "jawaban": 0,
+      "penjelasan": "haben/sein + Partizip II di akhir kalimat.",
+      "tanpaSuara": true
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "judul": "Pakaian",
+  "ikon": "👕",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨シャツ⁩, ⁨ズボン⁩, ⁨靴⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"pakaian\" dalam bahasa Jepang",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jepang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "👕 Pakaian",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "シャツ",
+      "baca": "shatsu",
+      "arti": "kemeja",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ズボン",
+      "baca": "zubon",
+      "arti": "celana",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "靴",
+      "baca": "kutsu",
+      "arti": "sepatu",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "帽子",
+      "baca": "bōshi",
+      "arti": "topi",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "スカート",
+      "baca": "sukāto",
+      "arti": "rok",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ジャケット",
+      "baca": "jaketto",
+      "arti": "jaket",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "靴下",
+      "baca": "kutsushita",
+      "arti": "kaus kaki",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ドレス",
+      "baca": "doresu",
+      "arti": "gaun",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "着る",
+      "baca": "kiru",
+      "arti": "memakai (pakaian)",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "サイズ",
+      "baca": "saizu",
+      "arti": "ukuran",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Partikel (wa, ga, o, ni) adalah kunci tata bahasa Jepang."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a2",
+      "tema": "pakaian",
+      "nama": "Jepang",
+      "lang": "ja-JP"
+    }
+  ],
+  "jumlahSoal": 8
+}

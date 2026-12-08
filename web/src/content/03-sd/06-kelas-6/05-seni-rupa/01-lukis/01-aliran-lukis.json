@@ -1,0 +1,172 @@
+{
+  "judul": "Aliran Seni Lukis dan Pelukis Indonesia",
+  "ikon": "🖼️",
+  "menit": 5,
+  "ringkasan": "Realisme, naturalisme, ekspresionisme, kubisme, dan pelukis besar Indonesia.",
+  "tujuan": [
+    "Menyebutkan aliran seni lukis",
+    "Mengenal pelukis Indonesia dan karyanya"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Aliran seni lukis",
+      "butir": [
+        "Realisme: melukis kenyataan apa adanya",
+        "Naturalisme: melukis alam seindah dan semirip mungkin",
+        "Ekspresionisme: mengungkapkan perasaan dengan sapuan bebas",
+        "Kubisme: objek disusun dari bentuk-bentuk geometris",
+        "Surealisme: lukisan seperti mimpi"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Pelukis Indonesia",
+      "butir": [
+        "Raden Saleh: \"Penangkapan Pangeran Diponegoro\"",
+        "Affandi: maestro ekspresionisme, melukis langsung dari tube cat",
+        "Basuki Abdullah: pelukis potret dan pemandangan bergaya naturalis",
+        "S. Sudjojono: dijuluki Bapak Seni Rupa Modern Indonesia"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Lukisan \"Penangkapan Pangeran Diponegoro\" dibuat oleh…",
+      "pilihan": [
+        "Raden Saleh",
+        "Affandi",
+        "Basuki Abdullah",
+        "S. Sudjojono"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Realisme, naturalisme, ekspresionisme, kubisme, dan pelukis besar Indonesia."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "realisme",
+          "melukis kenyataan apa adanya"
+        ],
+        [
+          "naturalisme",
+          "melukis alam semirip mungkin dengan aslinya"
+        ],
+        [
+          "ekspresionisme",
+          "mengungkapkan perasaan dengan sapuan bebas"
+        ],
+        [
+          "kubisme",
+          "menyusun objek dari bentuk-bentuk geometris"
+        ],
+        [
+          "surealisme",
+          "melukis suasana seperti mimpi"
+        ]
+      ],
+      "tanyaB": [
+        "Aliran {a} adalah aliran yang…"
+      ],
+      "tanyaA": [
+        "Aliran lukis yang {b} disebut…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Raden Saleh",
+          "pelukis \"Penangkapan Pangeran Diponegoro\""
+        ],
+        [
+          "Affandi",
+          "maestro ekspresionisme yang melukis langsung dari tube cat"
+        ],
+        [
+          "Basuki Abdullah",
+          "pelukis potret dan pemandangan bergaya naturalis"
+        ],
+        [
+          "S. Sudjojono",
+          "Bapak Seni Rupa Modern Indonesia"
+        ]
+      ],
+      "tanyaB": [
+        "{a} dikenal sebagai…"
+      ],
+      "tanyaA": [
+        "Tokoh yang dikenal sebagai {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "seni lukis",
+      "benar": [
+        "Affandi adalah pelukis aliran ekspresionisme.",
+        "Raden Saleh melukis \"Penangkapan Pangeran Diponegoro\".",
+        "Kubisme memakai bentuk-bentuk geometris.",
+        "Naturalisme melukis alam semirip mungkin.",
+        "S. Sudjojono dijuluki Bapak Seni Rupa Modern Indonesia."
+      ],
+      "salah": [
+        "Kubisme melukis alam semirip foto tanpa bentuk geometris.",
+        "Raden Saleh adalah pemain sepak bola.",
+        "Affandi terkenal dengan aliran kubisme murni.",
+        "Surealisme melukis kenyataan apa adanya.",
+        "Naturalisme melukis perasaan dengan sapuan bebas."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "lukisan pemandangan sawah yang sangat mirip aslinya",
+          "naturalisme"
+        ],
+        [
+          "lukisan dengan sapuan kasar penuh perasaan",
+          "ekspresionisme"
+        ],
+        [
+          "lukisan wajah tersusun dari kotak dan segitiga",
+          "kubisme"
+        ],
+        [
+          "lukisan jam yang meleleh seperti dalam mimpi",
+          "surealisme"
+        ],
+        [
+          "lukisan kehidupan petani apa adanya",
+          "realisme"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" termasuk aliran…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "alat dan bahan melukis",
+      "benar": [
+        "Kanvas adalah kain tebal untuk melukis.",
+        "Palet dipakai untuk mencampur cat.",
+        "Cat minyak lambat kering.",
+        "Cat air memakai air sebagai pengencer.",
+        "Kuas tersedia dalam berbagai ukuran."
+      ],
+      "salah": [
+        "Palet dipakai untuk membingkai lukisan.",
+        "Cat air diencerkan dengan minyak tanah.",
+        "Kanvas adalah alat untuk mencampur warna.",
+        "Kuas hanya tersedia dalam satu ukuran.",
+        "Cat minyak kering dalam satu detik."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

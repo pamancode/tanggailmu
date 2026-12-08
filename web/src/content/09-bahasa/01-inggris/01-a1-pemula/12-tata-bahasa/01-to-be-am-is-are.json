@@ -1,0 +1,42 @@
+{
+  "judul": "To be: am, is, are",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "\"I\" memakai am, \"he/she/it\" memakai is, \"you/we/they\" memakai are.",
+  "tujuan": [
+    "Memahami: To be: am, is, are",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "\"I\" memakai am, \"he/she/it\" memakai is, \"you/we/they\" memakai are."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "I am a student.\nShe is happy.\nThey are friends."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "She ___ my sister.",
+      "pilihan": [
+        "is",
+        "am",
+        "are",
+        "be"
+      ],
+      "jawaban": 0,
+      "penjelasan": "\"I\" memakai am, \"he/she/it\" memakai is, \"you/we/they\" memakai are.",
+      "tanpaSuara": true
+    }
+  ]
+}

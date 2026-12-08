@@ -1,0 +1,44 @@
+{
+  "menit": 7,
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "24 : 6 = …",
+      "pilihan": [
+        "4",
+        "3",
+        "6"
+      ],
+      "jawaban": 0
+    }
+  ],
+  "jumlahSoal": 8,
+  "judul": "Pembagian",
+  "ikon": "➗",
+  "ringkasan": "Membagi sama banyak.",
+  "langkah": [
+    {
+      "jenis": "teks",
+      "isi": "Pembagian artinya membagi sama banyak. Pembagian adalah kebalikan perkalian."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "12 : 3",
+      "isi": "12 permen dibagi ke 3 anak.\nSetiap anak dapat 4, karena 3 × 4 = 12."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "bagi",
+      "maks": 10
+    },
+    {
+      "jenis": "kali",
+      "maks": 10
+    }
+  ],
+  "tujuan": [
+    "Memahami pembagian sebagai membagi sama banyak",
+    "Menghubungkan pembagian dengan perkalian"
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "judul": "Konsep Abstrak",
+  "ikon": "⚖️",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨自由⁩, ⁨正義⁩, ⁨責任⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"konsep abstrak\" dalam bahasa Jepang",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jepang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "⚖️ Konsep Abstrak",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "自由",
+      "baca": "jiyū",
+      "arti": "kebebasan",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "正義",
+      "baca": "seigi",
+      "arti": "keadilan",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "責任",
+      "baca": "sekinin",
+      "arti": "tanggung jawab",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "機会",
+      "baca": "kikai",
+      "arti": "kesempatan",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "挑戦",
+      "baca": "chōsen",
+      "arti": "tantangan",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "進歩",
+      "baca": "shinpo",
+      "arti": "kemajuan",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "持続可能性",
+      "baca": "jizoku kanōsei",
+      "arti": "keberlanjutan",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "平等",
+      "baca": "byōdō",
+      "arti": "kesetaraan",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "信頼",
+      "baca": "shinrai",
+      "arti": "kepercayaan",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "知恵",
+      "baca": "chie",
+      "arti": "kebijaksanaan",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Partikel (wa, ga, o, ni) adalah kunci tata bahasa Jepang."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "c1",
+      "tema": "abstrak",
+      "nama": "Jepang",
+      "lang": "ja-JP"
+    }
+  ],
+  "jumlahSoal": 8
+}

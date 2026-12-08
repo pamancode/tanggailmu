@@ -1,0 +1,115 @@
+{
+  "judul": "Menjaga Lingkungan",
+  "ikon": "🌳",
+  "menit": 5,
+  "ringkasan": "Menjaga kebersihan lingkungan adalah tanggung jawab bersama.",
+  "tujuan": [
+    "Memberi contoh menjaga lingkungan",
+    "Membiasakan membuang sampah pada tempatnya"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Cara menjaga lingkungan",
+      "butir": [
+        "Membuang sampah pada tempatnya",
+        "Menyiram tanaman",
+        "Hemat air dan listrik",
+        "Tidak mencoret-coret dinding"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Cara menjaga lingkungan adalah…",
+      "pilihan": [
+        "membuang sampah pada tempatnya",
+        "mencoret dinding",
+        "membiarkan keran air menyala",
+        "memetik bunga di taman umum"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Menjaga kebersihan lingkungan adalah tanggung jawab bersama."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "pernyataan",
+      "topik": "menjaga lingkungan",
+      "benar": [
+        "Membuang sampah pada tempatnya.",
+        "Menyiram tanaman.",
+        "Mematikan keran air setelah dipakai.",
+        "Mematikan lampu saat siang.",
+        "Memilah sampah plastik dan daun.",
+        "Membawa botol minum sendiri."
+      ],
+      "salah": [
+        "Membuang sampah ke sungai.",
+        "Mencoret-coret dinding.",
+        "Memetik bunga di taman umum.",
+        "Membiarkan air terbuang.",
+        "Membakar sampah plastik.",
+        "Menginjak tanaman di taman."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Membuang sampah pada tempatnya.",
+          "sikap yang baik"
+        ],
+        [
+          "Menyiram tanaman.",
+          "sikap yang baik"
+        ],
+        [
+          "Mematikan keran air setelah dipakai.",
+          "sikap yang baik"
+        ],
+        [
+          "Mematikan lampu saat siang.",
+          "sikap yang baik"
+        ],
+        [
+          "Memilah sampah plastik dan daun.",
+          "sikap yang baik"
+        ],
+        [
+          "Membawa botol minum sendiri.",
+          "sikap yang baik"
+        ],
+        [
+          "Membuang sampah ke sungai.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Mencoret-coret dinding.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Memetik bunga di taman umum.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Membiarkan air terbuang.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Membakar sampah plastik.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Menginjak tanaman di taman.",
+          "sikap yang tidak baik"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" termasuk…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

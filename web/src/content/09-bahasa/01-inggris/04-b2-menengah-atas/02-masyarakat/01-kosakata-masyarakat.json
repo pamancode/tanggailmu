@@ -1,0 +1,107 @@
+{
+  "judul": "Berita & Isu Masyarakat",
+  "ikon": "📰",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨government⁩, ⁨climate change⁩, ⁨unemployment⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"berita & isu masyarakat\" dalam bahasa Inggris",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Inggris"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "📰 Berita & Isu Masyarakat",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": suku kata dipisah tanda \"-\", dan yang ditulis HURUF BESAR diucapkan lebih keras/panjang. é dibaca seperti \"enak\", e seperti \"emas\". th = ujung lidah di antara gigi. Huruf ganda (ii, uu) dibaca panjang."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "government",
+      "baca": "GA-vern-ment",
+      "arti": "pemerintah",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "climate change",
+      "baca": "KLAI-met chéinj",
+      "arti": "perubahan iklim",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "unemployment",
+      "baca": "AN-im-PLOI-ment",
+      "arti": "pengangguran",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "education",
+      "baca": "É-ju-KÉI-syen",
+      "arti": "pendidikan",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "public health",
+      "baca": "PAB-lik hélth",
+      "arti": "kesehatan masyarakat",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "election",
+      "baca": "i-LÉK-syen",
+      "arti": "pemilihan umum",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "inequality",
+      "baca": "IN-i-KWO-le-ti",
+      "arti": "kesenjangan",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "technology",
+      "baca": "ték-NO-le-ji",
+      "arti": "teknologi",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "environment",
+      "baca": "in-VAI-ren-ment",
+      "arti": "lingkungan",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "policy",
+      "baca": "PO-le-si",
+      "arti": "kebijakan",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Pakai kata baru dalam kalimatmu sendiri hari ini juga."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "b2",
+      "tema": "masyarakat",
+      "nama": "Inggris",
+      "lang": "en-US"
+    }
+  ],
+  "jumlahSoal": 8
+}

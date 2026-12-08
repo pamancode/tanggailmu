@@ -1,0 +1,112 @@
+{
+  "judul": "Identitas Diriku",
+  "ikon": "🪪",
+  "menit": 6,
+  "ringkasan": "Setiap anak punya nama, ciri tubuh, dan kesukaan yang berbeda-beda.",
+  "tujuan": [
+    "Menyebutkan identitas diri",
+    "Menghargai perbedaan dengan teman"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Identitas diri",
+      "butir": [
+        "Nama lengkap dan nama panggilan",
+        "Tanggal lahir",
+        "Alamat rumah",
+        "Nama ayah dan ibu"
+      ]
+    },
+    {
+      "jenis": "teks",
+      "judul": "Kita berbeda",
+      "isi": "Ada teman berambut lurus, ada yang keriting. Ada yang suka menyanyi, ada yang suka sepak bola. Semua istimewa!"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Hafalkan alamat rumah dan nomor telepon orang tuamu."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Contoh identitas diri adalah…",
+      "pilihan": [
+        "nama dan alamat rumah",
+        "warna mobil tetangga",
+        "nama hewan di kebun binatang",
+        "judul film"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Setiap anak punya nama, ciri tubuh, dan kesukaan yang berbeda-beda."
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Sikap yang baik terhadap teman yang berbeda adalah…",
+      "pilihan": [
+        "menghargai",
+        "mengejek",
+        "menjauhi",
+        "memarahi"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Setiap anak punya nama, ciri tubuh, dan kesukaan yang berbeda-beda."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "pernyataan",
+      "topik": "identitas diri",
+      "benar": [
+        "Nama adalah identitas diri.",
+        "Alamat rumah adalah identitas diri.",
+        "Tanggal lahir adalah identitas diri.",
+        "Setiap anak itu istimewa.",
+        "Kita harus menghargai perbedaan teman.",
+        "Kita perlu hafal alamat rumah."
+      ],
+      "salah": [
+        "Warna mobil tetangga adalah identitas diri kita.",
+        "Semua anak harus sama persis.",
+        "Teman yang berbeda boleh diejek.",
+        "Kita tidak perlu tahu nama orang tua.",
+        "Alamat rumah tidak penting.",
+        "Rambut keriting itu jelek."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "nama",
+          "Budi Santoso"
+        ],
+        [
+          "tanggal lahir",
+          "12 Mei 2019"
+        ],
+        [
+          "alamat",
+          "Jalan Melati No. 5"
+        ],
+        [
+          "nama ayah",
+          "Pak Santoso"
+        ],
+        [
+          "nama ibu",
+          "Bu Ani"
+        ],
+        [
+          "hobi",
+          "menggambar"
+        ]
+      ],
+      "tanyaB": [
+        "Kartu identitas Budi. Isian \"{a}\" adalah…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

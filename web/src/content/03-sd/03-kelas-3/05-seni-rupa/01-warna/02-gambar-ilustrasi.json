@@ -1,0 +1,138 @@
+{
+  "judul": "Menggambar Ilustrasi Cerita",
+  "ikon": "🖍️",
+  "menit": 5,
+  "ringkasan": "Gambar ilustrasi adalah gambar yang menjelaskan isi cerita.",
+  "tujuan": [
+    "Membuat gambar ilustrasi dari sebuah cerita"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Gambar ilustrasi",
+      "isi": "Gambar ilustrasi membantu pembaca memahami cerita. Contohnya gambar di buku cerita dan komik."
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Langkah",
+      "butir": [
+        "Baca ceritanya",
+        "Pilih bagian yang paling menarik",
+        "Buat sketsa dengan pensil",
+        "Tebalkan garisnya",
+        "Beri warna"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Gambar yang menjelaskan isi cerita disebut gambar…",
+      "pilihan": [
+        "ilustrasi",
+        "pemandangan",
+        "teknik",
+        "peta"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Gambar ilustrasi adalah gambar yang menjelaskan isi cerita."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "membaca cerita",
+          "langkah pertama"
+        ],
+        [
+          "memilih bagian menarik",
+          "langkah kedua"
+        ],
+        [
+          "membuat sketsa dengan pensil",
+          "langkah ketiga"
+        ],
+        [
+          "menebalkan garis",
+          "langkah keempat"
+        ],
+        [
+          "mewarnai",
+          "langkah kelima"
+        ]
+      ],
+      "tanyaB": [
+        "Membuat ilustrasi: \"{a}\" adalah…"
+      ],
+      "tanyaA": [
+        "Membuat ilustrasi: {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "gambar ilustrasi",
+      "benar": [
+        "Gambar ilustrasi menjelaskan isi cerita.",
+        "Komik memakai gambar ilustrasi.",
+        "Sketsa dibuat sebelum mewarnai.",
+        "Ilustrasi membuat cerita lebih mudah dipahami.",
+        "Buku cerita anak biasanya memiliki ilustrasi."
+      ],
+      "salah": [
+        "Gambar ilustrasi tidak berhubungan dengan cerita.",
+        "Mewarnai dilakukan sebelum membuat sketsa.",
+        "Ilustrasi hanya boleh hitam putih.",
+        "Komik tidak memakai gambar.",
+        "Ilustrasi membuat cerita sulit dipahami."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "komik",
+          "gambar berurutan disertai balon kata"
+        ],
+        [
+          "ilustrasi buku cerita",
+          "gambar yang menjelaskan isi cerita"
+        ],
+        [
+          "karikatur",
+          "gambar lucu yang melebih-lebihkan ciri seseorang"
+        ],
+        [
+          "poster",
+          "gambar dan tulisan berisi ajakan"
+        ]
+      ],
+      "tanyaB": [
+        "{a} adalah…"
+      ],
+      "tanyaA": [
+        "Karya berupa {b} disebut…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "jenis gambar",
+      "benar": [
+        "Komik memakai balon kata.",
+        "Karikatur melebih-lebihkan ciri seseorang.",
+        "Poster berisi ajakan.",
+        "Ilustrasi buku cerita menjelaskan isi cerita.",
+        "Gambar ilustrasi bisa dibuat dengan pensil warna."
+      ],
+      "salah": [
+        "Komik tidak pernah memakai gambar.",
+        "Poster tidak boleh memuat tulisan.",
+        "Karikatur harus sangat mirip foto aslinya tanpa dilebihkan.",
+        "Ilustrasi tidak berhubungan dengan cerita.",
+        "Gambar ilustrasi hanya bisa dibuat dengan komputer."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

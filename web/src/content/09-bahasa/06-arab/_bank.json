@@ -1,0 +1,2691 @@
+{
+  "kamus": [
+    {
+      "id": "semoga keselamatan atasmu",
+      "asing": "السلام عليكم",
+      "baca": "as-salāmu ʿalaykum",
+      "tema": "salam",
+      "level": "a1"
+    },
+    {
+      "id": "selamat pagi",
+      "asing": "صباح الخير",
+      "baca": "ṣabāḥ al-khayr",
+      "tema": "salam",
+      "level": "a1"
+    },
+    {
+      "id": "selamat sore/malam (sapaan)",
+      "asing": "مساء الخير",
+      "baca": "masāʾ al-khayr",
+      "tema": "salam",
+      "level": "a1"
+    },
+    {
+      "id": "terima kasih",
+      "asing": "شكرا",
+      "baca": "shukran",
+      "tema": "salam",
+      "level": "a1"
+    },
+    {
+      "id": "sama-sama",
+      "asing": "عفوا",
+      "baca": "ʿafwan",
+      "tema": "salam",
+      "level": "a1"
+    },
+    {
+      "id": "ya",
+      "asing": "نعم",
+      "baca": "naʿam",
+      "tema": "salam",
+      "level": "a1"
+    },
+    {
+      "id": "tidak",
+      "asing": "لا",
+      "baca": "lā",
+      "tema": "salam",
+      "level": "a1"
+    },
+    {
+      "id": "nama saya ...",
+      "asing": "اسمي ...",
+      "baca": "ismī ...",
+      "tema": "salam",
+      "level": "a1"
+    },
+    {
+      "id": "apa kabar?",
+      "asing": "كيف حالك؟",
+      "baca": "kayfa ḥāluk?",
+      "tema": "salam",
+      "level": "a1"
+    },
+    {
+      "id": "sampai jumpa",
+      "asing": "مع السلامة",
+      "baca": "maʿa as-salāmah",
+      "tema": "salam",
+      "level": "a1"
+    },
+    {
+      "id": "satu",
+      "asing": "واحد",
+      "baca": "wāḥid",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "dua",
+      "asing": "اثنان",
+      "baca": "ithnān",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "tiga",
+      "asing": "ثلاثة",
+      "baca": "thalāthah",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "empat",
+      "asing": "أربعة",
+      "baca": "arbaʿah",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "lima",
+      "asing": "خمسة",
+      "baca": "khamsah",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "enam",
+      "asing": "ستة",
+      "baca": "sittah",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "tujuh",
+      "asing": "سبعة",
+      "baca": "sabʿah",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "delapan",
+      "asing": "ثمانية",
+      "baca": "thamāniyah",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "sembilan",
+      "asing": "تسعة",
+      "baca": "tisʿah",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "sepuluh",
+      "asing": "عشرة",
+      "baca": "ʿasharah",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "ayah",
+      "asing": "أب",
+      "baca": "ab",
+      "tema": "keluarga",
+      "level": "a1"
+    },
+    {
+      "id": "ibu",
+      "asing": "أم",
+      "baca": "umm",
+      "tema": "keluarga",
+      "level": "a1"
+    },
+    {
+      "id": "saudara laki-laki",
+      "asing": "أخ",
+      "baca": "akh",
+      "tema": "keluarga",
+      "level": "a1"
+    },
+    {
+      "id": "saudara perempuan",
+      "asing": "أخت",
+      "baca": "ukht",
+      "tema": "keluarga",
+      "level": "a1"
+    },
+    {
+      "id": "kakek",
+      "asing": "جد",
+      "baca": "jadd",
+      "tema": "keluarga",
+      "level": "a1"
+    },
+    {
+      "id": "nenek",
+      "asing": "جدة",
+      "baca": "jaddah",
+      "tema": "keluarga",
+      "level": "a1"
+    },
+    {
+      "id": "anak laki-laki",
+      "asing": "ابن",
+      "baca": "ibn",
+      "tema": "keluarga",
+      "level": "a1"
+    },
+    {
+      "id": "anak perempuan",
+      "asing": "بنت",
+      "baca": "bint",
+      "tema": "keluarga",
+      "level": "a1"
+    },
+    {
+      "id": "teman",
+      "asing": "صديق",
+      "baca": "ṣadīq",
+      "tema": "keluarga",
+      "level": "a1"
+    },
+    {
+      "id": "guru",
+      "asing": "معلم",
+      "baca": "muʿallim",
+      "tema": "keluarga",
+      "level": "a1"
+    },
+    {
+      "id": "merah",
+      "asing": "أحمر",
+      "baca": "aḥmar",
+      "tema": "warna",
+      "level": "a1"
+    },
+    {
+      "id": "biru",
+      "asing": "أزرق",
+      "baca": "azraq",
+      "tema": "warna",
+      "level": "a1"
+    },
+    {
+      "id": "kuning",
+      "asing": "أصفر",
+      "baca": "aṣfar",
+      "tema": "warna",
+      "level": "a1"
+    },
+    {
+      "id": "hijau",
+      "asing": "أخضر",
+      "baca": "akhḍar",
+      "tema": "warna",
+      "level": "a1"
+    },
+    {
+      "id": "putih",
+      "asing": "أبيض",
+      "baca": "abyaḍ",
+      "tema": "warna",
+      "level": "a1"
+    },
+    {
+      "id": "hitam",
+      "asing": "أسود",
+      "baca": "aswad",
+      "tema": "warna",
+      "level": "a1"
+    },
+    {
+      "id": "oranye",
+      "asing": "برتقالي",
+      "baca": "burtuqālī",
+      "tema": "warna",
+      "level": "a1"
+    },
+    {
+      "id": "ungu",
+      "asing": "بنفسجي",
+      "baca": "banafsajī",
+      "tema": "warna",
+      "level": "a1"
+    },
+    {
+      "id": "cokelat",
+      "asing": "بني",
+      "baca": "bunnī",
+      "tema": "warna",
+      "level": "a1"
+    },
+    {
+      "id": "abu-abu",
+      "asing": "رمادي",
+      "baca": "ramādī",
+      "tema": "warna",
+      "level": "a1"
+    },
+    {
+      "id": "Senin",
+      "asing": "الاثنين",
+      "baca": "al-ithnayn",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "Selasa",
+      "asing": "الثلاثاء",
+      "baca": "ath-thulāthāʾ",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "Rabu",
+      "asing": "الأربعاء",
+      "baca": "al-arbiʿāʾ",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "Kamis",
+      "asing": "الخميس",
+      "baca": "al-khamīs",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "Jumat",
+      "asing": "الجمعة",
+      "baca": "al-jumuʿah",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "Sabtu",
+      "asing": "السبت",
+      "baca": "as-sabt",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "hari Minggu",
+      "asing": "الأحد",
+      "baca": "al-aḥad",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "pagi",
+      "asing": "صباح",
+      "baca": "ṣabāḥ",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "malam",
+      "asing": "ليل",
+      "baca": "layl",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "minggu (7 hari)",
+      "asing": "أسبوع",
+      "baca": "usbūʿ",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "jam (60 menit)",
+      "asing": "ساعة",
+      "baca": "sāʿah",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "kepala",
+      "asing": "رأس",
+      "baca": "raʾs",
+      "tema": "tubuh",
+      "level": "a1"
+    },
+    {
+      "id": "mata",
+      "asing": "عين",
+      "baca": "ʿayn",
+      "tema": "tubuh",
+      "level": "a1"
+    },
+    {
+      "id": "telinga",
+      "asing": "أذن",
+      "baca": "udhun",
+      "tema": "tubuh",
+      "level": "a1"
+    },
+    {
+      "id": "hidung",
+      "asing": "أنف",
+      "baca": "anf",
+      "tema": "tubuh",
+      "level": "a1"
+    },
+    {
+      "id": "mulut",
+      "asing": "فم",
+      "baca": "fam",
+      "tema": "tubuh",
+      "level": "a1"
+    },
+    {
+      "id": "tangan",
+      "asing": "يد",
+      "baca": "yad",
+      "tema": "tubuh",
+      "level": "a1"
+    },
+    {
+      "id": "kaki",
+      "asing": "قدم",
+      "baca": "qadam",
+      "tema": "tubuh",
+      "level": "a1"
+    },
+    {
+      "id": "rambut",
+      "asing": "شعر",
+      "baca": "shaʿr",
+      "tema": "tubuh",
+      "level": "a1"
+    },
+    {
+      "id": "gigi",
+      "asing": "سن",
+      "baca": "sinn",
+      "tema": "tubuh",
+      "level": "a1"
+    },
+    {
+      "id": "perut",
+      "asing": "بطن",
+      "baca": "baṭn",
+      "tema": "tubuh",
+      "level": "a1"
+    },
+    {
+      "id": "kucing",
+      "asing": "قطة",
+      "baca": "qiṭṭah",
+      "tema": "hewan",
+      "level": "a1"
+    },
+    {
+      "id": "anjing",
+      "asing": "كلب",
+      "baca": "kalb",
+      "tema": "hewan",
+      "level": "a1"
+    },
+    {
+      "id": "burung",
+      "asing": "طائر",
+      "baca": "ṭāʾir",
+      "tema": "hewan",
+      "level": "a1"
+    },
+    {
+      "id": "ikan",
+      "asing": "سمك",
+      "baca": "samak",
+      "tema": "hewan",
+      "level": "a1"
+    },
+    {
+      "id": "sapi",
+      "asing": "بقرة",
+      "baca": "baqarah",
+      "tema": "hewan",
+      "level": "a1"
+    },
+    {
+      "id": "kuda",
+      "asing": "حصان",
+      "baca": "ḥiṣān",
+      "tema": "hewan",
+      "level": "a1"
+    },
+    {
+      "id": "ayam",
+      "asing": "دجاجة",
+      "baca": "dajājah",
+      "tema": "hewan",
+      "level": "a1"
+    },
+    {
+      "id": "gajah",
+      "asing": "فيل",
+      "baca": "fīl",
+      "tema": "hewan",
+      "level": "a1"
+    },
+    {
+      "id": "monyet",
+      "asing": "قرد",
+      "baca": "qird",
+      "tema": "hewan",
+      "level": "a1"
+    },
+    {
+      "id": "harimau",
+      "asing": "نمر",
+      "baca": "namir",
+      "tema": "hewan",
+      "level": "a1"
+    },
+    {
+      "id": "rumah",
+      "asing": "بيت",
+      "baca": "bayt",
+      "tema": "rumah",
+      "level": "a1"
+    },
+    {
+      "id": "kamar",
+      "asing": "غرفة",
+      "baca": "ghurfah",
+      "tema": "rumah",
+      "level": "a1"
+    },
+    {
+      "id": "pintu",
+      "asing": "باب",
+      "baca": "bāb",
+      "tema": "rumah",
+      "level": "a1"
+    },
+    {
+      "id": "jendela",
+      "asing": "نافذة",
+      "baca": "nāfidhah",
+      "tema": "rumah",
+      "level": "a1"
+    },
+    {
+      "id": "meja",
+      "asing": "طاولة",
+      "baca": "ṭāwilah",
+      "tema": "rumah",
+      "level": "a1"
+    },
+    {
+      "id": "kursi",
+      "asing": "كرسي",
+      "baca": "kursī",
+      "tema": "rumah",
+      "level": "a1"
+    },
+    {
+      "id": "tempat tidur",
+      "asing": "سرير",
+      "baca": "sarīr",
+      "tema": "rumah",
+      "level": "a1"
+    },
+    {
+      "id": "dapur",
+      "asing": "مطبخ",
+      "baca": "maṭbakh",
+      "tema": "rumah",
+      "level": "a1"
+    },
+    {
+      "id": "kamar mandi",
+      "asing": "حمام",
+      "baca": "ḥammām",
+      "tema": "rumah",
+      "level": "a1"
+    },
+    {
+      "id": "lampu",
+      "asing": "مصباح",
+      "baca": "miṣbāḥ",
+      "tema": "rumah",
+      "level": "a1"
+    },
+    {
+      "id": "buku",
+      "asing": "كتاب",
+      "baca": "kitāb",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "pena",
+      "asing": "قلم",
+      "baca": "qalam",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "pensil",
+      "asing": "قلم رصاص",
+      "baca": "qalam raṣāṣ",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "tas",
+      "asing": "حقيبة",
+      "baca": "ḥaqībah",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "sekolah",
+      "asing": "مدرسة",
+      "baca": "madrasah",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "murid",
+      "asing": "طالب",
+      "baca": "ṭālib",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "ruang kelas",
+      "asing": "فصل",
+      "baca": "faṣl",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "penghapus",
+      "asing": "ممحاة",
+      "baca": "mimḥāh",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "pelajaran",
+      "asing": "درس",
+      "baca": "dars",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "pekerjaan rumah (PR)",
+      "asing": "واجب منزلي",
+      "baca": "wājib manzilī",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "kertas",
+      "asing": "ورق",
+      "baca": "waraq",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "makan",
+      "asing": "أكل",
+      "baca": "akala",
+      "tema": "kerja-dasar",
+      "level": "a1"
+    },
+    {
+      "id": "minum",
+      "asing": "شرب",
+      "baca": "shariba",
+      "tema": "kerja-dasar",
+      "level": "a1"
+    },
+    {
+      "id": "tidur",
+      "asing": "نام",
+      "baca": "nāma",
+      "tema": "kerja-dasar",
+      "level": "a1"
+    },
+    {
+      "id": "pergi",
+      "asing": "ذهب",
+      "baca": "dhahaba",
+      "tema": "kerja-dasar",
+      "level": "a1"
+    },
+    {
+      "id": "datang",
+      "asing": "جاء",
+      "baca": "jāʾa",
+      "tema": "kerja-dasar",
+      "level": "a1"
+    },
+    {
+      "id": "melihat",
+      "asing": "رأى",
+      "baca": "raʾā",
+      "tema": "kerja-dasar",
+      "level": "a1"
+    },
+    {
+      "id": "mendengar",
+      "asing": "سمع",
+      "baca": "samiʿa",
+      "tema": "kerja-dasar",
+      "level": "a1"
+    },
+    {
+      "id": "berbicara",
+      "asing": "تكلم",
+      "baca": "takallama",
+      "tema": "kerja-dasar",
+      "level": "a1"
+    },
+    {
+      "id": "membaca",
+      "asing": "قرأ",
+      "baca": "qaraʾa",
+      "tema": "kerja-dasar",
+      "level": "a1"
+    },
+    {
+      "id": "menulis",
+      "asing": "كتب",
+      "baca": "kataba",
+      "tema": "kerja-dasar",
+      "level": "a1"
+    },
+    {
+      "id": "besar",
+      "asing": "كبير",
+      "baca": "kabīr",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "kecil",
+      "asing": "صغير",
+      "baca": "ṣaghīr",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "panjang",
+      "asing": "طويل",
+      "baca": "ṭawīl",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "pendek",
+      "asing": "قصير",
+      "baca": "qaṣīr",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "panas (cuaca)",
+      "asing": "حار",
+      "baca": "ḥārr",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "dingin (cuaca)",
+      "asing": "بارد",
+      "baca": "bārid",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "baru",
+      "asing": "جديد",
+      "baca": "jadīd",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "lama, tua (barang)",
+      "asing": "قديم",
+      "baca": "qadīm",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "cantik",
+      "asing": "جميل",
+      "baca": "jamīl",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "mudah",
+      "asing": "سهل",
+      "baca": "sahl",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "sulit",
+      "asing": "صعب",
+      "baca": "ṣaʿb",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "roti",
+      "asing": "خبز",
+      "baca": "khubz",
+      "tema": "makanan",
+      "level": "a2"
+    },
+    {
+      "id": "air",
+      "asing": "ماء",
+      "baca": "māʾ",
+      "tema": "makanan",
+      "level": "a2"
+    },
+    {
+      "id": "teh",
+      "asing": "شاي",
+      "baca": "shāy",
+      "tema": "makanan",
+      "level": "a2"
+    },
+    {
+      "id": "kopi",
+      "asing": "قهوة",
+      "baca": "qahwah",
+      "tema": "makanan",
+      "level": "a2"
+    },
+    {
+      "id": "nasi",
+      "asing": "أرز",
+      "baca": "aruzz",
+      "tema": "makanan",
+      "level": "a2"
+    },
+    {
+      "id": "daging",
+      "asing": "لحم",
+      "baca": "laḥm",
+      "tema": "makanan",
+      "level": "a2"
+    },
+    {
+      "id": "makan",
+      "asing": "أكل",
+      "baca": "akala",
+      "tema": "makanan",
+      "level": "a2"
+    },
+    {
+      "id": "minum",
+      "asing": "شرب",
+      "baca": "shariba",
+      "tema": "makanan",
+      "level": "a2"
+    },
+    {
+      "id": "enak",
+      "asing": "لذيذ",
+      "baca": "ladhīdh",
+      "tema": "makanan",
+      "level": "a2"
+    },
+    {
+      "id": "lapar",
+      "asing": "جائع",
+      "baca": "jāʾiʿ",
+      "tema": "makanan",
+      "level": "a2"
+    },
+    {
+      "id": "hari ini",
+      "asing": "اليوم",
+      "baca": "al-yawm",
+      "tema": "kegiatan",
+      "level": "a2"
+    },
+    {
+      "id": "besok",
+      "asing": "غدا",
+      "baca": "ghadan",
+      "tema": "kegiatan",
+      "level": "a2"
+    },
+    {
+      "id": "kemarin",
+      "asing": "أمس",
+      "baca": "ams",
+      "tema": "kegiatan",
+      "level": "a2"
+    },
+    {
+      "id": "pergi",
+      "asing": "ذهب",
+      "baca": "dhahaba",
+      "tema": "kegiatan",
+      "level": "a2"
+    },
+    {
+      "id": "belajar",
+      "asing": "درس",
+      "baca": "darasa",
+      "tema": "kegiatan",
+      "level": "a2"
+    },
+    {
+      "id": "menulis",
+      "asing": "كتب",
+      "baca": "kataba",
+      "tema": "kegiatan",
+      "level": "a2"
+    },
+    {
+      "id": "membaca",
+      "asing": "قرأ",
+      "baca": "qaraʾa",
+      "tema": "kegiatan",
+      "level": "a2"
+    },
+    {
+      "id": "tidur",
+      "asing": "نام",
+      "baca": "nāma",
+      "tema": "kegiatan",
+      "level": "a2"
+    },
+    {
+      "id": "sekolah",
+      "asing": "مدرسة",
+      "baca": "madrasah",
+      "tema": "kegiatan",
+      "level": "a2"
+    },
+    {
+      "id": "rumah",
+      "asing": "بيت",
+      "baca": "bayt",
+      "tema": "kegiatan",
+      "level": "a2"
+    },
+    {
+      "id": "berapa harganya?",
+      "asing": "بكم هذا؟",
+      "baca": "bikam hādhā?",
+      "tema": "belanja",
+      "level": "a2"
+    },
+    {
+      "id": "mahal",
+      "asing": "غال",
+      "baca": "ghālin",
+      "tema": "belanja",
+      "level": "a2"
+    },
+    {
+      "id": "murah",
+      "asing": "رخيص",
+      "baca": "rakhīṣ",
+      "tema": "belanja",
+      "level": "a2"
+    },
+    {
+      "id": "pasar",
+      "asing": "سوق",
+      "baca": "sūq",
+      "tema": "belanja",
+      "level": "a2"
+    },
+    {
+      "id": "toko",
+      "asing": "دكان",
+      "baca": "dukkān",
+      "tema": "belanja",
+      "level": "a2"
+    },
+    {
+      "id": "masjid",
+      "asing": "مسجد",
+      "baca": "masjid",
+      "tema": "belanja",
+      "level": "a2"
+    },
+    {
+      "id": "kanan",
+      "asing": "يمين",
+      "baca": "yamīn",
+      "tema": "belanja",
+      "level": "a2"
+    },
+    {
+      "id": "kiri",
+      "asing": "يسار",
+      "baca": "yasār",
+      "tema": "belanja",
+      "level": "a2"
+    },
+    {
+      "id": "di mana ...?",
+      "asing": "أين ...؟",
+      "baca": "ayna ...?",
+      "tema": "belanja",
+      "level": "a2"
+    },
+    {
+      "id": "uang",
+      "asing": "نقود",
+      "baca": "nuqūd",
+      "tema": "belanja",
+      "level": "a2"
+    },
+    {
+      "id": "kemeja",
+      "asing": "قميص",
+      "baca": "qamīṣ",
+      "tema": "pakaian",
+      "level": "a2"
+    },
+    {
+      "id": "celana",
+      "asing": "بنطلون",
+      "baca": "banṭalūn",
+      "tema": "pakaian",
+      "level": "a2"
+    },
+    {
+      "id": "sepatu",
+      "asing": "حذاء",
+      "baca": "ḥidhāʾ",
+      "tema": "pakaian",
+      "level": "a2"
+    },
+    {
+      "id": "topi",
+      "asing": "قبعة",
+      "baca": "qubbaʿah",
+      "tema": "pakaian",
+      "level": "a2"
+    },
+    {
+      "id": "rok",
+      "asing": "تنورة",
+      "baca": "tannūrah",
+      "tema": "pakaian",
+      "level": "a2"
+    },
+    {
+      "id": "jaket",
+      "asing": "سترة",
+      "baca": "sutrah",
+      "tema": "pakaian",
+      "level": "a2"
+    },
+    {
+      "id": "kaus kaki",
+      "asing": "جوارب",
+      "baca": "jawārib",
+      "tema": "pakaian",
+      "level": "a2"
+    },
+    {
+      "id": "gaun",
+      "asing": "فستان",
+      "baca": "fustān",
+      "tema": "pakaian",
+      "level": "a2"
+    },
+    {
+      "id": "memakai (pakaian)",
+      "asing": "لبس",
+      "baca": "labisa",
+      "tema": "pakaian",
+      "level": "a2"
+    },
+    {
+      "id": "ukuran",
+      "asing": "مقاس",
+      "baca": "maqās",
+      "tema": "pakaian",
+      "level": "a2"
+    },
+    {
+      "id": "cuaca",
+      "asing": "طقس",
+      "baca": "ṭaqs",
+      "tema": "cuaca",
+      "level": "a2"
+    },
+    {
+      "id": "hujan",
+      "asing": "مطر",
+      "baca": "maṭar",
+      "tema": "cuaca",
+      "level": "a2"
+    },
+    {
+      "id": "matahari",
+      "asing": "شمس",
+      "baca": "shams",
+      "tema": "cuaca",
+      "level": "a2"
+    },
+    {
+      "id": "awan",
+      "asing": "سحابة",
+      "baca": "saḥābah",
+      "tema": "cuaca",
+      "level": "a2"
+    },
+    {
+      "id": "angin",
+      "asing": "ريح",
+      "baca": "rīḥ",
+      "tema": "cuaca",
+      "level": "a2"
+    },
+    {
+      "id": "salju",
+      "asing": "ثلج",
+      "baca": "thalj",
+      "tema": "cuaca",
+      "level": "a2"
+    },
+    {
+      "id": "cerah",
+      "asing": "مشمس",
+      "baca": "mushmis",
+      "tema": "cuaca",
+      "level": "a2"
+    },
+    {
+      "id": "berawan",
+      "asing": "غائم",
+      "baca": "ghāʾim",
+      "tema": "cuaca",
+      "level": "a2"
+    },
+    {
+      "id": "badai",
+      "asing": "عاصفة",
+      "baca": "ʿāṣifah",
+      "tema": "cuaca",
+      "level": "a2"
+    },
+    {
+      "id": "suhu",
+      "asing": "درجة الحرارة",
+      "baca": "darajat al-ḥarārah",
+      "tema": "cuaca",
+      "level": "a2"
+    },
+    {
+      "id": "bus",
+      "asing": "حافلة",
+      "baca": "ḥāfilah",
+      "tema": "kota",
+      "level": "a2"
+    },
+    {
+      "id": "kereta",
+      "asing": "قطار",
+      "baca": "qiṭār",
+      "tema": "kota",
+      "level": "a2"
+    },
+    {
+      "id": "mobil",
+      "asing": "سيارة",
+      "baca": "sayyārah",
+      "tema": "kota",
+      "level": "a2"
+    },
+    {
+      "id": "sepeda",
+      "asing": "دراجة",
+      "baca": "darrājah",
+      "tema": "kota",
+      "level": "a2"
+    },
+    {
+      "id": "rumah sakit",
+      "asing": "مستشفى",
+      "baca": "mustashfā",
+      "tema": "kota",
+      "level": "a2"
+    },
+    {
+      "id": "bank",
+      "asing": "بنك",
+      "baca": "bank",
+      "tema": "kota",
+      "level": "a2"
+    },
+    {
+      "id": "restoran",
+      "asing": "مطعم",
+      "baca": "maṭʿam",
+      "tema": "kota",
+      "level": "a2"
+    },
+    {
+      "id": "taman",
+      "asing": "حديقة",
+      "baca": "ḥadīqah",
+      "tema": "kota",
+      "level": "a2"
+    },
+    {
+      "id": "jalan raya",
+      "asing": "شارع",
+      "baca": "shāriʿ",
+      "tema": "kota",
+      "level": "a2"
+    },
+    {
+      "id": "jembatan",
+      "asing": "جسر",
+      "baca": "jisr",
+      "tema": "kota",
+      "level": "a2"
+    },
+    {
+      "id": "sakit",
+      "asing": "مريض",
+      "baca": "marīḍ",
+      "tema": "kesehatan",
+      "level": "a2"
+    },
+    {
+      "id": "dokter",
+      "asing": "طبيب",
+      "baca": "ṭabīb",
+      "tema": "kesehatan",
+      "level": "a2"
+    },
+    {
+      "id": "obat",
+      "asing": "دواء",
+      "baca": "dawāʾ",
+      "tema": "kesehatan",
+      "level": "a2"
+    },
+    {
+      "id": "demam",
+      "asing": "حمى",
+      "baca": "ḥummā",
+      "tema": "kesehatan",
+      "level": "a2"
+    },
+    {
+      "id": "sakit kepala",
+      "asing": "صداع",
+      "baca": "ṣudāʿ",
+      "tema": "kesehatan",
+      "level": "a2"
+    },
+    {
+      "id": "batuk",
+      "asing": "سعال",
+      "baca": "suʿāl",
+      "tema": "kesehatan",
+      "level": "a2"
+    },
+    {
+      "id": "beristirahat",
+      "asing": "استراح",
+      "baca": "istarāḥa",
+      "tema": "kesehatan",
+      "level": "a2"
+    },
+    {
+      "id": "sehat",
+      "asing": "صحي",
+      "baca": "ṣiḥḥī",
+      "tema": "kesehatan",
+      "level": "a2"
+    },
+    {
+      "id": "apotek",
+      "asing": "صيدلية",
+      "baca": "ṣaydaliyyah",
+      "tema": "kesehatan",
+      "level": "a2"
+    },
+    {
+      "id": "luka",
+      "asing": "جرح",
+      "baca": "jurḥ",
+      "tema": "kesehatan",
+      "level": "a2"
+    },
+    {
+      "id": "musik",
+      "asing": "موسيقى",
+      "baca": "mūsīqā",
+      "tema": "hobi",
+      "level": "a2"
+    },
+    {
+      "id": "olahraga",
+      "asing": "رياضة",
+      "baca": "riyāḍah",
+      "tema": "hobi",
+      "level": "a2"
+    },
+    {
+      "id": "menyanyi",
+      "asing": "غنى",
+      "baca": "ghannā",
+      "tema": "hobi",
+      "level": "a2"
+    },
+    {
+      "id": "menari",
+      "asing": "رقص",
+      "baca": "raqaṣa",
+      "tema": "hobi",
+      "level": "a2"
+    },
+    {
+      "id": "berenang",
+      "asing": "سبح",
+      "baca": "sabaḥa",
+      "tema": "hobi",
+      "level": "a2"
+    },
+    {
+      "id": "memasak",
+      "asing": "طبخ",
+      "baca": "ṭabakha",
+      "tema": "hobi",
+      "level": "a2"
+    },
+    {
+      "id": "film",
+      "asing": "فيلم",
+      "baca": "fīlm",
+      "tema": "hobi",
+      "level": "a2"
+    },
+    {
+      "id": "menggambar",
+      "asing": "رسم",
+      "baca": "rasama",
+      "tema": "hobi",
+      "level": "a2"
+    },
+    {
+      "id": "sepak bola",
+      "asing": "كرة القدم",
+      "baca": "kurat al-qadam",
+      "tema": "hobi",
+      "level": "a2"
+    },
+    {
+      "id": "bermain",
+      "asing": "لعب",
+      "baca": "laʿiba",
+      "tema": "hobi",
+      "level": "a2"
+    },
+    {
+      "id": "senang",
+      "asing": "سعيد",
+      "baca": "saʿīd",
+      "tema": "perasaan",
+      "level": "a2"
+    },
+    {
+      "id": "sedih",
+      "asing": "حزين",
+      "baca": "ḥazīn",
+      "tema": "perasaan",
+      "level": "a2"
+    },
+    {
+      "id": "marah",
+      "asing": "غاضب",
+      "baca": "ghāḍib",
+      "tema": "perasaan",
+      "level": "a2"
+    },
+    {
+      "id": "takut",
+      "asing": "خائف",
+      "baca": "khāʾif",
+      "tema": "perasaan",
+      "level": "a2"
+    },
+    {
+      "id": "lelah",
+      "asing": "متعب",
+      "baca": "mutʿab",
+      "tema": "perasaan",
+      "level": "a2"
+    },
+    {
+      "id": "terkejut",
+      "asing": "مندهش",
+      "baca": "mundahish",
+      "tema": "perasaan",
+      "level": "a2"
+    },
+    {
+      "id": "gugup",
+      "asing": "متوتر",
+      "baca": "mutawattir",
+      "tema": "perasaan",
+      "level": "a2"
+    },
+    {
+      "id": "bangga",
+      "asing": "فخور",
+      "baca": "fakhūr",
+      "tema": "perasaan",
+      "level": "a2"
+    },
+    {
+      "id": "cinta",
+      "asing": "حب",
+      "baca": "ḥubb",
+      "tema": "perasaan",
+      "level": "a2"
+    },
+    {
+      "id": "khawatir",
+      "asing": "قلق",
+      "baca": "qaliq",
+      "tema": "perasaan",
+      "level": "a2"
+    },
+    {
+      "id": "bandara",
+      "asing": "مطار",
+      "baca": "maṭār",
+      "tema": "perjalanan",
+      "level": "b1"
+    },
+    {
+      "id": "tiket",
+      "asing": "تذكرة",
+      "baca": "tadhkirah",
+      "tema": "perjalanan",
+      "level": "b1"
+    },
+    {
+      "id": "hotel",
+      "asing": "فندق",
+      "baca": "funduq",
+      "tema": "perjalanan",
+      "level": "b1"
+    },
+    {
+      "id": "paspor",
+      "asing": "جواز سفر",
+      "baca": "jawāz safar",
+      "tema": "perjalanan",
+      "level": "b1"
+    },
+    {
+      "id": "perjalanan",
+      "asing": "سفر",
+      "baca": "safar",
+      "tema": "perjalanan",
+      "level": "b1"
+    },
+    {
+      "id": "mobil",
+      "asing": "سيارة",
+      "baca": "sayyārah",
+      "tema": "perjalanan",
+      "level": "b1"
+    },
+    {
+      "id": "pesawat",
+      "asing": "طائرة",
+      "baca": "ṭāʾirah",
+      "tema": "perjalanan",
+      "level": "b1"
+    },
+    {
+      "id": "peta",
+      "asing": "خريطة",
+      "baca": "kharīṭah",
+      "tema": "perjalanan",
+      "level": "b1"
+    },
+    {
+      "id": "kota",
+      "asing": "مدينة",
+      "baca": "madīnah",
+      "tema": "perjalanan",
+      "level": "b1"
+    },
+    {
+      "id": "jalan",
+      "asing": "شارع",
+      "baca": "shāriʿ",
+      "tema": "perjalanan",
+      "level": "b1"
+    },
+    {
+      "id": "pekerjaan",
+      "asing": "عمل",
+      "baca": "ʿamal",
+      "tema": "kerja",
+      "level": "b1"
+    },
+    {
+      "id": "perusahaan",
+      "asing": "شركة",
+      "baca": "sharikah",
+      "tema": "kerja",
+      "level": "b1"
+    },
+    {
+      "id": "kantor",
+      "asing": "مكتب",
+      "baca": "maktab",
+      "tema": "kerja",
+      "level": "b1"
+    },
+    {
+      "id": "gaji",
+      "asing": "راتب",
+      "baca": "rātib",
+      "tema": "kerja",
+      "level": "b1"
+    },
+    {
+      "id": "rapat",
+      "asing": "اجتماع",
+      "baca": "ijtimāʿ",
+      "tema": "kerja",
+      "level": "b1"
+    },
+    {
+      "id": "rekan kerja",
+      "asing": "زميل",
+      "baca": "zamīl",
+      "tema": "kerja",
+      "level": "b1"
+    },
+    {
+      "id": "dokter",
+      "asing": "طبيب",
+      "baca": "ṭabīb",
+      "tema": "kerja",
+      "level": "b1"
+    },
+    {
+      "id": "insinyur",
+      "asing": "مهندس",
+      "baca": "muhandis",
+      "tema": "kerja",
+      "level": "b1"
+    },
+    {
+      "id": "pedagang",
+      "asing": "تاجر",
+      "baca": "tājir",
+      "tema": "kerja",
+      "level": "b1"
+    },
+    {
+      "id": "pengalaman",
+      "asing": "خبرة",
+      "baca": "khibrah",
+      "tema": "kerja",
+      "level": "b1"
+    },
+    {
+      "id": "komputer",
+      "asing": "حاسوب",
+      "baca": "ḥāsūb",
+      "tema": "teknologi",
+      "level": "b1"
+    },
+    {
+      "id": "ponsel",
+      "asing": "هاتف محمول",
+      "baca": "hātif maḥmūl",
+      "tema": "teknologi",
+      "level": "b1"
+    },
+    {
+      "id": "kata sandi",
+      "asing": "كلمة المرور",
+      "baca": "kalimat al-murūr",
+      "tema": "teknologi",
+      "level": "b1"
+    },
+    {
+      "id": "mengunduh",
+      "asing": "حمّل",
+      "baca": "ḥammala",
+      "tema": "teknologi",
+      "level": "b1"
+    },
+    {
+      "id": "layar",
+      "asing": "شاشة",
+      "baca": "shāshah",
+      "tema": "teknologi",
+      "level": "b1"
+    },
+    {
+      "id": "pesan",
+      "asing": "رسالة",
+      "baca": "risālah",
+      "tema": "teknologi",
+      "level": "b1"
+    },
+    {
+      "id": "aplikasi",
+      "asing": "تطبيق",
+      "baca": "taṭbīq",
+      "tema": "teknologi",
+      "level": "b1"
+    },
+    {
+      "id": "mengirim",
+      "asing": "أرسل",
+      "baca": "arsala",
+      "tema": "teknologi",
+      "level": "b1"
+    },
+    {
+      "id": "menyimpan",
+      "asing": "حفظ",
+      "baca": "ḥafiẓa",
+      "tema": "teknologi",
+      "level": "b1"
+    },
+    {
+      "id": "internet",
+      "asing": "الإنترنت",
+      "baca": "al-intarnit",
+      "tema": "teknologi",
+      "level": "b1"
+    },
+    {
+      "id": "gunung",
+      "asing": "جبل",
+      "baca": "jabal",
+      "tema": "alam",
+      "level": "b1"
+    },
+    {
+      "id": "laut",
+      "asing": "بحر",
+      "baca": "baḥr",
+      "tema": "alam",
+      "level": "b1"
+    },
+    {
+      "id": "sungai",
+      "asing": "نهر",
+      "baca": "nahr",
+      "tema": "alam",
+      "level": "b1"
+    },
+    {
+      "id": "hutan",
+      "asing": "غابة",
+      "baca": "ghābah",
+      "tema": "alam",
+      "level": "b1"
+    },
+    {
+      "id": "pantai",
+      "asing": "شاطئ",
+      "baca": "shāṭiʾ",
+      "tema": "alam",
+      "level": "b1"
+    },
+    {
+      "id": "pohon",
+      "asing": "شجرة",
+      "baca": "shajarah",
+      "tema": "alam",
+      "level": "b1"
+    },
+    {
+      "id": "bunga",
+      "asing": "زهرة",
+      "baca": "zahrah",
+      "tema": "alam",
+      "level": "b1"
+    },
+    {
+      "id": "sampah",
+      "asing": "قمامة",
+      "baca": "qumāmah",
+      "tema": "alam",
+      "level": "b1"
+    },
+    {
+      "id": "polusi",
+      "asing": "تلوث",
+      "baca": "talawwuth",
+      "tema": "alam",
+      "level": "b1"
+    },
+    {
+      "id": "mendaur ulang",
+      "asing": "أعاد التدوير",
+      "baca": "aʿāda at-tadwīr",
+      "tema": "alam",
+      "level": "b1"
+    },
+    {
+      "id": "ramah",
+      "asing": "ودود",
+      "baca": "wadūd",
+      "tema": "hubungan",
+      "level": "b1"
+    },
+    {
+      "id": "jujur",
+      "asing": "صادق",
+      "baca": "ṣādiq",
+      "tema": "hubungan",
+      "level": "b1"
+    },
+    {
+      "id": "sabar",
+      "asing": "صبور",
+      "baca": "ṣabūr",
+      "tema": "hubungan",
+      "level": "b1"
+    },
+    {
+      "id": "malas",
+      "asing": "كسول",
+      "baca": "kasūl",
+      "tema": "hubungan",
+      "level": "b1"
+    },
+    {
+      "id": "rajin",
+      "asing": "مجتهد",
+      "baca": "mujtahid",
+      "tema": "hubungan",
+      "level": "b1"
+    },
+    {
+      "id": "pemalu",
+      "asing": "خجول",
+      "baca": "khajūl",
+      "tema": "hubungan",
+      "level": "b1"
+    },
+    {
+      "id": "menikah",
+      "asing": "تزوج",
+      "baca": "tazawwaja",
+      "tema": "hubungan",
+      "level": "b1"
+    },
+    {
+      "id": "tetangga",
+      "asing": "جار",
+      "baca": "jār",
+      "tema": "hubungan",
+      "level": "b1"
+    },
+    {
+      "id": "memercayai",
+      "asing": "وثق",
+      "baca": "wathiqa",
+      "tema": "hubungan",
+      "level": "b1"
+    },
+    {
+      "id": "bertengkar",
+      "asing": "تشاجر",
+      "baca": "tashājara",
+      "tema": "hubungan",
+      "level": "b1"
+    },
+    {
+      "id": "menurut saya",
+      "asing": "في رأيي",
+      "baca": "fī raʾyī",
+      "tema": "opini",
+      "level": "b2"
+    },
+    {
+      "id": "saya setuju",
+      "asing": "أوافق",
+      "baca": "uwāfiq",
+      "tema": "opini",
+      "level": "b2"
+    },
+    {
+      "id": "saya tidak setuju",
+      "asing": "لا أوافق",
+      "baca": "lā uwāfiq",
+      "tema": "opini",
+      "level": "b2"
+    },
+    {
+      "id": "pertama",
+      "asing": "أولا",
+      "baca": "awwalan",
+      "tema": "opini",
+      "level": "b2"
+    },
+    {
+      "id": "selain itu",
+      "asing": "بالإضافة إلى ذلك",
+      "baca": "bil-iḍāfati ilā dhālik",
+      "tema": "opini",
+      "level": "b2"
+    },
+    {
+      "id": "namun",
+      "asing": "لكن",
+      "baca": "lākin",
+      "tema": "opini",
+      "level": "b2"
+    },
+    {
+      "id": "oleh karena itu",
+      "asing": "لذلك",
+      "baca": "lidhālik",
+      "tema": "opini",
+      "level": "b2"
+    },
+    {
+      "id": "misalnya",
+      "asing": "مثلا",
+      "baca": "mathalan",
+      "tema": "opini",
+      "level": "b2"
+    },
+    {
+      "id": "kesimpulannya",
+      "asing": "في الختام",
+      "baca": "fil-khitām",
+      "tema": "opini",
+      "level": "b2"
+    },
+    {
+      "id": "karena",
+      "asing": "لأن",
+      "baca": "liʾanna",
+      "tema": "opini",
+      "level": "b2"
+    },
+    {
+      "id": "pemerintah",
+      "asing": "حكومة",
+      "baca": "ḥukūmah",
+      "tema": "masyarakat",
+      "level": "b2"
+    },
+    {
+      "id": "ekonomi",
+      "asing": "اقتصاد",
+      "baca": "iqtiṣād",
+      "tema": "masyarakat",
+      "level": "b2"
+    },
+    {
+      "id": "pendidikan",
+      "asing": "تعليم",
+      "baca": "taʿlīm",
+      "tema": "masyarakat",
+      "level": "b2"
+    },
+    {
+      "id": "kesehatan",
+      "asing": "صحة",
+      "baca": "ṣiḥḥah",
+      "tema": "masyarakat",
+      "level": "b2"
+    },
+    {
+      "id": "lingkungan",
+      "asing": "بيئة",
+      "baca": "bīʾah",
+      "tema": "masyarakat",
+      "level": "b2"
+    },
+    {
+      "id": "teknologi",
+      "asing": "تكنولوجيا",
+      "baca": "tiknūlūjiyā",
+      "tema": "masyarakat",
+      "level": "b2"
+    },
+    {
+      "id": "berita",
+      "asing": "أخبار",
+      "baca": "akhbār",
+      "tema": "masyarakat",
+      "level": "b2"
+    },
+    {
+      "id": "masyarakat",
+      "asing": "مجتمع",
+      "baca": "mujtamaʿ",
+      "tema": "masyarakat",
+      "level": "b2"
+    },
+    {
+      "id": "perdamaian",
+      "asing": "سلام",
+      "baca": "salām",
+      "tema": "masyarakat",
+      "level": "b2"
+    },
+    {
+      "id": "masalah",
+      "asing": "مشكلة",
+      "baca": "mushkilah",
+      "tema": "masyarakat",
+      "level": "b2"
+    },
+    {
+      "id": "uang",
+      "asing": "مال",
+      "baca": "māl",
+      "tema": "keuangan",
+      "level": "b2"
+    },
+    {
+      "id": "tabungan",
+      "asing": "مدخرات",
+      "baca": "muddakharāt",
+      "tema": "keuangan",
+      "level": "b2"
+    },
+    {
+      "id": "pinjaman",
+      "asing": "قرض",
+      "baca": "qarḍ",
+      "tema": "keuangan",
+      "level": "b2"
+    },
+    {
+      "id": "bunga (bank)",
+      "asing": "فائدة",
+      "baca": "fāʾidah",
+      "tema": "keuangan",
+      "level": "b2"
+    },
+    {
+      "id": "pajak",
+      "asing": "ضريبة",
+      "baca": "ḍarībah",
+      "tema": "keuangan",
+      "level": "b2"
+    },
+    {
+      "id": "anggaran",
+      "asing": "ميزانية",
+      "baca": "mīzāniyyah",
+      "tema": "keuangan",
+      "level": "b2"
+    },
+    {
+      "id": "investasi",
+      "asing": "استثمار",
+      "baca": "istithmār",
+      "tema": "keuangan",
+      "level": "b2"
+    },
+    {
+      "id": "utang",
+      "asing": "دين",
+      "baca": "dayn",
+      "tema": "keuangan",
+      "level": "b2"
+    },
+    {
+      "id": "asuransi",
+      "asing": "تأمين",
+      "baca": "taʾmīn",
+      "tema": "keuangan",
+      "level": "b2"
+    },
+    {
+      "id": "keuntungan",
+      "asing": "ربح",
+      "baca": "ribḥ",
+      "tema": "keuangan",
+      "level": "b2"
+    },
+    {
+      "id": "percobaan",
+      "asing": "تجربة",
+      "baca": "tajribah",
+      "tema": "sains",
+      "level": "b2"
+    },
+    {
+      "id": "teori",
+      "asing": "نظرية",
+      "baca": "naẓariyyah",
+      "tema": "sains",
+      "level": "b2"
+    },
+    {
+      "id": "bukti",
+      "asing": "دليل",
+      "baca": "dalīl",
+      "tema": "sains",
+      "level": "b2"
+    },
+    {
+      "id": "ilmuwan",
+      "asing": "عالم",
+      "baca": "ʿālim",
+      "tema": "sains",
+      "level": "b2"
+    },
+    {
+      "id": "penemuan",
+      "asing": "اكتشاف",
+      "baca": "iktishāf",
+      "tema": "sains",
+      "level": "b2"
+    },
+    {
+      "id": "data",
+      "asing": "بيانات",
+      "baca": "bayānāt",
+      "tema": "sains",
+      "level": "b2"
+    },
+    {
+      "id": "laboratorium",
+      "asing": "مختبر",
+      "baca": "mukhtabar",
+      "tema": "sains",
+      "level": "b2"
+    },
+    {
+      "id": "mengukur",
+      "asing": "قاس",
+      "baca": "qāsa",
+      "tema": "sains",
+      "level": "b2"
+    },
+    {
+      "id": "mengamati",
+      "asing": "لاحظ",
+      "baca": "lāḥaẓa",
+      "tema": "sains",
+      "level": "b2"
+    },
+    {
+      "id": "hipotesis",
+      "asing": "فرضية",
+      "baca": "farḍiyyah",
+      "tema": "sains",
+      "level": "b2"
+    },
+    {
+      "id": "jika Allah menghendaki",
+      "asing": "إن شاء الله",
+      "baca": "in shāʾ Allāh",
+      "tema": "ungkapan",
+      "level": "c1"
+    },
+    {
+      "id": "segala puji bagi Allah",
+      "asing": "الحمد لله",
+      "baca": "al-ḥamdu lillāh",
+      "tema": "ungkapan",
+      "level": "c1"
+    },
+    {
+      "id": "masya Allah (kagum)",
+      "asing": "ما شاء الله",
+      "baca": "mā shāʾ Allāh",
+      "tema": "ungkapan",
+      "level": "c1"
+    },
+    {
+      "id": "semoga Allah memberkahimu",
+      "asing": "بارك الله فيك",
+      "baca": "bārakallāhu fīk",
+      "tema": "ungkapan",
+      "level": "c1"
+    },
+    {
+      "id": "semoga lekas sembuh",
+      "asing": "شفاك الله",
+      "baca": "shafākallāh",
+      "tema": "ungkapan",
+      "level": "c1"
+    },
+    {
+      "id": "selamat datang",
+      "asing": "أهلا وسهلا",
+      "baca": "ahlan wa sahlan",
+      "tema": "ungkapan",
+      "level": "c1"
+    },
+    {
+      "id": "tidak masalah",
+      "asing": "لا بأس",
+      "baca": "lā baʾs",
+      "tema": "ungkapan",
+      "level": "c1"
+    },
+    {
+      "id": "dengan senang hati",
+      "asing": "بكل سرور",
+      "baca": "bikulli surūr",
+      "tema": "ungkapan",
+      "level": "c1"
+    },
+    {
+      "id": "penelitian",
+      "asing": "بحث",
+      "baca": "baḥth",
+      "tema": "formal",
+      "level": "c1"
+    },
+    {
+      "id": "analisis",
+      "asing": "تحليل",
+      "baca": "taḥlīl",
+      "tema": "formal",
+      "level": "c1"
+    },
+    {
+      "id": "hasil",
+      "asing": "نتيجة",
+      "baca": "natījah",
+      "tema": "formal",
+      "level": "c1"
+    },
+    {
+      "id": "tujuan",
+      "asing": "هدف",
+      "baca": "hadaf",
+      "tema": "formal",
+      "level": "c1"
+    },
+    {
+      "id": "universitas",
+      "asing": "جامعة",
+      "baca": "jāmiʿah",
+      "tema": "formal",
+      "level": "c1"
+    },
+    {
+      "id": "ilmu pengetahuan",
+      "asing": "علم",
+      "baca": "ʿilm",
+      "tema": "formal",
+      "level": "c1"
+    },
+    {
+      "id": "kebudayaan",
+      "asing": "ثقافة",
+      "baca": "thaqāfah",
+      "tema": "formal",
+      "level": "c1"
+    },
+    {
+      "id": "peradaban",
+      "asing": "حضارة",
+      "baca": "ḥaḍārah",
+      "tema": "formal",
+      "level": "c1"
+    },
+    {
+      "id": "mempertimbangkan",
+      "asing": "أخذ بعين الاعتبار",
+      "baca": "akhadha bi-ʿayn al-iʿtibār",
+      "tema": "kerja-lanjut",
+      "level": "c1"
+    },
+    {
+      "id": "menekankan",
+      "asing": "أكد",
+      "baca": "akkada",
+      "tema": "kerja-lanjut",
+      "level": "c1"
+    },
+    {
+      "id": "mengusulkan",
+      "asing": "اقترح",
+      "baca": "iqtaraḥa",
+      "tema": "kerja-lanjut",
+      "level": "c1"
+    },
+    {
+      "id": "mencapai",
+      "asing": "حقق",
+      "baca": "ḥaqqaqa",
+      "tema": "kerja-lanjut",
+      "level": "c1"
+    },
+    {
+      "id": "mengatasi",
+      "asing": "تغلب على",
+      "baca": "taghallaba ʿalā",
+      "tema": "kerja-lanjut",
+      "level": "c1"
+    },
+    {
+      "id": "mendukung",
+      "asing": "دعم",
+      "baca": "daʿama",
+      "tema": "kerja-lanjut",
+      "level": "c1"
+    },
+    {
+      "id": "menolak",
+      "asing": "رفض",
+      "baca": "rafaḍa",
+      "tema": "kerja-lanjut",
+      "level": "c1"
+    },
+    {
+      "id": "membandingkan",
+      "asing": "قارن",
+      "baca": "qārana",
+      "tema": "kerja-lanjut",
+      "level": "c1"
+    },
+    {
+      "id": "mengembangkan",
+      "asing": "طور",
+      "baca": "ṭawwara",
+      "tema": "kerja-lanjut",
+      "level": "c1"
+    },
+    {
+      "id": "memengaruhi",
+      "asing": "أثر في",
+      "baca": "aththara fī",
+      "tema": "kerja-lanjut",
+      "level": "c1"
+    },
+    {
+      "id": "kebebasan",
+      "asing": "حرية",
+      "baca": "ḥurriyyah",
+      "tema": "abstrak",
+      "level": "c1"
+    },
+    {
+      "id": "keadilan",
+      "asing": "عدالة",
+      "baca": "ʿadālah",
+      "tema": "abstrak",
+      "level": "c1"
+    },
+    {
+      "id": "tanggung jawab",
+      "asing": "مسؤولية",
+      "baca": "masʾūliyyah",
+      "tema": "abstrak",
+      "level": "c1"
+    },
+    {
+      "id": "kesempatan",
+      "asing": "فرصة",
+      "baca": "furṣah",
+      "tema": "abstrak",
+      "level": "c1"
+    },
+    {
+      "id": "tantangan",
+      "asing": "تحدّ",
+      "baca": "taḥaddin",
+      "tema": "abstrak",
+      "level": "c1"
+    },
+    {
+      "id": "kemajuan",
+      "asing": "تقدم",
+      "baca": "taqaddum",
+      "tema": "abstrak",
+      "level": "c1"
+    },
+    {
+      "id": "keberlanjutan",
+      "asing": "استدامة",
+      "baca": "istidāmah",
+      "tema": "abstrak",
+      "level": "c1"
+    },
+    {
+      "id": "kesetaraan",
+      "asing": "مساواة",
+      "baca": "musāwāh",
+      "tema": "abstrak",
+      "level": "c1"
+    },
+    {
+      "id": "kepercayaan",
+      "asing": "ثقة",
+      "baca": "thiqah",
+      "tema": "abstrak",
+      "level": "c1"
+    },
+    {
+      "id": "kebijaksanaan",
+      "asing": "حكمة",
+      "baca": "ḥikmah",
+      "tema": "abstrak",
+      "level": "c1"
+    },
+    {
+      "id": "siapa yang bersungguh-sungguh akan berhasil",
+      "asing": "من جد وجد",
+      "baca": "man jadda wajada",
+      "tema": "peribahasa",
+      "level": "c2"
+    },
+    {
+      "id": "siapa yang menanam akan menuai",
+      "asing": "من زرع حصد",
+      "baca": "man zaraʿa ḥaṣada",
+      "tema": "peribahasa",
+      "level": "c2"
+    },
+    {
+      "id": "sabar adalah kunci kelapangan",
+      "asing": "الصبر مفتاح الفرج",
+      "baca": "aṣ-ṣabru miftāḥul faraj",
+      "tema": "peribahasa",
+      "level": "c2"
+    },
+    {
+      "id": "ilmu di waktu kecil bagai mengukir di atas batu",
+      "asing": "العلم في الصغر كالنقش على الحجر",
+      "baca": "al-ʿilmu fiṣ-ṣighari kan-naqshi ʿalal-ḥajar",
+      "tema": "peribahasa",
+      "level": "c2"
+    },
+    {
+      "id": "teman sejati saat sulit",
+      "asing": "الصديق وقت الضيق",
+      "baca": "aṣ-ṣadīqu waqtaḍ-ḍīq",
+      "tema": "peribahasa",
+      "level": "c2"
+    },
+    {
+      "id": "waktu bagai pedang",
+      "asing": "الوقت كالسيف",
+      "baca": "al-waqtu kas-sayf",
+      "tema": "peribahasa",
+      "level": "c2"
+    },
+    {
+      "id": "perumpamaan",
+      "asing": "تشبيه",
+      "baca": "tashbīh",
+      "tema": "balagah",
+      "level": "c2"
+    },
+    {
+      "id": "kiasan",
+      "asing": "استعارة",
+      "baca": "istiʿārah",
+      "tema": "balagah",
+      "level": "c2"
+    },
+    {
+      "id": "sindiran",
+      "asing": "كناية",
+      "baca": "kināyah",
+      "tema": "balagah",
+      "level": "c2"
+    },
+    {
+      "id": "kefasihan",
+      "asing": "فصاحة",
+      "baca": "faṣāḥah",
+      "tema": "balagah",
+      "level": "c2"
+    },
+    {
+      "id": "sastra",
+      "asing": "أدب",
+      "baca": "adab",
+      "tema": "balagah",
+      "level": "c2"
+    },
+    {
+      "id": "syair",
+      "asing": "شعر",
+      "baca": "shiʿr",
+      "tema": "balagah",
+      "level": "c2"
+    },
+    {
+      "id": "prosa",
+      "asing": "نثر",
+      "baca": "nathr",
+      "tema": "balagah",
+      "level": "c2"
+    },
+    {
+      "id": "pidato",
+      "asing": "خطابة",
+      "baca": "khiṭābah",
+      "tema": "balagah",
+      "level": "c2"
+    },
+    {
+      "id": "nostalgia",
+      "asing": "حنين",
+      "baca": "ḥanīn",
+      "tema": "perasaan-halus",
+      "level": "c2"
+    },
+    {
+      "id": "keraguan",
+      "asing": "شك",
+      "baca": "shakk",
+      "tema": "perasaan-halus",
+      "level": "c2"
+    },
+    {
+      "id": "kekaguman",
+      "asing": "إعجاب",
+      "baca": "iʿjāb",
+      "tema": "perasaan-halus",
+      "level": "c2"
+    },
+    {
+      "id": "penyesalan",
+      "asing": "ندم",
+      "baca": "nadam",
+      "tema": "perasaan-halus",
+      "level": "c2"
+    },
+    {
+      "id": "rasa syukur",
+      "asing": "امتنان",
+      "baca": "imtinān",
+      "tema": "perasaan-halus",
+      "level": "c2"
+    },
+    {
+      "id": "rasa malu",
+      "asing": "خجل",
+      "baca": "khajal",
+      "tema": "perasaan-halus",
+      "level": "c2"
+    },
+    {
+      "id": "kecemburuan",
+      "asing": "غيرة",
+      "baca": "ghīrah",
+      "tema": "perasaan-halus",
+      "level": "c2"
+    },
+    {
+      "id": "kelegaan",
+      "asing": "ارتياح",
+      "baca": "irtiyāḥ",
+      "tema": "perasaan-halus",
+      "level": "c2"
+    },
+    {
+      "id": "keputusasaan",
+      "asing": "يأس",
+      "baca": "yaʾs",
+      "tema": "perasaan-halus",
+      "level": "c2"
+    },
+    {
+      "id": "kerendahan hati",
+      "asing": "تواضع",
+      "baca": "tawāḍuʿ",
+      "tema": "perasaan-halus",
+      "level": "c2"
+    },
+    {
+      "id": "perjanjian (antarnegara)",
+      "asing": "معاهدة",
+      "baca": "muʿāhadah",
+      "tema": "hukum",
+      "level": "c2"
+    },
+    {
+      "id": "undang-undang",
+      "asing": "قانون",
+      "baca": "qānūn",
+      "tema": "hukum",
+      "level": "c2"
+    },
+    {
+      "id": "hak asasi manusia",
+      "asing": "حقوق الإنسان",
+      "baca": "ḥuqūq al-insān",
+      "tema": "hukum",
+      "level": "c2"
+    },
+    {
+      "id": "kedaulatan",
+      "asing": "سيادة",
+      "baca": "siyādah",
+      "tema": "hukum",
+      "level": "c2"
+    },
+    {
+      "id": "warga negara",
+      "asing": "مواطن",
+      "baca": "muwāṭin",
+      "tema": "hukum",
+      "level": "c2"
+    },
+    {
+      "id": "pengadilan",
+      "asing": "محكمة",
+      "baca": "maḥkamah",
+      "tema": "hukum",
+      "level": "c2"
+    },
+    {
+      "id": "saksi",
+      "asing": "شاهد",
+      "baca": "shāhid",
+      "tema": "hukum",
+      "level": "c2"
+    },
+    {
+      "id": "konstitusi",
+      "asing": "دستور",
+      "baca": "dustūr",
+      "tema": "hukum",
+      "level": "c2"
+    },
+    {
+      "id": "pemungutan suara",
+      "asing": "تصويت",
+      "baca": "taṣwīt",
+      "tema": "hukum",
+      "level": "c2"
+    },
+    {
+      "id": "hakim",
+      "asing": "قاضي",
+      "baca": "qāḍī",
+      "tema": "hukum",
+      "level": "c2"
+    }
+  ],
+  "fakta": [
+    {
+      "kelompok": "a1",
+      "tanya": "Kata ganti \"dia (perempuan)\" adalah…",
+      "jawab": "هي (hiya)",
+      "salah": [
+        "هو (huwa)",
+        "أنا (ana)",
+        "نحن (naḥnu)"
+      ],
+      "penjelasan": "Kata ganti orang: أنا (ana) saya, أنتَ (anta) kamu (lk), أنتِ (anti) kamu (pr), هو (huwa) dia (lk), هي (hiya) dia (pr).",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a1",
+      "tanya": "\"Kitab itu baru\" = …",
+      "jawab": "الكتاب جديد",
+      "salah": [
+        "كتاب الجديد",
+        "جديد كتاب ال",
+        "الكتاب الجديدة"
+      ],
+      "penjelasan": "Kalimat nominal (jumlah ismiyyah): Kalimat tanpa kata kerja \"adalah\": subjek + keterangan.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a2",
+      "tanya": "\"Saya telah membaca\" = …",
+      "jawab": "قرأتُ (qaraʾtu)",
+      "salah": [
+        "قرأ (qaraʾa)",
+        "يقرأ (yaqraʾu)",
+        "اقرأ (iqraʾ)"
+      ],
+      "penjelasan": "Kata kerja lampau (fiʿl māḍī): Bentuk dasar huruf 3: كتب (kataba) = ia (lk) telah menulis; كتبتُ (katabtu) = saya telah menulis.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a2",
+      "tanya": "Awalan untuk kata benda tertentu adalah…",
+      "jawab": "ال (al)",
+      "salah": [
+        "و (wa)",
+        "ب (bi)",
+        "في (fī)"
+      ],
+      "penjelasan": "Alif lam (ال): ال menjadikan kata benda tertentu (seperti \"itu\"/\"the\").",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b1",
+      "tanya": "\"Saya belajar (sekarang)\" = …",
+      "jawab": "أدرس (adrusu)",
+      "salah": [
+        "يدرس (yadrusu)",
+        "درس (darasa)",
+        "ادرس (udrus)"
+      ],
+      "penjelasan": "Kata kerja sekarang (fiʿl muḍāriʿ): Awalan ي (ya-) untuk dia (lk), أ (a-) untuk saya, ت (ta-) untuk kamu/dia (pr).",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b1",
+      "tanya": "\"Mobil (sayyārah, pr) yang baru\" = السيارة ___",
+      "jawab": "الجديدة",
+      "salah": [
+        "الجديد",
+        "جديد",
+        "جديدة ال"
+      ],
+      "penjelasan": "Sifat mengikuti benda: Kata sifat mengikuti jenis (lk/pr) dan ketentuan (ال) kata bendanya.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b2",
+      "tanya": "\"Pintu rumah itu\" = …",
+      "jawab": "باب البيت",
+      "salah": [
+        "الباب البيت",
+        "باب بيت ال",
+        "البيت باب"
+      ],
+      "penjelasan": "Iḍāfah (gabungan kepemilikan): Benda pertama tanpa ال, benda kedua sebagai pemilik.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b2",
+      "tanya": "Kalimat yang diawali kata kerja disebut…",
+      "jawab": "jumlah fiʿliyyah",
+      "salah": [
+        "jumlah ismiyyah",
+        "iḍāfah",
+        "naʿt"
+      ],
+      "penjelasan": "Kalimat verbal (jumlah fiʿliyyah): Dalam fusha, kalimat sering diawali kata kerja.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c1",
+      "tanya": "Dari akar ك-ت-ب, kata untuk \"perpustakaan\" adalah…",
+      "jawab": "مكتبة (maktabah)",
+      "salah": [
+        "كاتب (kātib)",
+        "كتب (kutub)",
+        "مكتوب (maktūb)"
+      ],
+      "penjelasan": "Bentuk kata dari akar (wazan): Satu akar 3 huruf menghasilkan banyak kata: ك-ت-ب → كتاب (buku), كاتب (penulis), مكتبة (perpustakaan).",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c1",
+      "tanya": "Setelah إنّ, subjeknya berharakat…",
+      "jawab": "fathah (manṣūb)",
+      "salah": [
+        "dhammah (marfūʿ)",
+        "kasrah (majrūr)",
+        "sukun"
+      ],
+      "penjelasan": "إنّ dan saudaranya: إنّ (sesungguhnya) membuat subjek berharakat fathah (manṣūb).",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c2",
+      "tanya": "Gaya bahasa perumpamaan dengan \"ka\" disebut…",
+      "jawab": "tashbīh",
+      "salah": [
+        "istiʿārah",
+        "kināyah",
+        "iḍāfah"
+      ],
+      "penjelasan": "Tasybih (perumpamaan): Membandingkan dua hal dengan kata seperti ك (ka) atau مثل (mithl).",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c2",
+      "tanya": "Bahasa Arab baku untuk berita dan buku disebut…",
+      "jawab": "fusha",
+      "salah": [
+        "ʿāmmiyyah",
+        "dialek Mesir",
+        "bahasa gaul"
+      ],
+      "penjelasan": "Bahasa resmi vs dialek: Fusha dipakai di berita, buku, dan pidato; dialek ʿāmmiyyah dipakai sehari-hari dan berbeda tiap negara.",
+      "tanpaSuara": true
+    }
+  ]
+}

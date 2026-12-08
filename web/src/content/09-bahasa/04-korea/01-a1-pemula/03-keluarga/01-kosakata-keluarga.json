@@ -1,0 +1,103 @@
+{
+  "judul": "Keluarga & Orang",
+  "ikon": "👨‍👩‍👧",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨아버지⁩, ⁨어머니⁩, ⁨형⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"keluarga & orang\" dalam bahasa Korea",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Korea"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "👨‍👩‍👧 Keluarga & Orang",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "아버지",
+      "baca": "abeoji",
+      "arti": "ayah",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "어머니",
+      "baca": "eomeoni",
+      "arti": "ibu",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "형",
+      "baca": "hyeong",
+      "arti": "kakak laki-laki (dari laki-laki)",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "오빠",
+      "baca": "oppa",
+      "arti": "kakak laki-laki (dari perempuan)",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "언니",
+      "baca": "eonni",
+      "arti": "kakak perempuan (dari perempuan)",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "누나",
+      "baca": "nuna",
+      "arti": "kakak perempuan (dari laki-laki)",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "동생",
+      "baca": "dongsaeng",
+      "arti": "adik",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "친구",
+      "baca": "chingu",
+      "arti": "teman",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "선생님",
+      "baca": "seonsaengnim",
+      "arti": "guru",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "학생",
+      "baca": "haksaeng",
+      "arti": "murid",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Hangeul bisa dikuasai dalam beberapa hari: 14 konsonan dan 10 vokal dasar."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "keluarga",
+      "nama": "Korea",
+      "lang": "ko-KR"
+    }
+  ],
+  "jumlahSoal": 8
+}

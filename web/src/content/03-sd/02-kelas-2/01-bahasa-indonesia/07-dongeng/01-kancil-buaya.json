@@ -1,0 +1,137 @@
+{
+  "judul": "Fabel: Kancil dan Buaya",
+  "ikon": "🦌",
+  "menit": 11,
+  "ringkasan": "Fabel adalah cerita dengan tokoh hewan yang berperilaku seperti manusia.",
+  "tujuan": [
+    "Menceritakan kembali isi fabel",
+    "Menyebutkan tokoh, tempat, dan pesan cerita"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Apa itu fabel?",
+      "isi": "Fabel adalah cerita yang tokohnya hewan, tetapi bisa berbicara dan berpikir seperti manusia."
+    },
+    {
+      "jenis": "kalimat",
+      "kalimat": "Kancil ingin menyeberangi sungai untuk makan mentimun di seberang.",
+      "gambar": "🦌"
+    },
+    {
+      "jenis": "kalimat",
+      "kalimat": "Di sungai ada banyak buaya yang lapar.",
+      "gambar": "🐊"
+    },
+    {
+      "jenis": "kalimat",
+      "kalimat": "Kancil berkata, \"Raja memerintahkan aku menghitung kalian. Berbarislah!\"",
+      "gambar": "👑"
+    },
+    {
+      "jenis": "kalimat",
+      "kalimat": "Para buaya berbaris dari tepi ke tepi sungai.",
+      "gambar": "🐊🐊🐊"
+    },
+    {
+      "jenis": "kalimat",
+      "kalimat": "Kancil melompat di punggung buaya sambil berhitung, \"Satu, dua, tiga…\" sampai di seberang.",
+      "gambar": "🦘"
+    },
+    {
+      "jenis": "kalimat",
+      "kalimat": "Buaya baru sadar telah ditipu, tetapi kancil sudah pergi.",
+      "gambar": "😮"
+    },
+    {
+      "jenis": "teks",
+      "judul": "Pesan",
+      "isi": "Kancil cerdik, tetapi menipu itu tidak baik. Kecerdikan sebaiknya dipakai untuk kebaikan."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Tokoh fabel \"Kancil dan Buaya\" adalah…",
+      "pilihan": [
+        "kancil dan buaya",
+        "kucing dan anjing",
+        "semut dan gajah",
+        "ayam dan bebek"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Fabel adalah cerita dengan tokoh hewan yang berperilaku seperti manusia."
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Bagaimana cara kancil menyeberang sungai?",
+      "pilihan": [
+        "melompat di punggung buaya",
+        "naik perahu",
+        "berenang sendiri",
+        "terbang"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Fabel adalah cerita dengan tokoh hewan yang berperilaku seperti manusia."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Siapa tokoh yang cerdik?",
+          "kancil"
+        ],
+        [
+          "Apa yang ingin dimakan kancil?",
+          "mentimun"
+        ],
+        [
+          "Di mana cerita terjadi?",
+          "di tepi sungai"
+        ],
+        [
+          "Siapa yang disuruh berbaris?",
+          "para buaya"
+        ],
+        [
+          "Apa alasan palsu kancil?",
+          "disuruh raja menghitung buaya"
+        ],
+        [
+          "Bagaimana kancil sampai di seberang?",
+          "melompati punggung buaya"
+        ],
+        [
+          "Apa jenis cerita ini?",
+          "fabel"
+        ]
+      ],
+      "tanyaB": [
+        "Fabel \"Kancil dan Buaya\": {a}"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "fabel \"Kancil dan Buaya\"",
+      "benar": [
+        "Kancil ingin ke seberang sungai.",
+        "Buaya-buaya sedang lapar.",
+        "Kancil berpura-pura disuruh raja.",
+        "Kancil melompati punggung buaya.",
+        "Tokoh fabel adalah hewan.",
+        "Kancil sampai di seberang dengan selamat."
+      ],
+      "salah": [
+        "Kancil menyeberang dengan perahu.",
+        "Buaya-buaya sedang kenyang dan tidur.",
+        "Kancil dimakan buaya.",
+        "Tokoh fabel ini adalah manusia.",
+        "Kancil ingin makan daging.",
+        "Buaya membantu kancil dengan tulus."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

@@ -1,0 +1,142 @@
+{
+  "judul": "Cerita: Kucing Kecil",
+  "ikon": "🐱",
+  "menit": 9,
+  "ringkasan": "Membaca cerita pendek lalu menjawab pertanyaan tentang isinya.",
+  "tujuan": [
+    "Membaca cerita pendek",
+    "Menjawab pertanyaan siapa, apa, di mana"
+  ],
+  "langkah": [
+    {
+      "jenis": "kalimat",
+      "kalimat": "Kiki punya kucing kecil.",
+      "gambar": "👧"
+    },
+    {
+      "jenis": "kalimat",
+      "kalimat": "Nama kucingnya Mimi.",
+      "gambar": "🐱"
+    },
+    {
+      "jenis": "kalimat",
+      "kalimat": "Bulu Mimi putih dan lembut.",
+      "gambar": "🤍"
+    },
+    {
+      "jenis": "kalimat",
+      "kalimat": "Mimi suka minum susu.",
+      "gambar": "🥛"
+    },
+    {
+      "jenis": "kalimat",
+      "kalimat": "Setiap sore, Kiki bermain dengan Mimi di taman.",
+      "gambar": "🌳"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Setelah membaca, tanyakan pada dirimu: siapa tokohnya? di mana? apa yang terjadi?"
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Siapa nama kucing Kiki?",
+      "pilihan": [
+        "Mimi",
+        "Kiki",
+        "Momo",
+        "Pusi"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Membaca cerita pendek lalu menjawab pertanyaan tentang isinya."
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Warna bulu Mimi adalah…",
+      "pilihan": [
+        "putih",
+        "hitam",
+        "oranye",
+        "abu-abu"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Membaca cerita pendek lalu menjawab pertanyaan tentang isinya."
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Di mana Kiki bermain dengan Mimi?",
+      "pilihan": [
+        "di taman",
+        "di sekolah",
+        "di pasar",
+        "di sungai"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Membaca cerita pendek lalu menjawab pertanyaan tentang isinya."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Siapa pemilik Mimi?",
+          "Kiki"
+        ],
+        [
+          "Apa nama kucing Kiki?",
+          "Mimi"
+        ],
+        [
+          "Apa warna bulu Mimi?",
+          "putih"
+        ],
+        [
+          "Apa minuman kesukaan Mimi?",
+          "susu"
+        ],
+        [
+          "Kapan Kiki bermain dengan Mimi?",
+          "setiap sore"
+        ],
+        [
+          "Di mana Kiki bermain dengan Mimi?",
+          "di taman"
+        ],
+        [
+          "Bulu Mimi terasa…",
+          "lembut"
+        ],
+        [
+          "Mimi adalah seekor…",
+          "kucing"
+        ]
+      ],
+      "tanyaB": [
+        "Cerita \"Kucing Kecil\": {a}"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "cerita \"Kucing Kecil\"",
+      "benar": [
+        "Kiki punya kucing.",
+        "Nama kucingnya Mimi.",
+        "Bulu Mimi putih.",
+        "Mimi suka susu.",
+        "Kiki bermain di taman.",
+        "Mimi masih kecil."
+      ],
+      "salah": [
+        "Nama kucingnya Kiki.",
+        "Bulu Mimi hitam.",
+        "Mimi suka kopi.",
+        "Kiki bermain di pasar.",
+        "Mimi adalah anjing.",
+        "Kiki bermain setiap pagi buta."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

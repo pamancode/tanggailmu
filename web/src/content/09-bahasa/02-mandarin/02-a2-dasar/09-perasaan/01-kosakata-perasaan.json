@@ -1,0 +1,103 @@
+{
+  "judul": "Perasaan",
+  "ikon": "😊",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨高兴⁩, ⁨难过⁩, ⁨生气⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"perasaan\" dalam bahasa Mandarin",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Mandarin"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "😊 Perasaan",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "高兴",
+      "baca": "gāoxìng",
+      "arti": "senang",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "难过",
+      "baca": "nánguò",
+      "arti": "sedih",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "生气",
+      "baca": "shēngqì",
+      "arti": "marah",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "害怕",
+      "baca": "hàipà",
+      "arti": "takut",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "累",
+      "baca": "lèi",
+      "arti": "lelah",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "惊讶",
+      "baca": "jīngyà",
+      "arti": "terkejut",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "紧张",
+      "baca": "jǐnzhāng",
+      "arti": "gugup",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "骄傲",
+      "baca": "jiāo'ào",
+      "arti": "bangga",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "爱",
+      "baca": "ài",
+      "arti": "cinta",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "担心",
+      "baca": "dānxīn",
+      "arti": "khawatir",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Mandarin punya 4 nada. Nada mengubah arti: mā (ibu), mǎ (kuda)."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a2",
+      "tema": "perasaan",
+      "nama": "Mandarin",
+      "lang": "zh-CN"
+    }
+  ],
+  "jumlahSoal": 8
+}

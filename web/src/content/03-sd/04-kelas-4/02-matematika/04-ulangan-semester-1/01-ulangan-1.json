@@ -1,0 +1,295 @@
+{
+  "judul": "Penilaian Akhir Semester 1",
+  "ikon": "📝",
+  "menit": 5,
+  "ringkasan": "Soal campuran dari semua bab Matematika semester 1. Kerjakan dengan tenang ya!",
+  "tujuan": [
+    "Mengerjakan soal campuran Matematika semester 1",
+    "Mengetahui bab mana yang perlu diulang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Siap ulangan?",
+      "isi": "Ulangan ini berisi soal dari semua bab Matematika semester 1: Bilangan sampai 100.000, Faktor dan Kelipatan, Pecahan dan Desimal."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Baca soal pelan-pelan. Kalau ragu, buka lagi bab yang berhubungan, lalu coba ulangi ulangan ini."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "matematika-s1"
+    },
+    {
+      "jenis": "nilai-angka",
+      "maks": 99999
+    },
+    {
+      "jenis": "bandingkan",
+      "maks": 99999
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "12.500",
+          "dua belas ribu lima ratus"
+        ],
+        [
+          "20.020",
+          "dua puluh ribu dua puluh"
+        ],
+        [
+          "35.708",
+          "tiga puluh lima ribu tujuh ratus delapan"
+        ],
+        [
+          "48.000",
+          "empat puluh delapan ribu"
+        ],
+        [
+          "50.315",
+          "lima puluh ribu tiga ratus lima belas"
+        ],
+        [
+          "66.660",
+          "enam puluh enam ribu enam ratus enam puluh"
+        ],
+        [
+          "71.009",
+          "tujuh puluh satu ribu sembilan"
+        ],
+        [
+          "89.430",
+          "delapan puluh sembilan ribu empat ratus tiga puluh"
+        ],
+        [
+          "99.999",
+          "sembilan puluh sembilan ribu sembilan ratus sembilan puluh sembilan"
+        ],
+        [
+          "100.000",
+          "seratus ribu"
+        ]
+      ],
+      "tanyaB": [
+        "Bilangan {a} dibaca…"
+      ],
+      "tanyaA": [
+        "\"{b}\" ditulis…"
+      ]
+    },
+    {
+      "jenis": "tambah",
+      "maks": 100000
+    },
+    {
+      "jenis": "kurang",
+      "maks": 100000
+    },
+    {
+      "jenis": "kali",
+      "maks": 25
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "5 + 3 × 4",
+          "17"
+        ],
+        [
+          "(5 + 3) × 4",
+          "32"
+        ],
+        [
+          "20 − 12 : 4",
+          "17"
+        ],
+        [
+          "(20 − 12) : 4",
+          "2"
+        ],
+        [
+          "6 × 3 + 2",
+          "20"
+        ],
+        [
+          "6 × (3 + 2)",
+          "30"
+        ],
+        [
+          "18 : 3 × 2",
+          "12"
+        ],
+        [
+          "40 − 4 × 5",
+          "20"
+        ],
+        [
+          "(40 − 4) : 6",
+          "6"
+        ],
+        [
+          "7 + 8 : 2",
+          "11"
+        ],
+        [
+          "9 × 2 − 3 × 4",
+          "6"
+        ],
+        [
+          "100 − 10 × 9",
+          "10"
+        ]
+      ],
+      "tanyaB": [
+        "Hasil {a} = …"
+      ]
+    },
+    {
+      "jenis": "faktor-kelipatan",
+      "maks": 60,
+      "mode": [
+        "faktor",
+        "kelipatan",
+        "prima"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "faktor, kelipatan, dan prima",
+      "benar": [
+        "2 adalah satu-satunya bilangan prima yang genap.",
+        "1 bukan bilangan prima.",
+        "Setiap bilangan adalah kelipatan dirinya sendiri.",
+        "1 adalah faktor dari semua bilangan cacah selain nol.",
+        "7 adalah bilangan prima.",
+        "24 adalah kelipatan 6."
+      ],
+      "salah": [
+        "9 adalah bilangan prima.",
+        "1 adalah bilangan prima.",
+        "5 adalah faktor dari 12.",
+        "Semua bilangan ganjil adalah bilangan prima.",
+        "20 adalah kelipatan 3.",
+        "15 adalah bilangan prima."
+      ]
+    },
+    {
+      "jenis": "faktor-kelipatan",
+      "maks": 60,
+      "mode": [
+        "kpk",
+        "fpb"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Lampu A berkedip setiap 4 detik dan lampu B setiap 6 detik. Jika berkedip bersamaan sekarang, keduanya berkedip bersamaan lagi setelah…",
+          "12 detik"
+        ],
+        [
+          "Andi berenang setiap 3 hari dan Budi setiap 5 hari. Hari ini berenang bersama. Mereka berenang bersama lagi setelah…",
+          "15 hari"
+        ],
+        [
+          "Bus A berangkat setiap 10 menit dan bus B setiap 15 menit. Setelah berangkat bersama, keduanya berangkat bersama lagi setelah…",
+          "30 menit"
+        ],
+        [
+          "Ada 12 apel dan 18 jeruk dibagi ke keranjang sama banyak. Banyak keranjang paling banyak adalah…",
+          "6 keranjang"
+        ],
+        [
+          "Ada 20 buku dan 30 pensil dibagikan sama banyak kepada siswa. Banyak siswa paling banyak adalah…",
+          "10 siswa"
+        ],
+        [
+          "Ada 16 kue cokelat dan 24 kue keju dimasukkan ke kotak sama banyak. Banyak kotak paling banyak adalah…",
+          "8 kotak"
+        ]
+      ],
+      "tanyaB": [
+        "{a}"
+      ]
+    },
+    {
+      "jenis": "pecahan",
+      "mode": [
+        "senilai",
+        "sederhana",
+        "banding",
+        "tambah"
+      ]
+    },
+    {
+      "jenis": "pecahan",
+      "mode": [
+        "desimal"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "1/2",
+          "0,5"
+        ],
+        [
+          "1/4",
+          "0,25"
+        ],
+        [
+          "3/4",
+          "0,75"
+        ],
+        [
+          "1/5",
+          "0,2"
+        ],
+        [
+          "2/5",
+          "0,4"
+        ],
+        [
+          "3/5",
+          "0,6"
+        ],
+        [
+          "4/5",
+          "0,8"
+        ],
+        [
+          "1/10",
+          "0,1"
+        ],
+        [
+          "1/20",
+          "0,05"
+        ],
+        [
+          "1/25",
+          "0,04"
+        ],
+        [
+          "1/50",
+          "0,02"
+        ]
+      ],
+      "tanyaB": [
+        "Pecahan {a} dalam bentuk desimal adalah…"
+      ],
+      "tanyaA": [
+        "Desimal {b} dalam bentuk pecahan biasa paling sederhana adalah…"
+      ]
+    }
+  ],
+  "jumlahSoal": 15
+}

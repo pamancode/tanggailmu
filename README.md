@@ -1,0 +1,303 @@
+# 🪜 Tangga Ilmu
+
+Aplikasi belajar **gratis** untuk semua kalangan — PAUD, SD, SMP, SMA, SMK, Kuliah,
+sampai Dewasa. Bisa dipakai **offline**, **tanpa iklan**, **tanpa pelacak**, dan
+**tanpa mengumpulkan data pribadi**. Semua progres disimpan di perangkat masing-masing.
+
+**🌐 Coba langsung (tanpa install):** <https://pamancode.github.io/tanggailmu/>
+
+<p>
+  <img src="docs/screenshots/chrome-online.png" alt="Halaman pembuka Tangga Ilmu" width="420">
+  <img src="docs/screenshots/6-hp-b.png" alt="Daftar pelajaran Matematika" width="180">
+  <img src="docs/screenshots/panduan.png" alt="Belajar bahasa Inggris dengan cara baca" width="180">
+</p>
+
+> Demo online tidak memakai server, jadi fitur akun disembunyikan dan progres tersimpan di perangkat.
+> Mau ikut menambah materi? Baca [CONTRIBUTING.md](CONTRIBUTING.md), tidak perlu bisa ngoding.
+
+> Semua jenjang sudah terbuka: PAUD, TK, SD (Awal & Lanjut), SMP, SMA, SMK (6 jurusan), Kuliah, Dewasa.
+
+---
+
+## 1. Install Docker Desktop (sekali saja)
+
+Kamu **tidak perlu** menginstall Node.js. Cukup Docker.
+
+**Windows**
+1. Buka <https://www.docker.com/products/docker-desktop/> → unduh *Docker Desktop for Windows*.
+2. Jalankan installer. Jika diminta, centang **Use WSL 2**.
+3. Restart komputer, lalu buka **Docker Desktop** dan tunggu sampai tulisan *Engine running*.
+
+**Mac**
+1. Unduh *Docker Desktop for Mac* dari alamat yang sama (pilih **Apple Silicon** untuk M1/M2/M3/M4, atau **Intel**).
+2. Buka file `.dmg`, seret Docker ke folder *Applications*, lalu jalankan.
+
+**Linux (Ubuntu)** — ikuti <https://docs.docker.com/engine/install/ubuntu/>.
+
+Cek apakah Docker sudah siap. Buka **Terminal** (Mac/Linux) atau **PowerShell** (Windows), ketik:
+
+```bash
+docker --version
+docker compose version
+```
+
+Jika keduanya menampilkan nomor versi, Docker siap dipakai.
+
+---
+
+## 2. Menjalankan aplikasi
+
+Buka Terminal/PowerShell **di folder proyek ini** (folder yang berisi `docker-compose.yml`).
+
+| Tujuan | Mac / Linux | Windows (PowerShell) |
+|---|---|---|
+| Mode pengembangan (hot reload) | `make dev` | `.\scripts\jalankan.ps1 dev` |
+| Mode produksi (Nginx) | `make prod` | `.\scripts\jalankan.ps1 prod` |
+| Lihat log | `make logs` | `.\scripts\jalankan.ps1 logs` |
+| Hentikan | `make stop` | `.\scripts\jalankan.ps1 stop` |
+
+Setelah berjalan, buka **http://localhost:9080** di browser.
+
+- **Mode pengembangan:** setiap kali file di `web/src` disimpan, halaman di browser langsung berubah.
+- **Mode produksi:** versi yang sudah dioptimalkan, sama seperti yang akan dipakai pengguna.
+- Pertama kali dijalankan butuh beberapa menit (mengunduh image). Berikutnya jauh lebih cepat.
+
+> **Windows:** jika muncul *"running scripts is disabled"*, jalankan sekali:
+> `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned`
+
+> **Mac/Linux tanpa `make`:** pakai `bash scripts/jalankan.sh dev` (atau `prod`).
+
+### Membuka dari HP
+
+1. Pastikan HP dan laptop tersambung ke **WiFi yang sama**.
+2. Script akan menampilkan alamatnya, misalnya `http://192.168.1.30:9080`. Ketik alamat itu di browser HP.
+3. Jika tidak bisa terbuka, izinkan Docker di **firewall** laptop.
+
+> Catatan: fitur *install ke layar HP* dan *offline* butuh alamat `localhost` atau `https://`.
+> Lewat alamat IP biasa, aplikasi tetap bisa dibuka dan dicoba, tetapi belum bisa di-install.
+
+---
+
+## 3. Mengganti port
+
+Port default **9080**. Untuk menggantinya, buka file `.env` (dibuat otomatis saat pertama
+kali menjalankan) dan ubah:
+
+```
+APP_PORT=9200
+```
+
+Lalu jalankan ulang (`make dev` / `make prod`). Tidak perlu mengubah kode.
+
+Jika port yang dipilih sedang dipakai program lain, script otomatis mencari port kosong
+berikutnya (9081, 9082, …) dan mencatatnya di `.env`.
+
+---
+
+## 4. Struktur proyek
+
+```
+tanggailmu/
+├─ docker-compose.yml     # profile "dev" & "prod"
+├─ Makefile               # make dev / prod / stop / logs
+├─ .env.example           # contoh pengaturan port
+├─ scripts/               # jalankan.sh (Mac/Linux), jalankan.ps1 (Windows)
+├─ web/                   # aplikasi React + Vite + TypeScript + Tailwind (PWA)
+│  ├─ Dockerfile          # stage dev → build → prod (Nginx)
+│  ├─ nginx.conf
+│  └─ src/
+│     ├─ app/             # App, router, layout
+│     ├─ shared/          # komponen & fungsi yang dipakai banyak fitur
+│     ├─ features/        # satu folder per fitur (profil, jenjang, membaca, …)
+│     └─ content/         # MATERI PELAJARAN (file JSON)
+└─ backend/               # server Rust (akun & sinkron progres) + database PostgreSQL
+```
+
+---
+
+## 5. Fitur
+
+- **Profil**: satu perangkat bisa punya banyak profil (nama panggilan + avatar emoji).
+- **Jenjang**: PAUD → TK → SD → SMP → SMA → SMK → Kuliah → Dewasa. Semuanya aktif, dan pengguna bebas memilih.
+- **🌍 Belajar Bahasa** (terpisah dari jenjang sekolah, untuk semua umur): Inggris, Mandarin, Jepang, Korea, Jerman, Arab, Prancis, Spanyol.
+  Setiap bahasa punya 6 tingkat (A1 Pemula → C2 Ahli). Isinya kosakata per tema dengan cara baca dan tombol 🔊, tata bahasa, dan ujian per tingkat.
+- **📋 Silabus**: setiap jalur punya halaman silabus berisi mapel → bab → pelajaran, lengkap dengan ringkasan dan tujuan belajarnya.
+  Setiap pelajaran juga menampilkan "🎯 Setelah pelajaran ini kamu bisa…" dan letaknya (mapel › bab › pelajaran ke berapa).
+- **Suara**: PAUD–SD dibacakan otomatis, sedangkan SMP ke atas dibacakan saat tombol 🔊 ditekan. Semuanya memakai suara perangkat yang paling natural.
+- **Membaca**: huruf A–Z → suku kata → kata → kalimat → cerita pendek, dengan gambar dan suara.
+- **SMP–Dewasa**: aljabar, statistika, turunan, fisika, subnetting, akuntansi, BEP, literasi keuangan & digital, bahasa Inggris, dan lain-lain.
+- **Berhitung**: angka 1–10, puluhan & satuan, papan seratus, penjumlahan & pengurangan dengan benda.
+- **Latihan** di akhir setiap pelajaran, dengan umpan balik ramah ("Hebat!", "Ayo coba lagi!") dan tanpa hukuman.
+- **Bank soal acak**: soal dirakit ulang setiap kali latihan dibuka, dan urutan pilihan jawabannya juga diacak. Saat ini tersedia ±6.000 variasi soal Membaca dan ±35.000 variasi soal Berhitung, bertema kekinian (robot, roket, dino, gim, piza, dan lainnya).
+- **🎲 Tantangan Acak**: 10 soal acak dari seluruh bank soal satu mapel.
+- **Taman Bermain**: Cocokkan Pasangan, Pecahkan Balon, Susun Kata.
+- **Bintang 1–5 & lencana** untuk menambah semangat (100% = 5 bintang, ≥80% = 4, ≥60% = 3, ≥40% = 2, sisanya 1).
+- **Akun (opsional)**: daftar dengan email + kata sandi, atau dengan akun Google. Progres tersimpan di server dan tersinkron
+  antar perangkat. Tanpa akun pun semua fitur tetap jalan, dan progres tersimpan di perangkat itu saja.
+  Yang disimpan hanya email dan progres belajar.
+- **Halaman orang tua** (dilindungi soal perkalian): progres tiap anak, saran pelajaran untuk diulang, pengaturan suara & ukuran huruf.
+- **Offline**: setelah dibuka sekali, aplikasi tetap jalan tanpa internet.
+- **Tampilan**: di HP seperti aplikasi anak, di laptop seperti situs dokumentasi (menu samping, jejak halaman, kolom pencarian).
+
+---
+
+## 6. Menambah materi (tanpa mengubah kode)
+
+Semua materi ada di `web/src/content/`. **Folder menentukan susunan**, dan setiap file `.json` adalah satu pelajaran:
+
+```
+web/src/content/
+└─ 03-sd/                         ← jenjang      (_info.json: "jenis": "jenjang")
+   └─ 01-awal/                    ← jalur        (_info.json: "jenis": "jalur")
+      ├─ _permainan.json          ← daftar permainan
+      └─ 01-membaca/              ← mapel        (_info.json: "jenis": "mapel")
+         └─ 01-huruf/             ← bab          (_info.json: "jenis": "bab")
+            ├─ 01-huruf-vokal.json   ← pelajaran
+            └─ 02-huruf-b-sampai-h.json
+```
+
+- Angka di depan nama (`01-`, `02-`) menentukan **urutan** tampil. Angka ini tidak ikut menjadi ID.
+- Setiap folder wajib punya `_info.json`.
+- Untuk membuka jenjang atau jalur baru, ubah `"status": "segera"` menjadi `"aktif"`.
+- SMK memakai jalur sebagai **jurusan** (`06-smk/02-tkj/...`), Kuliah memakai jalur sebagai **bidang**.
+- Tambahkan `"lencana": { "nama": "...", "ikon": "..." }` di `_info.json` mapel atau bab. Lencana itu otomatis didapat saat semua pelajaran di dalamnya selesai.
+
+### Contoh pelajaran
+
+```json
+{
+  "judul": "Huruf A I U E O",
+  "ikon": "🅰️",
+  "menit": 5,
+  "ringkasan": "Lima huruf vokal dan contoh katanya.",
+  "langkah": [
+    { "jenis": "kartu-huruf", "huruf": "A", "gambar": "🐔", "kata": "Ayam" },
+    { "jenis": "teks", "isi": "Ayo kita latihan!" }
+  ],
+  "latihan": [
+    { "jenis": "dengar-pilih", "suara": "Mana huruf A?", "pilihan": ["A", "I", "U"], "jawaban": 0 }
+  ]
+}
+```
+
+`"jawaban"` adalah **urutan pilihan yang benar, dihitung mulai dari 0** (0 = pilihan pertama).
+
+Tambahkan juga `"tujuan": ["Menyebut …", "Menghitung …"]` agar muncul di kotak "🎯 Setelah pelajaran ini kamu bisa" dan di halaman Silabus.
+
+Langkah `frasa` (untuk Belajar Bahasa) berisi kata/kalimat asing beserta cara bacanya:
+`{ "jenis": "frasa", "asing": "こんにちは", "baca": "konnichiwa", "arti": "halo", "lang": "ja-JP" }`.
+`lang` menentukan suara perangkat yang dipakai saat tombol 🔊 ditekan.
+
+**Jenis langkah materi:** `teks`, `contoh`, `daftar`, `tips`, `frasa`, `kartu-huruf`, `suku-kata`, `kata`, `kalimat`, `kartu-angka`, `hitung-benda`, `nilai-tempat`, `papan-angka`.
+
+**Jenis soal:** `dengar-pilih`, `pilih-gambar`, `pilihan-ganda`, `hitung-benda`, `susun-kata`.
+
+**Jenis permainan** (di `_permainan.json`): `cocokkan`, `balon`, `susun-kata`.
+
+Contoh lengkap setiap jenis bisa dilihat di file-file `web/src/content/03-sd/01-awal/`.
+
+### Bank soal acak
+
+File `_bank.json` di folder jalur (misalnya `03-sd/01-awal/_bank.json`) berisi **bahan** soal:
+- `kata`: kata bergambar beserta suku katanya, contoh `{ "kata": "robot", "suku": ["ro", "bot"], "gambar": "🤖" }`
+- `benda`: emoji untuk soal hitung
+- `nama`: nama anak untuk soal cerita
+- `barang`: barang untuk soal cerita
+- `kalimat`: pola kalimat, contoh `"{nama} suka {kata}."`
+
+Di setiap pelajaran, `"bank"` berisi **resep** soal acak dan `"jumlahSoal"` jumlah soal per latihan:
+
+```json
+"bank": [ { "jenis": "tambah", "maks": 10, "benda": true }, { "jenis": "cerita", "operasi": "+", "maks": 10 } ],
+"jumlahSoal": 6
+```
+
+Resep yang tersedia:
+- **Membaca**: `dengar-huruf`, `huruf-awal`, `dengar-suku`, `dengar-kata`, `baca-gambar`, `susun-kata`, `suku-hilang`, `jumlah-suku`, `baca-kalimat`
+- **Berhitung**: `hitung-benda`, `dengar-angka`, `tambah`, `kurang`, `bandingkan`, `urutan`, `nilai-tempat`, `loncat`, `cerita`, `kali`, `bagi`
+- **PAUD/TK**: `dengar-gambar`
+- **SMP ke atas**: `bilangan-bulat`, `plsv`, `akar-kuadrat`, `newton`, `ohm`, `statistik`, `turunan`, `persen`
+- **Kejuruan & dewasa**: `subnet`, `biner`, `bep`, `akuntansi`, `resep-skala`, `anggaran`
+- **Bahasa asing**: `kamus` dengan `level` (a1–c2), `tema` (opsional), `nama`, `lang`. Butuh `kamus` di `_bank.json`:
+  `{ "id": "halo", "asing": "Hallo", "baca": "(opsional)", "tema": "salam", "level": "a1" }`
+- **Hafalan**: `kosakata` (butuh `kosakata` di `_bank.json`), `fakta` dengan `kelompok` (butuh `fakta`: `{ "kelompok", "tanya", "jawab", "salah": [...] }`)
+
+Semakin banyak bahan di `_bank.json`, semakin banyak variasi soalnya.
+
+### Suara
+
+Aplikasi membacakan materi dengan **suara bawaan perangkat** (HP/laptop), dan otomatis memilih suara yang paling natural:
+suara Google di Android, Siri/Enhanced di iPhone, atau suara "Natural" di Windows/Edge. Pilihan ini gratis, tidak ada
+urusan lisensi, dan tidak menambah ukuran aplikasi. Saat offline, aplikasi otomatis memakai suara yang terpasang di perangkat.
+
+- Kalimat dibacakan per potongan (dipisah tanda baca) dengan jeda, jadi suku kata seperti `bu, ku. buku` terdengar jelas.
+- Di **Halaman Orang Tua** kamu bisa memilih suara, mengatur kecepatan (Pelan/Sedang/Normal), dan mengecek suara Belajar Bahasa.
+- Ingin memakai rekaman suara manusia? Tambahkan `"audio": "audio/nama-file.mp3"` pada langkah atau soal, lalu taruh
+  filenya di `web/public/audio/`.
+
+### Memeriksa materi
+
+Pada mode dev (`make dev`), perubahan materi langsung terlihat di browser. Setiap kali `make prod` dijalankan,
+materi diperiksa otomatis, misalnya mencari JSON yang rusak atau jawaban yang di luar pilihan. Jika ada kesalahan,
+build berhenti dan menampilkan file serta letak masalahnya.
+
+---
+
+## 7. Akun & login Google
+
+Akun memakai server di folder `backend/` dan database PostgreSQL. Keduanya otomatis ikut jalan saat `make prod` / `make dev`.
+Kata sandi database (`DB_PASSWORD` di file `.env`) dibuat otomatis secara acak pada saat pertama dijalankan.
+
+Pengaturan di `.env`:
+- `PUBLIC_URL`: alamat aplikasi yang dibuka orang, misalnya `https://tanggailmu.id`. Bawaannya `http://localhost:9080`.
+- `GOOGLE_CLIENT_ID` dan `GOOGLE_CLIENT_SECRET`: kosongkan jika tidak memakai login Google (tombolnya otomatis disembunyikan).
+
+**Cara mengaktifkan login Google:**
+1. Buka https://console.cloud.google.com → buat project.
+2. Masuk ke **APIs & Services → OAuth consent screen**, isi nama aplikasi, lalu pilih *External*.
+3. Masuk ke **Credentials → Create credentials → OAuth client ID → Web application**.
+4. Di **Authorized redirect URIs**, isi `{PUBLIC_URL}/api/v1/akun/google/kembali`,
+   contohnya `http://localhost:9080/api/v1/akun/google/kembali`.
+5. Salin Client ID & Client Secret ke `.env`, lalu jalankan `make prod` lagi.
+
+Lupa kata sandi belum tersedia, karena fitur itu butuh layanan pengirim email (SMTP). Untuk sementara, gunakan login Google.
+
+---
+
+## Prinsip
+
+- Gratis selamanya, tanpa iklan.
+- Tanpa pelacak dan tanpa analitik. Akun bersifat opsional, dan yang disimpan hanya email + progres belajar.
+- Ringan dan nyaman di HP murah.
+
+## 📱 Aplikasi Android (APK)
+
+```bash
+make apk
+```
+
+Hasilnya: `apk/hasil/TanggaIlmu.apk`. Pertama kali agak lama (10–20 menit) karena mengunduh Android SDK lewat Docker.
+
+- Dibuat dengan **Capacitor** (gratis, lisensi MIT). Folder proyek Android: `web/android/`.
+- Semua materi ada di dalam APK → **bisa dipakai tanpa internet**.
+- Suara memakai **mesin suara bawaan Android** (plugin `@capacitor-community/text-to-speech`, MIT). Jika bahasa tertentu tidak bersuara, pasang paket suaranya di HP: *Pengaturan → Sistem → Bahasa → Output text-to-speech*.
+- Izin yang diminta hanya **internet**. Tanpa iklan, tanpa pelacak.
+- Akun & sinkron belum aktif di APK (butuh server online; isi `VITE_API_URL` saat build jika server sudah online).
+- APK ini versi *debug* (untuk dicoba/dibagikan langsung). Untuk Play Store nanti perlu versi *release* yang ditandatangani.
+
+**Cara memasang di HP:** kirim file APK ke HP (Google Drive, WhatsApp ke diri sendiri, atau kabel USB) → buka file → izinkan "Instal aplikasi tidak dikenal" jika diminta → Instal.
+
+## 🌐 Online lewat Cloudflare Tunnel (gratis)
+
+Aplikasi bisa dibuka dari internet di alamat yang ada di `PUBLIC_URL` (mis. `https://belajar.contoh.id`) **selama laptop menyala**.
+
+- Isi `.env`: `PUBLIC_URL=https://…` dan `CLOUDFLARE_TUNNEL_TOKEN=…` (dari dasbor Cloudflare → Zero Trust → Tunnels). Token rahasia, jangan dibagikan.
+- `make prod` otomatis ikut menyalakan container `tunnel` jika token terisi.
+- Tunnel meneruskan semua kunjungan ke `web-prod` (`--url http://web-prod:80`); alamat DNS cukup CNAME ke `<ID-tunnel>.cfargotunnel.com` (Proxied).
+- Google Console → Authorized redirect URIs harus berisi `${PUBLIC_URL}/api/v1/akun/google/kembali`.
+- `make apk` memakai `PUBLIC_URL` sebagai server akun APK (login email jalan di APK).
+
+## Lisensi
+
+- **Kode program:** [MIT](LICENSE)
+- **Materi pelajaran** (`web/src/content/`): [CC BY 4.0](LICENSE-KONTEN.md). Boleh dipakai dan diubah, asal mencantumkan sumber.

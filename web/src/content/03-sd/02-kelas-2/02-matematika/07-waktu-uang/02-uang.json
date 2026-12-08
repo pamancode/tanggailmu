@@ -1,0 +1,148 @@
+{
+  "judul": "Mengenal Uang Rupiah",
+  "ikon": "💰",
+  "menit": 7,
+  "ringkasan": "Uang koin dan kertas rupiah; menjumlahkan dan menghitung kembalian.",
+  "tujuan": [
+    "Mengenal nilai uang koin dan kertas",
+    "Menjumlahkan nilai uang"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Uang koin",
+      "butir": [
+        "Rp100",
+        "Rp200",
+        "Rp500",
+        "Rp1.000"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Uang kertas",
+      "butir": [
+        "Rp1.000",
+        "Rp2.000",
+        "Rp5.000",
+        "Rp10.000",
+        "Rp20.000",
+        "Rp50.000",
+        "Rp100.000"
+      ]
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "Rp5.000 + Rp2.000 = Rp7.000\nUang Rp10.000 untuk membeli Rp7.000 → kembalian Rp3.000"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Simpan uang di dompet dan gunakan untuk hal yang perlu."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Rp2.000 + Rp2.000 + Rp1.000 = …",
+      "pilihan": [
+        "Rp5.000",
+        "Rp4.000",
+        "Rp6.000",
+        "Rp50.000"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Uang koin dan kertas rupiah; menjumlahkan dan menghitung kembalian."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "uang",
+      "maks": 20000
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "membayar Rp10.000 untuk barang Rp7.000",
+          "Rp3.000"
+        ],
+        [
+          "membayar Rp5.000 untuk barang Rp3.500",
+          "Rp1.500"
+        ],
+        [
+          "membayar Rp20.000 untuk barang Rp15.000",
+          "Rp5.000"
+        ],
+        [
+          "membayar Rp2.000 untuk barang Rp1.500",
+          "Rp500"
+        ],
+        [
+          "membayar Rp10.000 untuk barang Rp4.000",
+          "Rp6.000"
+        ],
+        [
+          "membayar Rp50.000 untuk barang Rp45.000",
+          "Rp5.000"
+        ],
+        [
+          "membayar Rp5.000 untuk barang Rp1.000",
+          "Rp4.000"
+        ]
+      ],
+      "tanyaB": [
+        "Kembalian dari {a} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Rp100",
+          "uang koin"
+        ],
+        [
+          "Rp200",
+          "uang koin"
+        ],
+        [
+          "Rp500",
+          "uang koin"
+        ],
+        [
+          "Rp2.000",
+          "uang kertas"
+        ],
+        [
+          "Rp5.000",
+          "uang kertas"
+        ],
+        [
+          "Rp10.000",
+          "uang kertas"
+        ],
+        [
+          "Rp20.000",
+          "uang kertas"
+        ],
+        [
+          "Rp50.000",
+          "uang kertas"
+        ],
+        [
+          "Rp100.000",
+          "uang kertas"
+        ]
+      ],
+      "tanyaB": [
+        "{a} berupa…"
+      ],
+      "tanyaA": [
+        "Contoh {b} adalah…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

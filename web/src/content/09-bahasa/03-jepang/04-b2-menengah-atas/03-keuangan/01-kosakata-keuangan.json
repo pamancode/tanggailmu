@@ -1,0 +1,103 @@
+{
+  "judul": "Keuangan",
+  "ikon": "💰",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨お金⁩, ⁨貯金⁩, ⁨ローン⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"keuangan\" dalam bahasa Jepang",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jepang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "💰 Keuangan",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "お金",
+      "baca": "okane",
+      "arti": "uang",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "貯金",
+      "baca": "chokin",
+      "arti": "tabungan",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ローン",
+      "baca": "rōn",
+      "arti": "pinjaman",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "利息",
+      "baca": "risoku",
+      "arti": "bunga (bank)",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "税金",
+      "baca": "zeikin",
+      "arti": "pajak",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "予算",
+      "baca": "yosan",
+      "arti": "anggaran",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "投資",
+      "baca": "tōshi",
+      "arti": "investasi",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "借金",
+      "baca": "shakkin",
+      "arti": "utang",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "保険",
+      "baca": "hoken",
+      "arti": "asuransi",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "利益",
+      "baca": "rieki",
+      "arti": "keuntungan",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Kuasai hiragana dulu (46 huruf), lalu katakana, baru kanji."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "b2",
+      "tema": "keuangan",
+      "nama": "Jepang",
+      "lang": "ja-JP"
+    }
+  ],
+  "jumlahSoal": 8
+}

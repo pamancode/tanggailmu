@@ -1,0 +1,123 @@
+{
+  "menit": 7,
+  "latihan": [],
+  "jumlahSoal": 10,
+  "judul": "Sistem Tubuh Manusia",
+  "ikon": "🫀",
+  "ringkasan": "Peredaran darah, pernapasan, imun.",
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Sistem penting",
+      "butir": [
+        "Peredaran darah: jantung, arteri, vena",
+        "Pernapasan: paru-paru, alveolus",
+        "Imun: sel darah putih, antibodi",
+        "Pencernaan: mulut → lambung → usus"
+      ]
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "tubuh"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "sistem pencernaan",
+          "mencerna makanan dan menyerap sari makanan"
+        ],
+        [
+          "sistem pernapasan",
+          "pertukaran oksigen dan karbon dioksida"
+        ],
+        [
+          "sistem peredaran darah",
+          "mengangkut oksigen, sari makanan, dan zat sisa"
+        ],
+        [
+          "sistem ekskresi",
+          "mengeluarkan zat sisa metabolisme"
+        ],
+        [
+          "sistem saraf",
+          "menerima rangsang dan mengatur respons tubuh"
+        ],
+        [
+          "sistem hormon (endokrin)",
+          "mengatur tubuh melalui hormon di dalam darah"
+        ],
+        [
+          "sistem kekebalan",
+          "melindungi tubuh dari kuman penyakit"
+        ]
+      ],
+      "tanyaB": [
+        "Fungsi {a} adalah…"
+      ],
+      "tanyaA": [
+        "Sistem organ yang berfungsi {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "sel darah merah (eritrosit)",
+          "mengangkut oksigen"
+        ],
+        [
+          "sel darah putih (leukosit)",
+          "melawan kuman penyakit"
+        ],
+        [
+          "keping darah (trombosit)",
+          "membantu pembekuan darah"
+        ],
+        [
+          "plasma darah",
+          "mengangkut sari makanan dan zat sisa"
+        ]
+      ],
+      "tanyaB": [
+        "Fungsi {a} adalah…"
+      ],
+      "tanyaA": [
+        "Komponen darah yang berfungsi {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "insulin",
+          "menurunkan kadar gula darah"
+        ],
+        [
+          "adrenalin",
+          "mempercepat detak jantung saat terkejut atau takut"
+        ],
+        [
+          "tiroksin",
+          "mengatur metabolisme tubuh"
+        ],
+        [
+          "hormon pertumbuhan (GH)",
+          "mengatur pertumbuhan tubuh"
+        ]
+      ],
+      "tanyaB": [
+        "Fungsi hormon {a} adalah…"
+      ],
+      "tanyaA": [
+        "Hormon yang berfungsi {b} adalah…"
+      ]
+    }
+  ],
+  "tujuan": [
+    "Menjelaskan sistem peredaran darah dan pernapasan",
+    "Memahami cara kerja vaksin"
+  ]
+}

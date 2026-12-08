@@ -1,0 +1,93 @@
+{
+  "judul": "Nuansa & Gaya",
+  "ikon": "🎭",
+  "menit": 8,
+  "ringkasan": "8 kata & frasa: ⁨la añoranza⁩, ⁨la siesta⁩, ⁨el duende⁩, …",
+  "tujuan": [
+    "Mengenal 8 kata & frasa bertema \"nuansa & gaya\" dalam bahasa Spanyol",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Spanyol"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🎭 Nuansa & Gaya",
+      "isi": "Di pelajaran ini ada 8 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": hampir semua huruf dibaca seperti bahasa Indonesia. é dibaca seperti \"enak\". th = ujung lidah di antara gigi (logat Spanyol). kh = h kasar dari tenggorokan (seperti \"akhir\"). c dibaca seperti \"cari\". r di awal kata dan rr digetarkan kuat."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la añoranza",
+      "baca": "la anyorantha",
+      "arti": "kerinduan mendalam",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la siesta",
+      "baca": "la siésta",
+      "arti": "tidur siang",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "el duende",
+      "baca": "él duéndé",
+      "arti": "semangat (dalam seni/flamenco)",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la ironía",
+      "baca": "la ironia",
+      "arti": "ironi",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la metáfora",
+      "baca": "la métafora",
+      "arti": "kiasan",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "el eufemismo",
+      "baca": "él éufémismo",
+      "arti": "gaya bahasa halus",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la elocuencia",
+      "baca": "la élokuénthia",
+      "arti": "kefasihan",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la indirecta",
+      "baca": "la indirékta",
+      "arti": "sindiran",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Tanda tanya dan seru dibuka terbalik: ¿…? ¡…!"
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "c2",
+      "tema": "nuansa",
+      "nama": "Spanyol",
+      "lang": "es-ES"
+    }
+  ],
+  "jumlahSoal": 8
+}

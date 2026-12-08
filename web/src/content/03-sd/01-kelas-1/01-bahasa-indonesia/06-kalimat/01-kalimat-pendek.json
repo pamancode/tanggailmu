@@ -1,0 +1,72 @@
+{
+  "judul": "Kalimat Pendek",
+  "ikon": "💬",
+  "menit": 8,
+  "ringkasan": "Kalimat adalah rangkaian kata yang punya arti dan diakhiri tanda titik.",
+  "tujuan": [
+    "Membaca kalimat pendek dengan lancar",
+    "Memahami arti kalimat"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Apa itu kalimat?",
+      "isi": "Beberapa kata yang disusun dan punya arti disebut kalimat."
+    },
+    {
+      "jenis": "kalimat",
+      "kalimat": "Ini bola.",
+      "gambar": "⚽"
+    },
+    {
+      "jenis": "kalimat",
+      "kalimat": "Budi makan roti.",
+      "gambar": "🍞"
+    },
+    {
+      "jenis": "kalimat",
+      "kalimat": "Kucing tidur di kursi.",
+      "gambar": "🐱"
+    },
+    {
+      "jenis": "kalimat",
+      "kalimat": "Ibu memasak nasi.",
+      "gambar": "🍚"
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Mana yang merupakan kalimat?",
+      "pilihan": [
+        "Adik minum susu.",
+        "minum adik susu",
+        "susu",
+        "adik minum"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Kalimat adalah rangkaian kata yang punya arti dan diakhiri tanda titik."
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Budi makan roti.\" Siapa yang makan?",
+      "pilihan": [
+        "Budi",
+        "Roti",
+        "Ibu",
+        "Kucing"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Kalimat adalah rangkaian kata yang punya arti dan diakhiri tanda titik."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "baca-kalimat"
+    },
+    {
+      "jenis": "baca-gambar"
+    }
+  ],
+  "jumlahSoal": 6
+}

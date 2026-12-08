@@ -1,0 +1,107 @@
+{
+  "judul": "Hubungan & Kepribadian",
+  "ikon": "🤝",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨amable⁩, ⁨honesto⁩, ⁨paciente⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"hubungan & kepribadian\" dalam bahasa Spanyol",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Spanyol"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🤝 Hubungan & Kepribadian",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": hampir semua huruf dibaca seperti bahasa Indonesia. é dibaca seperti \"enak\". th = ujung lidah di antara gigi (logat Spanyol). kh = h kasar dari tenggorokan (seperti \"akhir\"). c dibaca seperti \"cari\". r di awal kata dan rr digetarkan kuat."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "amable",
+      "baca": "amablé",
+      "arti": "ramah",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "honesto",
+      "baca": "onésto",
+      "arti": "jujur",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "paciente",
+      "baca": "pathiénté",
+      "arti": "sabar",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "perezoso",
+      "baca": "péréthoso",
+      "arti": "malas",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "trabajador",
+      "baca": "trabakhador",
+      "arti": "rajin",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "tímido",
+      "baca": "timido",
+      "arti": "pemalu",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "casarse",
+      "baca": "kasarsé",
+      "arti": "menikah",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "el vecino",
+      "baca": "él béthino",
+      "arti": "tetangga",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "confiar",
+      "baca": "konfiar",
+      "arti": "memercayai",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "discutir",
+      "baca": "diskutir",
+      "arti": "bertengkar",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Bahasa Spanyol dibaca hampir persis seperti tulisannya — mirip bahasa Indonesia!"
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "b1",
+      "tema": "hubungan",
+      "nama": "Spanyol",
+      "lang": "es-ES"
+    }
+  ],
+  "jumlahSoal": 8
+}

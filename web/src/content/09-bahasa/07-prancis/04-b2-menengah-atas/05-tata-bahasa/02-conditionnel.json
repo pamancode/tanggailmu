@@ -1,0 +1,42 @@
+{
+  "judul": "Conditionnel",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "Untuk pengandaian dan permintaan sopan.",
+  "tujuan": [
+    "Memahami: Conditionnel",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Untuk pengandaian dan permintaan sopan."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "Si j'avais le temps, je voyagerais.\nJe voudrais un café."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Si j'étais riche, j'___ une maison.",
+      "pilihan": [
+        "achèterais",
+        "achète",
+        "achèterai",
+        "ai acheté"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Untuk pengandaian dan permintaan sopan.",
+      "tanpaSuara": true
+    }
+  ]
+}

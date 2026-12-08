@@ -1,0 +1,77 @@
+{
+  "judul": "Angka 11 sampai 20",
+  "ikon": "🔢",
+  "menit": 8,
+  "ringkasan": "Bilangan 11–20 adalah 1 puluhan ditambah satuan.",
+  "tujuan": [
+    "Membilang benda sampai 20",
+    "Memahami 1 puluhan dan satuan"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Puluhan dan satuan",
+      "isi": "Sepuluh benda disebut 1 puluhan. 12 artinya 1 puluhan dan 2 satuan."
+    },
+    {
+      "jenis": "nilai-tempat",
+      "angka": 12
+    },
+    {
+      "jenis": "nilai-tempat",
+      "angka": 17
+    },
+    {
+      "jenis": "kartu-angka",
+      "angka": 15,
+      "benda": "⭐"
+    },
+    {
+      "jenis": "kartu-angka",
+      "angka": 20,
+      "benda": "🌸"
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "15 terdiri dari 1 puluhan dan … satuan",
+      "pilihan": [
+        "5",
+        "1",
+        "15",
+        "10"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Bilangan 11–20 adalah 1 puluhan ditambah satuan."
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Bilangan sesudah 19 adalah…",
+      "pilihan": [
+        "20",
+        "18",
+        "21",
+        "10"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Bilangan 11–20 adalah 1 puluhan ditambah satuan."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "hitung-benda",
+      "min": 11,
+      "maks": 20
+    },
+    {
+      "jenis": "urutan",
+      "maks": 20
+    },
+    {
+      "jenis": "bandingkan",
+      "maks": 20
+    }
+  ],
+  "jumlahSoal": 6
+}

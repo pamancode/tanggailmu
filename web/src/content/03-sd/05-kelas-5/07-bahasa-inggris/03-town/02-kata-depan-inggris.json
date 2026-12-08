@@ -1,0 +1,157 @@
+{
+  "judul": "Where Is It? (Prepositions)",
+  "ikon": "📦",
+  "menit": 11,
+  "ringkasan": "Kata depan tempat: in, on, under, next to, behind, in front of.",
+  "tujuan": [
+    "Menyebutkan letak benda dengan kata depan bahasa Inggris"
+  ],
+  "langkah": [
+    {
+      "jenis": "frasa",
+      "asing": "in",
+      "baca": "in",
+      "arti": "di dalam",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "on",
+      "baca": "on",
+      "arti": "di atas (menempel)",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "under",
+      "baca": "AN-der",
+      "arti": "di bawah",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "next to",
+      "baca": "nékst tu",
+      "arti": "di samping",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "behind",
+      "baca": "bi-HAIND",
+      "arti": "di belakang",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "in front of",
+      "baca": "in frant ov",
+      "arti": "di depan",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "The cat is under the table.",
+      "baca": "dhe két iz AN-der dhe TÉI-bel",
+      "arti": "Kucing itu di bawah meja.",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "The book is on the desk.",
+      "baca": "dhe buk iz on dhe désk",
+      "arti": "Buku itu di atas meja.",
+      "lang": "en-US"
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"The cat is under the table.\" Kucing berada…",
+      "pilihan": [
+        "di bawah meja",
+        "di atas meja",
+        "di samping meja",
+        "di dalam meja"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Kata depan tempat: in, on, under, next to, behind, in front of."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "in",
+          "di dalam"
+        ],
+        [
+          "on",
+          "di atas (menempel)"
+        ],
+        [
+          "under",
+          "di bawah"
+        ],
+        [
+          "next to",
+          "di samping"
+        ],
+        [
+          "behind",
+          "di belakang"
+        ],
+        [
+          "in front of",
+          "di depan"
+        ]
+      ],
+      "tanyaB": [
+        "Arti \"{a}\" adalah…",
+        "\"{a}\" dalam bahasa Indonesia adalah…"
+      ],
+      "tanyaA": [
+        "Bahasa Inggris dari \"{b}\" adalah…"
+      ],
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "The cat is under the table.",
+          "Kucing itu di bawah meja."
+        ],
+        [
+          "The book is on the desk.",
+          "Buku itu di atas meja."
+        ],
+        [
+          "The ball is in the box.",
+          "Bola itu di dalam kotak."
+        ],
+        [
+          "The bag is behind the door.",
+          "Tas itu di belakang pintu."
+        ],
+        [
+          "The bike is next to the tree.",
+          "Sepeda itu di samping pohon."
+        ],
+        [
+          "The car is in front of the house.",
+          "Mobil itu di depan rumah."
+        ]
+      ],
+      "tanyaB": [
+        "Arti \"{a}\" adalah…"
+      ],
+      "tanyaA": [
+        "Bahasa Inggris dari \"{b}\" adalah…"
+      ],
+      "tanpaSuara": true
+    }
+  ],
+  "jumlahSoal": 6
+}

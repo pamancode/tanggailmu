@@ -1,0 +1,218 @@
+{
+  "judul": "Melempar dan Menangkap Bola",
+  "ikon": "🏐",
+  "menit": 5,
+  "ringkasan": "Gerak memakai alat seperti bola disebut gerak manipulatif.",
+  "tujuan": [
+    "Mempraktikkan melempar dan menangkap bola",
+    "Bermain dengan sportif"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Cara menangkap bola",
+      "butir": [
+        "Lihat bola terus",
+        "Buka kedua telapak tangan",
+        "Tarik bola ke dada saat tertangkap"
+      ]
+    },
+    {
+      "jenis": "teks",
+      "judul": "Sportif",
+      "isi": "Saat bermain, jangan curang dan terimalah jika kalah. Itu namanya sportif."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Saat menangkap bola, mata kita harus melihat…",
+      "pilihan": [
+        "bola",
+        "langit",
+        "sepatu",
+        "teman lain"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Gerak memakai alat seperti bola disebut gerak manipulatif."
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Sikap sportif saat kalah adalah…",
+      "pilihan": [
+        "mengucapkan selamat kepada lawan",
+        "marah-marah",
+        "menangis dan pulang",
+        "merusak bola"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Gerak memakai alat seperti bola disebut gerak manipulatif."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "berjalan",
+          "lokomotor (berpindah tempat)"
+        ],
+        [
+          "berlari",
+          "lokomotor (berpindah tempat)"
+        ],
+        [
+          "melompat",
+          "lokomotor (berpindah tempat)"
+        ],
+        [
+          "meloncat",
+          "lokomotor (berpindah tempat)"
+        ],
+        [
+          "merangkak",
+          "lokomotor (berpindah tempat)"
+        ],
+        [
+          "membungkuk",
+          "non-lokomotor (di tempat)"
+        ],
+        [
+          "memutar pinggang",
+          "non-lokomotor (di tempat)"
+        ],
+        [
+          "mengayun lengan",
+          "non-lokomotor (di tempat)"
+        ],
+        [
+          "menekuk lutut",
+          "non-lokomotor (di tempat)"
+        ],
+        [
+          "menoleh",
+          "non-lokomotor (di tempat)"
+        ],
+        [
+          "melempar bola",
+          "manipulatif (memakai alat)"
+        ],
+        [
+          "menangkap bola",
+          "manipulatif (memakai alat)"
+        ],
+        [
+          "menendang bola",
+          "manipulatif (memakai alat)"
+        ],
+        [
+          "memantulkan bola",
+          "manipulatif (memakai alat)"
+        ],
+        [
+          "berjingkat",
+          "lokomotor (berpindah tempat)"
+        ],
+        [
+          "berlari zig-zag",
+          "lokomotor (berpindah tempat)"
+        ],
+        [
+          "meregangkan tangan",
+          "non-lokomotor (di tempat)"
+        ],
+        [
+          "mengangguk",
+          "non-lokomotor (di tempat)"
+        ],
+        [
+          "memukul bola kasti",
+          "manipulatif (memakai alat)"
+        ],
+        [
+          "menggiring bola",
+          "manipulatif (memakai alat)"
+        ]
+      ],
+      "tanyaB": [
+        "Gerak {a} termasuk gerak…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "bermain sportif",
+      "benar": [
+        "Mengucapkan selamat kepada lawan yang menang.",
+        "Bermain sesuai aturan.",
+        "Bergantian memakai bola.",
+        "Menolong teman yang jatuh.",
+        "Menerima kekalahan dengan lapang."
+      ],
+      "salah": [
+        "Curang saat bermain.",
+        "Marah-marah saat kalah.",
+        "Merebut bola dari teman.",
+        "Mengejek teman yang kalah.",
+        "Merusak alat permainan."
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "gerak tubuh",
+      "benar": [
+        "Berjalan termasuk gerak lokomotor.",
+        "Berlari termasuk gerak lokomotor.",
+        "Merangkak termasuk gerak lokomotor.",
+        "Membungkuk termasuk gerak non-lokomotor.",
+        "Memutar pinggang dilakukan di tempat.",
+        "Menoleh dilakukan di tempat.",
+        "Menendang bola termasuk gerak manipulatif.",
+        "Gerak manipulatif memakai alat seperti bola.",
+        "Meloncat memakai tumpuan dua kaki."
+      ],
+      "salah": [
+        "Berjalan termasuk gerak di tempat.",
+        "Membungkuk membuat kita berpindah tempat.",
+        "Menendang bola termasuk gerak non-lokomotor.",
+        "Merangkak dilakukan tanpa berpindah tempat.",
+        "Gerak manipulatif tidak memakai alat.",
+        "Menoleh termasuk gerak lokomotor.",
+        "Meloncat memakai tumpuan satu tangan.",
+        "Berlari termasuk gerak manipulatif.",
+        "Memutar pinggang membuat kita berpindah tempat."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "menangkap bola",
+          "lihat bola dan buka kedua telapak tangan"
+        ],
+        [
+          "melempar bola ke teman",
+          "ayunkan lengan ke arah teman"
+        ],
+        [
+          "menendang bola",
+          "kaki mengayun mengenai bola"
+        ],
+        [
+          "memantulkan bola",
+          "dorong bola ke lantai dengan telapak tangan"
+        ],
+        [
+          "menggiring bola",
+          "dorong bola pelan-pelan dengan kaki sambil berjalan"
+        ]
+      ],
+      "tanyaB": [
+        "Cara {a} yang benar adalah…"
+      ],
+      "tanyaA": [
+        "\"{b}\" adalah cara…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

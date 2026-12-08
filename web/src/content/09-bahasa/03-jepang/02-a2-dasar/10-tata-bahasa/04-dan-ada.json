@@ -1,0 +1,55 @@
+{
+  "judul": "ある dan いる: ada",
+  "ikon": "🧩",
+  "menit": 8,
+  "ringkasan": "ある (aru) untuk benda mati & tumbuhan; いる (iru) untuk makhluk hidup yang berge…",
+  "tujuan": [
+    "Memahami: ある dan いる: ada",
+    "Menjawab 2 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "ある (aru) untuk benda mati & tumbuhan; いる (iru) untuk makhluk hidup yang bergerak (orang, hewan). Bentuk sopan: あります / います."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "つくえの うえに ほんが あります。= Di atas meja ada buku.\nこうえんに いぬが います。= Di taman ada anjing."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "にわに ねこが ___。(Di halaman ada kucing)",
+      "pilihan": [
+        "います (imasu)",
+        "あります (arimasu)",
+        "です (desu)",
+        "します (shimasu)"
+      ],
+      "jawaban": 0,
+      "penjelasan": "ある (aru) untuk benda mati & tumbuhan; いる (iru) untuk makhluk hidup yang bergerak (orang, hewan). Bentuk sopan: あります / います.",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "へやに テレビが ___。(Di kamar ada TV)",
+      "pilihan": [
+        "あります (arimasu)",
+        "います (imasu)",
+        "いきます (ikimasu)",
+        "なります (narimasu)"
+      ],
+      "jawaban": 0,
+      "penjelasan": "ある (aru) untuk benda mati & tumbuhan; いる (iru) untuk makhluk hidup yang bergerak (orang, hewan). Bentuk sopan: あります / います.",
+      "tanpaSuara": true
+    }
+  ]
+}

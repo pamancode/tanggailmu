@@ -1,0 +1,103 @@
+{
+  "judul": "Salam & Perkenalan",
+  "ikon": "👋",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨こんにちは⁩, ⁨おはようございます⁩, ⁨こんばんは⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"salam & perkenalan\" dalam bahasa Jepang",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jepang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "👋 Salam & Perkenalan",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "こんにちは",
+      "baca": "konnichiwa",
+      "arti": "halo/selamat siang",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "おはようございます",
+      "baca": "ohayō gozaimasu",
+      "arti": "selamat pagi",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "こんばんは",
+      "baca": "konbanwa",
+      "arti": "selamat malam (sapaan)",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ありがとう",
+      "baca": "arigatō",
+      "arti": "terima kasih",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "すみません",
+      "baca": "sumimasen",
+      "arti": "maaf/permisi",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "さようなら",
+      "baca": "sayōnara",
+      "arti": "selamat tinggal",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "はじめまして",
+      "baca": "hajimemashite",
+      "arti": "senang berkenalan",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "よろしくおねがいします",
+      "baca": "yoroshiku onegaishimasu",
+      "arti": "mohon bantuannya",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "はい",
+      "baca": "hai",
+      "arti": "ya",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "いいえ",
+      "baca": "iie",
+      "arti": "tidak",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Kuasai hiragana dulu (46 huruf), lalu katakana, baru kanji."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "salam",
+      "nama": "Jepang",
+      "lang": "ja-JP"
+    }
+  ],
+  "jumlahSoal": 8
+}

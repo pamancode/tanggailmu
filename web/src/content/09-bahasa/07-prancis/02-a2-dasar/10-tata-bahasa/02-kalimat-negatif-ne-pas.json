@@ -1,0 +1,42 @@
+{
+  "judul": "Kalimat negatif ne … pas",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "Kata kerja diapit ne … pas.",
+  "tujuan": [
+    "Memahami: Kalimat negatif ne … pas",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Kata kerja diapit ne … pas."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "Je ne parle pas allemand."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Saya tidak mengerti\" = Je ___ comprends ___.",
+      "pilihan": [
+        "ne … pas",
+        "pas … ne",
+        "non … pas",
+        "ne … non"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Kata kerja diapit ne … pas.",
+      "tanpaSuara": true
+    }
+  ]
+}

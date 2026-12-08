@@ -1,0 +1,42 @@
+{
+  "judul": "Pola 不但…而且…",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "Tidak hanya …, tetapi juga …",
+  "tujuan": [
+    "Memahami: Pola 不但…而且…",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Tidak hanya …, tetapi juga …"
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "他不但聪明,而且努力。= Ia tidak hanya pintar, tetapi juga rajin."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Pasangan untuk 不但 adalah…",
+      "pilihan": [
+        "而且",
+        "所以",
+        "因为",
+        "如果"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Tidak hanya …, tetapi juga …",
+      "tanpaSuara": true
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "judul": "Sains & Penelitian",
+  "ikon": "🔬",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨l'expérience⁩, ⁨la théorie⁩, ⁨la preuve⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"sains & penelitian\" dalam bahasa Prancis",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Prancis"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🔬 Sains & Penelitian",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": ang/ong/eng = bunyi sengau lewat hidung (g hampir tidak terdengar). zh = seperti \"s\" pada kata Inggris \"measure\". ü = bibir dibulatkan sambil bilang \"i\"; ö = bibir bulat sambil bilang \"e\". r diucapkan di tenggorokan, seperti berkumur pelan. é seperti \"enak\", e seperti \"emas\". Huruf terakhir kata Prancis sering tidak dibaca."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "l'expérience",
+      "baca": "lékspériyangs",
+      "arti": "percobaan",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la théorie",
+      "baca": "la té-ori",
+      "arti": "teori",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la preuve",
+      "baca": "la pröv",
+      "arti": "bukti",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le scientifique",
+      "baca": "le syangtifik",
+      "arti": "ilmuwan",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la découverte",
+      "baca": "la dékuvért",
+      "arti": "penemuan",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "les données",
+      "baca": "lé doné",
+      "arti": "data",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le laboratoire",
+      "baca": "le laboratwar",
+      "arti": "laboratorium",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "mesurer",
+      "baca": "mezüré",
+      "arti": "mengukur",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "observer",
+      "baca": "opsérvé",
+      "arti": "mengamati",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "l'hypothèse",
+      "baca": "lipotéz",
+      "arti": "hipotesis",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Kata benda punya jenis: le (maskulin), la (feminin)."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "b2",
+      "tema": "sains",
+      "nama": "Prancis",
+      "lang": "fr-FR"
+    }
+  ],
+  "jumlahSoal": 8
+}

@@ -1,0 +1,164 @@
+{
+  "judul": "Mengenal Warna",
+  "ikon": "🌈",
+  "menit": 6,
+  "ringkasan": "Warna pokok merah, kuning, biru, dan warna campurannya.",
+  "tujuan": [
+    "Menyebutkan warna pokok",
+    "Mencampur dua warna menjadi warna baru"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Warna pokok",
+      "butir": [
+        "🟥 Merah",
+        "🟨 Kuning",
+        "🟦 Biru"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Campuran warna",
+      "butir": [
+        "Merah + kuning = oranye 🟧",
+        "Kuning + biru = hijau 🟩",
+        "Merah + biru = ungu 🟪"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "Langit biasanya diwarnai biru, daun hijau, matahari kuning atau oranye."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Kuning dicampur biru menjadi…",
+      "pilihan": [
+        "hijau",
+        "ungu",
+        "oranye",
+        "cokelat"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Warna pokok merah, kuning, biru, dan warna campurannya."
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Merah dicampur kuning menjadi…",
+      "pilihan": [
+        "oranye",
+        "hijau",
+        "ungu",
+        "biru"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Warna pokok merah, kuning, biru, dan warna campurannya."
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Yang termasuk warna pokok adalah…",
+      "pilihan": [
+        "merah",
+        "hijau",
+        "ungu",
+        "oranye"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Warna pokok merah, kuning, biru, dan warna campurannya."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "merah + kuning",
+          "oranye"
+        ],
+        [
+          "kuning + biru",
+          "hijau"
+        ],
+        [
+          "merah + biru",
+          "ungu"
+        ],
+        [
+          "merah + putih",
+          "merah muda"
+        ],
+        [
+          "hitam + putih",
+          "abu-abu"
+        ]
+      ],
+      "tanyaB": [
+        "{a} menjadi warna…",
+        "Campuran {a} menghasilkan…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "langit cerah",
+          "biru"
+        ],
+        [
+          "daun segar",
+          "hijau"
+        ],
+        [
+          "pisang matang",
+          "kuning"
+        ],
+        [
+          "tomat matang",
+          "merah"
+        ],
+        [
+          "awan",
+          "putih"
+        ],
+        [
+          "batang pohon",
+          "cokelat"
+        ],
+        [
+          "wortel",
+          "oranye"
+        ],
+        [
+          "terong",
+          "ungu"
+        ]
+      ],
+      "tanyaB": [
+        "Warna yang cocok untuk {a} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "warna",
+      "benar": [
+        "Merah adalah warna pokok.",
+        "Kuning adalah warna pokok.",
+        "Biru adalah warna pokok.",
+        "Hijau adalah warna campuran.",
+        "Ungu adalah warna campuran.",
+        "Oranye adalah warna campuran."
+      ],
+      "salah": [
+        "Hijau adalah warna pokok.",
+        "Ungu adalah warna pokok.",
+        "Merah adalah warna campuran.",
+        "Biru adalah warna campuran.",
+        "Oranye adalah warna pokok.",
+        "Kuning dan biru menjadi merah."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

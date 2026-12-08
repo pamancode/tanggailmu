@@ -1,0 +1,103 @@
+{
+  "judul": "Masyarakat & Berita",
+  "ikon": "📰",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨しゃかい⁩, ⁨せいふ⁩, ⁨けいざい⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"masyarakat & berita\" dalam bahasa Jepang",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jepang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "📰 Masyarakat & Berita",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "しゃかい",
+      "baca": "shakai",
+      "arti": "masyarakat",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "せいふ",
+      "baca": "seifu",
+      "arti": "pemerintah",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "けいざい",
+      "baca": "keizai",
+      "arti": "ekonomi",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "かんきょう",
+      "baca": "kankyō",
+      "arti": "lingkungan",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "きょういく",
+      "baca": "kyōiku",
+      "arti": "pendidikan",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ぎじゅつ",
+      "baca": "gijutsu",
+      "arti": "teknologi",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "しぜんさいがい",
+      "baca": "shizen saigai",
+      "arti": "bencana alam",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ニュース",
+      "baca": "nyūsu",
+      "arti": "berita",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "もんだい",
+      "baca": "mondai",
+      "arti": "masalah",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "こうれいか",
+      "baca": "kōreika",
+      "arti": "populasi menua",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Partikel (wa, ga, o, ni) adalah kunci tata bahasa Jepang."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "b2",
+      "tema": "masyarakat",
+      "nama": "Jepang",
+      "lang": "ja-JP"
+    }
+  ],
+  "jumlahSoal": 8
+}

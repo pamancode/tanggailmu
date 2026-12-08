@@ -1,0 +1,147 @@
+{
+  "judul": "My Daily Activities",
+  "ikon": "🪥",
+  "menit": 13,
+  "ringkasan": "Kegiatan sehari-hari dalam bahasa Inggris.",
+  "tujuan": [
+    "Menceritakan kegiatan sehari-hari dalam bahasa Inggris"
+  ],
+  "langkah": [
+    {
+      "jenis": "frasa",
+      "asing": "I wake up.",
+      "baca": "ai wéik ap",
+      "arti": "Saya bangun tidur.",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "I take a bath.",
+      "baca": "ai téik e bath",
+      "arti": "Saya mandi.",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "I brush my teeth.",
+      "baca": "ai brasy mai tiith",
+      "arti": "Saya menggosok gigi.",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "I have breakfast.",
+      "baca": "ai hév BRÉK-fest",
+      "arti": "Saya sarapan.",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "I go to school.",
+      "baca": "ai gou tu skuul",
+      "arti": "Saya pergi ke sekolah.",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "I study.",
+      "baca": "ai STA-di",
+      "arti": "Saya belajar.",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "I play.",
+      "baca": "ai pléi",
+      "arti": "Saya bermain.",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "I have dinner.",
+      "baca": "ai hév DI-ner",
+      "arti": "Saya makan malam.",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "I go to bed.",
+      "baca": "ai gou tu béd",
+      "arti": "Saya pergi tidur.",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "I wake up at five o'clock.",
+      "baca": "ai wéik ap ét faiv e-KLOK",
+      "arti": "Saya bangun pukul lima.",
+      "lang": "en-US"
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"I have breakfast\" artinya…",
+      "pilihan": [
+        "Saya sarapan",
+        "Saya mandi",
+        "Saya belajar",
+        "Saya tidur"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Kegiatan sehari-hari dalam bahasa Inggris."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "wake up",
+          "bangun tidur"
+        ],
+        [
+          "take a bath",
+          "mandi"
+        ],
+        [
+          "brush my teeth",
+          "menggosok gigi"
+        ],
+        [
+          "have breakfast",
+          "sarapan"
+        ],
+        [
+          "go to school",
+          "pergi ke sekolah"
+        ],
+        [
+          "study",
+          "belajar"
+        ],
+        [
+          "play",
+          "bermain"
+        ],
+        [
+          "have dinner",
+          "makan malam"
+        ],
+        [
+          "go to bed",
+          "pergi tidur"
+        ]
+      ],
+      "tanyaB": [
+        "Arti \"{a}\" adalah…",
+        "\"{a}\" dalam bahasa Indonesia adalah…"
+      ],
+      "tanyaA": [
+        "Bahasa Inggris dari \"{b}\" adalah…"
+      ],
+      "tanpaSuara": true
+    }
+  ],
+  "jumlahSoal": 6
+}

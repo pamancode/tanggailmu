@@ -1,0 +1,141 @@
+{
+  "judul": "Mengamalkan Sila-Sila Pancasila",
+  "ikon": "🌟",
+  "menit": 5,
+  "ringkasan": "Contoh perilaku sesuai sila pertama sampai kelima.",
+  "tujuan": [
+    "Memberi contoh pengamalan setiap sila",
+    "Menghubungkan perilaku dengan silanya"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Bunyi sila",
+      "butir": [
+        "1. Ketuhanan Yang Maha Esa",
+        "2. Kemanusiaan yang adil dan beradab",
+        "3. Persatuan Indonesia",
+        "4. Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan",
+        "5. Keadilan sosial bagi seluruh rakyat Indonesia"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Contoh pengamalan",
+      "butir": [
+        "Sila 1: beribadah dan menghormati agama lain",
+        "Sila 2: menolong korban bencana",
+        "Sila 3: bangga memakai produk dalam negeri",
+        "Sila 4: memilih ketua kelas dengan musyawarah",
+        "Sila 5: tidak memaksakan kehendak dan suka bekerja keras"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Memilih ketua kelas dengan musyawarah sesuai sila ke…",
+      "pilihan": [
+        "empat",
+        "satu",
+        "dua",
+        "lima"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Contoh perilaku sesuai sila pertama sampai kelima."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "berdoa sebelum belajar",
+          "sila pertama"
+        ],
+        [
+          "menghormati teman yang beribadah",
+          "sila pertama"
+        ],
+        [
+          "menjenguk teman yang sakit",
+          "sila kedua"
+        ],
+        [
+          "menyumbang untuk korban bencana",
+          "sila kedua"
+        ],
+        [
+          "tidak membeda-bedakan teman",
+          "sila kedua"
+        ],
+        [
+          "bangga memakai batik",
+          "sila ketiga"
+        ],
+        [
+          "mengikuti upacara bendera dengan khidmat",
+          "sila ketiga"
+        ],
+        [
+          "bermusyawarah memilih ketua kelas",
+          "sila keempat"
+        ],
+        [
+          "menerima hasil musyawarah dengan lapang dada",
+          "sila keempat"
+        ],
+        [
+          "membagi makanan dengan adil",
+          "sila kelima"
+        ],
+        [
+          "menghargai hasil karya orang lain",
+          "sila kelima"
+        ],
+        [
+          "tidak boros dan suka bekerja keras",
+          "sila kelima"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" adalah pengamalan…"
+      ],
+      "tanyaA": [
+        "Contoh pengamalan {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Ketuhanan Yang Maha Esa",
+          "sila pertama"
+        ],
+        [
+          "Kemanusiaan yang adil dan beradab",
+          "sila kedua"
+        ],
+        [
+          "Persatuan Indonesia",
+          "sila ketiga"
+        ],
+        [
+          "Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan",
+          "sila keempat"
+        ],
+        [
+          "Keadilan sosial bagi seluruh rakyat Indonesia",
+          "sila kelima"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" adalah bunyi…"
+      ],
+      "tanyaA": [
+        "Bunyi {b} Pancasila adalah…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

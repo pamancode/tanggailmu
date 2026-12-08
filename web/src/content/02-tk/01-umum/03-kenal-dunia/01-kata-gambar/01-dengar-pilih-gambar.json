@@ -1,0 +1,41 @@
+{
+  "menit": 5,
+  "latihan": [],
+  "jumlahSoal": 8,
+  "judul": "Dengar dan Pilih",
+  "ikon": "👂",
+  "ringkasan": "Lebih dari 100 benda seru: robot, roket, dino…",
+  "langkah": [
+    {
+      "jenis": "teks",
+      "isi": "Dengarkan kata, lalu pilih gambarnya!"
+    },
+    {
+      "jenis": "kata",
+      "kata": "robot",
+      "suku": [
+        "ro",
+        "bot"
+      ],
+      "gambar": "🤖"
+    },
+    {
+      "jenis": "kata",
+      "kata": "roket",
+      "suku": [
+        "ro",
+        "ket"
+      ],
+      "gambar": "🚀"
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "dengar-gambar"
+    }
+  ],
+  "tujuan": [
+    "Mengenal lebih dari 100 nama benda",
+    "Melatih pendengaran dan konsentrasi"
+  ]
+}

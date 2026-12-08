@@ -1,0 +1,127 @@
+{
+  "judul": "Ciri-Ciri Bangun Datar dan Sudut",
+  "ikon": "📐",
+  "menit": 5,
+  "ringkasan": "Sisi, sudut, sudut siku-siku, dan ciri bangun datar.",
+  "tujuan": [
+    "Menyebutkan ciri bangun datar",
+    "Mengenali sudut siku-siku, lancip, dan tumpul"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Jenis sudut",
+      "butir": [
+        "Sudut siku-siku: tepat seperti pojok buku (90°)",
+        "Sudut lancip: lebih kecil dari siku-siku",
+        "Sudut tumpul: lebih besar dari siku-siku"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Ciri bangun",
+      "butir": [
+        "Persegi: 4 sisi sama panjang, 4 sudut siku-siku",
+        "Persegi panjang: sisi berhadapan sama panjang, 4 sudut siku-siku",
+        "Segitiga: 3 sisi, 3 sudut",
+        "Jajargenjang: sisi berhadapan sejajar dan sama panjang",
+        "Trapesium: hanya sepasang sisi yang sejajar"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Sudut pada pojok buku termasuk sudut…",
+      "pilihan": [
+        "siku-siku",
+        "lancip",
+        "tumpul",
+        "lurus"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Sisi, sudut, sudut siku-siku, dan ciri bangun datar."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "persegi",
+          "4 sisi sama panjang dan 4 sudut siku-siku"
+        ],
+        [
+          "persegi panjang",
+          "sisi berhadapan sama panjang dan 4 sudut siku-siku"
+        ],
+        [
+          "segitiga",
+          "3 sisi dan 3 sudut"
+        ],
+        [
+          "jajargenjang",
+          "dua pasang sisi sejajar tetapi sudutnya tidak siku-siku"
+        ],
+        [
+          "trapesium",
+          "hanya sepasang sisi yang sejajar"
+        ],
+        [
+          "lingkaran",
+          "tidak memiliki sudut"
+        ]
+      ],
+      "tanyaB": [
+        "Ciri bangun {a} adalah…"
+      ],
+      "tanyaA": [
+        "Bangun dengan ciri \"{b}\" adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "pojok meja",
+          "sudut siku-siku"
+        ],
+        [
+          "pojok papan tulis",
+          "sudut siku-siku"
+        ],
+        [
+          "jarum jam pukul 3.00",
+          "sudut siku-siku"
+        ],
+        [
+          "jarum jam pukul 1.00",
+          "sudut lancip"
+        ],
+        [
+          "jarum jam pukul 2.00",
+          "sudut lancip"
+        ],
+        [
+          "ujung potongan pizza kecil",
+          "sudut lancip"
+        ],
+        [
+          "jarum jam pukul 5.00",
+          "sudut tumpul"
+        ],
+        [
+          "jarum jam pukul 4.00",
+          "sudut tumpul"
+        ]
+      ],
+      "tanyaB": [
+        "Sudut pada {a} termasuk…"
+      ],
+      "tanyaA": [
+        "Contoh {b} adalah…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

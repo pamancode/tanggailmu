@@ -1,0 +1,103 @@
+{
+  "judul": "Perjalanan",
+  "ikon": "✈️",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨机场⁩, ⁨票⁩, ⁨酒店⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"perjalanan\" dalam bahasa Mandarin",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Mandarin"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "✈️ Perjalanan",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "机场",
+      "baca": "jīchǎng",
+      "arti": "bandara",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "票",
+      "baca": "piào",
+      "arti": "tiket",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "酒店",
+      "baca": "jiǔdiàn",
+      "arti": "hotel",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "护照",
+      "baca": "hùzhào",
+      "arti": "paspor",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "高铁",
+      "baca": "gāotiě",
+      "arti": "kereta cepat",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "旅游",
+      "baca": "lǚyóu",
+      "arti": "berwisata",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "地图",
+      "baca": "dìtú",
+      "arti": "peta",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "预订",
+      "baca": "yùdìng",
+      "arti": "memesan",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "行李",
+      "baca": "xíngli",
+      "arti": "bagasi",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "晚点",
+      "baca": "wǎndiǎn",
+      "arti": "terlambat",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Mandarin punya 4 nada. Nada mengubah arti: mā (ibu), mǎ (kuda)."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "b1",
+      "tema": "perjalanan",
+      "nama": "Mandarin",
+      "lang": "zh-CN"
+    }
+  ],
+  "jumlahSoal": 8
+}

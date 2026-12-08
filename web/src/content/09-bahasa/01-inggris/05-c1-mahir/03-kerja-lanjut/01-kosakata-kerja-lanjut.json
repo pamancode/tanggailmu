@@ -1,0 +1,107 @@
+{
+  "judul": "Kata Kerja Tingkat Lanjut",
+  "ikon": "🧠",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨to consider⁩, ⁨to emphasize⁩, ⁨to propose⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"kata kerja tingkat lanjut\" dalam bahasa Inggris",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Inggris"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🧠 Kata Kerja Tingkat Lanjut",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": suku kata dipisah tanda \"-\", dan yang ditulis HURUF BESAR diucapkan lebih keras/panjang. é dibaca seperti \"enak\", e seperti \"emas\". th = ujung lidah di antara gigi. Huruf ganda (ii, uu) dibaca panjang."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "to consider",
+      "baca": "tu ken-SI-der",
+      "arti": "mempertimbangkan",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "to emphasize",
+      "baca": "tu ÉM-fe-saiz",
+      "arti": "menekankan",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "to propose",
+      "baca": "tu pre-POUZ",
+      "arti": "mengusulkan",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "to achieve",
+      "baca": "tu e-CHIIV",
+      "arti": "mencapai",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "to overcome",
+      "baca": "tu OU-ver-KAM",
+      "arti": "mengatasi",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "to support",
+      "baca": "tu se-PORT",
+      "arti": "mendukung",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "to reject",
+      "baca": "tu ri-JÉKT",
+      "arti": "menolak",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "to compare",
+      "baca": "tu kem-PÉR",
+      "arti": "membandingkan",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "to develop",
+      "baca": "tu di-VÉ-lep",
+      "arti": "mengembangkan",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "to influence",
+      "baca": "tu IN-flu-ens",
+      "arti": "memengaruhi",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Dengarkan pengucapan lalu tirukan keras-keras."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "c1",
+      "tema": "kerja-lanjut",
+      "nama": "Inggris",
+      "lang": "en-US"
+    }
+  ],
+  "jumlahSoal": 8
+}

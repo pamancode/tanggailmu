@@ -1,0 +1,105 @@
+{
+  "judul": "Huruf Kapital untuk Nama",
+  "ikon": "🔠",
+  "menit": 5,
+  "ringkasan": "Huruf kapital dipakai di awal kalimat dan nama orang, tempat, hari, bulan, dan Tuhan.",
+  "tujuan": [
+    "Menulis nama orang, tempat, hari, dan bulan dengan huruf kapital"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Huruf kapital dipakai untuk",
+      "butir": [
+        "Awal kalimat",
+        "Nama orang: Siti, Budi",
+        "Nama kota dan negara: Medan, Indonesia",
+        "Nama hari: Senin",
+        "Nama bulan: Januari",
+        "Nama sungai, gunung, pulau: Sungai Musi, Pulau Bali"
+      ]
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Benar ✅",
+      "isi": "Pada hari Minggu, Rani pergi ke Bogor."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Penulisan yang benar adalah…",
+      "pilihan": [
+        "Kota Surabaya",
+        "kota surabaya",
+        "Kota surabaya",
+        "kOTA sURABAYA"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Huruf kapital dipakai di awal kalimat dan nama orang, tempat, hari, bulan, dan Tuhan."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "siti pergi ke pasar.",
+          "Siti pergi ke pasar."
+        ],
+        [
+          "kami tinggal di bandung.",
+          "Kami tinggal di Bandung."
+        ],
+        [
+          "hari ini hari rabu.",
+          "Hari ini hari Rabu."
+        ],
+        [
+          "aku lahir bulan mei.",
+          "Aku lahir bulan Mei."
+        ],
+        [
+          "paman tinggal di pulau lombok.",
+          "Paman tinggal di Pulau Lombok."
+        ],
+        [
+          "budi dan andi bermain bola.",
+          "Budi dan Andi bermain bola."
+        ],
+        [
+          "sungai musi ada di palembang.",
+          "Sungai Musi ada di Palembang."
+        ],
+        [
+          "kemarin hari jumat.",
+          "Kemarin hari Jumat."
+        ]
+      ],
+      "tanyaB": [
+        "Perbaikan penulisan \"{a}\" yang benar adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "huruf kapital",
+      "benar": [
+        "Nama hari ditulis dengan huruf kapital di awal.",
+        "Nama bulan ditulis dengan huruf kapital di awal.",
+        "Nama kota ditulis dengan huruf kapital di awal.",
+        "Awal kalimat memakai huruf kapital.",
+        "Nama orang memakai huruf kapital di awal.",
+        "Nama pulau memakai huruf kapital di awal."
+      ],
+      "salah": [
+        "Nama bulan ditulis dengan huruf kecil semua.",
+        "Nama kota boleh ditulis huruf kecil.",
+        "Awal kalimat memakai huruf kecil.",
+        "Huruf kapital hanya untuk akhir kalimat.",
+        "Nama orang ditulis huruf kecil semua.",
+        "Nama hari tidak perlu huruf kapital."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

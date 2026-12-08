@@ -1,0 +1,103 @@
+{
+  "judul": "Hukum & Kenegaraan",
+  "ikon": "🏛️",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨条約⁩, ⁨法律⁩, ⁨人権⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"hukum & kenegaraan\" dalam bahasa Jepang",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jepang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🏛️ Hukum & Kenegaraan",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "条約",
+      "baca": "jōyaku",
+      "arti": "perjanjian (antarnegara)",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "法律",
+      "baca": "hōritsu",
+      "arti": "undang-undang",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "人権",
+      "baca": "jinken",
+      "arti": "hak asasi manusia",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "主権",
+      "baca": "shuken",
+      "arti": "kedaulatan",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "市民",
+      "baca": "shimin",
+      "arti": "warga negara",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "裁判所",
+      "baca": "saibansho",
+      "arti": "pengadilan",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "証人",
+      "baca": "shōnin",
+      "arti": "saksi",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "憲法",
+      "baca": "kenpō",
+      "arti": "konstitusi",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "投票",
+      "baca": "tōhyō",
+      "arti": "pemungutan suara",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "裁判官",
+      "baca": "saibankan",
+      "arti": "hakim",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Partikel (wa, ga, o, ni) adalah kunci tata bahasa Jepang."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "c2",
+      "tema": "hukum",
+      "nama": "Jepang",
+      "lang": "ja-JP"
+    }
+  ],
+  "jumlahSoal": 8
+}

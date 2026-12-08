@@ -1,0 +1,159 @@
+{
+  "judul": "Dan, Tetapi, Karena, Sehingga",
+  "ikon": "🔗",
+  "menit": 5,
+  "ringkasan": "Kata hubung (konjungsi) menghubungkan kata atau kalimat.",
+  "tujuan": [
+    "Memilih kata hubung yang tepat dalam kalimat"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Kata hubung dan gunanya",
+      "butir": [
+        "dan: menggabungkan",
+        "atau: memilih",
+        "tetapi: berlawanan",
+        "karena: sebab",
+        "sehingga: akibat",
+        "sebelum, sesudah, sementara: waktu"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Ia tidak masuk sekolah ___ sakit. Kata hubung yang tepat adalah…",
+      "pilihan": [
+        "karena",
+        "tetapi",
+        "atau",
+        "sehingga"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Kata hubung (konjungsi) menghubungkan kata atau kalimat."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Ibu membeli bayam dan wortel.",
+          "dan"
+        ],
+        [
+          "Adik ingin bermain, tetapi hujan turun deras.",
+          "tetapi"
+        ],
+        [
+          "Ia tidak masuk sekolah karena sakit.",
+          "karena"
+        ],
+        [
+          "Hujan turun deras sehingga jalan tergenang.",
+          "sehingga"
+        ],
+        [
+          "Kamu memilih teh atau susu?",
+          "atau"
+        ],
+        [
+          "Kami berdoa sebelum belajar.",
+          "sebelum"
+        ],
+        [
+          "Kakak tidur sesudah mengerjakan PR.",
+          "sesudah"
+        ],
+        [
+          "Ayah membaca koran sementara ibu memasak.",
+          "sementara"
+        ]
+      ],
+      "tanyaB": [
+        "Kata hubung dalam kalimat \"{a}\" adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Ibu membeli bayam dan wortel.",
+          "penambahan (menggabungkan)"
+        ],
+        [
+          "Adik ingin bermain, tetapi hujan turun deras.",
+          "pertentangan"
+        ],
+        [
+          "Ia tidak masuk sekolah karena sakit.",
+          "sebab"
+        ],
+        [
+          "Hujan turun deras sehingga jalan tergenang.",
+          "akibat"
+        ],
+        [
+          "Kamu memilih teh atau susu?",
+          "pilihan"
+        ],
+        [
+          "Kami berdoa sebelum belajar.",
+          "waktu"
+        ],
+        [
+          "Rani tidak ikut lomba karena kakinya terkilir.",
+          "sebab"
+        ],
+        [
+          "Doni lupa membawa payung sehingga bajunya basah.",
+          "akibat"
+        ],
+        [
+          "Rumahnya jauh, tetapi ia tidak pernah terlambat.",
+          "pertentangan"
+        ],
+        [
+          "Kita bisa naik bus atau kereta.",
+          "pilihan"
+        ]
+      ],
+      "tanyaB": [
+        "Kata hubung dalam kalimat \"{a}\" menyatakan hubungan…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "dan",
+          "menggabungkan"
+        ],
+        [
+          "atau",
+          "memilih"
+        ],
+        [
+          "tetapi",
+          "menyatakan hal berlawanan"
+        ],
+        [
+          "karena",
+          "menyatakan sebab"
+        ],
+        [
+          "sehingga",
+          "menyatakan akibat"
+        ]
+      ],
+      "tanyaB": [
+        "Kata hubung \"{a}\" berguna untuk…"
+      ],
+      "tanyaA": [
+        "Kata hubung untuk {b} adalah…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

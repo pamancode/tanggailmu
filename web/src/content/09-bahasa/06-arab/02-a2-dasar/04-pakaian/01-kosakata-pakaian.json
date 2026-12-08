@@ -1,0 +1,103 @@
+{
+  "judul": "Pakaian",
+  "ikon": "👕",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨قميص⁩, ⁨بنطلون⁩, ⁨حذاء⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"pakaian\" dalam bahasa Arab",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Arab"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "👕 Pakaian",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "قميص",
+      "baca": "qamīṣ",
+      "arti": "kemeja",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "بنطلون",
+      "baca": "banṭalūn",
+      "arti": "celana",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "حذاء",
+      "baca": "ḥidhāʾ",
+      "arti": "sepatu",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "قبعة",
+      "baca": "qubbaʿah",
+      "arti": "topi",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "تنورة",
+      "baca": "tannūrah",
+      "arti": "rok",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "سترة",
+      "baca": "sutrah",
+      "arti": "jaket",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "جوارب",
+      "baca": "jawārib",
+      "arti": "kaus kaki",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "فستان",
+      "baca": "fustān",
+      "arti": "gaun",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "لبس",
+      "baca": "labisa",
+      "arti": "memakai (pakaian)",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "مقاس",
+      "baca": "maqās",
+      "arti": "ukuran",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Banyak kata Indonesia berasal dari bahasa Arab (kitab, ilmu, waktu) — manfaatkan itu!"
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a2",
+      "tema": "pakaian",
+      "nama": "Arab",
+      "lang": "ar-SA"
+    }
+  ],
+  "jumlahSoal": 8
+}

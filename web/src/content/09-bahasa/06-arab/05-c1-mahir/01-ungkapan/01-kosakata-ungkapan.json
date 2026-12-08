@@ -1,0 +1,89 @@
+{
+  "judul": "Ungkapan Sehari-hari",
+  "ikon": "💡",
+  "menit": 8,
+  "ringkasan": "8 kata & frasa: ⁨إن شاء الله⁩, ⁨الحمد لله⁩, ⁨ما شاء الله⁩, …",
+  "tujuan": [
+    "Mengenal 8 kata & frasa bertema \"ungkapan sehari-hari\" dalam bahasa Arab",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Arab"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "💡 Ungkapan Sehari-hari",
+      "isi": "Di pelajaran ini ada 8 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "إن شاء الله",
+      "baca": "in shāʾ Allāh",
+      "arti": "jika Allah menghendaki",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "الحمد لله",
+      "baca": "al-ḥamdu lillāh",
+      "arti": "segala puji bagi Allah",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ما شاء الله",
+      "baca": "mā shāʾ Allāh",
+      "arti": "masya Allah (kagum)",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "بارك الله فيك",
+      "baca": "bārakallāhu fīk",
+      "arti": "semoga Allah memberkahimu",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "شفاك الله",
+      "baca": "shafākallāh",
+      "arti": "semoga lekas sembuh",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "أهلا وسهلا",
+      "baca": "ahlan wa sahlan",
+      "arti": "selamat datang",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "لا بأس",
+      "baca": "lā baʾs",
+      "arti": "tidak masalah",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "بكل سرور",
+      "baca": "bikulli surūr",
+      "arti": "dengan senang hati",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Bahasa Arab ditulis dari kanan ke kiri."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "c1",
+      "tema": "ungkapan",
+      "nama": "Arab",
+      "lang": "ar-SA"
+    }
+  ],
+  "jumlahSoal": 8
+}

@@ -1,0 +1,113 @@
+{
+  "judul": "Variasi Berjalan, Berlari, dan Melompat",
+  "ikon": "🏃",
+  "menit": 5,
+  "ringkasan": "Berjalan maju-mundur-menyamping, lari zig-zag, lompat kangkang.",
+  "tujuan": [
+    "Melakukan variasi gerak lokomotor dengan aman"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Variasi gerak",
+      "butir": [
+        "Berjalan maju, mundur, dan menyamping",
+        "Berlari zig-zag di antara kerucut",
+        "Lompat dengan satu kaki (engklek)",
+        "Lompat kangkang dan rapat"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "Selalu pemanasan sebelum bergerak dan pendinginan setelahnya."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Permainan engklek melatih gerak…",
+      "pilihan": [
+        "melompat dengan satu kaki",
+        "berenang",
+        "melempar bola",
+        "menggiring bola"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Berjalan maju-mundur-menyamping, lari zig-zag, lompat kangkang."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "berjalan mundur",
+          "lokomotor"
+        ],
+        [
+          "lari zig-zag",
+          "lokomotor"
+        ],
+        [
+          "engklek",
+          "lokomotor"
+        ],
+        [
+          "lompat kangkang",
+          "lokomotor"
+        ],
+        [
+          "merangkak",
+          "lokomotor"
+        ],
+        [
+          "memutar lengan",
+          "non-lokomotor"
+        ],
+        [
+          "membungkuk",
+          "non-lokomotor"
+        ],
+        [
+          "memutar pinggang",
+          "non-lokomotor"
+        ],
+        [
+          "menggiring bola",
+          "manipulatif"
+        ],
+        [
+          "melempar bola",
+          "manipulatif"
+        ],
+        [
+          "menangkap bola",
+          "manipulatif"
+        ]
+      ],
+      "tanyaB": [
+        "Gerak \"{a}\" termasuk gerak…"
+      ],
+      "tanyaA": [
+        "Contoh gerak {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "pemanasan dan pendinginan",
+      "benar": [
+        "Pemanasan dilakukan sebelum olahraga.",
+        "Pendinginan dilakukan setelah olahraga.",
+        "Pemanasan mencegah cedera otot.",
+        "Minum air putih setelah berolahraga itu baik."
+      ],
+      "salah": [
+        "Pemanasan dilakukan setelah olahraga selesai.",
+        "Pendinginan dilakukan sebelum olahraga dimulai.",
+        "Olahraga tanpa pemanasan lebih aman.",
+        "Setelah olahraga tidak boleh minum sama sekali."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

@@ -1,0 +1,83 @@
+{
+  "judul": "Diagram Batang dan Uang",
+  "ikon": "📊",
+  "menit": 5,
+  "ringkasan": "Membaca diagram batang dan menghitung uang belanja.",
+  "tujuan": [
+    "Membaca data diagram batang",
+    "Menghitung jumlah dan kembalian uang"
+  ],
+  "langkah": [
+    {
+      "jenis": "contoh",
+      "judul": "Contoh diagram batang",
+      "isi": "Buah kesukaan kelas 4:\nApel ▇▇▇▇▇ 5\nMangga ▇▇▇▇▇▇▇▇ 8\nJeruk ▇▇▇▇ 4\nTerbanyak: mangga. Total: 17 siswa."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Kembalian",
+      "isi": "Belanja Rp7.500, membayar Rp10.000 → kembalian Rp2.500"
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Pada contoh, jumlah siswa yang suka apel dan jeruk adalah…",
+      "pilihan": [
+        "9",
+        "8",
+        "13",
+        "1"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Membaca diagram batang dan menghitung uang belanja."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "data",
+      "maks": 12
+    },
+    {
+      "jenis": "uang",
+      "maks": 100000
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Belanja Rp7.500, membayar Rp10.000",
+          "Rp2.500"
+        ],
+        [
+          "Belanja Rp13.000, membayar Rp20.000",
+          "Rp7.000"
+        ],
+        [
+          "Belanja Rp24.500, membayar Rp50.000",
+          "Rp25.500"
+        ],
+        [
+          "Belanja Rp61.000, membayar Rp100.000",
+          "Rp39.000"
+        ],
+        [
+          "Belanja Rp4.200, membayar Rp5.000",
+          "Rp800"
+        ],
+        [
+          "Belanja Rp36.750, membayar Rp40.000",
+          "Rp3.250"
+        ],
+        [
+          "Belanja Rp18.000, membayar Rp20.000",
+          "Rp2.000"
+        ]
+      ],
+      "tanyaB": [
+        "{a}. Kembaliannya…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

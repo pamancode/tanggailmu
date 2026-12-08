@@ -1,0 +1,11 @@
+{
+  "jenis": "mapel",
+  "nama": "Matematika",
+  "ikon": "🔢",
+  "warna": "#3b82f6",
+  "keterangan": "Bilangan bulat, pangkat dan akar, lingkaran, bangun ruang, dan statistika",
+  "lencana": {
+    "nama": "Lulus Matematika Kelas 6",
+    "ikon": "🔢"
+  }
+}

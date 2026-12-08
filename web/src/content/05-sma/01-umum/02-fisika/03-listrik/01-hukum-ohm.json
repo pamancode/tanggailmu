@@ -1,0 +1,32 @@
+{
+  "menit": 7,
+  "latihan": [],
+  "jumlahSoal": 8,
+  "judul": "Hukum Ohm & Daya Listrik",
+  "ikon": "🔋",
+  "ringkasan": "V = I × R dan P = V × I.",
+  "langkah": [
+    {
+      "jenis": "teks",
+      "isi": "Arus listrik (I) mengalir karena ada beda potensial/tegangan (V). Hambatan (R) menghambat arus."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "V = I × R",
+      "isi": "Tegangan 12 V, hambatan 4 Ω\nI = 12 : 4 = 3 A\nDaya P = V × I = 12 × 3 = 36 W"
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "ohm"
+    },
+    {
+      "jenis": "fakta",
+      "kelompok": "listrik"
+    }
+  ],
+  "tujuan": [
+    "Menerapkan V = I × R",
+    "Menghitung daya listrik"
+  ]
+}

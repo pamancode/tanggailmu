@@ -1,0 +1,116 @@
+{
+  "judul": "Iklan Niaga dan Iklan Layanan Masyarakat",
+  "ikon": "📢",
+  "menit": 5,
+  "ringkasan": "Iklan niaga menawarkan barang/jasa; iklan layanan masyarakat mengajak berbuat baik.",
+  "tujuan": [
+    "Membedakan jenis iklan",
+    "Menyebutkan ciri bahasa iklan"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Jenis iklan",
+      "butir": [
+        "Iklan niaga: menawarkan barang atau jasa agar dibeli",
+        "Iklan layanan masyarakat: mengajak masyarakat berbuat baik, tidak untuk mencari untung"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Ciri bahasa iklan",
+      "butir": [
+        "Singkat, padat, dan jelas",
+        "Menarik perhatian",
+        "Memakai kalimat ajakan atau persuasif",
+        "Jujur dan tidak menipu"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Ayo buang sampah pada tempatnya!\" termasuk iklan…",
+      "pilihan": [
+        "layanan masyarakat",
+        "niaga",
+        "lowongan kerja",
+        "jual beli"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Iklan niaga menawarkan barang/jasa; iklan layanan masyarakat mengajak berbuat baik."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Ayo buang sampah pada tempatnya!",
+          "iklan layanan masyarakat"
+        ],
+        [
+          "Hemat air, hemat kehidupan.",
+          "iklan layanan masyarakat"
+        ],
+        [
+          "Cuci tangan pakai sabun, cegah penyakit.",
+          "iklan layanan masyarakat"
+        ],
+        [
+          "Pakai helm, selamat sampai tujuan.",
+          "iklan layanan masyarakat"
+        ],
+        [
+          "Ayo ke posyandu setiap bulan!",
+          "iklan layanan masyarakat"
+        ],
+        [
+          "Sepatu Lincah, diskon 30% minggu ini!",
+          "iklan niaga"
+        ],
+        [
+          "Les Bahasa Inggris Cerdas, daftar sekarang gratis tas!",
+          "iklan niaga"
+        ],
+        [
+          "Roti Lembut, enak dan bergizi, hanya Rp5.000.",
+          "iklan niaga"
+        ],
+        [
+          "Servis sepeda cepat dan murah di Bengkel Maju.",
+          "iklan niaga"
+        ],
+        [
+          "Dijual rumah strategis dekat sekolah.",
+          "iklan niaga"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" termasuk…"
+      ],
+      "tanyaA": [
+        "Contoh {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "iklan",
+      "benar": [
+        "Iklan niaga bertujuan menawarkan barang atau jasa.",
+        "Iklan layanan masyarakat tidak bertujuan mencari keuntungan.",
+        "Bahasa iklan singkat dan menarik.",
+        "Iklan sebaiknya jujur tentang barang yang ditawarkan.",
+        "Iklan dapat dimuat di koran, radio, televisi, dan internet."
+      ],
+      "salah": [
+        "Iklan layanan masyarakat bertujuan menjual barang.",
+        "Bahasa iklan harus panjang dan bertele-tele.",
+        "Iklan boleh berbohong agar barang laku.",
+        "Iklan niaga selalu gratis dan tidak menjual apa pun.",
+        "Iklan hanya bisa dimuat di buku pelajaran."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

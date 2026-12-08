@@ -1,0 +1,72 @@
+{
+  "judul": "Garuda Pancasila",
+  "ikon": "🦅",
+  "menit": 5,
+  "ringkasan": "Garuda Pancasila adalah lambang negara Indonesia; di dadanya ada perisai dengan lima simbol.",
+  "tujuan": [
+    "Menyebutkan lambang negara Indonesia",
+    "Menyebutkan semboyan Bhinneka Tunggal Ika"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Lambang negaraku",
+      "isi": "Lambang negara Indonesia adalah Garuda Pancasila. Garuda memegang pita bertuliskan \"Bhinneka Tunggal Ika\", artinya berbeda-beda tetapi tetap satu."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Garuda Pancasila dipasang di dinding kelas, di atas antara foto Presiden dan Wakil Presiden."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Lambang negara Indonesia adalah…",
+      "pilihan": [
+        "Garuda Pancasila",
+        "Burung merpati",
+        "Harimau",
+        "Bendera"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Garuda Pancasila adalah lambang negara Indonesia; di dadanya ada perisai dengan lima simbol."
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Semboyan \"Bhinneka Tunggal Ika\" artinya…",
+      "pilihan": [
+        "berbeda-beda tetapi tetap satu",
+        "sama-sama berbeda",
+        "satu untuk semua",
+        "semua harus sama"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Garuda Pancasila adalah lambang negara Indonesia; di dadanya ada perisai dengan lima simbol."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "pernyataan",
+      "topik": "Garuda Pancasila",
+      "benar": [
+        "Garuda Pancasila adalah lambang negara.",
+        "Semboyan Indonesia adalah Bhinneka Tunggal Ika.",
+        "Bhinneka Tunggal Ika artinya berbeda-beda tetapi tetap satu.",
+        "Di dada Garuda ada perisai.",
+        "Garuda mencengkeram pita bertuliskan semboyan.",
+        "Perisai Garuda berisi lima simbol.",
+        "Garuda Pancasila dipasang di kelas."
+      ],
+      "salah": [
+        "Lambang negara Indonesia adalah harimau.",
+        "Bhinneka Tunggal Ika artinya semua harus sama.",
+        "Di dada Garuda ada bintang saja.",
+        "Perisai Garuda berisi tiga simbol.",
+        "Garuda memegang bendera.",
+        "Semboyan Indonesia adalah Tut Wuri Handayani.",
+        "Garuda Pancasila adalah burung merpati."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

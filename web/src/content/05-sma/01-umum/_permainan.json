@@ -1,0 +1,2105 @@
+{
+  "permainan": [
+    {
+      "id": "auto-lab-kimia",
+      "jenis": "lab-kimia",
+      "judul": "Lab Kimia",
+      "ikon": "🧪",
+      "keterangan": "Rakit molekul, uji pH, dan reaksi seru"
+    },
+    {
+      "id": "auto-hujan",
+      "jenis": "hujan",
+      "judul": "Hujan Jawaban",
+      "ikon": "🌧️",
+      "keterangan": "Tangkap jawaban yang benar sebelum jatuh!",
+      "resep": [
+        {
+          "jenis": "statistik"
+        },
+        {
+          "jenis": "turunan"
+        },
+        {
+          "jenis": "plsv",
+          "maks": 20
+        },
+        {
+          "jenis": "bilangan-bulat",
+          "maks": 50
+        },
+        {
+          "jenis": "akar-kuadrat",
+          "maks": 30
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "besaran"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "perpindahan",
+              "besaran vektor"
+            ],
+            [
+              "kecepatan",
+              "besaran vektor"
+            ],
+            [
+              "percepatan",
+              "besaran vektor"
+            ],
+            [
+              "gaya",
+              "besaran vektor"
+            ],
+            [
+              "momentum",
+              "besaran vektor"
+            ],
+            [
+              "jarak",
+              "besaran skalar"
+            ],
+            [
+              "kelajuan",
+              "besaran skalar"
+            ],
+            [
+              "massa",
+              "besaran skalar"
+            ],
+            [
+              "waktu",
+              "besaran skalar"
+            ],
+            [
+              "energi",
+              "besaran skalar"
+            ],
+            [
+              "suhu",
+              "besaran skalar"
+            ]
+          ],
+          "tanyaB": [
+            "{a} termasuk…"
+          ],
+          "tanyaA": [
+            "Contoh {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "gaya",
+              "[M][L][T]⁻²"
+            ],
+            [
+              "kecepatan",
+              "[L][T]⁻¹"
+            ],
+            [
+              "percepatan",
+              "[L][T]⁻²"
+            ],
+            [
+              "energi",
+              "[M][L]²[T]⁻²"
+            ],
+            [
+              "massa jenis",
+              "[M][L]⁻³"
+            ],
+            [
+              "luas",
+              "[L]²"
+            ]
+          ],
+          "tanyaB": [
+            "Dimensi {a} adalah…"
+          ],
+          "tanyaA": [
+            "Besaran dengan dimensi {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "besaran dan vektor",
+          "benar": [
+            "Vektor memiliki besar dan arah.",
+            "Skalar hanya memiliki besar.",
+            "Dua vektor 3 N dan 4 N yang saling tegak lurus menghasilkan resultan 5 N.",
+            "Dua vektor searah dijumlahkan secara langsung.",
+            "Resultan dua vektor berlawanan arah adalah selisihnya.",
+            "Satuan SI suhu adalah kelvin."
+          ],
+          "salah": [
+            "Skalar memiliki besar dan arah.",
+            "Massa adalah besaran vektor.",
+            "Resultan 3 N dan 4 N yang tegak lurus adalah 7 N.",
+            "Jarak adalah besaran vektor.",
+            "Kecepatan adalah besaran skalar.",
+            "Satuan SI suhu adalah fahrenheit."
+          ]
+        },
+        {
+          "jenis": "newton"
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "energi"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "energi kinetik",
+              "Ek = ½·m·v²"
+            ],
+            [
+              "energi potensial gravitasi",
+              "Ep = m·g·h"
+            ],
+            [
+              "usaha",
+              "W = F·s"
+            ],
+            [
+              "daya",
+              "P = W / t"
+            ],
+            [
+              "energi mekanik",
+              "Em = Ep + Ek"
+            ],
+            [
+              "momentum",
+              "p = m·v"
+            ]
+          ],
+          "tanyaB": [
+            "Rumus {a} adalah…"
+          ],
+          "tanyaA": [
+            "Rumus {b} digunakan untuk menghitung…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "usaha dan energi",
+          "benar": [
+            "Energi tidak dapat diciptakan atau dimusnahkan.",
+            "Pada benda jatuh bebas tanpa gesekan, energi mekaniknya tetap.",
+            "Benda diam tidak memiliki energi kinetik.",
+            "Semakin tinggi benda, semakin besar energi potensialnya.",
+            "Satuan usaha sama dengan satuan energi, yaitu joule.",
+            "1 watt sama dengan 1 joule per sekon."
+          ],
+          "salah": [
+            "Energi dapat diciptakan dari ketiadaan.",
+            "Benda diam memiliki energi kinetik terbesar.",
+            "Satuan daya adalah joule.",
+            "Energi potensial tidak bergantung pada ketinggian.",
+            "Usaha bernilai nol jika gaya searah perpindahan.",
+            "1 watt sama dengan 1 newton per meter."
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "m = 2 kg, v = 3 m/s → Ek",
+              "9 J"
+            ],
+            [
+              "m = 4 kg, v = 5 m/s → Ek",
+              "50 J"
+            ],
+            [
+              "m = 1 kg, v = 10 m/s → Ek",
+              "50 J"
+            ],
+            [
+              "m = 2 kg, h = 5 m, g = 10 m/s² → Ep",
+              "100 J"
+            ],
+            [
+              "m = 3 kg, h = 10 m, g = 10 m/s² → Ep",
+              "300 J"
+            ],
+            [
+              "F = 20 N, s = 4 m → W",
+              "80 J"
+            ],
+            [
+              "W = 600 J, t = 30 s → P",
+              "20 W"
+            ],
+            [
+              "F = 15 N, s = 10 m → W",
+              "150 J"
+            ]
+          ],
+          "tanyaB": [
+            "Hitung: {a} = …"
+          ]
+        },
+        {
+          "jenis": "ohm"
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "listrik"
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "atom"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "proton",
+              "partikel bermuatan positif di inti atom"
+            ],
+            [
+              "neutron",
+              "partikel tidak bermuatan di inti atom"
+            ],
+            [
+              "elektron",
+              "partikel bermuatan negatif yang mengelilingi inti"
+            ]
+          ],
+          "tanyaB": [
+            "{a} adalah…"
+          ],
+          "tanyaA": [
+            "{b} disebut…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Dalton",
+              "atom digambarkan seperti bola pejal yang tidak dapat dibagi"
+            ],
+            [
+              "Thomson",
+              "model roti kismis: elektron tersebar dalam bola positif"
+            ],
+            [
+              "Rutherford",
+              "atom memiliki inti kecil bermuatan positif"
+            ],
+            [
+              "Bohr",
+              "elektron beredar pada lintasan (kulit) dengan energi tertentu"
+            ]
+          ],
+          "tanyaB": [
+            "Teori atom {a} menyatakan…"
+          ],
+          "tanyaA": [
+            "Teori \"{b}\" dikemukakan oleh…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "¹²₆C",
+              "6 proton, 6 neutron, 6 elektron"
+            ],
+            [
+              "²³₁₁Na",
+              "11 proton, 12 neutron, 11 elektron"
+            ],
+            [
+              "¹⁶₈O",
+              "8 proton, 8 neutron, 8 elektron"
+            ],
+            [
+              "⁴⁰₂₀Ca",
+              "20 proton, 20 neutron, 20 elektron"
+            ],
+            [
+              "³⁵₁₇Cl",
+              "17 proton, 18 neutron, 17 elektron"
+            ],
+            [
+              "²⁷₁₃Al",
+              "13 proton, 14 neutron, 13 elektron"
+            ],
+            [
+              "¹⁴₇N",
+              "7 proton, 7 neutron, 7 elektron"
+            ],
+            [
+              "²⁴₁₂Mg",
+              "12 proton, 12 neutron, 12 elektron"
+            ],
+            [
+              "³⁹₁₉K",
+              "19 proton, 20 neutron, 19 elektron"
+            ],
+            [
+              "⁵⁶₂₆Fe",
+              "26 proton, 30 neutron, 26 elektron"
+            ],
+            [
+              "¹⁹₉F",
+              "9 proton, 10 neutron, 9 elektron"
+            ]
+          ],
+          "tanyaB": [
+            "Atom netral {a} memiliki…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "struktur atom",
+          "benar": [
+            "Konfigurasi elektron Na (nomor atom 11) adalah 2 8 1.",
+            "Atom Mg (nomor atom 12) memiliki 2 elektron valensi.",
+            "Ion Na⁺ terbentuk karena atom Na melepas 1 elektron.",
+            "Ion Cl⁻ terbentuk karena atom Cl menerima 1 elektron.",
+            "Nomor atom menunjukkan jumlah proton.",
+            "Nomor massa = jumlah proton + neutron.",
+            "Isotop memiliki nomor atom sama tetapi nomor massa berbeda.",
+            "Pada atom netral, jumlah elektron sama dengan jumlah proton.",
+            "Elektron valensi adalah elektron pada kulit terluar."
+          ],
+          "salah": [
+            "Konfigurasi elektron Na (nomor atom 11) adalah 2 9.",
+            "Ion Na⁺ terbentuk karena atom Na menerima 1 elektron.",
+            "Atom Mg (nomor atom 12) memiliki 4 elektron valensi.",
+            "Nomor atom menunjukkan jumlah neutron.",
+            "Nomor massa = jumlah elektron saja.",
+            "Isotop memiliki nomor atom berbeda.",
+            "Elektron berada di dalam inti atom.",
+            "Neutron bermuatan negatif."
+          ]
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "ikatan"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "NaCl",
+              "ikatan ion"
+            ],
+            [
+              "KBr",
+              "ikatan ion"
+            ],
+            [
+              "MgO",
+              "ikatan ion"
+            ],
+            [
+              "CaCl₂",
+              "ikatan ion"
+            ],
+            [
+              "H₂O",
+              "ikatan kovalen"
+            ],
+            [
+              "CH₄",
+              "ikatan kovalen"
+            ],
+            [
+              "NH₃",
+              "ikatan kovalen"
+            ],
+            [
+              "CO₂",
+              "ikatan kovalen"
+            ],
+            [
+              "Fe (padat)",
+              "ikatan logam"
+            ],
+            [
+              "Cu (padat)",
+              "ikatan logam"
+            ]
+          ],
+          "tanyaB": [
+            "Senyawa/zat {a} memiliki…"
+          ],
+          "tanyaA": [
+            "Contoh zat dengan {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "ikatan ion",
+              "serah-terima elektron antara logam dan nonlogam"
+            ],
+            [
+              "ikatan kovalen",
+              "pemakaian bersama pasangan elektron antar-nonlogam"
+            ],
+            [
+              "ikatan logam",
+              "lautan elektron yang mengikat ion-ion logam"
+            ],
+            [
+              "ikatan kovalen koordinasi",
+              "pasangan elektron bersama yang berasal dari satu atom saja"
+            ]
+          ],
+          "tanyaB": [
+            "{a} terbentuk melalui…"
+          ],
+          "tanyaA": [
+            "Ikatan yang terbentuk melalui {b} disebut…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "ikatan kimia",
+          "benar": [
+            "Atom cenderung mencapai konfigurasi elektron gas mulia (kaidah oktet).",
+            "Senyawa ion umumnya memiliki titik leleh tinggi.",
+            "Lelehan senyawa ion dapat menghantarkan listrik.",
+            "Gas mulia sukar bereaksi karena konfigurasinya stabil.",
+            "Ikatan rangkap tiga terdapat pada molekul N₂."
+          ],
+          "salah": [
+            "Senyawa ion terbentuk antar-atom gas mulia.",
+            "Ikatan kovalen terbentuk melalui serah-terima elektron.",
+            "Gas mulia sangat mudah bereaksi.",
+            "Molekul H₂ berikatan ion.",
+            "Padatan logam tidak dapat menghantarkan listrik."
+          ]
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "asam-basa"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "HCl",
+              "asam kuat"
+            ],
+            [
+              "H₂SO₄",
+              "asam kuat"
+            ],
+            [
+              "HNO₃",
+              "asam kuat"
+            ],
+            [
+              "CH₃COOH",
+              "asam lemah"
+            ],
+            [
+              "HF",
+              "asam lemah"
+            ],
+            [
+              "NaOH",
+              "basa kuat"
+            ],
+            [
+              "KOH",
+              "basa kuat"
+            ],
+            [
+              "NH₃ (NH₄OH)",
+              "basa lemah"
+            ]
+          ],
+          "tanyaB": [
+            "{a} termasuk…"
+          ],
+          "tanyaA": [
+            "Contoh {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "pH = 1",
+              "asam"
+            ],
+            [
+              "pH = 4",
+              "asam"
+            ],
+            [
+              "pH = 7",
+              "netral"
+            ],
+            [
+              "pH = 9",
+              "basa"
+            ],
+            [
+              "pH = 13",
+              "basa"
+            ],
+            [
+              "[H⁺] = 10⁻³ M",
+              "asam"
+            ],
+            [
+              "[OH⁻] = 10⁻² M (25°C)",
+              "basa"
+            ]
+          ],
+          "tanyaB": [
+            "Larutan dengan {a} bersifat…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "[H⁺] = 10⁻² M",
+              "pH = 2"
+            ],
+            [
+              "[H⁺] = 10⁻⁵ M",
+              "pH = 5"
+            ],
+            [
+              "[H⁺] = 10⁻⁷ M",
+              "pH = 7"
+            ],
+            [
+              "[OH⁻] = 10⁻³ M (25°C)",
+              "pH = 11"
+            ],
+            [
+              "[OH⁻] = 10⁻¹ M (25°C)",
+              "pH = 13"
+            ],
+            [
+              "[H⁺] = 10⁻⁴ M",
+              "pH = 4"
+            ]
+          ],
+          "tanyaB": [
+            "Larutan dengan {a} memiliki…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "asam dan basa",
+          "benar": [
+            "Asam mengubah lakmus biru menjadi merah.",
+            "Basa mengubah lakmus merah menjadi biru.",
+            "Menurut Arrhenius, asam menghasilkan ion H⁺ dalam air.",
+            "Menurut Arrhenius, basa menghasilkan ion OH⁻ dalam air.",
+            "Reaksi asam dan basa menghasilkan garam dan air.",
+            "Larutan netral pada 25°C memiliki pH 7."
+          ],
+          "salah": [
+            "Asam mengubah lakmus merah menjadi biru.",
+            "Basa menghasilkan ion H⁺ dalam air.",
+            "pH lebih dari 7 bersifat asam.",
+            "Reaksi asam dan basa menghasilkan gas oksigen.",
+            "Larutan netral pada 25°C memiliki pH 1.",
+            "NaOH adalah asam kuat."
+          ]
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "sel"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "retikulum endoplasma kasar",
+              "mengangkut protein yang dibuat ribosom"
+            ],
+            [
+              "badan Golgi",
+              "mengemas dan menyekresikan zat"
+            ],
+            [
+              "lisosom",
+              "mencerna zat dan organel rusak dengan enzim"
+            ],
+            [
+              "mitokondria",
+              "respirasi seluler penghasil ATP"
+            ],
+            [
+              "ribosom",
+              "sintesis protein"
+            ],
+            [
+              "nukleus",
+              "menyimpan materi genetik dan mengatur kegiatan sel"
+            ],
+            [
+              "kloroplas",
+              "fotosintesis"
+            ],
+            [
+              "sentriol",
+              "membantu pembelahan sel hewan"
+            ]
+          ],
+          "tanyaB": [
+            "Fungsi {a} adalah…"
+          ],
+          "tanyaA": [
+            "Organel yang berfungsi {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "difusi",
+              "perpindahan zat dari konsentrasi tinggi ke rendah tanpa energi"
+            ],
+            [
+              "osmosis",
+              "perpindahan air melalui membran semipermeabel"
+            ],
+            [
+              "transpor aktif",
+              "perpindahan zat melawan gradien konsentrasi dengan energi ATP"
+            ],
+            [
+              "endositosis",
+              "pemasukan zat besar ke dalam sel dengan membentuk vesikel"
+            ],
+            [
+              "eksositosis",
+              "pengeluaran zat dari sel melalui vesikel"
+            ]
+          ],
+          "tanyaB": [
+            "{a} adalah…"
+          ],
+          "tanyaA": [
+            "Proses {b} disebut…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "sel",
+          "benar": [
+            "Sel prokariotik tidak memiliki membran inti.",
+            "Bakteri termasuk sel prokariotik.",
+            "Sel eukariotik memiliki membran inti.",
+            "Mitokondria memiliki DNA sendiri.",
+            "Membran sel bersifat selektif permeabel.",
+            "Mitosis menghasilkan dua sel anak identik."
+          ],
+          "salah": [
+            "Bakteri memiliki membran inti.",
+            "Sel prokariotik memiliki mitokondria seperti sel hewan.",
+            "Mitosis menghasilkan empat sel anak haploid.",
+            "Membran sel bisa dilewati semua zat dengan bebas.",
+            "Ribosom hanya ada pada sel tumbuhan.",
+            "Lisosom berfungsi untuk fotosintesis."
+          ]
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "genetika"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "gen",
+              "unit pewarisan sifat yang terletak pada kromosom"
+            ],
+            [
+              "alel",
+              "bentuk alternatif dari satu gen"
+            ],
+            [
+              "genotipe",
+              "susunan gen suatu individu"
+            ],
+            [
+              "fenotipe",
+              "sifat yang tampak dari luar"
+            ],
+            [
+              "homozigot",
+              "pasangan alel yang sama (misal AA atau aa)"
+            ],
+            [
+              "heterozigot",
+              "pasangan alel yang berbeda (misal Aa)"
+            ],
+            [
+              "mutasi",
+              "perubahan materi genetik"
+            ]
+          ],
+          "tanyaB": [
+            "{a} adalah…"
+          ],
+          "tanyaA": [
+            "Istilah untuk {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Perbandingan fenotipe keturunan Aa × Aa (dominan penuh)",
+              "3 : 1"
+            ],
+            [
+              "Perbandingan genotipe keturunan Aa × Aa (AA : Aa : aa)",
+              "1 : 2 : 1"
+            ],
+            [
+              "Perbandingan fenotipe keturunan AaBb × AaBb (dominan penuh)",
+              "9 : 3 : 3 : 1"
+            ],
+            [
+              "Perbandingan fenotipe keturunan Aa × aa",
+              "1 : 1"
+            ]
+          ],
+          "tanyaB": [
+            "{a} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "AA × aa",
+              "semua Aa"
+            ],
+            [
+              "AA × AA",
+              "semua AA"
+            ],
+            [
+              "aa × aa",
+              "semua aa"
+            ],
+            [
+              "Aa × aa",
+              "Aa dan aa"
+            ],
+            [
+              "AA × Aa",
+              "AA dan Aa"
+            ]
+          ],
+          "tanyaB": [
+            "Genotipe keturunan dari persilangan {a} adalah…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "genetika",
+          "benar": [
+            "Manusia memiliki 46 kromosom di sel tubuhnya.",
+            "Sel kelamin manusia memiliki 23 kromosom.",
+            "DNA berbentuk heliks ganda.",
+            "Mendel disebut Bapak Genetika.",
+            "Basa adenin berpasangan dengan timin pada DNA.",
+            "Laki-laki memiliki kromosom kelamin XY."
+          ],
+          "salah": [
+            "Manusia memiliki 23 kromosom di sel tubuhnya.",
+            "Adenin berpasangan dengan guanin pada DNA.",
+            "Perempuan memiliki kromosom kelamin XY.",
+            "DNA berbentuk rantai tunggal lurus.",
+            "Darwin disebut Bapak Genetika.",
+            "Sel kelamin manusia memiliki 46 kromosom."
+          ]
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "ekologi"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "produsen",
+              "makhluk hidup yang membuat makanan sendiri (tumbuhan hijau)"
+            ],
+            [
+              "konsumen tingkat I",
+              "pemakan produsen (herbivora)"
+            ],
+            [
+              "konsumen tingkat II",
+              "pemakan konsumen tingkat I"
+            ],
+            [
+              "dekomposer",
+              "pengurai sisa makhluk hidup (bakteri dan jamur)"
+            ],
+            [
+              "habitat",
+              "tempat hidup suatu makhluk hidup"
+            ],
+            [
+              "populasi",
+              "kumpulan individu sejenis di suatu tempat"
+            ],
+            [
+              "komunitas",
+              "kumpulan berbagai populasi di suatu tempat"
+            ],
+            [
+              "ekosistem",
+              "hubungan timbal balik makhluk hidup dengan lingkungannya"
+            ]
+          ],
+          "tanyaB": [
+            "{a} adalah…"
+          ],
+          "tanyaA": [
+            "Istilah untuk {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "lebah dan bunga",
+              "simbiosis mutualisme"
+            ],
+            [
+              "ikan remora dan hiu",
+              "simbiosis komensalisme"
+            ],
+            [
+              "anggrek dan pohon tempatnya menempel",
+              "simbiosis komensalisme"
+            ],
+            [
+              "benalu dan pohon inangnya",
+              "simbiosis parasitisme"
+            ],
+            [
+              "kutu dan kucing",
+              "simbiosis parasitisme"
+            ],
+            [
+              "bakteri Rhizobium dan akar kacang-kacangan",
+              "simbiosis mutualisme"
+            ]
+          ],
+          "tanyaB": [
+            "Hubungan {a} adalah…"
+          ],
+          "tanyaA": [
+            "Contoh {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "ekologi",
+          "benar": [
+            "Energi dalam ekosistem berasal dari Matahari.",
+            "Energi berkurang di setiap tingkat trofik.",
+            "Jaring-jaring makanan terdiri atas beberapa rantai makanan.",
+            "Pengurai mengembalikan zat hara ke tanah.",
+            "Rantai makanan selalu dimulai dari produsen."
+          ],
+          "salah": [
+            "Rantai makanan dimulai dari karnivora.",
+            "Energi bertambah di setiap tingkat trofik.",
+            "Pengurai adalah tumbuhan hijau.",
+            "Populasi adalah kumpulan berbagai jenis makhluk hidup.",
+            "Benalu dan pohon termasuk simbiosis mutualisme."
+          ]
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "tubuh"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "sistem pencernaan",
+              "mencerna makanan dan menyerap sari makanan"
+            ],
+            [
+              "sistem pernapasan",
+              "pertukaran oksigen dan karbon dioksida"
+            ],
+            [
+              "sistem peredaran darah",
+              "mengangkut oksigen, sari makanan, dan zat sisa"
+            ],
+            [
+              "sistem ekskresi",
+              "mengeluarkan zat sisa metabolisme"
+            ],
+            [
+              "sistem saraf",
+              "menerima rangsang dan mengatur respons tubuh"
+            ],
+            [
+              "sistem hormon (endokrin)",
+              "mengatur tubuh melalui hormon di dalam darah"
+            ],
+            [
+              "sistem kekebalan",
+              "melindungi tubuh dari kuman penyakit"
+            ]
+          ],
+          "tanyaB": [
+            "Fungsi {a} adalah…"
+          ],
+          "tanyaA": [
+            "Sistem organ yang berfungsi {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "sel darah merah (eritrosit)",
+              "mengangkut oksigen"
+            ],
+            [
+              "sel darah putih (leukosit)",
+              "melawan kuman penyakit"
+            ],
+            [
+              "keping darah (trombosit)",
+              "membantu pembekuan darah"
+            ],
+            [
+              "plasma darah",
+              "mengangkut sari makanan dan zat sisa"
+            ]
+          ],
+          "tanyaB": [
+            "Fungsi {a} adalah…"
+          ],
+          "tanyaA": [
+            "Komponen darah yang berfungsi {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "insulin",
+              "menurunkan kadar gula darah"
+            ],
+            [
+              "adrenalin",
+              "mempercepat detak jantung saat terkejut atau takut"
+            ],
+            [
+              "tiroksin",
+              "mengatur metabolisme tubuh"
+            ],
+            [
+              "hormon pertumbuhan (GH)",
+              "mengatur pertumbuhan tubuh"
+            ]
+          ],
+          "tanyaB": [
+            "Fungsi hormon {a} adalah…"
+          ],
+          "tanyaA": [
+            "Hormon yang berfungsi {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "kosakata"
+        }
+      ]
+    },
+    {
+      "id": "auto-kilat-matematika",
+      "jenis": "kilat",
+      "judul": "Kuis Kilat Matematika",
+      "ikon": "⚡",
+      "keterangan": "60 detik · combo · rekor",
+      "resep": [
+        {
+          "jenis": "statistik"
+        },
+        {
+          "jenis": "turunan"
+        },
+        {
+          "jenis": "plsv",
+          "maks": 20
+        },
+        {
+          "jenis": "bilangan-bulat",
+          "maks": 50
+        },
+        {
+          "jenis": "akar-kuadrat",
+          "maks": 30
+        }
+      ]
+    },
+    {
+      "id": "auto-kilat-fisika",
+      "jenis": "kilat",
+      "judul": "Kuis Kilat Fisika",
+      "ikon": "⚡",
+      "keterangan": "60 detik · combo · rekor",
+      "resep": [
+        {
+          "jenis": "fakta",
+          "kelompok": "besaran"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "perpindahan",
+              "besaran vektor"
+            ],
+            [
+              "kecepatan",
+              "besaran vektor"
+            ],
+            [
+              "percepatan",
+              "besaran vektor"
+            ],
+            [
+              "gaya",
+              "besaran vektor"
+            ],
+            [
+              "momentum",
+              "besaran vektor"
+            ],
+            [
+              "jarak",
+              "besaran skalar"
+            ],
+            [
+              "kelajuan",
+              "besaran skalar"
+            ],
+            [
+              "massa",
+              "besaran skalar"
+            ],
+            [
+              "waktu",
+              "besaran skalar"
+            ],
+            [
+              "energi",
+              "besaran skalar"
+            ],
+            [
+              "suhu",
+              "besaran skalar"
+            ]
+          ],
+          "tanyaB": [
+            "{a} termasuk…"
+          ],
+          "tanyaA": [
+            "Contoh {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "gaya",
+              "[M][L][T]⁻²"
+            ],
+            [
+              "kecepatan",
+              "[L][T]⁻¹"
+            ],
+            [
+              "percepatan",
+              "[L][T]⁻²"
+            ],
+            [
+              "energi",
+              "[M][L]²[T]⁻²"
+            ],
+            [
+              "massa jenis",
+              "[M][L]⁻³"
+            ],
+            [
+              "luas",
+              "[L]²"
+            ]
+          ],
+          "tanyaB": [
+            "Dimensi {a} adalah…"
+          ],
+          "tanyaA": [
+            "Besaran dengan dimensi {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "besaran dan vektor",
+          "benar": [
+            "Vektor memiliki besar dan arah.",
+            "Skalar hanya memiliki besar.",
+            "Dua vektor 3 N dan 4 N yang saling tegak lurus menghasilkan resultan 5 N.",
+            "Dua vektor searah dijumlahkan secara langsung.",
+            "Resultan dua vektor berlawanan arah adalah selisihnya.",
+            "Satuan SI suhu adalah kelvin."
+          ],
+          "salah": [
+            "Skalar memiliki besar dan arah.",
+            "Massa adalah besaran vektor.",
+            "Resultan 3 N dan 4 N yang tegak lurus adalah 7 N.",
+            "Jarak adalah besaran vektor.",
+            "Kecepatan adalah besaran skalar.",
+            "Satuan SI suhu adalah fahrenheit."
+          ]
+        },
+        {
+          "jenis": "newton"
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "energi"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "energi kinetik",
+              "Ek = ½·m·v²"
+            ],
+            [
+              "energi potensial gravitasi",
+              "Ep = m·g·h"
+            ],
+            [
+              "usaha",
+              "W = F·s"
+            ],
+            [
+              "daya",
+              "P = W / t"
+            ],
+            [
+              "energi mekanik",
+              "Em = Ep + Ek"
+            ],
+            [
+              "momentum",
+              "p = m·v"
+            ]
+          ],
+          "tanyaB": [
+            "Rumus {a} adalah…"
+          ],
+          "tanyaA": [
+            "Rumus {b} digunakan untuk menghitung…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "usaha dan energi",
+          "benar": [
+            "Energi tidak dapat diciptakan atau dimusnahkan.",
+            "Pada benda jatuh bebas tanpa gesekan, energi mekaniknya tetap.",
+            "Benda diam tidak memiliki energi kinetik.",
+            "Semakin tinggi benda, semakin besar energi potensialnya.",
+            "Satuan usaha sama dengan satuan energi, yaitu joule.",
+            "1 watt sama dengan 1 joule per sekon."
+          ],
+          "salah": [
+            "Energi dapat diciptakan dari ketiadaan.",
+            "Benda diam memiliki energi kinetik terbesar.",
+            "Satuan daya adalah joule.",
+            "Energi potensial tidak bergantung pada ketinggian.",
+            "Usaha bernilai nol jika gaya searah perpindahan.",
+            "1 watt sama dengan 1 newton per meter."
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "m = 2 kg, v = 3 m/s → Ek",
+              "9 J"
+            ],
+            [
+              "m = 4 kg, v = 5 m/s → Ek",
+              "50 J"
+            ],
+            [
+              "m = 1 kg, v = 10 m/s → Ek",
+              "50 J"
+            ],
+            [
+              "m = 2 kg, h = 5 m, g = 10 m/s² → Ep",
+              "100 J"
+            ],
+            [
+              "m = 3 kg, h = 10 m, g = 10 m/s² → Ep",
+              "300 J"
+            ],
+            [
+              "F = 20 N, s = 4 m → W",
+              "80 J"
+            ],
+            [
+              "W = 600 J, t = 30 s → P",
+              "20 W"
+            ],
+            [
+              "F = 15 N, s = 10 m → W",
+              "150 J"
+            ]
+          ],
+          "tanyaB": [
+            "Hitung: {a} = …"
+          ]
+        },
+        {
+          "jenis": "ohm"
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "listrik"
+        }
+      ]
+    },
+    {
+      "id": "auto-kilat-kimia",
+      "jenis": "kilat",
+      "judul": "Kuis Kilat Kimia",
+      "ikon": "⚡",
+      "keterangan": "60 detik · combo · rekor",
+      "resep": [
+        {
+          "jenis": "fakta",
+          "kelompok": "atom"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "proton",
+              "partikel bermuatan positif di inti atom"
+            ],
+            [
+              "neutron",
+              "partikel tidak bermuatan di inti atom"
+            ],
+            [
+              "elektron",
+              "partikel bermuatan negatif yang mengelilingi inti"
+            ]
+          ],
+          "tanyaB": [
+            "{a} adalah…"
+          ],
+          "tanyaA": [
+            "{b} disebut…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Dalton",
+              "atom digambarkan seperti bola pejal yang tidak dapat dibagi"
+            ],
+            [
+              "Thomson",
+              "model roti kismis: elektron tersebar dalam bola positif"
+            ],
+            [
+              "Rutherford",
+              "atom memiliki inti kecil bermuatan positif"
+            ],
+            [
+              "Bohr",
+              "elektron beredar pada lintasan (kulit) dengan energi tertentu"
+            ]
+          ],
+          "tanyaB": [
+            "Teori atom {a} menyatakan…"
+          ],
+          "tanyaA": [
+            "Teori \"{b}\" dikemukakan oleh…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "¹²₆C",
+              "6 proton, 6 neutron, 6 elektron"
+            ],
+            [
+              "²³₁₁Na",
+              "11 proton, 12 neutron, 11 elektron"
+            ],
+            [
+              "¹⁶₈O",
+              "8 proton, 8 neutron, 8 elektron"
+            ],
+            [
+              "⁴⁰₂₀Ca",
+              "20 proton, 20 neutron, 20 elektron"
+            ],
+            [
+              "³⁵₁₇Cl",
+              "17 proton, 18 neutron, 17 elektron"
+            ],
+            [
+              "²⁷₁₃Al",
+              "13 proton, 14 neutron, 13 elektron"
+            ],
+            [
+              "¹⁴₇N",
+              "7 proton, 7 neutron, 7 elektron"
+            ],
+            [
+              "²⁴₁₂Mg",
+              "12 proton, 12 neutron, 12 elektron"
+            ],
+            [
+              "³⁹₁₉K",
+              "19 proton, 20 neutron, 19 elektron"
+            ],
+            [
+              "⁵⁶₂₆Fe",
+              "26 proton, 30 neutron, 26 elektron"
+            ],
+            [
+              "¹⁹₉F",
+              "9 proton, 10 neutron, 9 elektron"
+            ]
+          ],
+          "tanyaB": [
+            "Atom netral {a} memiliki…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "struktur atom",
+          "benar": [
+            "Konfigurasi elektron Na (nomor atom 11) adalah 2 8 1.",
+            "Atom Mg (nomor atom 12) memiliki 2 elektron valensi.",
+            "Ion Na⁺ terbentuk karena atom Na melepas 1 elektron.",
+            "Ion Cl⁻ terbentuk karena atom Cl menerima 1 elektron.",
+            "Nomor atom menunjukkan jumlah proton.",
+            "Nomor massa = jumlah proton + neutron.",
+            "Isotop memiliki nomor atom sama tetapi nomor massa berbeda.",
+            "Pada atom netral, jumlah elektron sama dengan jumlah proton.",
+            "Elektron valensi adalah elektron pada kulit terluar."
+          ],
+          "salah": [
+            "Konfigurasi elektron Na (nomor atom 11) adalah 2 9.",
+            "Ion Na⁺ terbentuk karena atom Na menerima 1 elektron.",
+            "Atom Mg (nomor atom 12) memiliki 4 elektron valensi.",
+            "Nomor atom menunjukkan jumlah neutron.",
+            "Nomor massa = jumlah elektron saja.",
+            "Isotop memiliki nomor atom berbeda.",
+            "Elektron berada di dalam inti atom.",
+            "Neutron bermuatan negatif."
+          ]
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "ikatan"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "NaCl",
+              "ikatan ion"
+            ],
+            [
+              "KBr",
+              "ikatan ion"
+            ],
+            [
+              "MgO",
+              "ikatan ion"
+            ],
+            [
+              "CaCl₂",
+              "ikatan ion"
+            ],
+            [
+              "H₂O",
+              "ikatan kovalen"
+            ],
+            [
+              "CH₄",
+              "ikatan kovalen"
+            ],
+            [
+              "NH₃",
+              "ikatan kovalen"
+            ],
+            [
+              "CO₂",
+              "ikatan kovalen"
+            ],
+            [
+              "Fe (padat)",
+              "ikatan logam"
+            ],
+            [
+              "Cu (padat)",
+              "ikatan logam"
+            ]
+          ],
+          "tanyaB": [
+            "Senyawa/zat {a} memiliki…"
+          ],
+          "tanyaA": [
+            "Contoh zat dengan {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "ikatan ion",
+              "serah-terima elektron antara logam dan nonlogam"
+            ],
+            [
+              "ikatan kovalen",
+              "pemakaian bersama pasangan elektron antar-nonlogam"
+            ],
+            [
+              "ikatan logam",
+              "lautan elektron yang mengikat ion-ion logam"
+            ],
+            [
+              "ikatan kovalen koordinasi",
+              "pasangan elektron bersama yang berasal dari satu atom saja"
+            ]
+          ],
+          "tanyaB": [
+            "{a} terbentuk melalui…"
+          ],
+          "tanyaA": [
+            "Ikatan yang terbentuk melalui {b} disebut…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "ikatan kimia",
+          "benar": [
+            "Atom cenderung mencapai konfigurasi elektron gas mulia (kaidah oktet).",
+            "Senyawa ion umumnya memiliki titik leleh tinggi.",
+            "Lelehan senyawa ion dapat menghantarkan listrik.",
+            "Gas mulia sukar bereaksi karena konfigurasinya stabil.",
+            "Ikatan rangkap tiga terdapat pada molekul N₂."
+          ],
+          "salah": [
+            "Senyawa ion terbentuk antar-atom gas mulia.",
+            "Ikatan kovalen terbentuk melalui serah-terima elektron.",
+            "Gas mulia sangat mudah bereaksi.",
+            "Molekul H₂ berikatan ion.",
+            "Padatan logam tidak dapat menghantarkan listrik."
+          ]
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "asam-basa"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "HCl",
+              "asam kuat"
+            ],
+            [
+              "H₂SO₄",
+              "asam kuat"
+            ],
+            [
+              "HNO₃",
+              "asam kuat"
+            ],
+            [
+              "CH₃COOH",
+              "asam lemah"
+            ],
+            [
+              "HF",
+              "asam lemah"
+            ],
+            [
+              "NaOH",
+              "basa kuat"
+            ],
+            [
+              "KOH",
+              "basa kuat"
+            ],
+            [
+              "NH₃ (NH₄OH)",
+              "basa lemah"
+            ]
+          ],
+          "tanyaB": [
+            "{a} termasuk…"
+          ],
+          "tanyaA": [
+            "Contoh {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "pH = 1",
+              "asam"
+            ],
+            [
+              "pH = 4",
+              "asam"
+            ],
+            [
+              "pH = 7",
+              "netral"
+            ],
+            [
+              "pH = 9",
+              "basa"
+            ],
+            [
+              "pH = 13",
+              "basa"
+            ],
+            [
+              "[H⁺] = 10⁻³ M",
+              "asam"
+            ],
+            [
+              "[OH⁻] = 10⁻² M (25°C)",
+              "basa"
+            ]
+          ],
+          "tanyaB": [
+            "Larutan dengan {a} bersifat…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "[H⁺] = 10⁻² M",
+              "pH = 2"
+            ],
+            [
+              "[H⁺] = 10⁻⁵ M",
+              "pH = 5"
+            ],
+            [
+              "[H⁺] = 10⁻⁷ M",
+              "pH = 7"
+            ],
+            [
+              "[OH⁻] = 10⁻³ M (25°C)",
+              "pH = 11"
+            ],
+            [
+              "[OH⁻] = 10⁻¹ M (25°C)",
+              "pH = 13"
+            ],
+            [
+              "[H⁺] = 10⁻⁴ M",
+              "pH = 4"
+            ]
+          ],
+          "tanyaB": [
+            "Larutan dengan {a} memiliki…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "asam dan basa",
+          "benar": [
+            "Asam mengubah lakmus biru menjadi merah.",
+            "Basa mengubah lakmus merah menjadi biru.",
+            "Menurut Arrhenius, asam menghasilkan ion H⁺ dalam air.",
+            "Menurut Arrhenius, basa menghasilkan ion OH⁻ dalam air.",
+            "Reaksi asam dan basa menghasilkan garam dan air.",
+            "Larutan netral pada 25°C memiliki pH 7."
+          ],
+          "salah": [
+            "Asam mengubah lakmus merah menjadi biru.",
+            "Basa menghasilkan ion H⁺ dalam air.",
+            "pH lebih dari 7 bersifat asam.",
+            "Reaksi asam dan basa menghasilkan gas oksigen.",
+            "Larutan netral pada 25°C memiliki pH 1.",
+            "NaOH adalah asam kuat."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "auto-kilat-biologi",
+      "jenis": "kilat",
+      "judul": "Kuis Kilat Biologi",
+      "ikon": "⚡",
+      "keterangan": "60 detik · combo · rekor",
+      "resep": [
+        {
+          "jenis": "fakta",
+          "kelompok": "sel"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "retikulum endoplasma kasar",
+              "mengangkut protein yang dibuat ribosom"
+            ],
+            [
+              "badan Golgi",
+              "mengemas dan menyekresikan zat"
+            ],
+            [
+              "lisosom",
+              "mencerna zat dan organel rusak dengan enzim"
+            ],
+            [
+              "mitokondria",
+              "respirasi seluler penghasil ATP"
+            ],
+            [
+              "ribosom",
+              "sintesis protein"
+            ],
+            [
+              "nukleus",
+              "menyimpan materi genetik dan mengatur kegiatan sel"
+            ],
+            [
+              "kloroplas",
+              "fotosintesis"
+            ],
+            [
+              "sentriol",
+              "membantu pembelahan sel hewan"
+            ]
+          ],
+          "tanyaB": [
+            "Fungsi {a} adalah…"
+          ],
+          "tanyaA": [
+            "Organel yang berfungsi {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "difusi",
+              "perpindahan zat dari konsentrasi tinggi ke rendah tanpa energi"
+            ],
+            [
+              "osmosis",
+              "perpindahan air melalui membran semipermeabel"
+            ],
+            [
+              "transpor aktif",
+              "perpindahan zat melawan gradien konsentrasi dengan energi ATP"
+            ],
+            [
+              "endositosis",
+              "pemasukan zat besar ke dalam sel dengan membentuk vesikel"
+            ],
+            [
+              "eksositosis",
+              "pengeluaran zat dari sel melalui vesikel"
+            ]
+          ],
+          "tanyaB": [
+            "{a} adalah…"
+          ],
+          "tanyaA": [
+            "Proses {b} disebut…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "sel",
+          "benar": [
+            "Sel prokariotik tidak memiliki membran inti.",
+            "Bakteri termasuk sel prokariotik.",
+            "Sel eukariotik memiliki membran inti.",
+            "Mitokondria memiliki DNA sendiri.",
+            "Membran sel bersifat selektif permeabel.",
+            "Mitosis menghasilkan dua sel anak identik."
+          ],
+          "salah": [
+            "Bakteri memiliki membran inti.",
+            "Sel prokariotik memiliki mitokondria seperti sel hewan.",
+            "Mitosis menghasilkan empat sel anak haploid.",
+            "Membran sel bisa dilewati semua zat dengan bebas.",
+            "Ribosom hanya ada pada sel tumbuhan.",
+            "Lisosom berfungsi untuk fotosintesis."
+          ]
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "genetika"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "gen",
+              "unit pewarisan sifat yang terletak pada kromosom"
+            ],
+            [
+              "alel",
+              "bentuk alternatif dari satu gen"
+            ],
+            [
+              "genotipe",
+              "susunan gen suatu individu"
+            ],
+            [
+              "fenotipe",
+              "sifat yang tampak dari luar"
+            ],
+            [
+              "homozigot",
+              "pasangan alel yang sama (misal AA atau aa)"
+            ],
+            [
+              "heterozigot",
+              "pasangan alel yang berbeda (misal Aa)"
+            ],
+            [
+              "mutasi",
+              "perubahan materi genetik"
+            ]
+          ],
+          "tanyaB": [
+            "{a} adalah…"
+          ],
+          "tanyaA": [
+            "Istilah untuk {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Perbandingan fenotipe keturunan Aa × Aa (dominan penuh)",
+              "3 : 1"
+            ],
+            [
+              "Perbandingan genotipe keturunan Aa × Aa (AA : Aa : aa)",
+              "1 : 2 : 1"
+            ],
+            [
+              "Perbandingan fenotipe keturunan AaBb × AaBb (dominan penuh)",
+              "9 : 3 : 3 : 1"
+            ],
+            [
+              "Perbandingan fenotipe keturunan Aa × aa",
+              "1 : 1"
+            ]
+          ],
+          "tanyaB": [
+            "{a} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "AA × aa",
+              "semua Aa"
+            ],
+            [
+              "AA × AA",
+              "semua AA"
+            ],
+            [
+              "aa × aa",
+              "semua aa"
+            ],
+            [
+              "Aa × aa",
+              "Aa dan aa"
+            ],
+            [
+              "AA × Aa",
+              "AA dan Aa"
+            ]
+          ],
+          "tanyaB": [
+            "Genotipe keturunan dari persilangan {a} adalah…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "genetika",
+          "benar": [
+            "Manusia memiliki 46 kromosom di sel tubuhnya.",
+            "Sel kelamin manusia memiliki 23 kromosom.",
+            "DNA berbentuk heliks ganda.",
+            "Mendel disebut Bapak Genetika.",
+            "Basa adenin berpasangan dengan timin pada DNA.",
+            "Laki-laki memiliki kromosom kelamin XY."
+          ],
+          "salah": [
+            "Manusia memiliki 23 kromosom di sel tubuhnya.",
+            "Adenin berpasangan dengan guanin pada DNA.",
+            "Perempuan memiliki kromosom kelamin XY.",
+            "DNA berbentuk rantai tunggal lurus.",
+            "Darwin disebut Bapak Genetika.",
+            "Sel kelamin manusia memiliki 46 kromosom."
+          ]
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "ekologi"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "produsen",
+              "makhluk hidup yang membuat makanan sendiri (tumbuhan hijau)"
+            ],
+            [
+              "konsumen tingkat I",
+              "pemakan produsen (herbivora)"
+            ],
+            [
+              "konsumen tingkat II",
+              "pemakan konsumen tingkat I"
+            ],
+            [
+              "dekomposer",
+              "pengurai sisa makhluk hidup (bakteri dan jamur)"
+            ],
+            [
+              "habitat",
+              "tempat hidup suatu makhluk hidup"
+            ],
+            [
+              "populasi",
+              "kumpulan individu sejenis di suatu tempat"
+            ],
+            [
+              "komunitas",
+              "kumpulan berbagai populasi di suatu tempat"
+            ],
+            [
+              "ekosistem",
+              "hubungan timbal balik makhluk hidup dengan lingkungannya"
+            ]
+          ],
+          "tanyaB": [
+            "{a} adalah…"
+          ],
+          "tanyaA": [
+            "Istilah untuk {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "lebah dan bunga",
+              "simbiosis mutualisme"
+            ],
+            [
+              "ikan remora dan hiu",
+              "simbiosis komensalisme"
+            ],
+            [
+              "anggrek dan pohon tempatnya menempel",
+              "simbiosis komensalisme"
+            ],
+            [
+              "benalu dan pohon inangnya",
+              "simbiosis parasitisme"
+            ],
+            [
+              "kutu dan kucing",
+              "simbiosis parasitisme"
+            ],
+            [
+              "bakteri Rhizobium dan akar kacang-kacangan",
+              "simbiosis mutualisme"
+            ]
+          ],
+          "tanyaB": [
+            "Hubungan {a} adalah…"
+          ],
+          "tanyaA": [
+            "Contoh {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "ekologi",
+          "benar": [
+            "Energi dalam ekosistem berasal dari Matahari.",
+            "Energi berkurang di setiap tingkat trofik.",
+            "Jaring-jaring makanan terdiri atas beberapa rantai makanan.",
+            "Pengurai mengembalikan zat hara ke tanah.",
+            "Rantai makanan selalu dimulai dari produsen."
+          ],
+          "salah": [
+            "Rantai makanan dimulai dari karnivora.",
+            "Energi bertambah di setiap tingkat trofik.",
+            "Pengurai adalah tumbuhan hijau.",
+            "Populasi adalah kumpulan berbagai jenis makhluk hidup.",
+            "Benalu dan pohon termasuk simbiosis mutualisme."
+          ]
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "tubuh"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "sistem pencernaan",
+              "mencerna makanan dan menyerap sari makanan"
+            ],
+            [
+              "sistem pernapasan",
+              "pertukaran oksigen dan karbon dioksida"
+            ],
+            [
+              "sistem peredaran darah",
+              "mengangkut oksigen, sari makanan, dan zat sisa"
+            ],
+            [
+              "sistem ekskresi",
+              "mengeluarkan zat sisa metabolisme"
+            ],
+            [
+              "sistem saraf",
+              "menerima rangsang dan mengatur respons tubuh"
+            ],
+            [
+              "sistem hormon (endokrin)",
+              "mengatur tubuh melalui hormon di dalam darah"
+            ],
+            [
+              "sistem kekebalan",
+              "melindungi tubuh dari kuman penyakit"
+            ]
+          ],
+          "tanyaB": [
+            "Fungsi {a} adalah…"
+          ],
+          "tanyaA": [
+            "Sistem organ yang berfungsi {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "sel darah merah (eritrosit)",
+              "mengangkut oksigen"
+            ],
+            [
+              "sel darah putih (leukosit)",
+              "melawan kuman penyakit"
+            ],
+            [
+              "keping darah (trombosit)",
+              "membantu pembekuan darah"
+            ],
+            [
+              "plasma darah",
+              "mengangkut sari makanan dan zat sisa"
+            ]
+          ],
+          "tanyaB": [
+            "Fungsi {a} adalah…"
+          ],
+          "tanyaA": [
+            "Komponen darah yang berfungsi {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "insulin",
+              "menurunkan kadar gula darah"
+            ],
+            [
+              "adrenalin",
+              "mempercepat detak jantung saat terkejut atau takut"
+            ],
+            [
+              "tiroksin",
+              "mengatur metabolisme tubuh"
+            ],
+            [
+              "hormon pertumbuhan (GH)",
+              "mengatur pertumbuhan tubuh"
+            ]
+          ],
+          "tanyaB": [
+            "Fungsi hormon {a} adalah…"
+          ],
+          "tanyaA": [
+            "Hormon yang berfungsi {b} adalah…"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "auto-kilat-bahasa-inggris",
+      "jenis": "kilat",
+      "judul": "Kuis Kilat Bahasa Inggris",
+      "ikon": "⚡",
+      "keterangan": "60 detik · combo · rekor",
+      "resep": [
+        {
+          "jenis": "kosakata"
+        }
+      ]
+    }
+  ]
+}

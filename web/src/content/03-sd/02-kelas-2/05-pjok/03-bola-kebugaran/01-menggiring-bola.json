@@ -1,0 +1,109 @@
+{
+  "judul": "Menggiring dan Menendang Bola",
+  "ikon": "⚽",
+  "menit": 5,
+  "ringkasan": "Menggiring bola dengan kaki bagian dalam, lalu menendang ke sasaran.",
+  "tujuan": [
+    "Menggiring bola dengan kaki bagian dalam",
+    "Menendang bola ke sasaran"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Cara menggiring bola",
+      "butir": [
+        "Sentuh bola pelan-pelan dengan kaki bagian dalam",
+        "Jaga bola tetap dekat dengan kaki",
+        "Pandangan sesekali ke depan"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "Bermain sportif: tidak mendorong atau menjegal teman."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Saat menggiring, bola sebaiknya…",
+      "pilihan": [
+        "tetap dekat dengan kaki",
+        "ditendang sejauh-jauhnya",
+        "dipegang dengan tangan",
+        "didiamkan"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Menggiring bola dengan kaki bagian dalam, lalu menendang ke sasaran."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "menggiring bola",
+          "mendorong bola pelan-pelan dengan kaki sambil berjalan"
+        ],
+        [
+          "menendang bola",
+          "mengayunkan kaki mengenai bola dengan kuat"
+        ],
+        [
+          "menghentikan bola",
+          "menahan bola dengan telapak kaki"
+        ],
+        [
+          "mengoper bola",
+          "menendang bola pelan ke arah teman"
+        ],
+        [
+          "memantulkan bola",
+          "mendorong bola ke lantai dengan telapak tangan"
+        ]
+      ],
+      "tanyaB": [
+        "Cara {a} adalah…"
+      ],
+      "tanyaA": [
+        "\"{b}\" disebut…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "bermain bola",
+      "benar": [
+        "Mengoper bola kepada teman.",
+        "Bermain sesuai aturan.",
+        "Meminta maaf jika tidak sengaja menabrak teman.",
+        "Menghargai keputusan wasit.",
+        "Bergantian menjadi penjaga gawang."
+      ],
+      "salah": [
+        "Menjegal teman dengan sengaja.",
+        "Marah saat timnya kalah.",
+        "Memegang bola dengan tangan saat sepak bola (bukan kiper).",
+        "Mendorong teman dari belakang.",
+        "Mengejek teman yang salah menendang."
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "aturan sepak bola sederhana",
+      "benar": [
+        "Hanya penjaga gawang yang boleh memegang bola di daerahnya.",
+        "Gol terjadi jika bola masuk gawang lawan.",
+        "Wasit memimpin jalannya pertandingan.",
+        "Pemain tidak boleh menjegal lawan.",
+        "Bola dioper dengan kaki."
+      ],
+      "salah": [
+        "Semua pemain boleh memegang bola dengan tangan.",
+        "Gol terjadi jika bola keluar lapangan.",
+        "Menjegal lawan diperbolehkan.",
+        "Pertandingan tidak memerlukan wasit.",
+        "Bola harus selalu dibawa dengan tangan."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

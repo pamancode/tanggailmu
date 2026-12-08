@@ -1,0 +1,107 @@
+{
+  "judul": "Rumah & Perabot",
+  "ikon": "🏠",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨la maison⁩, ⁨la chambre⁩, ⁨la porte⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"rumah & perabot\" dalam bahasa Prancis",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Prancis"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🏠 Rumah & Perabot",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": ang/ong/eng = bunyi sengau lewat hidung (g hampir tidak terdengar). zh = seperti \"s\" pada kata Inggris \"measure\". ü = bibir dibulatkan sambil bilang \"i\"; ö = bibir bulat sambil bilang \"e\". r diucapkan di tenggorokan, seperti berkumur pelan. é seperti \"enak\", e seperti \"emas\". Huruf terakhir kata Prancis sering tidak dibaca."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la maison",
+      "baca": "la mézong",
+      "arti": "rumah",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la chambre",
+      "baca": "la syangbr",
+      "arti": "kamar",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la porte",
+      "baca": "la port",
+      "arti": "pintu",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la fenêtre",
+      "baca": "la fenétr",
+      "arti": "jendela",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la table",
+      "baca": "la tabl",
+      "arti": "meja",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la chaise",
+      "baca": "la syéz",
+      "arti": "kursi",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le lit",
+      "baca": "le li",
+      "arti": "tempat tidur",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la cuisine",
+      "baca": "la kwizin",
+      "arti": "dapur",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la salle de bain",
+      "baca": "la sal de beng",
+      "arti": "kamar mandi",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la lampe",
+      "baca": "la langp",
+      "arti": "lampu",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Kata benda punya jenis: le (maskulin), la (feminin)."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "rumah",
+      "nama": "Prancis",
+      "lang": "fr-FR"
+    }
+  ],
+  "jumlahSoal": 8
+}

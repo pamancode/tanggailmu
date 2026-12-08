@@ -1,0 +1,103 @@
+{
+  "judul": "Kota & Transportasi",
+  "ikon": "🚌",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨バス⁩, ⁨電車⁩, ⁨車⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"kota & transportasi\" dalam bahasa Jepang",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jepang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🚌 Kota & Transportasi",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "バス",
+      "baca": "basu",
+      "arti": "bus",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "電車",
+      "baca": "densha",
+      "arti": "kereta",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "車",
+      "baca": "kuruma",
+      "arti": "mobil",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "自転車",
+      "baca": "jitensha",
+      "arti": "sepeda",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "病院",
+      "baca": "byōin",
+      "arti": "rumah sakit",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "銀行",
+      "baca": "ginkō",
+      "arti": "bank",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "レストラン",
+      "baca": "resutoran",
+      "arti": "restoran",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "公園",
+      "baca": "kōen",
+      "arti": "taman",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "道",
+      "baca": "michi",
+      "arti": "jalan raya",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "橋",
+      "baca": "hashi",
+      "arti": "jembatan",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Partikel (wa, ga, o, ni) adalah kunci tata bahasa Jepang."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a2",
+      "tema": "kota",
+      "nama": "Jepang",
+      "lang": "ja-JP"
+    }
+  ],
+  "jumlahSoal": 8
+}

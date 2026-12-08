@@ -1,0 +1,152 @@
+{
+  "judul": "Numbers 1–20",
+  "ikon": "🔢",
+  "menit": 8,
+  "ringkasan": "Angka satu sampai dua puluh dalam bahasa Inggris.",
+  "tujuan": [
+    "Menyebutkan angka 1–20 dalam bahasa Inggris"
+  ],
+  "langkah": [
+    {
+      "jenis": "frasa",
+      "asing": "one, two, three, four, five",
+      "baca": "wan, tuu, thrii, for, faiv",
+      "arti": "1, 2, 3, 4, 5",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "six, seven, eight, nine, ten",
+      "baca": "siks, SÉ-ven, éit, nain, tén",
+      "arti": "6, 7, 8, 9, 10",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "eleven, twelve, thirteen, fourteen, fifteen",
+      "baca": "i-LÉ-ven, twélv, ther-TIIN, for-TIIN, fif-TIIN",
+      "arti": "11, 12, 13, 14, 15",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "sixteen, seventeen, eighteen, nineteen, twenty",
+      "baca": "siks-TIIN, sé-ven-TIIN, éi-TIIN, nain-TIIN, TWÉN-ti",
+      "arti": "16, 17, 18, 19, 20",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Angka 13–19 berakhiran \"-teen\"."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Twelve\" adalah angka…",
+      "pilihan": [
+        "12",
+        "20",
+        "2",
+        "11"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Angka satu sampai dua puluh dalam bahasa Inggris."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "one",
+          "1"
+        ],
+        [
+          "two",
+          "2"
+        ],
+        [
+          "three",
+          "3"
+        ],
+        [
+          "four",
+          "4"
+        ],
+        [
+          "five",
+          "5"
+        ],
+        [
+          "six",
+          "6"
+        ],
+        [
+          "seven",
+          "7"
+        ],
+        [
+          "eight",
+          "8"
+        ],
+        [
+          "nine",
+          "9"
+        ],
+        [
+          "ten",
+          "10"
+        ],
+        [
+          "eleven",
+          "11"
+        ],
+        [
+          "twelve",
+          "12"
+        ],
+        [
+          "thirteen",
+          "13"
+        ],
+        [
+          "fourteen",
+          "14"
+        ],
+        [
+          "fifteen",
+          "15"
+        ],
+        [
+          "sixteen",
+          "16"
+        ],
+        [
+          "seventeen",
+          "17"
+        ],
+        [
+          "eighteen",
+          "18"
+        ],
+        [
+          "nineteen",
+          "19"
+        ],
+        [
+          "twenty",
+          "20"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" adalah angka…"
+      ],
+      "tanyaA": [
+        "Angka {b} dalam bahasa Inggris adalah…"
+      ],
+      "tanpaSuara": true
+    }
+  ],
+  "jumlahSoal": 6
+}

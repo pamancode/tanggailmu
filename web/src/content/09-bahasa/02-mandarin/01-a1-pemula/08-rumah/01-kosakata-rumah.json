@@ -1,0 +1,103 @@
+{
+  "judul": "Rumah & Perabot",
+  "ikon": "🏠",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨房子⁩, ⁨房间⁩, ⁨门⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"rumah & perabot\" dalam bahasa Mandarin",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Mandarin"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🏠 Rumah & Perabot",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "房子",
+      "baca": "fángzi",
+      "arti": "rumah",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "房间",
+      "baca": "fángjiān",
+      "arti": "kamar",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "门",
+      "baca": "mén",
+      "arti": "pintu",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "窗户",
+      "baca": "chuānghu",
+      "arti": "jendela",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "桌子",
+      "baca": "zhuōzi",
+      "arti": "meja",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "椅子",
+      "baca": "yǐzi",
+      "arti": "kursi",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "床",
+      "baca": "chuáng",
+      "arti": "tempat tidur",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "厨房",
+      "baca": "chúfáng",
+      "arti": "dapur",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "浴室",
+      "baca": "yùshì",
+      "arti": "kamar mandi",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "灯",
+      "baca": "dēng",
+      "arti": "lampu",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Hafalkan pinyin dan nadanya bersama hanzi-nya."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "rumah",
+      "nama": "Mandarin",
+      "lang": "zh-CN"
+    }
+  ],
+  "jumlahSoal": 8
+}

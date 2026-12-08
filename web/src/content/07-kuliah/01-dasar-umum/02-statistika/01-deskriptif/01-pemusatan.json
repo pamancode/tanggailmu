@@ -1,0 +1,22 @@
+{
+  "menit": 7,
+  "latihan": [],
+  "jumlahSoal": 8,
+  "judul": "Ukuran Pemusatan & Penyebaran",
+  "ikon": "📊",
+  "ringkasan": "Mean, median, modus, jangkauan.",
+  "langkah": [
+    {
+      "jenis": "tips",
+      "isi": "Median lebih tahan terhadap pencilan (outlier) dibanding rata-rata."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "statistik"
+    }
+  ],
+  "tujuan": [
+    "Menghitung ukuran pemusatan dan penyebaran data"
+  ]
+}

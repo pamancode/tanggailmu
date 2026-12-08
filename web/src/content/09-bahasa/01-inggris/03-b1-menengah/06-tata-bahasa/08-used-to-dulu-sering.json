@@ -1,0 +1,55 @@
+{
+  "judul": "Used to (dulu sering)",
+  "ikon": "🧩",
+  "menit": 8,
+  "ringkasan": "used to + kata kerja dasar untuk kebiasaan/keadaan di masa lalu yang sekarang…",
+  "tujuan": [
+    "Memahami: Used to (dulu sering)",
+    "Menjawab 2 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "used to + kata kerja dasar untuk kebiasaan/keadaan di masa lalu yang sekarang tidak lagi."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "I used to play football every day.\nThere used to be a cinema here."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "When I was a child, I ___ climb trees.",
+      "pilihan": [
+        "used to",
+        "use to",
+        "was used",
+        "am used to"
+      ],
+      "jawaban": 0,
+      "penjelasan": "used to + kata kerja dasar untuk kebiasaan/keadaan di masa lalu yang sekarang tidak lagi.",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Kalimat tanya yang benar adalah…",
+      "pilihan": [
+        "Did you use to live here?",
+        "Did you used to live here?",
+        "Used you to live here?",
+        "Do you used to live here?"
+      ],
+      "jawaban": 0,
+      "penjelasan": "used to + kata kerja dasar untuk kebiasaan/keadaan di masa lalu yang sekarang tidak lagi.",
+      "tanpaSuara": true
+    }
+  ]
+}

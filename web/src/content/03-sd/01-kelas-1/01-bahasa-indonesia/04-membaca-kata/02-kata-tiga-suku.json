@@ -1,0 +1,88 @@
+{
+  "judul": "Kata Tiga Suku Kata",
+  "ikon": "3️⃣",
+  "menit": 8,
+  "ringkasan": "Membaca kata yang lebih panjang, seperti se-pa-tu.",
+  "tujuan": [
+    "Membaca kata tiga suku kata",
+    "Menghitung jumlah suku kata"
+  ],
+  "langkah": [
+    {
+      "jenis": "kata",
+      "kata": "sepatu",
+      "suku": [
+        "se",
+        "pa",
+        "tu"
+      ],
+      "gambar": "👟"
+    },
+    {
+      "jenis": "kata",
+      "kata": "kelapa",
+      "suku": [
+        "ke",
+        "la",
+        "pa"
+      ],
+      "gambar": "🥥"
+    },
+    {
+      "jenis": "kata",
+      "kata": "boneka",
+      "suku": [
+        "bo",
+        "ne",
+        "ka"
+      ],
+      "gambar": "🧸"
+    },
+    {
+      "jenis": "kata",
+      "kata": "kamera",
+      "suku": [
+        "ka",
+        "me",
+        "ra"
+      ],
+      "gambar": "📷"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Tepuk tangan setiap satu suku kata: se (prok) pa (prok) tu (prok)!"
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Kata \"se-pa-tu\" punya berapa suku kata?",
+      "pilihan": [
+        "3",
+        "2",
+        "4",
+        "1"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Membaca kata yang lebih panjang, seperti se-pa-tu."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "baca-gambar",
+      "suku": 3
+    },
+    {
+      "jenis": "susun-kata",
+      "suku": 3
+    },
+    {
+      "jenis": "suku-hilang",
+      "suku": 3
+    },
+    {
+      "jenis": "jumlah-suku"
+    }
+  ],
+  "jumlahSoal": 6
+}

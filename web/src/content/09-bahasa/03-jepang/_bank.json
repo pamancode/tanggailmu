@@ -1,0 +1,3608 @@
+{
+  "kamus": [
+    {
+      "id": "halo/selamat siang",
+      "asing": "こんにちは",
+      "baca": "konnichiwa",
+      "tema": "salam",
+      "level": "a1"
+    },
+    {
+      "id": "selamat pagi",
+      "asing": "おはようございます",
+      "baca": "ohayō gozaimasu",
+      "tema": "salam",
+      "level": "a1"
+    },
+    {
+      "id": "selamat malam (sapaan)",
+      "asing": "こんばんは",
+      "baca": "konbanwa",
+      "tema": "salam",
+      "level": "a1"
+    },
+    {
+      "id": "terima kasih",
+      "asing": "ありがとう",
+      "baca": "arigatō",
+      "tema": "salam",
+      "level": "a1"
+    },
+    {
+      "id": "maaf/permisi",
+      "asing": "すみません",
+      "baca": "sumimasen",
+      "tema": "salam",
+      "level": "a1"
+    },
+    {
+      "id": "selamat tinggal",
+      "asing": "さようなら",
+      "baca": "sayōnara",
+      "tema": "salam",
+      "level": "a1"
+    },
+    {
+      "id": "senang berkenalan",
+      "asing": "はじめまして",
+      "baca": "hajimemashite",
+      "tema": "salam",
+      "level": "a1"
+    },
+    {
+      "id": "mohon bantuannya",
+      "asing": "よろしくおねがいします",
+      "baca": "yoroshiku onegaishimasu",
+      "tema": "salam",
+      "level": "a1"
+    },
+    {
+      "id": "ya",
+      "asing": "はい",
+      "baca": "hai",
+      "tema": "salam",
+      "level": "a1"
+    },
+    {
+      "id": "tidak",
+      "asing": "いいえ",
+      "baca": "iie",
+      "tema": "salam",
+      "level": "a1"
+    },
+    {
+      "id": "satu",
+      "asing": "いち",
+      "baca": "ichi",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "dua",
+      "asing": "に",
+      "baca": "ni",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "tiga",
+      "asing": "さん",
+      "baca": "san",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "empat",
+      "asing": "よん",
+      "baca": "yon",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "lima",
+      "asing": "ご",
+      "baca": "go",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "enam",
+      "asing": "ろく",
+      "baca": "roku",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "tujuh",
+      "asing": "なな",
+      "baca": "nana",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "delapan",
+      "asing": "はち",
+      "baca": "hachi",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "sembilan",
+      "asing": "きゅう",
+      "baca": "kyū",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "sepuluh",
+      "asing": "じゅう",
+      "baca": "jū",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "ayah (sendiri)",
+      "asing": "ちち",
+      "baca": "chichi",
+      "tema": "keluarga",
+      "level": "a1"
+    },
+    {
+      "id": "ibu (sendiri)",
+      "asing": "はは",
+      "baca": "haha",
+      "tema": "keluarga",
+      "level": "a1"
+    },
+    {
+      "id": "kakak laki-laki",
+      "asing": "あに",
+      "baca": "ani",
+      "tema": "keluarga",
+      "level": "a1"
+    },
+    {
+      "id": "kakak perempuan",
+      "asing": "あね",
+      "baca": "ane",
+      "tema": "keluarga",
+      "level": "a1"
+    },
+    {
+      "id": "teman",
+      "asing": "ともだち",
+      "baca": "tomodachi",
+      "tema": "keluarga",
+      "level": "a1"
+    },
+    {
+      "id": "guru",
+      "asing": "せんせい",
+      "baca": "sensei",
+      "tema": "keluarga",
+      "level": "a1"
+    },
+    {
+      "id": "murid",
+      "asing": "がくせい",
+      "baca": "gakusei",
+      "tema": "keluarga",
+      "level": "a1"
+    },
+    {
+      "id": "saya",
+      "asing": "わたし",
+      "baca": "watashi",
+      "tema": "keluarga",
+      "level": "a1"
+    },
+    {
+      "id": "orang",
+      "asing": "ひと",
+      "baca": "hito",
+      "tema": "keluarga",
+      "level": "a1"
+    },
+    {
+      "id": "anak",
+      "asing": "こども",
+      "baca": "kodomo",
+      "tema": "keluarga",
+      "level": "a1"
+    },
+    {
+      "id": "merah",
+      "asing": "赤",
+      "baca": "aka",
+      "tema": "warna",
+      "level": "a1"
+    },
+    {
+      "id": "biru",
+      "asing": "青",
+      "baca": "ao",
+      "tema": "warna",
+      "level": "a1"
+    },
+    {
+      "id": "kuning",
+      "asing": "黄色",
+      "baca": "kiiro",
+      "tema": "warna",
+      "level": "a1"
+    },
+    {
+      "id": "hijau",
+      "asing": "緑",
+      "baca": "midori",
+      "tema": "warna",
+      "level": "a1"
+    },
+    {
+      "id": "putih",
+      "asing": "白",
+      "baca": "shiro",
+      "tema": "warna",
+      "level": "a1"
+    },
+    {
+      "id": "hitam",
+      "asing": "黒",
+      "baca": "kuro",
+      "tema": "warna",
+      "level": "a1"
+    },
+    {
+      "id": "oranye",
+      "asing": "オレンジ色",
+      "baca": "orenji-iro",
+      "tema": "warna",
+      "level": "a1"
+    },
+    {
+      "id": "ungu",
+      "asing": "紫",
+      "baca": "murasaki",
+      "tema": "warna",
+      "level": "a1"
+    },
+    {
+      "id": "cokelat",
+      "asing": "茶色",
+      "baca": "chairo",
+      "tema": "warna",
+      "level": "a1"
+    },
+    {
+      "id": "abu-abu",
+      "asing": "灰色",
+      "baca": "haiiro",
+      "tema": "warna",
+      "level": "a1"
+    },
+    {
+      "id": "Senin",
+      "asing": "月曜日",
+      "baca": "getsuyōbi",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "Selasa",
+      "asing": "火曜日",
+      "baca": "kayōbi",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "Rabu",
+      "asing": "水曜日",
+      "baca": "suiyōbi",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "Kamis",
+      "asing": "木曜日",
+      "baca": "mokuyōbi",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "Jumat",
+      "asing": "金曜日",
+      "baca": "kin'yōbi",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "Sabtu",
+      "asing": "土曜日",
+      "baca": "doyōbi",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "hari Minggu",
+      "asing": "日曜日",
+      "baca": "nichiyōbi",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "pagi",
+      "asing": "朝",
+      "baca": "asa",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "malam",
+      "asing": "夜",
+      "baca": "yoru",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "minggu (7 hari)",
+      "asing": "週",
+      "baca": "shū",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "jam (60 menit)",
+      "asing": "時間",
+      "baca": "jikan",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "kepala",
+      "asing": "頭",
+      "baca": "atama",
+      "tema": "tubuh",
+      "level": "a1"
+    },
+    {
+      "id": "mata",
+      "asing": "目",
+      "baca": "me",
+      "tema": "tubuh",
+      "level": "a1"
+    },
+    {
+      "id": "telinga",
+      "asing": "耳",
+      "baca": "mimi",
+      "tema": "tubuh",
+      "level": "a1"
+    },
+    {
+      "id": "hidung",
+      "asing": "鼻",
+      "baca": "hana",
+      "tema": "tubuh",
+      "level": "a1"
+    },
+    {
+      "id": "mulut",
+      "asing": "口",
+      "baca": "kuchi",
+      "tema": "tubuh",
+      "level": "a1"
+    },
+    {
+      "id": "tangan",
+      "asing": "手",
+      "baca": "te",
+      "tema": "tubuh",
+      "level": "a1"
+    },
+    {
+      "id": "kaki",
+      "asing": "足",
+      "baca": "ashi",
+      "tema": "tubuh",
+      "level": "a1"
+    },
+    {
+      "id": "rambut",
+      "asing": "髪",
+      "baca": "kami",
+      "tema": "tubuh",
+      "level": "a1"
+    },
+    {
+      "id": "gigi",
+      "asing": "歯",
+      "baca": "ha",
+      "tema": "tubuh",
+      "level": "a1"
+    },
+    {
+      "id": "perut",
+      "asing": "お腹",
+      "baca": "onaka",
+      "tema": "tubuh",
+      "level": "a1"
+    },
+    {
+      "id": "kucing",
+      "asing": "猫",
+      "baca": "neko",
+      "tema": "hewan",
+      "level": "a1"
+    },
+    {
+      "id": "anjing",
+      "asing": "犬",
+      "baca": "inu",
+      "tema": "hewan",
+      "level": "a1"
+    },
+    {
+      "id": "burung",
+      "asing": "鳥",
+      "baca": "tori",
+      "tema": "hewan",
+      "level": "a1"
+    },
+    {
+      "id": "ikan",
+      "asing": "魚",
+      "baca": "sakana",
+      "tema": "hewan",
+      "level": "a1"
+    },
+    {
+      "id": "sapi",
+      "asing": "牛",
+      "baca": "ushi",
+      "tema": "hewan",
+      "level": "a1"
+    },
+    {
+      "id": "kuda",
+      "asing": "馬",
+      "baca": "uma",
+      "tema": "hewan",
+      "level": "a1"
+    },
+    {
+      "id": "ayam",
+      "asing": "鶏",
+      "baca": "niwatori",
+      "tema": "hewan",
+      "level": "a1"
+    },
+    {
+      "id": "gajah",
+      "asing": "象",
+      "baca": "zō",
+      "tema": "hewan",
+      "level": "a1"
+    },
+    {
+      "id": "monyet",
+      "asing": "猿",
+      "baca": "saru",
+      "tema": "hewan",
+      "level": "a1"
+    },
+    {
+      "id": "harimau",
+      "asing": "虎",
+      "baca": "tora",
+      "tema": "hewan",
+      "level": "a1"
+    },
+    {
+      "id": "rumah",
+      "asing": "家",
+      "baca": "ie",
+      "tema": "rumah",
+      "level": "a1"
+    },
+    {
+      "id": "kamar",
+      "asing": "部屋",
+      "baca": "heya",
+      "tema": "rumah",
+      "level": "a1"
+    },
+    {
+      "id": "pintu",
+      "asing": "ドア",
+      "baca": "doa",
+      "tema": "rumah",
+      "level": "a1"
+    },
+    {
+      "id": "jendela",
+      "asing": "窓",
+      "baca": "mado",
+      "tema": "rumah",
+      "level": "a1"
+    },
+    {
+      "id": "meja",
+      "asing": "机",
+      "baca": "tsukue",
+      "tema": "rumah",
+      "level": "a1"
+    },
+    {
+      "id": "kursi",
+      "asing": "椅子",
+      "baca": "isu",
+      "tema": "rumah",
+      "level": "a1"
+    },
+    {
+      "id": "tempat tidur",
+      "asing": "ベッド",
+      "baca": "beddo",
+      "tema": "rumah",
+      "level": "a1"
+    },
+    {
+      "id": "dapur",
+      "asing": "台所",
+      "baca": "daidokoro",
+      "tema": "rumah",
+      "level": "a1"
+    },
+    {
+      "id": "kamar mandi",
+      "asing": "風呂場",
+      "baca": "furoba",
+      "tema": "rumah",
+      "level": "a1"
+    },
+    {
+      "id": "lampu",
+      "asing": "電気",
+      "baca": "denki",
+      "tema": "rumah",
+      "level": "a1"
+    },
+    {
+      "id": "buku",
+      "asing": "本",
+      "baca": "hon",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "pena",
+      "asing": "ペン",
+      "baca": "pen",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "pensil",
+      "asing": "鉛筆",
+      "baca": "enpitsu",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "tas",
+      "asing": "かばん",
+      "baca": "kaban",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "sekolah",
+      "asing": "学校",
+      "baca": "gakkō",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "ruang kelas",
+      "asing": "教室",
+      "baca": "kyōshitsu",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "penghapus",
+      "asing": "消しゴム",
+      "baca": "keshigomu",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "pelajaran",
+      "asing": "授業",
+      "baca": "jugyō",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "pekerjaan rumah (PR)",
+      "asing": "宿題",
+      "baca": "shukudai",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "kertas",
+      "asing": "紙",
+      "baca": "kami",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "makan",
+      "asing": "食べる",
+      "baca": "taberu",
+      "tema": "kerja-dasar",
+      "level": "a1"
+    },
+    {
+      "id": "minum",
+      "asing": "飲む",
+      "baca": "nomu",
+      "tema": "kerja-dasar",
+      "level": "a1"
+    },
+    {
+      "id": "tidur",
+      "asing": "寝る",
+      "baca": "neru",
+      "tema": "kerja-dasar",
+      "level": "a1"
+    },
+    {
+      "id": "pergi",
+      "asing": "行く",
+      "baca": "iku",
+      "tema": "kerja-dasar",
+      "level": "a1"
+    },
+    {
+      "id": "datang",
+      "asing": "来る",
+      "baca": "kuru",
+      "tema": "kerja-dasar",
+      "level": "a1"
+    },
+    {
+      "id": "melihat",
+      "asing": "見る",
+      "baca": "miru",
+      "tema": "kerja-dasar",
+      "level": "a1"
+    },
+    {
+      "id": "mendengar",
+      "asing": "聞く",
+      "baca": "kiku",
+      "tema": "kerja-dasar",
+      "level": "a1"
+    },
+    {
+      "id": "berbicara",
+      "asing": "話す",
+      "baca": "hanasu",
+      "tema": "kerja-dasar",
+      "level": "a1"
+    },
+    {
+      "id": "membaca",
+      "asing": "読む",
+      "baca": "yomu",
+      "tema": "kerja-dasar",
+      "level": "a1"
+    },
+    {
+      "id": "menulis",
+      "asing": "書く",
+      "baca": "kaku",
+      "tema": "kerja-dasar",
+      "level": "a1"
+    },
+    {
+      "id": "besar",
+      "asing": "大きい",
+      "baca": "ōkii",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "kecil",
+      "asing": "小さい",
+      "baca": "chiisai",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "panjang",
+      "asing": "長い",
+      "baca": "nagai",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "pendek",
+      "asing": "短い",
+      "baca": "mijikai",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "panas (cuaca)",
+      "asing": "暑い",
+      "baca": "atsui",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "dingin (cuaca)",
+      "asing": "寒い",
+      "baca": "samui",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "baru",
+      "asing": "新しい",
+      "baca": "atarashii",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "lama, tua (barang)",
+      "asing": "古い",
+      "baca": "furui",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "cantik",
+      "asing": "美しい",
+      "baca": "utsukushii",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "mudah",
+      "asing": "簡単",
+      "baca": "kantan",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "sulit",
+      "asing": "難しい",
+      "baca": "muzukashii",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "nasi/makanan",
+      "asing": "ごはん",
+      "baca": "gohan",
+      "tema": "makanan",
+      "level": "a2"
+    },
+    {
+      "id": "air",
+      "asing": "みず",
+      "baca": "mizu",
+      "tema": "makanan",
+      "level": "a2"
+    },
+    {
+      "id": "teh",
+      "asing": "おちゃ",
+      "baca": "ocha",
+      "tema": "makanan",
+      "level": "a2"
+    },
+    {
+      "id": "ikan",
+      "asing": "さかな",
+      "baca": "sakana",
+      "tema": "makanan",
+      "level": "a2"
+    },
+    {
+      "id": "daging",
+      "asing": "にく",
+      "baca": "niku",
+      "tema": "makanan",
+      "level": "a2"
+    },
+    {
+      "id": "makan",
+      "asing": "たべます",
+      "baca": "tabemasu",
+      "tema": "makanan",
+      "level": "a2"
+    },
+    {
+      "id": "minum",
+      "asing": "のみます",
+      "baca": "nomimasu",
+      "tema": "makanan",
+      "level": "a2"
+    },
+    {
+      "id": "enak",
+      "asing": "おいしい",
+      "baca": "oishii",
+      "tema": "makanan",
+      "level": "a2"
+    },
+    {
+      "id": "selamat makan",
+      "asing": "いただきます",
+      "baca": "itadakimasu",
+      "tema": "makanan",
+      "level": "a2"
+    },
+    {
+      "id": "terima kasih atas makanannya",
+      "asing": "ごちそうさまでした",
+      "baca": "gochisōsama deshita",
+      "tema": "makanan",
+      "level": "a2"
+    },
+    {
+      "id": "hari ini",
+      "asing": "きょう",
+      "baca": "kyō",
+      "tema": "kegiatan",
+      "level": "a2"
+    },
+    {
+      "id": "besok",
+      "asing": "あした",
+      "baca": "ashita",
+      "tema": "kegiatan",
+      "level": "a2"
+    },
+    {
+      "id": "kemarin",
+      "asing": "きのう",
+      "baca": "kinō",
+      "tema": "kegiatan",
+      "level": "a2"
+    },
+    {
+      "id": "pergi",
+      "asing": "いきます",
+      "baca": "ikimasu",
+      "tema": "kegiatan",
+      "level": "a2"
+    },
+    {
+      "id": "datang",
+      "asing": "きます",
+      "baca": "kimasu",
+      "tema": "kegiatan",
+      "level": "a2"
+    },
+    {
+      "id": "pulang",
+      "asing": "かえります",
+      "baca": "kaerimasu",
+      "tema": "kegiatan",
+      "level": "a2"
+    },
+    {
+      "id": "belajar",
+      "asing": "べんきょうします",
+      "baca": "benkyō shimasu",
+      "tema": "kegiatan",
+      "level": "a2"
+    },
+    {
+      "id": "bekerja",
+      "asing": "はたらきます",
+      "baca": "hatarakimasu",
+      "tema": "kegiatan",
+      "level": "a2"
+    },
+    {
+      "id": "tidur",
+      "asing": "ねます",
+      "baca": "nemasu",
+      "tema": "kegiatan",
+      "level": "a2"
+    },
+    {
+      "id": "bangun",
+      "asing": "おきます",
+      "baca": "okimasu",
+      "tema": "kegiatan",
+      "level": "a2"
+    },
+    {
+      "id": "berapa?",
+      "asing": "いくらですか",
+      "baca": "ikura desu ka",
+      "tema": "belanja",
+      "level": "a2"
+    },
+    {
+      "id": "ini",
+      "asing": "これ",
+      "baca": "kore",
+      "tema": "belanja",
+      "level": "a2"
+    },
+    {
+      "id": "itu",
+      "asing": "それ",
+      "baca": "sore",
+      "tema": "belanja",
+      "level": "a2"
+    },
+    {
+      "id": "mahal",
+      "asing": "たかい",
+      "baca": "takai",
+      "tema": "belanja",
+      "level": "a2"
+    },
+    {
+      "id": "murah",
+      "asing": "やすい",
+      "baca": "yasui",
+      "tema": "belanja",
+      "level": "a2"
+    },
+    {
+      "id": "toko",
+      "asing": "みせ",
+      "baca": "mise",
+      "tema": "belanja",
+      "level": "a2"
+    },
+    {
+      "id": "stasiun",
+      "asing": "えき",
+      "baca": "eki",
+      "tema": "belanja",
+      "level": "a2"
+    },
+    {
+      "id": "toilet",
+      "asing": "トイレ",
+      "baca": "toire",
+      "tema": "belanja",
+      "level": "a2"
+    },
+    {
+      "id": "di mana?",
+      "asing": "どこですか",
+      "baca": "doko desu ka",
+      "tema": "belanja",
+      "level": "a2"
+    },
+    {
+      "id": "minta ini",
+      "asing": "これをください",
+      "baca": "kore o kudasai",
+      "tema": "belanja",
+      "level": "a2"
+    },
+    {
+      "id": "kemeja",
+      "asing": "シャツ",
+      "baca": "shatsu",
+      "tema": "pakaian",
+      "level": "a2"
+    },
+    {
+      "id": "celana",
+      "asing": "ズボン",
+      "baca": "zubon",
+      "tema": "pakaian",
+      "level": "a2"
+    },
+    {
+      "id": "sepatu",
+      "asing": "靴",
+      "baca": "kutsu",
+      "tema": "pakaian",
+      "level": "a2"
+    },
+    {
+      "id": "topi",
+      "asing": "帽子",
+      "baca": "bōshi",
+      "tema": "pakaian",
+      "level": "a2"
+    },
+    {
+      "id": "rok",
+      "asing": "スカート",
+      "baca": "sukāto",
+      "tema": "pakaian",
+      "level": "a2"
+    },
+    {
+      "id": "jaket",
+      "asing": "ジャケット",
+      "baca": "jaketto",
+      "tema": "pakaian",
+      "level": "a2"
+    },
+    {
+      "id": "kaus kaki",
+      "asing": "靴下",
+      "baca": "kutsushita",
+      "tema": "pakaian",
+      "level": "a2"
+    },
+    {
+      "id": "gaun",
+      "asing": "ドレス",
+      "baca": "doresu",
+      "tema": "pakaian",
+      "level": "a2"
+    },
+    {
+      "id": "memakai (pakaian)",
+      "asing": "着る",
+      "baca": "kiru",
+      "tema": "pakaian",
+      "level": "a2"
+    },
+    {
+      "id": "ukuran",
+      "asing": "サイズ",
+      "baca": "saizu",
+      "tema": "pakaian",
+      "level": "a2"
+    },
+    {
+      "id": "cuaca",
+      "asing": "天気",
+      "baca": "tenki",
+      "tema": "cuaca",
+      "level": "a2"
+    },
+    {
+      "id": "hujan",
+      "asing": "雨",
+      "baca": "ame",
+      "tema": "cuaca",
+      "level": "a2"
+    },
+    {
+      "id": "matahari",
+      "asing": "太陽",
+      "baca": "taiyō",
+      "tema": "cuaca",
+      "level": "a2"
+    },
+    {
+      "id": "awan",
+      "asing": "雲",
+      "baca": "kumo",
+      "tema": "cuaca",
+      "level": "a2"
+    },
+    {
+      "id": "angin",
+      "asing": "風",
+      "baca": "kaze",
+      "tema": "cuaca",
+      "level": "a2"
+    },
+    {
+      "id": "salju",
+      "asing": "雪",
+      "baca": "yuki",
+      "tema": "cuaca",
+      "level": "a2"
+    },
+    {
+      "id": "cerah",
+      "asing": "晴れ",
+      "baca": "hare",
+      "tema": "cuaca",
+      "level": "a2"
+    },
+    {
+      "id": "berawan",
+      "asing": "曇り",
+      "baca": "kumori",
+      "tema": "cuaca",
+      "level": "a2"
+    },
+    {
+      "id": "badai",
+      "asing": "嵐",
+      "baca": "arashi",
+      "tema": "cuaca",
+      "level": "a2"
+    },
+    {
+      "id": "suhu",
+      "asing": "気温",
+      "baca": "kion",
+      "tema": "cuaca",
+      "level": "a2"
+    },
+    {
+      "id": "bus",
+      "asing": "バス",
+      "baca": "basu",
+      "tema": "kota",
+      "level": "a2"
+    },
+    {
+      "id": "kereta",
+      "asing": "電車",
+      "baca": "densha",
+      "tema": "kota",
+      "level": "a2"
+    },
+    {
+      "id": "mobil",
+      "asing": "車",
+      "baca": "kuruma",
+      "tema": "kota",
+      "level": "a2"
+    },
+    {
+      "id": "sepeda",
+      "asing": "自転車",
+      "baca": "jitensha",
+      "tema": "kota",
+      "level": "a2"
+    },
+    {
+      "id": "rumah sakit",
+      "asing": "病院",
+      "baca": "byōin",
+      "tema": "kota",
+      "level": "a2"
+    },
+    {
+      "id": "bank",
+      "asing": "銀行",
+      "baca": "ginkō",
+      "tema": "kota",
+      "level": "a2"
+    },
+    {
+      "id": "restoran",
+      "asing": "レストラン",
+      "baca": "resutoran",
+      "tema": "kota",
+      "level": "a2"
+    },
+    {
+      "id": "taman",
+      "asing": "公園",
+      "baca": "kōen",
+      "tema": "kota",
+      "level": "a2"
+    },
+    {
+      "id": "jalan raya",
+      "asing": "道",
+      "baca": "michi",
+      "tema": "kota",
+      "level": "a2"
+    },
+    {
+      "id": "jembatan",
+      "asing": "橋",
+      "baca": "hashi",
+      "tema": "kota",
+      "level": "a2"
+    },
+    {
+      "id": "sakit",
+      "asing": "病気",
+      "baca": "byōki",
+      "tema": "kesehatan",
+      "level": "a2"
+    },
+    {
+      "id": "dokter",
+      "asing": "医者",
+      "baca": "isha",
+      "tema": "kesehatan",
+      "level": "a2"
+    },
+    {
+      "id": "obat",
+      "asing": "薬",
+      "baca": "kusuri",
+      "tema": "kesehatan",
+      "level": "a2"
+    },
+    {
+      "id": "demam",
+      "asing": "熱",
+      "baca": "netsu",
+      "tema": "kesehatan",
+      "level": "a2"
+    },
+    {
+      "id": "sakit kepala",
+      "asing": "頭痛",
+      "baca": "zutsū",
+      "tema": "kesehatan",
+      "level": "a2"
+    },
+    {
+      "id": "batuk",
+      "asing": "咳",
+      "baca": "seki",
+      "tema": "kesehatan",
+      "level": "a2"
+    },
+    {
+      "id": "beristirahat",
+      "asing": "休む",
+      "baca": "yasumu",
+      "tema": "kesehatan",
+      "level": "a2"
+    },
+    {
+      "id": "sehat",
+      "asing": "元気",
+      "baca": "genki",
+      "tema": "kesehatan",
+      "level": "a2"
+    },
+    {
+      "id": "apotek",
+      "asing": "薬局",
+      "baca": "yakkyoku",
+      "tema": "kesehatan",
+      "level": "a2"
+    },
+    {
+      "id": "luka",
+      "asing": "傷",
+      "baca": "kizu",
+      "tema": "kesehatan",
+      "level": "a2"
+    },
+    {
+      "id": "musik",
+      "asing": "音楽",
+      "baca": "ongaku",
+      "tema": "hobi",
+      "level": "a2"
+    },
+    {
+      "id": "olahraga",
+      "asing": "スポーツ",
+      "baca": "supōtsu",
+      "tema": "hobi",
+      "level": "a2"
+    },
+    {
+      "id": "menyanyi",
+      "asing": "歌う",
+      "baca": "utau",
+      "tema": "hobi",
+      "level": "a2"
+    },
+    {
+      "id": "menari",
+      "asing": "踊る",
+      "baca": "odoru",
+      "tema": "hobi",
+      "level": "a2"
+    },
+    {
+      "id": "berenang",
+      "asing": "泳ぐ",
+      "baca": "oyogu",
+      "tema": "hobi",
+      "level": "a2"
+    },
+    {
+      "id": "memasak",
+      "asing": "料理する",
+      "baca": "ryōri suru",
+      "tema": "hobi",
+      "level": "a2"
+    },
+    {
+      "id": "film",
+      "asing": "映画",
+      "baca": "eiga",
+      "tema": "hobi",
+      "level": "a2"
+    },
+    {
+      "id": "menggambar",
+      "asing": "描く",
+      "baca": "kaku",
+      "tema": "hobi",
+      "level": "a2"
+    },
+    {
+      "id": "sepak bola",
+      "asing": "サッカー",
+      "baca": "sakkā",
+      "tema": "hobi",
+      "level": "a2"
+    },
+    {
+      "id": "bermain",
+      "asing": "遊ぶ",
+      "baca": "asobu",
+      "tema": "hobi",
+      "level": "a2"
+    },
+    {
+      "id": "senang",
+      "asing": "嬉しい",
+      "baca": "ureshii",
+      "tema": "perasaan",
+      "level": "a2"
+    },
+    {
+      "id": "sedih",
+      "asing": "悲しい",
+      "baca": "kanashii",
+      "tema": "perasaan",
+      "level": "a2"
+    },
+    {
+      "id": "marah",
+      "asing": "怒っている",
+      "baca": "okotte iru",
+      "tema": "perasaan",
+      "level": "a2"
+    },
+    {
+      "id": "takut",
+      "asing": "怖い",
+      "baca": "kowai",
+      "tema": "perasaan",
+      "level": "a2"
+    },
+    {
+      "id": "lelah",
+      "asing": "疲れた",
+      "baca": "tsukareta",
+      "tema": "perasaan",
+      "level": "a2"
+    },
+    {
+      "id": "terkejut",
+      "asing": "驚いた",
+      "baca": "odoroita",
+      "tema": "perasaan",
+      "level": "a2"
+    },
+    {
+      "id": "gugup",
+      "asing": "緊張している",
+      "baca": "kinchō shite iru",
+      "tema": "perasaan",
+      "level": "a2"
+    },
+    {
+      "id": "bangga",
+      "asing": "誇らしい",
+      "baca": "hokorashii",
+      "tema": "perasaan",
+      "level": "a2"
+    },
+    {
+      "id": "cinta",
+      "asing": "愛",
+      "baca": "ai",
+      "tema": "perasaan",
+      "level": "a2"
+    },
+    {
+      "id": "khawatir",
+      "asing": "心配",
+      "baca": "shinpai",
+      "tema": "perasaan",
+      "level": "a2"
+    },
+    {
+      "id": "bandara",
+      "asing": "くうこう",
+      "baca": "kūkō",
+      "tema": "perjalanan",
+      "level": "b1"
+    },
+    {
+      "id": "tiket",
+      "asing": "きっぷ",
+      "baca": "kippu",
+      "tema": "perjalanan",
+      "level": "b1"
+    },
+    {
+      "id": "hotel",
+      "asing": "ホテル",
+      "baca": "hoteru",
+      "tema": "perjalanan",
+      "level": "b1"
+    },
+    {
+      "id": "paspor",
+      "asing": "パスポート",
+      "baca": "pasupōto",
+      "tema": "perjalanan",
+      "level": "b1"
+    },
+    {
+      "id": "kereta cepat",
+      "asing": "しんかんせん",
+      "baca": "shinkansen",
+      "tema": "perjalanan",
+      "level": "b1"
+    },
+    {
+      "id": "reservasi",
+      "asing": "よやく",
+      "baca": "yoyaku",
+      "tema": "perjalanan",
+      "level": "b1"
+    },
+    {
+      "id": "bagasi",
+      "asing": "にもつ",
+      "baca": "nimotsu",
+      "tema": "perjalanan",
+      "level": "b1"
+    },
+    {
+      "id": "perjalanan",
+      "asing": "りょこう",
+      "baca": "ryokō",
+      "tema": "perjalanan",
+      "level": "b1"
+    },
+    {
+      "id": "peta",
+      "asing": "ちず",
+      "baca": "chizu",
+      "tema": "perjalanan",
+      "level": "b1"
+    },
+    {
+      "id": "tempat wisata",
+      "asing": "かんこうち",
+      "baca": "kankōchi",
+      "tema": "perjalanan",
+      "level": "b1"
+    },
+    {
+      "id": "perusahaan",
+      "asing": "かいしゃ",
+      "baca": "kaisha",
+      "tema": "kerja",
+      "level": "b1"
+    },
+    {
+      "id": "rapat",
+      "asing": "かいぎ",
+      "baca": "kaigi",
+      "tema": "kerja",
+      "level": "b1"
+    },
+    {
+      "id": "rekan kerja",
+      "asing": "どうりょう",
+      "baca": "dōryō",
+      "tema": "kerja",
+      "level": "b1"
+    },
+    {
+      "id": "atasan",
+      "asing": "じょうし",
+      "baca": "jōshi",
+      "tema": "kerja",
+      "level": "b1"
+    },
+    {
+      "id": "gaji",
+      "asing": "きゅうりょう",
+      "baca": "kyūryō",
+      "tema": "kerja",
+      "level": "b1"
+    },
+    {
+      "id": "wawancara",
+      "asing": "めんせつ",
+      "baca": "mensetsu",
+      "tema": "kerja",
+      "level": "b1"
+    },
+    {
+      "id": "lembur",
+      "asing": "ざんぎょう",
+      "baca": "zangyō",
+      "tema": "kerja",
+      "level": "b1"
+    },
+    {
+      "id": "kartu nama",
+      "asing": "めいし",
+      "baca": "meishi",
+      "tema": "kerja",
+      "level": "b1"
+    },
+    {
+      "id": "terima kasih atas kerja kerasnya",
+      "asing": "おつかれさまです",
+      "baca": "otsukaresama desu",
+      "tema": "kerja",
+      "level": "b1"
+    },
+    {
+      "id": "laporan",
+      "asing": "ほうこく",
+      "baca": "hōkoku",
+      "tema": "kerja",
+      "level": "b1"
+    },
+    {
+      "id": "komputer",
+      "asing": "パソコン",
+      "baca": "pasokon",
+      "tema": "teknologi",
+      "level": "b1"
+    },
+    {
+      "id": "ponsel",
+      "asing": "携帯電話",
+      "baca": "keitai denwa",
+      "tema": "teknologi",
+      "level": "b1"
+    },
+    {
+      "id": "kata sandi",
+      "asing": "パスワード",
+      "baca": "pasuwādo",
+      "tema": "teknologi",
+      "level": "b1"
+    },
+    {
+      "id": "mengunduh",
+      "asing": "ダウンロードする",
+      "baca": "daunrōdo suru",
+      "tema": "teknologi",
+      "level": "b1"
+    },
+    {
+      "id": "layar",
+      "asing": "画面",
+      "baca": "gamen",
+      "tema": "teknologi",
+      "level": "b1"
+    },
+    {
+      "id": "pesan",
+      "asing": "メッセージ",
+      "baca": "messēji",
+      "tema": "teknologi",
+      "level": "b1"
+    },
+    {
+      "id": "aplikasi",
+      "asing": "アプリ",
+      "baca": "apuri",
+      "tema": "teknologi",
+      "level": "b1"
+    },
+    {
+      "id": "mengirim",
+      "asing": "送る",
+      "baca": "okuru",
+      "tema": "teknologi",
+      "level": "b1"
+    },
+    {
+      "id": "menyimpan",
+      "asing": "保存する",
+      "baca": "hozon suru",
+      "tema": "teknologi",
+      "level": "b1"
+    },
+    {
+      "id": "internet",
+      "asing": "インターネット",
+      "baca": "intānetto",
+      "tema": "teknologi",
+      "level": "b1"
+    },
+    {
+      "id": "gunung",
+      "asing": "山",
+      "baca": "yama",
+      "tema": "alam",
+      "level": "b1"
+    },
+    {
+      "id": "laut",
+      "asing": "海",
+      "baca": "umi",
+      "tema": "alam",
+      "level": "b1"
+    },
+    {
+      "id": "sungai",
+      "asing": "川",
+      "baca": "kawa",
+      "tema": "alam",
+      "level": "b1"
+    },
+    {
+      "id": "hutan",
+      "asing": "森",
+      "baca": "mori",
+      "tema": "alam",
+      "level": "b1"
+    },
+    {
+      "id": "pantai",
+      "asing": "浜辺",
+      "baca": "hamabe",
+      "tema": "alam",
+      "level": "b1"
+    },
+    {
+      "id": "pohon",
+      "asing": "木",
+      "baca": "ki",
+      "tema": "alam",
+      "level": "b1"
+    },
+    {
+      "id": "bunga",
+      "asing": "花",
+      "baca": "hana",
+      "tema": "alam",
+      "level": "b1"
+    },
+    {
+      "id": "sampah",
+      "asing": "ゴミ",
+      "baca": "gomi",
+      "tema": "alam",
+      "level": "b1"
+    },
+    {
+      "id": "polusi",
+      "asing": "汚染",
+      "baca": "osen",
+      "tema": "alam",
+      "level": "b1"
+    },
+    {
+      "id": "mendaur ulang",
+      "asing": "リサイクルする",
+      "baca": "risaikuru suru",
+      "tema": "alam",
+      "level": "b1"
+    },
+    {
+      "id": "ramah",
+      "asing": "親切",
+      "baca": "shinsetsu",
+      "tema": "hubungan",
+      "level": "b1"
+    },
+    {
+      "id": "jujur",
+      "asing": "正直",
+      "baca": "shōjiki",
+      "tema": "hubungan",
+      "level": "b1"
+    },
+    {
+      "id": "sabar",
+      "asing": "辛抱強い",
+      "baca": "shinbōzuyoi",
+      "tema": "hubungan",
+      "level": "b1"
+    },
+    {
+      "id": "malas",
+      "asing": "怠け者",
+      "baca": "namakemono",
+      "tema": "hubungan",
+      "level": "b1"
+    },
+    {
+      "id": "rajin",
+      "asing": "勤勉",
+      "baca": "kinben",
+      "tema": "hubungan",
+      "level": "b1"
+    },
+    {
+      "id": "pemalu",
+      "asing": "恥ずかしがり屋",
+      "baca": "hazukashigariya",
+      "tema": "hubungan",
+      "level": "b1"
+    },
+    {
+      "id": "menikah",
+      "asing": "結婚する",
+      "baca": "kekkon suru",
+      "tema": "hubungan",
+      "level": "b1"
+    },
+    {
+      "id": "tetangga",
+      "asing": "隣人",
+      "baca": "rinjin",
+      "tema": "hubungan",
+      "level": "b1"
+    },
+    {
+      "id": "memercayai",
+      "asing": "信じる",
+      "baca": "shinjiru",
+      "tema": "hubungan",
+      "level": "b1"
+    },
+    {
+      "id": "bertengkar",
+      "asing": "喧嘩する",
+      "baca": "kenka suru",
+      "tema": "hubungan",
+      "level": "b1"
+    },
+    {
+      "id": "menurut saya",
+      "asing": "わたしは…とおもいます",
+      "baca": "watashi wa … to omoimasu",
+      "tema": "opini",
+      "level": "b2"
+    },
+    {
+      "id": "setuju",
+      "asing": "さんせい",
+      "baca": "sansei",
+      "tema": "opini",
+      "level": "b2"
+    },
+    {
+      "id": "tidak setuju",
+      "asing": "はんたい",
+      "baca": "hantai",
+      "tema": "opini",
+      "level": "b2"
+    },
+    {
+      "id": "pertama",
+      "asing": "まず",
+      "baca": "mazu",
+      "tema": "opini",
+      "level": "b2"
+    },
+    {
+      "id": "selanjutnya",
+      "asing": "つぎに",
+      "baca": "tsugi ni",
+      "tema": "opini",
+      "level": "b2"
+    },
+    {
+      "id": "tetapi",
+      "asing": "しかし",
+      "baca": "shikashi",
+      "tema": "opini",
+      "level": "b2"
+    },
+    {
+      "id": "oleh karena itu",
+      "asing": "そのため",
+      "baca": "sono tame",
+      "tema": "opini",
+      "level": "b2"
+    },
+    {
+      "id": "misalnya",
+      "asing": "たとえば",
+      "baca": "tatoeba",
+      "tema": "opini",
+      "level": "b2"
+    },
+    {
+      "id": "singkatnya",
+      "asing": "つまり",
+      "baca": "tsumari",
+      "tema": "opini",
+      "level": "b2"
+    },
+    {
+      "id": "pendapat",
+      "asing": "いけん",
+      "baca": "iken",
+      "tema": "opini",
+      "level": "b2"
+    },
+    {
+      "id": "masyarakat",
+      "asing": "しゃかい",
+      "baca": "shakai",
+      "tema": "masyarakat",
+      "level": "b2"
+    },
+    {
+      "id": "pemerintah",
+      "asing": "せいふ",
+      "baca": "seifu",
+      "tema": "masyarakat",
+      "level": "b2"
+    },
+    {
+      "id": "ekonomi",
+      "asing": "けいざい",
+      "baca": "keizai",
+      "tema": "masyarakat",
+      "level": "b2"
+    },
+    {
+      "id": "lingkungan",
+      "asing": "かんきょう",
+      "baca": "kankyō",
+      "tema": "masyarakat",
+      "level": "b2"
+    },
+    {
+      "id": "pendidikan",
+      "asing": "きょういく",
+      "baca": "kyōiku",
+      "tema": "masyarakat",
+      "level": "b2"
+    },
+    {
+      "id": "teknologi",
+      "asing": "ぎじゅつ",
+      "baca": "gijutsu",
+      "tema": "masyarakat",
+      "level": "b2"
+    },
+    {
+      "id": "bencana alam",
+      "asing": "しぜんさいがい",
+      "baca": "shizen saigai",
+      "tema": "masyarakat",
+      "level": "b2"
+    },
+    {
+      "id": "berita",
+      "asing": "ニュース",
+      "baca": "nyūsu",
+      "tema": "masyarakat",
+      "level": "b2"
+    },
+    {
+      "id": "masalah",
+      "asing": "もんだい",
+      "baca": "mondai",
+      "tema": "masyarakat",
+      "level": "b2"
+    },
+    {
+      "id": "populasi menua",
+      "asing": "こうれいか",
+      "baca": "kōreika",
+      "tema": "masyarakat",
+      "level": "b2"
+    },
+    {
+      "id": "uang",
+      "asing": "お金",
+      "baca": "okane",
+      "tema": "keuangan",
+      "level": "b2"
+    },
+    {
+      "id": "tabungan",
+      "asing": "貯金",
+      "baca": "chokin",
+      "tema": "keuangan",
+      "level": "b2"
+    },
+    {
+      "id": "pinjaman",
+      "asing": "ローン",
+      "baca": "rōn",
+      "tema": "keuangan",
+      "level": "b2"
+    },
+    {
+      "id": "bunga (bank)",
+      "asing": "利息",
+      "baca": "risoku",
+      "tema": "keuangan",
+      "level": "b2"
+    },
+    {
+      "id": "pajak",
+      "asing": "税金",
+      "baca": "zeikin",
+      "tema": "keuangan",
+      "level": "b2"
+    },
+    {
+      "id": "anggaran",
+      "asing": "予算",
+      "baca": "yosan",
+      "tema": "keuangan",
+      "level": "b2"
+    },
+    {
+      "id": "investasi",
+      "asing": "投資",
+      "baca": "tōshi",
+      "tema": "keuangan",
+      "level": "b2"
+    },
+    {
+      "id": "utang",
+      "asing": "借金",
+      "baca": "shakkin",
+      "tema": "keuangan",
+      "level": "b2"
+    },
+    {
+      "id": "asuransi",
+      "asing": "保険",
+      "baca": "hoken",
+      "tema": "keuangan",
+      "level": "b2"
+    },
+    {
+      "id": "keuntungan",
+      "asing": "利益",
+      "baca": "rieki",
+      "tema": "keuangan",
+      "level": "b2"
+    },
+    {
+      "id": "percobaan",
+      "asing": "実験",
+      "baca": "jikken",
+      "tema": "sains",
+      "level": "b2"
+    },
+    {
+      "id": "teori",
+      "asing": "理論",
+      "baca": "riron",
+      "tema": "sains",
+      "level": "b2"
+    },
+    {
+      "id": "bukti",
+      "asing": "証拠",
+      "baca": "shōko",
+      "tema": "sains",
+      "level": "b2"
+    },
+    {
+      "id": "ilmuwan",
+      "asing": "科学者",
+      "baca": "kagakusha",
+      "tema": "sains",
+      "level": "b2"
+    },
+    {
+      "id": "penemuan",
+      "asing": "発見",
+      "baca": "hakken",
+      "tema": "sains",
+      "level": "b2"
+    },
+    {
+      "id": "data",
+      "asing": "データ",
+      "baca": "dēta",
+      "tema": "sains",
+      "level": "b2"
+    },
+    {
+      "id": "laboratorium",
+      "asing": "研究室",
+      "baca": "kenkyūshitsu",
+      "tema": "sains",
+      "level": "b2"
+    },
+    {
+      "id": "mengukur",
+      "asing": "測る",
+      "baca": "hakaru",
+      "tema": "sains",
+      "level": "b2"
+    },
+    {
+      "id": "mengamati",
+      "asing": "観察する",
+      "baca": "kansatsu suru",
+      "tema": "sains",
+      "level": "b2"
+    },
+    {
+      "id": "hipotesis",
+      "asing": "仮説",
+      "baca": "kasetsu",
+      "tema": "sains",
+      "level": "b2"
+    },
+    {
+      "id": "datang/pergi/ada (hormat)",
+      "asing": "いらっしゃる",
+      "baca": "irassharu",
+      "tema": "keigo",
+      "level": "c1"
+    },
+    {
+      "id": "berkata (hormat)",
+      "asing": "おっしゃる",
+      "baca": "ossharu",
+      "tema": "keigo",
+      "level": "c1"
+    },
+    {
+      "id": "melihat (hormat)",
+      "asing": "ごらんになる",
+      "baca": "goran ni naru",
+      "tema": "keigo",
+      "level": "c1"
+    },
+    {
+      "id": "makan (hormat)",
+      "asing": "めしあがる",
+      "baca": "meshiagaru",
+      "tema": "keigo",
+      "level": "c1"
+    },
+    {
+      "id": "pergi/datang (merendah)",
+      "asing": "まいる",
+      "baca": "mairu",
+      "tema": "keigo",
+      "level": "c1"
+    },
+    {
+      "id": "berkata (merendah)",
+      "asing": "もうす",
+      "baca": "mōsu",
+      "tema": "keigo",
+      "level": "c1"
+    },
+    {
+      "id": "melihat (merendah)",
+      "asing": "はいけんする",
+      "baca": "haiken suru",
+      "tema": "keigo",
+      "level": "c1"
+    },
+    {
+      "id": "mengerti (merendah)",
+      "asing": "かしこまりました",
+      "baca": "kashikomarimashita",
+      "tema": "keigo",
+      "level": "c1"
+    },
+    {
+      "id": "sekali seumur hidup",
+      "asing": "一期一会",
+      "baca": "ichigo ichie",
+      "tema": "yojijukugo",
+      "level": "c1"
+    },
+    {
+      "id": "sekali dayung dua pulau terlampaui",
+      "asing": "一石二鳥",
+      "baca": "isseki nichō",
+      "tema": "yojijukugo",
+      "level": "c1"
+    },
+    {
+      "id": "jatuh tujuh kali bangkit delapan kali",
+      "asing": "七転八起",
+      "baca": "shichiten hakki",
+      "tema": "yojijukugo",
+      "level": "c1"
+    },
+    {
+      "id": "masing-masing punya pendapat",
+      "asing": "十人十色",
+      "baca": "jūnin toiro",
+      "tema": "yojijukugo",
+      "level": "c1"
+    },
+    {
+      "id": "berusaha sekuat tenaga",
+      "asing": "一生懸命",
+      "baca": "isshōkenmei",
+      "tema": "yojijukugo",
+      "level": "c1"
+    },
+    {
+      "id": "berubah-ubah tiap pagi dan sore",
+      "asing": "朝令暮改",
+      "baca": "chōrei bokai",
+      "tema": "yojijukugo",
+      "level": "c1"
+    },
+    {
+      "id": "tidak ada perubahan sejak dulu",
+      "asing": "旧態依然",
+      "baca": "kyūtai izen",
+      "tema": "yojijukugo",
+      "level": "c1"
+    },
+    {
+      "id": "sepenuh hati",
+      "asing": "誠心誠意",
+      "baca": "seishin seii",
+      "tema": "yojijukugo",
+      "level": "c1"
+    },
+    {
+      "id": "mempertimbangkan",
+      "asing": "検討する",
+      "baca": "kentō suru",
+      "tema": "kerja-lanjut",
+      "level": "c1"
+    },
+    {
+      "id": "menekankan",
+      "asing": "強調する",
+      "baca": "kyōchō suru",
+      "tema": "kerja-lanjut",
+      "level": "c1"
+    },
+    {
+      "id": "mengusulkan",
+      "asing": "提案する",
+      "baca": "teian suru",
+      "tema": "kerja-lanjut",
+      "level": "c1"
+    },
+    {
+      "id": "mencapai",
+      "asing": "達成する",
+      "baca": "tassei suru",
+      "tema": "kerja-lanjut",
+      "level": "c1"
+    },
+    {
+      "id": "mengatasi",
+      "asing": "克服する",
+      "baca": "kokufuku suru",
+      "tema": "kerja-lanjut",
+      "level": "c1"
+    },
+    {
+      "id": "mendukung",
+      "asing": "支持する",
+      "baca": "shiji suru",
+      "tema": "kerja-lanjut",
+      "level": "c1"
+    },
+    {
+      "id": "menolak",
+      "asing": "拒否する",
+      "baca": "kyohi suru",
+      "tema": "kerja-lanjut",
+      "level": "c1"
+    },
+    {
+      "id": "membandingkan",
+      "asing": "比較する",
+      "baca": "hikaku suru",
+      "tema": "kerja-lanjut",
+      "level": "c1"
+    },
+    {
+      "id": "mengembangkan",
+      "asing": "開発する",
+      "baca": "kaihatsu suru",
+      "tema": "kerja-lanjut",
+      "level": "c1"
+    },
+    {
+      "id": "memengaruhi",
+      "asing": "影響する",
+      "baca": "eikyō suru",
+      "tema": "kerja-lanjut",
+      "level": "c1"
+    },
+    {
+      "id": "kebebasan",
+      "asing": "自由",
+      "baca": "jiyū",
+      "tema": "abstrak",
+      "level": "c1"
+    },
+    {
+      "id": "keadilan",
+      "asing": "正義",
+      "baca": "seigi",
+      "tema": "abstrak",
+      "level": "c1"
+    },
+    {
+      "id": "tanggung jawab",
+      "asing": "責任",
+      "baca": "sekinin",
+      "tema": "abstrak",
+      "level": "c1"
+    },
+    {
+      "id": "kesempatan",
+      "asing": "機会",
+      "baca": "kikai",
+      "tema": "abstrak",
+      "level": "c1"
+    },
+    {
+      "id": "tantangan",
+      "asing": "挑戦",
+      "baca": "chōsen",
+      "tema": "abstrak",
+      "level": "c1"
+    },
+    {
+      "id": "kemajuan",
+      "asing": "進歩",
+      "baca": "shinpo",
+      "tema": "abstrak",
+      "level": "c1"
+    },
+    {
+      "id": "keberlanjutan",
+      "asing": "持続可能性",
+      "baca": "jizoku kanōsei",
+      "tema": "abstrak",
+      "level": "c1"
+    },
+    {
+      "id": "kesetaraan",
+      "asing": "平等",
+      "baca": "byōdō",
+      "tema": "abstrak",
+      "level": "c1"
+    },
+    {
+      "id": "kepercayaan",
+      "asing": "信頼",
+      "baca": "shinrai",
+      "tema": "abstrak",
+      "level": "c1"
+    },
+    {
+      "id": "kebijaksanaan",
+      "asing": "知恵",
+      "baca": "chie",
+      "tema": "abstrak",
+      "level": "c1"
+    },
+    {
+      "id": "sedikit demi sedikit lama-lama menjadi bukit",
+      "asing": "ちりもつもればやまとなる",
+      "baca": "chiri mo tsumoreba yama to naru",
+      "tema": "kotowaza",
+      "level": "c2"
+    },
+    {
+      "id": "monyet pun bisa jatuh dari pohon",
+      "asing": "さるもきからおちる",
+      "baca": "saru mo ki kara ochiru",
+      "tema": "kotowaza",
+      "level": "c2"
+    },
+    {
+      "id": "pasak yang menonjol akan dipalu",
+      "asing": "でるくいはうたれる",
+      "baca": "deru kui wa utareru",
+      "tema": "kotowaza",
+      "level": "c2"
+    },
+    {
+      "id": "kue lebih dipentingkan daripada bunga (pilih yang nyata)",
+      "asing": "はなよりだんご",
+      "baca": "hana yori dango",
+      "tema": "kotowaza",
+      "level": "c2"
+    },
+    {
+      "id": "di atas batu pun tiga tahun (kesabaran)",
+      "asing": "いしのうえにもさんねん",
+      "baca": "ishi no ue ni mo sannen",
+      "tema": "kotowaza",
+      "level": "c2"
+    },
+    {
+      "id": "waktu adalah uang",
+      "asing": "ときはかねなり",
+      "baca": "toki wa kane nari",
+      "tema": "kotowaza",
+      "level": "c2"
+    },
+    {
+      "id": "membaca suasana",
+      "asing": "くうきをよむ",
+      "baca": "kūki o yomu",
+      "tema": "nuansa",
+      "level": "c2"
+    },
+    {
+      "id": "isi hati sebenarnya",
+      "asing": "ほんね",
+      "baca": "honne",
+      "tema": "nuansa",
+      "level": "c2"
+    },
+    {
+      "id": "sikap di depan umum",
+      "asing": "たてまえ",
+      "baca": "tatemae",
+      "tema": "nuansa",
+      "level": "c2"
+    },
+    {
+      "id": "penolakan halus",
+      "asing": "ちょっと…",
+      "baca": "chotto …",
+      "tema": "nuansa",
+      "level": "c2"
+    },
+    {
+      "id": "keindahan yang tidak sempurna",
+      "asing": "わびさび",
+      "baca": "wabi-sabi",
+      "tema": "nuansa",
+      "level": "c2"
+    },
+    {
+      "id": "perasaan haru akan hal yang fana",
+      "asing": "もののあはれ",
+      "baca": "mono no aware",
+      "tema": "nuansa",
+      "level": "c2"
+    },
+    {
+      "id": "maaf merepotkan",
+      "asing": "おそれいります",
+      "baca": "osoreirimasu",
+      "tema": "nuansa",
+      "level": "c2"
+    },
+    {
+      "id": "mohon dimaklumi",
+      "asing": "ごりょうしょうください",
+      "baca": "goryōshō kudasai",
+      "tema": "nuansa",
+      "level": "c2"
+    },
+    {
+      "id": "nostalgia",
+      "asing": "懐かしさ",
+      "baca": "natsukashisa",
+      "tema": "perasaan-halus",
+      "level": "c2"
+    },
+    {
+      "id": "keraguan",
+      "asing": "疑い",
+      "baca": "utagai",
+      "tema": "perasaan-halus",
+      "level": "c2"
+    },
+    {
+      "id": "kekaguman",
+      "asing": "感嘆",
+      "baca": "kantan",
+      "tema": "perasaan-halus",
+      "level": "c2"
+    },
+    {
+      "id": "penyesalan",
+      "asing": "後悔",
+      "baca": "kōkai",
+      "tema": "perasaan-halus",
+      "level": "c2"
+    },
+    {
+      "id": "rasa syukur",
+      "asing": "感謝",
+      "baca": "kansha",
+      "tema": "perasaan-halus",
+      "level": "c2"
+    },
+    {
+      "id": "rasa malu",
+      "asing": "恥",
+      "baca": "haji",
+      "tema": "perasaan-halus",
+      "level": "c2"
+    },
+    {
+      "id": "kecemburuan",
+      "asing": "嫉妬",
+      "baca": "shitto",
+      "tema": "perasaan-halus",
+      "level": "c2"
+    },
+    {
+      "id": "kelegaan",
+      "asing": "安堵",
+      "baca": "ando",
+      "tema": "perasaan-halus",
+      "level": "c2"
+    },
+    {
+      "id": "keputusasaan",
+      "asing": "絶望",
+      "baca": "zetsubō",
+      "tema": "perasaan-halus",
+      "level": "c2"
+    },
+    {
+      "id": "kerendahan hati",
+      "asing": "謙虚さ",
+      "baca": "kenkyosa",
+      "tema": "perasaan-halus",
+      "level": "c2"
+    },
+    {
+      "id": "perjanjian (antarnegara)",
+      "asing": "条約",
+      "baca": "jōyaku",
+      "tema": "hukum",
+      "level": "c2"
+    },
+    {
+      "id": "undang-undang",
+      "asing": "法律",
+      "baca": "hōritsu",
+      "tema": "hukum",
+      "level": "c2"
+    },
+    {
+      "id": "hak asasi manusia",
+      "asing": "人権",
+      "baca": "jinken",
+      "tema": "hukum",
+      "level": "c2"
+    },
+    {
+      "id": "kedaulatan",
+      "asing": "主権",
+      "baca": "shuken",
+      "tema": "hukum",
+      "level": "c2"
+    },
+    {
+      "id": "warga negara",
+      "asing": "市民",
+      "baca": "shimin",
+      "tema": "hukum",
+      "level": "c2"
+    },
+    {
+      "id": "pengadilan",
+      "asing": "裁判所",
+      "baca": "saibansho",
+      "tema": "hukum",
+      "level": "c2"
+    },
+    {
+      "id": "saksi",
+      "asing": "証人",
+      "baca": "shōnin",
+      "tema": "hukum",
+      "level": "c2"
+    },
+    {
+      "id": "konstitusi",
+      "asing": "憲法",
+      "baca": "kenpō",
+      "tema": "hukum",
+      "level": "c2"
+    },
+    {
+      "id": "pemungutan suara",
+      "asing": "投票",
+      "baca": "tōhyō",
+      "tema": "hukum",
+      "level": "c2"
+    },
+    {
+      "id": "hakim",
+      "asing": "裁判官",
+      "baca": "saibankan",
+      "tema": "hukum",
+      "level": "c2"
+    }
+  ],
+  "fakta": [
+    {
+      "kelompok": "a1",
+      "tanya": "Partikel penanda topik adalah…",
+      "jawab": "は (wa)",
+      "salah": [
+        "を (o)",
+        "に (ni)",
+        "で (de)"
+      ],
+      "penjelasan": "Pola A は B です: は (dibaca \"wa\") menandai topik, です berarti \"adalah\" (sopan).",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a1",
+      "tanya": "Penanda pertanyaan di akhir kalimat adalah…",
+      "jawab": "か (ka)",
+      "salah": [
+        "よ (yo)",
+        "ね (ne)",
+        "の (no)"
+      ],
+      "penjelasan": "Pertanyaan dengan か: Tambahkan か (ka) di akhir kalimat untuk bertanya.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a1",
+      "tanya": "Kata serapan asing seperti \"テレビ\" (terebi = TV) ditulis dengan…",
+      "jawab": "katakana",
+      "salah": [
+        "hiragana",
+        "kanji",
+        "romaji"
+      ],
+      "penjelasan": "Huruf Jepang: hiragana, katakana, kanji: Bahasa Jepang memakai 3 jenis huruf. Hiragana untuk kata asli & partikel, katakana untuk kata serapan asing, kanji (huruf Tiongkok) untuk makna. Mulailah dari hiragana (46 huruf dasar).",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a1",
+      "tanya": "Huruf \"あ\" dibaca…",
+      "jawab": "a",
+      "salah": [
+        "o",
+        "i",
+        "e"
+      ],
+      "penjelasan": "Huruf Jepang: hiragana, katakana, kanji: Bahasa Jepang memakai 3 jenis huruf. Hiragana untuk kata asli & partikel, katakana untuk kata serapan asing, kanji (huruf Tiongkok) untuk makna. Mulailah dari hiragana (46 huruf dasar).",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a1",
+      "tanya": "Partikel seperti は dan を ditulis dengan…",
+      "jawab": "hiragana",
+      "salah": [
+        "katakana",
+        "kanji",
+        "huruf Latin"
+      ],
+      "penjelasan": "Huruf Jepang: hiragana, katakana, kanji: Bahasa Jepang memakai 3 jenis huruf. Hiragana untuk kata asli & partikel, katakana untuk kata serapan asing, kanji (huruf Tiongkok) untuk makna. Mulailah dari hiragana (46 huruf dasar).",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a1",
+      "tanya": "Benda di tangan lawan bicara disebut…",
+      "jawab": "それ (sore)",
+      "salah": [
+        "これ (kore)",
+        "あれ (are)",
+        "どれ (dore)"
+      ],
+      "penjelasan": "Ini, itu, itu (jauh): これ・それ・あれ: これ (kore) = ini (dekat pembicara), それ (sore) = itu (dekat lawan bicara), あれ (are) = itu (jauh dari keduanya). どれ (dore) = yang mana?",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a1",
+      "tanya": "\"Yang mana?\" dalam bahasa Jepang adalah…",
+      "jawab": "どれ (dore)",
+      "salah": [
+        "これ (kore)",
+        "あれ (are)",
+        "なに (nani)"
+      ],
+      "penjelasan": "Ini, itu, itu (jauh): これ・それ・あれ: これ (kore) = ini (dekat pembicara), それ (sore) = itu (dekat lawan bicara), あれ (are) = itu (jauh dari keduanya). どれ (dore) = yang mana?",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a1",
+      "tanya": "\"Tas saya\" dalam bahasa Jepang adalah…",
+      "jawab": "わたしの かばん (watashi no kaban)",
+      "salah": [
+        "かばんの わたし (kaban no watashi)",
+        "わたしは かばん (watashi wa kaban)",
+        "わたしを かばん (watashi o kaban)"
+      ],
+      "penjelasan": "Partikel の (no): milik: の menghubungkan dua kata benda: A の B = B milik A / B dari A.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a1",
+      "tanya": "Urutan \"A の B\" artinya…",
+      "jawab": "B milik A",
+      "salah": [
+        "A milik B",
+        "A dan B",
+        "A atau B"
+      ],
+      "penjelasan": "Partikel の (no): milik: の menghubungkan dua kata benda: A の B = B milik A / B dari A.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a1",
+      "tanya": "Bentuk negatif \"のみます\" (nomimasu = minum) adalah…",
+      "jawab": "のみません (nomimasen)",
+      "salah": [
+        "のみました (nomimashita)",
+        "のみない (nominai)",
+        "のみますか (nomimasu ka)"
+      ],
+      "penjelasan": "Kata kerja bentuk sopan ～ます: Kata kerja sopan berakhiran ～ます (masu). Negatif: ～ません (masen). Bentuk ini dipakai dengan orang yang belum akrab.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a1",
+      "tanya": "\"Saya tidak pergi\" = わたしは ___。",
+      "jawab": "いきません (ikimasen)",
+      "salah": [
+        "いきます (ikimasu)",
+        "いきました (ikimashita)",
+        "いきたい (ikitai)"
+      ],
+      "penjelasan": "Kata kerja bentuk sopan ～ます: Kata kerja sopan berakhiran ～ます (masu). Negatif: ～ません (masen). Bentuk ini dipakai dengan orang yang belum akrab.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a1",
+      "tanya": "としょかん ___ べんきょうします。(Belajar DI perpustakaan)",
+      "jawab": "で (de)",
+      "salah": [
+        "に (ni)",
+        "を (o)",
+        "の (no)"
+      ],
+      "penjelasan": "Partikel に dan で: tempat & waktu: に (ni) untuk tujuan dan waktu tertentu (\"ke\", \"pada\"). で (de) untuk tempat kegiatan (\"di\") dan alat (\"dengan\").",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a1",
+      "tanya": "にほん ___ いきます。(Pergi KE Jepang)",
+      "jawab": "に (ni)",
+      "salah": [
+        "で (de)",
+        "を (o)",
+        "の (no)"
+      ],
+      "penjelasan": "Partikel に dan で: tempat & waktu: に (ni) untuk tujuan dan waktu tertentu (\"ke\", \"pada\"). で (de) untuk tempat kegiatan (\"di\") dan alat (\"dengan\").",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a1",
+      "tanya": "でんしゃ ___ かいしゃに いきます。(Pergi ke kantor NAIK kereta)",
+      "jawab": "で (de)",
+      "salah": [
+        "に (ni)",
+        "が (ga)",
+        "は (wa)"
+      ],
+      "penjelasan": "Partikel に dan で: tempat & waktu: に (ni) untuk tujuan dan waktu tertentu (\"ke\", \"pada\"). で (de) untuk tempat kegiatan (\"di\") dan alat (\"dengan\").",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a1",
+      "tanya": "\"Kota yang ramai\" (にぎやか = ramai, jenis な) adalah…",
+      "jawab": "にぎやかな まち",
+      "salah": [
+        "にぎやかい まち",
+        "にぎやか まち",
+        "にぎやかの まち"
+      ],
+      "penjelasan": "Kata sifat い dan な: Kata sifat Jepang ada dua: berakhiran い (おおきい ōkii = besar) dan jenis な (しずか shizuka = tenang). Sebelum kata benda: おおきい いえ, しずかな へや.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a1",
+      "tanya": "\"Buku baru\" (あたらしい = baru) adalah…",
+      "jawab": "あたらしい ほん",
+      "salah": [
+        "あたらしいな ほん",
+        "あたらしな ほん",
+        "あたらしの ほん"
+      ],
+      "penjelasan": "Kata sifat い dan な: Kata sifat Jepang ada dua: berakhiran い (おおきい ōkii = besar) dan jenis な (しずか shizuka = tenang). Sebelum kata benda: おおきい いえ, しずかな へや.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a1",
+      "tanya": "Jam 4 dibaca…",
+      "jawab": "よじ (yoji)",
+      "salah": [
+        "しじ (shiji)",
+        "よんじ (yonji)",
+        "しちじ (shichiji)"
+      ],
+      "penjelasan": "Angka & jam: ～じ, ～ふん: Jam = angka + じ (ji). Menit = ふん/ぷん (fun/pun). Beberapa bacaan khusus: 4じ = よじ (yoji), 7じ = しちじ (shichiji), 9じ = くじ (kuji).",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a1",
+      "tanya": "\"はん\" (han) setelah jam artinya…",
+      "jawab": "setengah (lewat 30 menit)",
+      "salah": [
+        "tepat",
+        "kurang 15 menit",
+        "pagi"
+      ],
+      "penjelasan": "Angka & jam: ～じ, ～ふん: Jam = angka + じ (ji). Menit = ふん/ぷん (fun/pun). Beberapa bacaan khusus: 4じ = よじ (yoji), 7じ = しちじ (shichiji), 9じ = くじ (kuji).",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a2",
+      "tanya": "\"Minum teh\" = おちゃ___ のみます。",
+      "jawab": "を",
+      "salah": [
+        "は",
+        "に",
+        "が"
+      ],
+      "penjelasan": "Partikel を (o): を menandai objek langsung kata kerja.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a2",
+      "tanya": "Bentuk lampau たべます adalah…",
+      "jawab": "たべました",
+      "salah": [
+        "たべません",
+        "たべたい",
+        "たべて"
+      ],
+      "penjelasan": "Bentuk lampau ～ました: Ganti ～ます menjadi ～ました untuk lampau sopan.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a2",
+      "tanya": "だれ ___ きましたか。(Siapa yang datang?)",
+      "jawab": "が (ga)",
+      "salah": [
+        "は (wa)",
+        "を (o)",
+        "で (de)"
+      ],
+      "penjelasan": "Partikel は vs が: は (wa) menandai topik (yang sedang dibicarakan, sudah diketahui). が (ga) menandai subjek baru/informasi penting, dan dipakai dengan すき, わかる, ある/いる.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a2",
+      "tanya": "わたしは すし ___ すきです。(Saya suka sushi)",
+      "jawab": "が (ga)",
+      "salah": [
+        "を (o)",
+        "に (ni)",
+        "で (de)"
+      ],
+      "penjelasan": "Partikel は vs が: は (wa) menandai topik (yang sedang dibicarakan, sudah diketahui). が (ga) menandai subjek baru/informasi penting, dan dipakai dengan すき, わかる, ある/いる.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a2",
+      "tanya": "にわに ねこが ___。(Di halaman ada kucing)",
+      "jawab": "います (imasu)",
+      "salah": [
+        "あります (arimasu)",
+        "です (desu)",
+        "します (shimasu)"
+      ],
+      "penjelasan": "ある dan いる: ada: ある (aru) untuk benda mati & tumbuhan; いる (iru) untuk makhluk hidup yang bergerak (orang, hewan). Bentuk sopan: あります / います.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a2",
+      "tanya": "へやに テレビが ___。(Di kamar ada TV)",
+      "jawab": "あります (arimasu)",
+      "salah": [
+        "います (imasu)",
+        "いきます (ikimasu)",
+        "なります (narimasu)"
+      ],
+      "penjelasan": "ある dan いる: ada: ある (aru) untuk benda mati & tumbuhan; いる (iru) untuk makhluk hidup yang bergerak (orang, hewan). Bentuk sopan: あります / います.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a2",
+      "tanya": "Bentuk ない dari \"いく\" (iku = pergi) adalah…",
+      "jawab": "いかない (ikanai)",
+      "salah": [
+        "いきない (ikinai)",
+        "いくない (ikunai)",
+        "いけない (ikenai)"
+      ],
+      "penjelasan": "Bentuk kamus & bentuk ない: Bentuk kamus (たべる, いく) = bentuk biasa dari ～ます. Bentuk ない = negatif biasa. Golongan 1 (u-verb): い→あ + ない (かく→かかない). Golongan 2 (ru-verb): る→ない (たべる→たべない). Tak beraturan: する→しない, くる→こない.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a2",
+      "tanya": "Bentuk ない dari \"する\" (suru = melakukan) adalah…",
+      "jawab": "しない (shinai)",
+      "salah": [
+        "すらない (suranai)",
+        "さない (sanai)",
+        "するない (surunai)"
+      ],
+      "penjelasan": "Bentuk kamus & bentuk ない: Bentuk kamus (たべる, いく) = bentuk biasa dari ～ます. Bentuk ない = negatif biasa. Golongan 1 (u-verb): い→あ + ない (かく→かかない). Golongan 2 (ru-verb): る→ない (たべる→たべない). Tak beraturan: する→しない, くる→こない.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a2",
+      "tanya": "Bentuk ない dari \"かう\" (kau = membeli) adalah…",
+      "jawab": "かわない (kawanai)",
+      "salah": [
+        "かあない (kaanai)",
+        "かない (kanai)",
+        "かいない (kainai)"
+      ],
+      "penjelasan": "Bentuk kamus & bentuk ない: Bentuk kamus (たべる, いく) = bentuk biasa dari ～ます. Bentuk ない = negatif biasa. Golongan 1 (u-verb): い→あ + ない (かく→かかない). Golongan 2 (ru-verb): る→ない (たべる→たべない). Tak beraturan: する→しない, くる→こない.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a2",
+      "tanya": "\"Tolong tulis di sini\" = ここに ___。",
+      "jawab": "かいてください (kaite kudasai)",
+      "salah": [
+        "かきてください (kakite kudasai)",
+        "かくください (kaku kudasai)",
+        "かいています (kaite imasu)"
+      ],
+      "penjelasan": "～てください & ～ています: ～てください = tolong lakukan. ～ています = sedang melakukan, atau keadaan yang berlangsung (mis. menikah, tinggal).",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a2",
+      "tanya": "\"Sedang membaca buku\" = ほんを ___。",
+      "jawab": "よんでいます (yonde imasu)",
+      "salah": [
+        "よみています (yomite imasu)",
+        "よむています (yomu te imasu)",
+        "よんでください (yonde kudasai)"
+      ],
+      "penjelasan": "～てください & ～ています: ～てください = tolong lakukan. ～ています = sedang melakukan, atau keadaan yang berlangsung (mis. menikah, tinggal).",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a2",
+      "tanya": "\"Bolehkah saya masuk?\" = はいって ___ か。",
+      "jawab": "もいいです",
+      "salah": [
+        "はいけません",
+        "ください",
+        "います"
+      ],
+      "penjelasan": "Izin & larangan: ～てもいい・～てはいけない: ～てもいいです = boleh. ～てはいけません = tidak boleh/dilarang.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a2",
+      "tanya": "\"Tidak boleh berbicara di sini\" = ここで はなしては ___。",
+      "jawab": "いけません",
+      "salah": [
+        "いいです",
+        "ください",
+        "あります"
+      ],
+      "penjelasan": "Izin & larangan: ～てもいい・～てはいけない: ～てもいいです = boleh. ～てはいけません = tidak boleh/dilarang.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a2",
+      "tanya": "\"Kereta lebih cepat daripada bus\" = でんしゃは バス ___ はやいです。",
+      "jawab": "より (yori)",
+      "salah": [
+        "いちばん (ichiban)",
+        "から (kara)",
+        "まで (made)"
+      ],
+      "penjelasan": "Perbandingan: より・いちばん: A は B より ～ = A lebih ～ daripada B. ～の なかで ～が いちばん ～ = paling ～ di antara….",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a2",
+      "tanya": "\"Paling\" dalam bahasa Jepang adalah…",
+      "jawab": "いちばん (ichiban)",
+      "salah": [
+        "より (yori)",
+        "もっと (motto)",
+        "あまり (amari)"
+      ],
+      "penjelasan": "Perbandingan: より・いちばん: A は B より ～ = A lebih ～ daripada B. ～の なかで ～が いちばん ～ = paling ～ di antara….",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a2",
+      "tanya": "\"Karena sibuk, saya tidak pergi\" = いそがしい ___、いきません。",
+      "jawab": "から (kara)",
+      "salah": [
+        "まで (made)",
+        "より (yori)",
+        "でも (demo)"
+      ],
+      "penjelasan": "Alasan: ～から: Kalimat + から = karena…. Letaknya di akhir anak kalimat alasan.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a2",
+      "tanya": "Dalam \"AからB\", bagian alasan adalah…",
+      "jawab": "A",
+      "salah": [
+        "B",
+        "keduanya",
+        "tidak ada"
+      ],
+      "penjelasan": "Alasan: ～から: Kalimat + から = karena…. Letaknya di akhir anak kalimat alasan.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b1",
+      "tanya": "\"Tolong lihat\" = ___ください。",
+      "jawab": "みて",
+      "salah": [
+        "みます",
+        "みた",
+        "みない"
+      ],
+      "penjelasan": "Bentuk ～て (te): Menyambung kegiatan dan meminta tolong: ～てください (tolong …).",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b1",
+      "tanya": "\"Ingin makan\" = …",
+      "jawab": "たべたい",
+      "salah": [
+        "たべます",
+        "たべて",
+        "たべました"
+      ],
+      "penjelasan": "Ingin: ～たい: Kata kerja (bentuk ます tanpa ます) + たい = ingin.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b1",
+      "tanya": "Bentuk akrab dari \"たべました\" adalah…",
+      "jawab": "たべた (tabeta)",
+      "salah": [
+        "たべる (taberu)",
+        "たべない (tabenai)",
+        "たべて (tabete)"
+      ],
+      "penjelasan": "Bentuk biasa (futsūkei) & bahasa akrab: Dengan teman dan keluarga, orang Jepang memakai bentuk biasa: です → だ, ～ます → bentuk kamus, ～ました → bentuk た.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b1",
+      "tanya": "Bentuk akrab dari \"げんきです\" adalah…",
+      "jawab": "げんきだ / げんき",
+      "salah": [
+        "げんきます",
+        "げんきでした",
+        "げんきくない"
+      ],
+      "penjelasan": "Bentuk biasa (futsūkei) & bahasa akrab: Dengan teman dan keluarga, orang Jepang memakai bentuk biasa: です → だ, ～ます → bentuk kamus, ～ました → bentuk た.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b1",
+      "tanya": "\"Pernah pergi ke Kyoto\" = きょうとに ___ ことが あります。",
+      "jawab": "いった (itta)",
+      "salah": [
+        "いく (iku)",
+        "いって (itte)",
+        "いきた (ikita)"
+      ],
+      "penjelasan": "Pengalaman: ～たことがある: Bentuk た + ことが あります = pernah melakukan.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b1",
+      "tanya": "\"～たことがありません\" artinya…",
+      "jawab": "belum/tidak pernah",
+      "salah": [
+        "sedang",
+        "ingin",
+        "harus"
+      ],
+      "penjelasan": "Pengalaman: ～たことがある: Bentuk た + ことが あります = pernah melakukan.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b1",
+      "tanya": "Bentuk \"bisa berenang\" dari およぐ (oyogu) adalah…",
+      "jawab": "およげる (oyogeru)",
+      "salah": [
+        "およがれる (oyogareru)",
+        "およぎられる (oyogirareru)",
+        "およぐできる (oyogu dekiru)"
+      ],
+      "penjelasan": "Kemampuan: bentuk potensial ～られる/～える: Golongan 1: u → e + る (かく→かける). Golongan 2: る → られる (たべる→たべられる). する→できる, くる→こられる.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b1",
+      "tanya": "Bentuk \"bisa\" dari する adalah…",
+      "jawab": "できる (dekiru)",
+      "salah": [
+        "しられる (shirareru)",
+        "すれる (sureru)",
+        "させる (saseru)"
+      ],
+      "penjelasan": "Kemampuan: bentuk potensial ～られる/～える: Golongan 1: u → e + る (かく→かける). Golongan 2: る → られる (たべる→たべられる). する→できる, くる→こられる.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b1",
+      "tanya": "Bentuk ajakan dari \"いく\" adalah…",
+      "jawab": "いこう (ikō)",
+      "salah": [
+        "いきよう (ikiyō)",
+        "いくよう (ikuyō)",
+        "いけ (ike)"
+      ],
+      "penjelasan": "Rencana & niat: ～つもり・～(よ)うと思う: Bentuk kamus + つもりです = berniat. Bentuk ajakan (いこう, たべよう) + と おもっています = berpikir untuk….",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b1",
+      "tanya": "\"Berniat belajar\" = べんきょうする ___ です。",
+      "jawab": "つもり (tsumori)",
+      "salah": [
+        "ところ (tokoro)",
+        "はず (hazu)",
+        "ため (tame)"
+      ],
+      "penjelasan": "Rencana & niat: ～つもり・～(よ)うと思う: Bentuk kamus + つもりです = berniat. Bentuk ajakan (いこう, たべよう) + と おもっています = berpikir untuk….",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b1",
+      "tanya": "\"Ibu memberi SAYA uang\" = はは が わたしに おかねを ___。",
+      "jawab": "くれました (kuremashita)",
+      "salah": [
+        "あげました (agemashita)",
+        "もらいました (moraimashita)",
+        "やりました (yarimashita)"
+      ],
+      "penjelasan": "Memberi & menerima: あげる・くれる・もらう: あげる = (saya) memberi orang lain. くれる = orang lain memberi (saya/keluarga saya). もらう = menerima.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b1",
+      "tanya": "\"Saya MENERIMA hadiah dari teman\" = ともだちに プレゼントを ___。",
+      "jawab": "もらいました (moraimashita)",
+      "salah": [
+        "くれました (kuremashita)",
+        "あげました (agemashita)",
+        "さしあげました (sashiagemashita)"
+      ],
+      "penjelasan": "Memberi & menerima: あげる・くれる・もらう: あげる = (saya) memberi orang lain. くれる = orang lain memberi (saya/keluarga saya). もらう = menerima.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b1",
+      "tanya": "\"Kalau sudah sampai, tolong telepon\" = ついた ___、でんわしてください。",
+      "jawab": "ら (ra)",
+      "salah": [
+        "と (to)",
+        "から (kara)",
+        "のに (noni)"
+      ],
+      "penjelasan": "Syarat: ～たら・～と: ～たら = kalau/setelah (paling umum). ～と = setiap kali/pasti (hasil alami, tidak untuk permintaan).",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b1",
+      "tanya": "\"Musim semi tiba, (pasti) bunga sakura mekar\" = はるに なる ___、さくらが さきます。",
+      "jawab": "と (to)",
+      "salah": [
+        "たら (tara)",
+        "ので (node)",
+        "のに (noni)"
+      ],
+      "penjelasan": "Syarat: ～たら・～と: ～たら = kalau/setelah (paling umum). ～と = setiap kali/pasti (hasil alami, tidak untuk permintaan).",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b1",
+      "tanya": "かぜを ひかない ___、てを あらいます。(Supaya tidak masuk angin, cuci tangan)",
+      "jawab": "ように (yō ni)",
+      "salah": [
+        "ために (tame ni)",
+        "から (kara)",
+        "のに (noni)"
+      ],
+      "penjelasan": "Tujuan: ～ために・～ように: ために = supaya/demi (aksi yang dikendalikan sendiri). ように = supaya (keadaan/kemampuan, kata kerja potensial atau negatif).",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b1",
+      "tanya": "いえを かう ___、ちょきんしています。(Menabung demi membeli rumah)",
+      "jawab": "ために (tame ni)",
+      "salah": [
+        "ように (yō ni)",
+        "ので (node)",
+        "と (to)"
+      ],
+      "penjelasan": "Tujuan: ～ために・～ように: ために = supaya/demi (aksi yang dikendalikan sendiri). ように = supaya (keadaan/kemampuan, kata kerja potensial atau negatif).",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b2",
+      "tanya": "Bentuk pasif たべる adalah…",
+      "jawab": "たべられる",
+      "salah": [
+        "たべさせる",
+        "たべない",
+        "たべよう"
+      ],
+      "penjelasan": "Pasif ～られる: Golongan 2: ～られる; golongan 1: ubah ke bunyi -a + れる (よむ → よまれる).",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b2",
+      "tanya": "Bentuk ～ば dari ある adalah…",
+      "jawab": "あれば",
+      "salah": [
+        "あったら",
+        "あると",
+        "あるなら"
+      ],
+      "penjelasan": "Pengandaian ～ば: Jika …: いく → いけば, たかい → たかければ.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b2",
+      "tanya": "Bentuk kausatif \"まつ\" (matsu = menunggu) adalah…",
+      "jawab": "またせる (mataseru)",
+      "salah": [
+        "まちさせる (machisaseru)",
+        "まてる (materu)",
+        "またれる (matareru)"
+      ],
+      "penjelasan": "Kausatif ～させる: Menyuruh/membiarkan orang lain melakukan. Golongan 1: u → a + せる (いく→いかせる). Golongan 2: る → させる. する→させる, くる→こさせる.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b2",
+      "tanya": "\"Membuat Anda menunggu\" (sopan) = お___して すみません。",
+      "jawab": "またせ (mata se)",
+      "salah": [
+        "まち (machi)",
+        "また (mata)",
+        "まって (matte)"
+      ],
+      "penjelasan": "Kausatif ～させる: Menyuruh/membiarkan orang lain melakukan. Golongan 1: u → a + せる (いく→いかせる). Golongan 2: る → させる. する→させる, くる→こさせる.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b2",
+      "tanya": "\"Dipaksa minum\" (のむ) adalah…",
+      "jawab": "のませられる (nomaserareru)",
+      "salah": [
+        "のまれる (nomareru)",
+        "のませる (nomaseru)",
+        "のめる (nomeru)"
+      ],
+      "penjelasan": "Kausatif-pasif ～させられる: Dipaksa melakukan sesuatu (tidak mau). Gabungan kausatif + pasif.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b2",
+      "tanya": "Makna ～させられる adalah…",
+      "jawab": "dipaksa melakukan",
+      "salah": [
+        "menyuruh melakukan",
+        "bisa melakukan",
+        "sedang melakukan"
+      ],
+      "penjelasan": "Kausatif-pasif ～させられる: Dipaksa melakukan sesuatu (tidak mau). Gabungan kausatif + pasif.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b2",
+      "tanya": "Menurut berita, dia akan menikah: かれは けっこんする ___。",
+      "jawab": "らしい (rashii)",
+      "salah": [
+        "はずだ (hazu da)",
+        "つもりだ (tsumori da)",
+        "べきだ (beki da)"
+      ],
+      "penjelasan": "Dugaan: ～はず・～わけ・～ようだ・～らしい: はずだ = seharusnya (berdasarkan logika). ようだ = sepertinya (dari pengamatan sendiri). らしい = katanya/kelihatannya (dari info orang lain). わけだ = pantas saja/jadi begitu.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b2",
+      "tanya": "Tiket sudah dikirim kemarin, jadi hari ini ___ sampai: きょう つく ___ です。",
+      "jawab": "はず (hazu)",
+      "salah": [
+        "らしい (rashii)",
+        "ため (tame)",
+        "つもり (tsumori)"
+      ],
+      "penjelasan": "Dugaan: ～はず・～わけ・～ようだ・～らしい: はずだ = seharusnya (berdasarkan logika). ようだ = sepertinya (dari pengamatan sendiri). らしい = katanya/kelihatannya (dari info orang lain). わけだ = pantas saja/jadi begitu.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b2",
+      "tanya": "Kenjōgo dari \"いう\" (berkata) adalah…",
+      "jawab": "もうす (mōsu)",
+      "salah": [
+        "おっしゃる (ossharu)",
+        "いわれる (iwareru)",
+        "はなす (hanasu)"
+      ],
+      "penjelasan": "Bahasa hormat dasar (keigo) di tempat kerja: Sonkeigo meninggikan orang lain (いらっしゃる, めしあがる, おっしゃる). Kenjōgo merendahkan diri (まいる, いただく, もうす). Teineigo = sopan biasa (です/ます).",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b2",
+      "tanya": "Sonkeigo dari \"たべる\" (makan) adalah…",
+      "jawab": "めしあがる (meshiagaru)",
+      "salah": [
+        "いただく (itadaku)",
+        "まいる (mairu)",
+        "たべます (tabemasu)"
+      ],
+      "penjelasan": "Bahasa hormat dasar (keigo) di tempat kerja: Sonkeigo meninggikan orang lain (いらっしゃる, めしあがる, おっしゃる). Kenjōgo merendahkan diri (まいる, いただく, もうす). Teineigo = sopan biasa (です/ます).",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b2",
+      "tanya": "Untuk menceritakan kegiatan DIRI SENDIRI ke pelanggan, dipakai…",
+      "jawab": "kenjōgo",
+      "salah": [
+        "sonkeigo",
+        "bahasa akrab",
+        "bahasa anak-anak"
+      ],
+      "penjelasan": "Bahasa hormat dasar (keigo) di tempat kerja: Sonkeigo meninggikan orang lain (いらっしゃる, めしあがる, おっしゃる). Kenjōgo merendahkan diri (まいる, いただく, もうす). Teineigo = sopan biasa (です/ます).",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b2",
+      "tanya": "\"Padahal sudah janji, dia tidak datang\" = やくそくした ___、こなかった。",
+      "jawab": "のに (noni)",
+      "salah": [
+        "ても (temo)",
+        "ので (node)",
+        "から (kara)"
+      ],
+      "penjelasan": "Meski/padahal: ～のに・～ても: ～ても = walaupun (umum). ～のに = padahal (ada rasa kecewa/heran).",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b2",
+      "tanya": "\"Walaupun mahal, saya beli\" = たかく ___、かいます。",
+      "jawab": "ても (temo)",
+      "salah": [
+        "のに (noni)",
+        "ので (node)",
+        "たら (tara)"
+      ],
+      "penjelasan": "Meski/padahal: ～のに・～ても: ～ても = walaupun (umum). ～のに = padahal (ada rasa kecewa/heran).",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b2",
+      "tanya": "\"Tidak perlu datang\" = こなくても ___。",
+      "jawab": "いいです",
+      "salah": [
+        "いけません",
+        "なりません",
+        "べきです"
+      ],
+      "penjelasan": "Keharusan: ～なければならない・～べき: ～なければなりません = harus (kewajiban). ～べきだ = sepatutnya (moral/saran kuat). ～なくてもいい = tidak perlu.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b2",
+      "tanya": "\"Harus membayar pajak\" = ぜいきんを はらわなければ ___。",
+      "jawab": "なりません",
+      "salah": [
+        "いいです",
+        "ください",
+        "あります"
+      ],
+      "penjelasan": "Keharusan: ～なければならない・～べき: ～なければなりません = harus (kewajiban). ～べきだ = sepatutnya (moral/saran kuat). ～なくてもいい = tidak perlu.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c1",
+      "tanya": "Bentuk merendah dari いく adalah…",
+      "jawab": "まいる",
+      "salah": [
+        "いらっしゃる",
+        "おっしゃる",
+        "めしあがる"
+      ],
+      "penjelasan": "Sonkeigo vs kenjōgo: Sonkeigo meninggikan lawan bicara; kenjōgo merendahkan diri sendiri.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c1",
+      "tanya": "Arti ～にもかかわらず adalah…",
+      "jawab": "meskipun",
+      "salah": [
+        "karena",
+        "supaya",
+        "setelah"
+      ],
+      "penjelasan": "～にもかかわらず: Meskipun/walaupun (formal).",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c1",
+      "tanya": "Kalimat pembuka email bisnis yang lazim adalah…",
+      "jawab": "お世話になっております。",
+      "salah": [
+        "やあ、元気？",
+        "おやすみなさい。",
+        "いただきます。"
+      ],
+      "penjelasan": "Bahasa bisnis: email & telepon: Ungkapan baku kantor Jepang: お世話になっております (salam pembuka email), よろしくお願いいたします (penutup), 恐れ入りますが (mohon maaf, …), 少々お待ちください (mohon tunggu sebentar).",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c1",
+      "tanya": "\"少々お待ちください\" artinya…",
+      "jawab": "mohon tunggu sebentar",
+      "salah": [
+        "terima kasih banyak",
+        "sampai jumpa",
+        "selamat datang"
+      ],
+      "penjelasan": "Bahasa bisnis: email & telepon: Ungkapan baku kantor Jepang: お世話になっております (salam pembuka email), よろしくお願いいたします (penutup), 恐れ入りますが (mohon maaf, …), 少々お待ちください (mohon tunggu sebentar).",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c1",
+      "tanya": "Penutup email bisnis yang sopan adalah…",
+      "jawab": "よろしくお願いいたします。",
+      "salah": [
+        "じゃあね。",
+        "ごちそうさま。",
+        "おめでとう。"
+      ],
+      "penjelasan": "Bahasa bisnis: email & telepon: Ungkapan baku kantor Jepang: お世話になっております (salam pembuka email), よろしくお願いいたします (penutup), 恐れ入りますが (mohon maaf, …), 少々お待ちください (mohon tunggu sebentar).",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c1",
+      "tanya": "\"Bersikap baik TERHADAP pelanggan\" = お客様 ___ 親切にする。",
+      "jawab": "に対して (ni taishite)",
+      "salah": [
+        "について (ni tsuite)",
+        "によって (ni yotte)",
+        "に関して (ni kanshite)"
+      ],
+      "penjelasan": "Pola N2–N1: ～に関して・～に対して・～について: について = tentang (umum). に関して = mengenai (lebih formal). に対して = terhadap (sikap/arah) atau dibandingkan dengan.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c1",
+      "tanya": "\"Laporan MENGENAI hasil penjualan\" (formal) = 売上 ___ 報告",
+      "jawab": "に関する (ni kansuru)",
+      "salah": [
+        "に対する (ni taisuru)",
+        "にとって (ni totte)",
+        "として (to shite)"
+      ],
+      "penjelasan": "Pola N2–N1: ～に関して・～に対して・～について: について = tentang (umum). に関して = mengenai (lebih formal). に対して = terhadap (sikap/arah) atau dibandingkan dengan.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c1",
+      "tanya": "Bentuk ～ざるを得ない dari する adalah…",
+      "jawab": "せざるを得ない",
+      "salah": [
+        "しざるを得ない",
+        "さざるを得ない",
+        "するざるを得ない"
+      ],
+      "penjelasan": "～ざるを得ない・～わけにはいかない: ～ざるを得ない = terpaksa harus (tidak ada pilihan). ～わけにはいかない = tidak bisa begitu saja (karena alasan moral/sosial).",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c1",
+      "tanya": "Makna \"～ざるを得ない\" adalah…",
+      "jawab": "terpaksa harus",
+      "salah": [
+        "tidak boleh",
+        "pernah",
+        "ingin sekali"
+      ],
+      "penjelasan": "～ざるを得ない・～わけにはいかない: ～ざるを得ない = terpaksa harus (tidak ada pilihan). ～わけにはいかない = tidak bisa begitu saja (karena alasan moral/sosial).",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c1",
+      "tanya": "\"Meski sudah membeli, belum dipakai\" = 買った ___、まだ 使っていない。",
+      "jawab": "ものの (mono no)",
+      "salah": [
+        "ために (tame ni)",
+        "ように (yō ni)",
+        "ばかりか (bakari ka)"
+      ],
+      "penjelasan": "～ものの・～とはいえ・～にしても: Pola formal \"meskipun…\": ものの (meski…, tetapi hasilnya kurang), とはいえ (walaupun begitu), にしても (sekalipun).",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c1",
+      "tanya": "Pola ini termasuk gaya…",
+      "jawab": "formal/tulis (N2–N1)",
+      "salah": [
+        "bahasa anak-anak",
+        "bahasa gaul",
+        "logat daerah"
+      ],
+      "penjelasan": "～ものの・～とはいえ・～にしても: Pola formal \"meskipun…\": ものの (meski…, tetapi hasilnya kurang), とはいえ (walaupun begitu), にしても (sekalipun).",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c1",
+      "tanya": "Pada kata \"学生\" (gakusei), kanji 生 dibaca dengan…",
+      "jawab": "on'yomi (sei)",
+      "salah": [
+        "kun'yomi (ikiru)",
+        "romaji",
+        "katakana"
+      ],
+      "penjelasan": "Membaca kanji: on'yomi & kun'yomi: Kanji punya bacaan Tiongkok (on'yomi, dipakai di kata gabungan) dan bacaan Jepang (kun'yomi, dipakai saat berdiri sendiri/dengan hiragana).",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c1",
+      "tanya": "Kanji yang berdiri sendiri seperti 山 biasanya dibaca…",
+      "jawab": "kun'yomi (yama)",
+      "salah": [
+        "on'yomi (san)",
+        "dua-duanya sekaligus",
+        "tidak dibaca"
+      ],
+      "penjelasan": "Membaca kanji: on'yomi & kun'yomi: Kanji punya bacaan Tiongkok (on'yomi, dipakai di kata gabungan) dan bacaan Jepang (kun'yomi, dipakai saat berdiri sendiri/dengan hiragana).",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c2",
+      "tanya": "Jawaban \"明日はちょっと…\" biasanya berarti…",
+      "jawab": "menolak dengan halus",
+      "salah": [
+        "setuju sekali",
+        "tidak mengerti",
+        "meminta waktu satu jam"
+      ],
+      "penjelasan": "Honne & tatemae: Orang Jepang sering menolak secara tidak langsung, mis. \"ちょっと…\" berarti \"kurang bisa\".",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c2",
+      "tanya": "Gaya formal tulisan untuk です adalah…",
+      "jawab": "である",
+      "salah": [
+        "だよ",
+        "でございます",
+        "じゃん"
+      ],
+      "penjelasan": "Bahasa tulis ～である: Gaya tulisan resmi/akademik memakai である sebagai ganti です.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c2",
+      "tanya": "Jawaban \"それはちょっと…\" biasanya berarti…",
+      "jawab": "penolakan halus",
+      "salah": [
+        "setuju sepenuhnya",
+        "minta diulang",
+        "sangat senang"
+      ],
+      "penjelasan": "Bahasa tidak langsung & menolak halus: Orang Jepang jarang berkata \"tidak\" secara langsung. Ungkapan seperti 検討します (akan kami pertimbangkan), ちょっと難しいですね (agak sulit ya) sering berarti penolakan.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c2",
+      "tanya": "Cara menolak yang paling alami dalam rapat Jepang adalah…",
+      "jawab": "少し難しいかもしれません。",
+      "salah": [
+        "いやです！",
+        "だめ！",
+        "絶対しない。"
+      ],
+      "penjelasan": "Bahasa tidak langsung & menolak halus: Orang Jepang jarang berkata \"tidak\" secara langsung. Ungkapan seperti 検討します (akan kami pertimbangkan), ちょっと難しいですね (agak sulit ya) sering berarti penolakan.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c2",
+      "tanya": "\"Seiring dengan\" dalam gaya berita adalah…",
+      "jawab": "～に伴い (ni tomonai)",
+      "salah": [
+        "～のに (noni)",
+        "～ても (temo)",
+        "～から (kara)"
+      ],
+      "penjelasan": "Gaya tulis formal & bahasa berita: Tulisan resmi/berita memakai ～である, ～とされる (dianggap), ～とみられる (diperkirakan), ～に伴い (seiring dengan), ～を受けて (menanggapi).",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c2",
+      "tanya": "\"～とみられる\" artinya…",
+      "jawab": "diperkirakan",
+      "salah": [
+        "dilarang",
+        "pernah",
+        "bisa"
+      ],
+      "penjelasan": "Gaya tulis formal & bahasa berita: Tulisan resmi/berita memakai ～である, ～とされる (dianggap), ～とみられる (diperkirakan), ～に伴い (seiring dengan), ～を受けて (menanggapi).",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c2",
+      "tanya": "\"十人十色\" (jūnin toiro) artinya…",
+      "jawab": "tiap orang punya selera berbeda",
+      "salah": [
+        "sepuluh orang berbaju warna-warni",
+        "bersatu kita teguh",
+        "waktu adalah uang"
+      ],
+      "penjelasan": "Ungkapan empat kanji (yojijukugo) & peribahasa: Penutur mahir memakai 四字熟語 seperti 一石二鳥 (sekali dayung dua pulau terlampaui), 一期一会 (pertemuan sekali seumur hidup), 十人十色 (lain orang lain selera).",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c2",
+      "tanya": "Padanan \"sekali dayung dua pulau terlampaui\" adalah…",
+      "jawab": "一石二鳥 (isseki nichō)",
+      "salah": [
+        "一期一会 (ichigo ichie)",
+        "十人十色 (jūnin toiro)",
+        "七転八起 (shichiten hakki)"
+      ],
+      "penjelasan": "Ungkapan empat kanji (yojijukugo) & peribahasa: Penutur mahir memakai 四字熟語 seperti 一石二鳥 (sekali dayung dua pulau terlampaui), 一期一会 (pertemuan sekali seumur hidup), 十人十色 (lain orang lain selera).",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c2",
+      "tanya": "Memberi tahu info yang mungkin belum diketahui lawan bicara memakai…",
+      "jawab": "よ (yo)",
+      "salah": [
+        "ね (ne)",
+        "か (ka)",
+        "の (no)"
+      ],
+      "penjelasan": "Nuansa akhir kalimat: ね・よ・な・わ・ぞ: Partikel akhir mengubah rasa kalimat: ね (minta persetujuan), よ (memberi info baru), な (gumaman/akrab), わ (lembut), ぞ/ぜ (tegas, kasar-akrab).",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c2",
+      "tanya": "Mengajak lawan bicara setuju (\"…kan?\") memakai…",
+      "jawab": "ね (ne)",
+      "salah": [
+        "よ (yo)",
+        "ぞ (zo)",
+        "さ (sa)"
+      ],
+      "penjelasan": "Nuansa akhir kalimat: ね・よ・な・わ・ぞ: Partikel akhir mengubah rasa kalimat: ね (minta persetujuan), よ (memberi info baru), な (gumaman/akrab), わ (lembut), ぞ/ぜ (tegas, kasar-akrab).",
+      "tanpaSuara": true
+    }
+  ]
+}

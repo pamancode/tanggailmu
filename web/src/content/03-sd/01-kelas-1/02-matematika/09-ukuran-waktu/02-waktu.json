@@ -1,0 +1,176 @@
+{
+  "judul": "Mengenal Waktu",
+  "ikon": "🕐",
+  "menit": 6,
+  "ringkasan": "Pagi, siang, sore, malam; nama hari; dan jam tepat.",
+  "tujuan": [
+    "Menyebutkan bagian hari dan nama hari",
+    "Membaca jam tepat (pukul 7.00)"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Bagian hari",
+      "butir": [
+        "🌅 Pagi: bangun dan berangkat sekolah",
+        "☀️ Siang: makan siang",
+        "🌇 Sore: bermain dan mandi",
+        "🌙 Malam: belajar dan tidur"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Nama hari",
+      "butir": [
+        "Senin",
+        "Selasa",
+        "Rabu",
+        "Kamis",
+        "Jumat",
+        "Sabtu",
+        "Minggu"
+      ]
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Jam tepat",
+      "isi": "Jarum pendek di angka 7, jarum panjang di angka 12 → pukul 7.00"
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Sesudah hari Selasa adalah hari…",
+      "pilihan": [
+        "Rabu",
+        "Senin",
+        "Kamis",
+        "Minggu"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Pagi, siang, sore, malam; nama hari; dan jam tepat."
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Satu minggu ada … hari",
+      "pilihan": [
+        "7",
+        "5",
+        "10",
+        "30"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Pagi, siang, sore, malam; nama hari; dan jam tepat."
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Jarum pendek di 9 dan jarum panjang di 12 menunjukkan pukul…",
+      "pilihan": [
+        "9.00",
+        "12.00",
+        "12.09",
+        "3.00"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Pagi, siang, sore, malam; nama hari; dan jam tepat."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Senin",
+          "Selasa"
+        ],
+        [
+          "Selasa",
+          "Rabu"
+        ],
+        [
+          "Rabu",
+          "Kamis"
+        ],
+        [
+          "Kamis",
+          "Jumat"
+        ],
+        [
+          "Jumat",
+          "Sabtu"
+        ],
+        [
+          "Sabtu",
+          "Minggu"
+        ],
+        [
+          "Minggu",
+          "Senin"
+        ]
+      ],
+      "tanyaB": [
+        "Hari sesudah {a} adalah…"
+      ],
+      "tanyaA": [
+        "Hari sebelum {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "1",
+          "1.00"
+        ],
+        [
+          "2",
+          "2.00"
+        ],
+        [
+          "3",
+          "3.00"
+        ],
+        [
+          "4",
+          "4.00"
+        ],
+        [
+          "5",
+          "5.00"
+        ],
+        [
+          "6",
+          "6.00"
+        ],
+        [
+          "7",
+          "7.00"
+        ],
+        [
+          "8",
+          "8.00"
+        ],
+        [
+          "9",
+          "9.00"
+        ],
+        [
+          "10",
+          "10.00"
+        ],
+        [
+          "11",
+          "11.00"
+        ],
+        [
+          "12",
+          "12.00"
+        ]
+      ],
+      "tanyaB": [
+        "Jarum pendek di angka {a}, jarum panjang di angka 12. Pukul berapa?"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

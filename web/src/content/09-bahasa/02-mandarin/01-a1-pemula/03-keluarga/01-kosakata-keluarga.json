@@ -1,0 +1,103 @@
+{
+  "judul": "Keluarga",
+  "ikon": "👨‍👩‍👧",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨爸爸⁩, ⁨妈妈⁩, ⁨哥哥⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"keluarga\" dalam bahasa Mandarin",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Mandarin"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "👨‍👩‍👧 Keluarga",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "爸爸",
+      "baca": "bàba",
+      "arti": "ayah",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "妈妈",
+      "baca": "māma",
+      "arti": "ibu",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "哥哥",
+      "baca": "gēge",
+      "arti": "kakak laki-laki",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "姐姐",
+      "baca": "jiějie",
+      "arti": "kakak perempuan",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "弟弟",
+      "baca": "dìdi",
+      "arti": "adik laki-laki",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "妹妹",
+      "baca": "mèimei",
+      "arti": "adik perempuan",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "朋友",
+      "baca": "péngyou",
+      "arti": "teman",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "老师",
+      "baca": "lǎoshī",
+      "arti": "guru",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "学生",
+      "baca": "xuésheng",
+      "arti": "murid",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "人",
+      "baca": "rén",
+      "arti": "orang",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Mandarin punya 4 nada. Nada mengubah arti: mā (ibu), mǎ (kuda)."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "keluarga",
+      "nama": "Mandarin",
+      "lang": "zh-CN"
+    }
+  ],
+  "jumlahSoal": 8
+}

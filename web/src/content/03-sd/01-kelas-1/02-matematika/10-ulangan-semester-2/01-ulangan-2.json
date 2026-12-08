@@ -1,0 +1,310 @@
+{
+  "judul": "Penilaian Akhir Tahun",
+  "ikon": "📝",
+  "menit": 5,
+  "ringkasan": "Soal campuran dari semua bab Matematika semester 2. Kerjakan dengan tenang ya!",
+  "tujuan": [
+    "Mengerjakan soal campuran Matematika semester 2",
+    "Mengetahui bab mana yang perlu diulang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Siap ulangan?",
+      "isi": "Ulangan ini berisi soal dari semua bab Matematika semester 2: Bilangan 11 sampai 20, Penjumlahan dan Pengurangan sampai 20, Bilangan sampai 100, Panjang, Berat, dan Waktu."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Baca soal pelan-pelan. Kalau ragu, buka lagi bab yang berhubungan, lalu coba ulangi ulangan ini."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "matematika-s2"
+    },
+    {
+      "jenis": "hitung-benda",
+      "min": 11,
+      "maks": 20
+    },
+    {
+      "jenis": "urutan",
+      "maks": 20
+    },
+    {
+      "jenis": "bandingkan",
+      "maks": 20
+    },
+    {
+      "jenis": "tambah",
+      "maks": 20
+    },
+    {
+      "jenis": "cerita",
+      "operasi": "+",
+      "maks": 20
+    },
+    {
+      "jenis": "kurang",
+      "maks": 20
+    },
+    {
+      "jenis": "cerita",
+      "operasi": "-",
+      "maks": 20
+    },
+    {
+      "jenis": "loncat",
+      "langkah": [
+        10
+      ]
+    },
+    {
+      "jenis": "nilai-tempat",
+      "maks": 100
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "10",
+          "sepuluh"
+        ],
+        [
+          "20",
+          "dua puluh"
+        ],
+        [
+          "30",
+          "tiga puluh"
+        ],
+        [
+          "40",
+          "empat puluh"
+        ],
+        [
+          "50",
+          "lima puluh"
+        ],
+        [
+          "60",
+          "enam puluh"
+        ],
+        [
+          "70",
+          "tujuh puluh"
+        ],
+        [
+          "80",
+          "delapan puluh"
+        ],
+        [
+          "90",
+          "sembilan puluh"
+        ],
+        [
+          "100",
+          "seratus"
+        ]
+      ],
+      "tanyaB": [
+        "Bilangan {a} dibaca…"
+      ],
+      "tanyaA": [
+        "\"{b}\" ditulis…"
+      ]
+    },
+    {
+      "jenis": "urutan",
+      "maks": 100
+    },
+    {
+      "jenis": "bandingkan",
+      "maks": 100
+    },
+    {
+      "jenis": "dengar-angka",
+      "maks": 99
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "gajah atau semut",
+          "gajah"
+        ],
+        [
+          "sapi atau ayam",
+          "sapi"
+        ],
+        [
+          "kerbau atau kucing",
+          "kerbau"
+        ],
+        [
+          "meja atau pensil",
+          "meja"
+        ],
+        [
+          "karung beras atau bulu ayam",
+          "karung beras"
+        ],
+        [
+          "batu besar atau kertas",
+          "batu besar"
+        ]
+      ],
+      "tanyaB": [
+        "Mana yang lebih berat: {a}?"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "jerapah atau kelinci",
+          "jerapah"
+        ],
+        [
+          "penggaris atau penghapus",
+          "penggaris"
+        ],
+        [
+          "tiang listrik atau pensil",
+          "tiang listrik"
+        ],
+        [
+          "ular atau cacing kecil",
+          "ular"
+        ],
+        [
+          "kereta atau sepeda",
+          "kereta"
+        ],
+        [
+          "pohon kelapa atau rumput",
+          "pohon kelapa"
+        ]
+      ],
+      "tanyaB": [
+        "Mana yang lebih panjang/tinggi: {a}?"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "mengukur",
+      "benar": [
+        "Jengkal tangan bisa untuk mengukur meja.",
+        "Langkah kaki bisa untuk mengukur kelas.",
+        "Timbangan untuk mengukur berat.",
+        "Gajah lebih berat dari kucing.",
+        "Penggaris untuk mengukur panjang."
+      ],
+      "salah": [
+        "Jam untuk mengukur berat.",
+        "Gelas untuk mengukur panjang meja.",
+        "Semut lebih berat dari gajah.",
+        "Timbangan untuk mengukur waktu.",
+        "Pensil lebih panjang dari tiang listrik."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Senin",
+          "Selasa"
+        ],
+        [
+          "Selasa",
+          "Rabu"
+        ],
+        [
+          "Rabu",
+          "Kamis"
+        ],
+        [
+          "Kamis",
+          "Jumat"
+        ],
+        [
+          "Jumat",
+          "Sabtu"
+        ],
+        [
+          "Sabtu",
+          "Minggu"
+        ],
+        [
+          "Minggu",
+          "Senin"
+        ]
+      ],
+      "tanyaB": [
+        "Hari sesudah {a} adalah…"
+      ],
+      "tanyaA": [
+        "Hari sebelum {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "1",
+          "1.00"
+        ],
+        [
+          "2",
+          "2.00"
+        ],
+        [
+          "3",
+          "3.00"
+        ],
+        [
+          "4",
+          "4.00"
+        ],
+        [
+          "5",
+          "5.00"
+        ],
+        [
+          "6",
+          "6.00"
+        ],
+        [
+          "7",
+          "7.00"
+        ],
+        [
+          "8",
+          "8.00"
+        ],
+        [
+          "9",
+          "9.00"
+        ],
+        [
+          "10",
+          "10.00"
+        ],
+        [
+          "11",
+          "11.00"
+        ],
+        [
+          "12",
+          "12.00"
+        ]
+      ],
+      "tanyaB": [
+        "Jarum pendek di angka {a}, jarum panjang di angka 12. Pukul berapa?"
+      ]
+    }
+  ],
+  "jumlahSoal": 15
+}

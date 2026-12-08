@@ -1,0 +1,79 @@
+{
+  "judul": "Peribahasa (Sprichwörter)",
+  "ikon": "📜",
+  "menit": 8,
+  "ringkasan": "6 kata & frasa: ⁨Übung macht den Meister⁩, ⁨Morgenstund hat Gold im Mund⁩, ⁨kein Rauch ohne Feuer⁩, …",
+  "tujuan": [
+    "Mengenal 6 kata & frasa bertema \"peribahasa (sprichwörter)\" dalam bahasa Jerman",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jerman"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "📜 Peribahasa (Sprichwörter)",
+      "isi": "Di pelajaran ini ada 6 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": é dibaca seperti \"enak\", e seperti \"emas\". kh = h kasar dari tenggorokan (seperti \"akhir\"). sy = \"sy\" seperti \"syarat\". ü = bibir dibulatkan seperti mau bilang \"u\" tetapi lidah bilang \"i\"; ö = bibir bulat sambil bilang \"e\". Huruf ganda (aa, ii, éé) dibaca panjang. r di akhir kata hampir tidak terdengar."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "Übung macht den Meister",
+      "baca": "übung makht dén maista",
+      "arti": "latihan membuat sempurna",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "Morgenstund hat Gold im Mund",
+      "baca": "morgensytunt hat golt im munt",
+      "arti": "pagi hari punya emas di mulutnya (bangun pagi membawa rezeki)",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "kein Rauch ohne Feuer",
+      "baca": "kain raukh oone foia",
+      "arti": "tidak ada asap tanpa api",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "Reden ist Silber, Schweigen ist Gold",
+      "baca": "reden ist zilba, syvaigen ist golt",
+      "arti": "berbicara itu perak, diam itu emas",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "der Apfel fällt nicht weit vom Stamm",
+      "baca": "dér apfel félt nikht vait fom sytam",
+      "arti": "buah jatuh tak jauh dari pohonnya",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "wo ein Wille ist, ist auch ein Weg",
+      "baca": "vo ain vile ist, ist aukh ain vek",
+      "arti": "di mana ada kemauan di situ ada jalan",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Setiap kata benda punya artikel: der (maskulin), die (feminin), das (netral). Hafalkan bersama katanya."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "c2",
+      "tema": "sprichwort",
+      "nama": "Jerman",
+      "lang": "de-DE"
+    }
+  ],
+  "jumlahSoal": 8
+}

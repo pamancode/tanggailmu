@@ -1,0 +1,332 @@
+{
+  "judul": "Penilaian Akhir Tahun",
+  "ikon": "📝",
+  "menit": 5,
+  "ringkasan": "Soal campuran dari semua bab Bahasa Indonesia semester 2. Kerjakan dengan tenang ya!",
+  "tujuan": [
+    "Mengerjakan soal campuran Bahasa Indonesia semester 2",
+    "Mengetahui bab mana yang perlu diulang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Siap ulangan?",
+      "isi": "Ulangan ini berisi soal dari semua bab Bahasa Indonesia semester 2: Kata Depan dan Awalan di-, Teks Petunjuk, Menulis Surat dan Undangan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Baca soal pelan-pelan. Kalau ragu, buka lagi bab yang berhubungan, lalu coba ulangi ulangan ini."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "bahasa-indonesia-s2"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "di rumah",
+          "kata depan (ditulis terpisah)"
+        ],
+        [
+          "di pasar",
+          "kata depan (ditulis terpisah)"
+        ],
+        [
+          "di atas",
+          "kata depan (ditulis terpisah)"
+        ],
+        [
+          "di sekolah",
+          "kata depan (ditulis terpisah)"
+        ],
+        [
+          "di kebun",
+          "kata depan (ditulis terpisah)"
+        ],
+        [
+          "di bawah",
+          "kata depan (ditulis terpisah)"
+        ],
+        [
+          "dimakan",
+          "awalan (ditulis serangkai)"
+        ],
+        [
+          "dibaca",
+          "awalan (ditulis serangkai)"
+        ],
+        [
+          "ditulis",
+          "awalan (ditulis serangkai)"
+        ],
+        [
+          "disapu",
+          "awalan (ditulis serangkai)"
+        ],
+        [
+          "dimasak",
+          "awalan (ditulis serangkai)"
+        ],
+        [
+          "dicuci",
+          "awalan (ditulis serangkai)"
+        ]
+      ],
+      "tanyaB": [
+        "\"di\" pada \"{a}\" adalah…"
+      ],
+      "tanyaA": [
+        "Contoh {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "penulisan kalimat tentang kue",
+      "benar": [
+        "Kue dimakan di meja."
+      ],
+      "salah": [
+        "Kue di makan dimeja.",
+        "Kue dimakan dimeja.",
+        "Kue di makan di meja.",
+        "Kue dimakan di-meja."
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "penulisan kalimat tentang surat",
+      "benar": [
+        "Surat ditulis di kantor."
+      ],
+      "salah": [
+        "Surat di tulis dikantor.",
+        "Surat ditulis dikantor.",
+        "Surat di tulis di kantor.",
+        "Surat ditulis di-kantor."
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "penulisan kalimat tentang lantai",
+      "benar": [
+        "Lantai disapu di dapur."
+      ],
+      "salah": [
+        "Lantai di sapu didapur.",
+        "Lantai disapu didapur.",
+        "Lantai di sapu di dapur.",
+        "Lantai disapu di-dapur."
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "penulisan kalimat tentang baju",
+      "benar": [
+        "Baju dicuci di sungai."
+      ],
+      "salah": [
+        "Baju di cuci disungai.",
+        "Baju dicuci disungai.",
+        "Baju di cuci di sungai.",
+        "Baju dicuci di-sungai."
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "penulisan kalimat tentang sayur",
+      "benar": [
+        "Sayur dimasak di dapur."
+      ],
+      "salah": [
+        "Sayur di masak didapur.",
+        "Sayur dimasak didapur.",
+        "Sayur di masak di dapur.",
+        "Sayur dimasak di-dapur."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "membasahi tangan dengan air mengalir",
+          "langkah 1"
+        ],
+        [
+          "menggosok tangan dengan sabun",
+          "langkah 2"
+        ],
+        [
+          "menggosok sela-sela jari dan kuku",
+          "langkah 3"
+        ],
+        [
+          "membilas sampai bersih",
+          "langkah 4"
+        ],
+        [
+          "mengeringkan dengan lap bersih",
+          "langkah 5"
+        ]
+      ],
+      "tanyaB": [
+        "Cara mencuci tangan: \"{a}\" adalah…"
+      ],
+      "tanyaA": [
+        "Cara mencuci tangan: {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "teks petunjuk",
+      "benar": [
+        "Teks petunjuk berisi langkah-langkah berurutan.",
+        "Teks petunjuk memakai kata perintah.",
+        "Langkah dalam teks petunjuk biasanya diberi nomor.",
+        "Urutan langkah tidak boleh ditukar sembarangan.",
+        "Resep masakan termasuk teks petunjuk."
+      ],
+      "salah": [
+        "Teks petunjuk tidak perlu urutan.",
+        "Teks petunjuk selalu berupa puisi.",
+        "Langkah terakhir boleh dikerjakan paling awal.",
+        "Teks petunjuk tidak memiliki tujuan.",
+        "Dongeng termasuk teks petunjuk."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "siapkan",
+          "kata perintah"
+        ],
+        [
+          "masukkan",
+          "kata perintah"
+        ],
+        [
+          "aduk",
+          "kata perintah"
+        ],
+        [
+          "tuangkan",
+          "kata perintah"
+        ],
+        [
+          "potong",
+          "kata perintah"
+        ],
+        [
+          "pertama",
+          "kata urutan"
+        ],
+        [
+          "kemudian",
+          "kata urutan"
+        ],
+        [
+          "setelah itu",
+          "kata urutan"
+        ],
+        [
+          "terakhir",
+          "kata urutan"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam teks petunjuk, \"{a}\" termasuk…"
+      ],
+      "tanyaA": [
+        "Contoh {b} dalam teks petunjuk adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Jakarta, 5 Maret 2027",
+          "tempat dan tanggal surat"
+        ],
+        [
+          "Halo Rina,",
+          "salam pembuka"
+        ],
+        [
+          "Aku mengundangmu ke acara ulang tahunku…",
+          "isi surat"
+        ],
+        [
+          "Salam,",
+          "salam penutup"
+        ],
+        [
+          "Dina",
+          "nama pengirim"
+        ]
+      ],
+      "tanyaB": [
+        "Pada surat, \"{a}\" adalah bagian…"
+      ],
+      "tanyaA": [
+        "Pada contoh undangan, {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Siapa pengirim undangan?",
+          "Dina"
+        ],
+        [
+          "Siapa yang diundang?",
+          "Rina"
+        ],
+        [
+          "Acara apa yang diadakan?",
+          "ulang tahun"
+        ],
+        [
+          "Hari apa acaranya?",
+          "Sabtu"
+        ],
+        [
+          "Di mana acaranya?",
+          "Jalan Mawar No. 3"
+        ],
+        [
+          "Kapan surat ditulis?",
+          "5 Maret 2027"
+        ]
+      ],
+      "tanyaB": [
+        "Contoh undangan: {a}"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "surat undangan",
+      "benar": [
+        "Undangan memuat nama acara.",
+        "Undangan memuat hari dan tanggal acara.",
+        "Undangan memuat waktu acara.",
+        "Undangan memuat tempat acara.",
+        "Surat diawali dengan salam pembuka.",
+        "Nama pengirim ditulis di akhir surat."
+      ],
+      "salah": [
+        "Undangan tidak perlu mencantumkan tempat acara.",
+        "Salam penutup ditulis di awal surat.",
+        "Nama pengirim ditulis di tengah isi surat.",
+        "Undangan tidak perlu menyebut waktu acara.",
+        "Tanggal surat ditulis paling akhir setelah nama.",
+        "Surat tidak memerlukan isi."
+      ]
+    }
+  ],
+  "jumlahSoal": 15
+}

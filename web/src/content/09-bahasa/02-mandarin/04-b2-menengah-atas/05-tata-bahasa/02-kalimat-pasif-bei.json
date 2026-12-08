@@ -1,0 +1,42 @@
+{
+  "judul": "Kalimat pasif 被 (bèi)",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "Objek + 被 + pelaku + kata kerja. Sering untuk kejadian kurang menyenangkan.",
+  "tujuan": [
+    "Memahami: Kalimat pasif 被 (bèi)",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Objek + 被 + pelaku + kata kerja. Sering untuk kejadian kurang menyenangkan."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "我的手机被偷了。= Ponsel saya dicuri."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Penanda kalimat pasif adalah…",
+      "pilihan": [
+        "被",
+        "把",
+        "的",
+        "了"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Objek + 被 + pelaku + kata kerja. Sering untuk kejadian kurang menyenangkan.",
+      "tanpaSuara": true
+    }
+  ]
+}

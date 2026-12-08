@@ -1,0 +1,93 @@
+{
+  "judul": "Bahasa Formal & Akademik",
+  "ikon": "🎓",
+  "menit": 8,
+  "ringkasan": "8 kata & frasa: ⁨analysieren⁩, ⁨die Forschung⁩, ⁨erheblich⁩, …",
+  "tujuan": [
+    "Mengenal 8 kata & frasa bertema \"bahasa formal & akademik\" dalam bahasa Jerman",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jerman"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🎓 Bahasa Formal & Akademik",
+      "isi": "Di pelajaran ini ada 8 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": é dibaca seperti \"enak\", e seperti \"emas\". kh = h kasar dari tenggorokan (seperti \"akhir\"). sy = \"sy\" seperti \"syarat\". ü = bibir dibulatkan seperti mau bilang \"u\" tetapi lidah bilang \"i\"; ö = bibir bulat sambil bilang \"e\". Huruf ganda (aa, ii, éé) dibaca panjang. r di akhir kata hampir tidak terdengar."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "analysieren",
+      "baca": "analüziiren",
+      "arti": "menganalisis",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "die Forschung",
+      "baca": "dii forsyung",
+      "arti": "penelitian",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "erheblich",
+      "baca": "erheblikh",
+      "arti": "secara signifikan",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "folglich",
+      "baca": "folglikh",
+      "arti": "akibatnya",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "dennoch",
+      "baca": "denokh",
+      "arti": "meskipun demikian",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "bezüglich",
+      "baca": "betsüglikh",
+      "arti": "berkenaan dengan",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "Sehr geehrte Damen und Herren",
+      "baca": "zéér ge-éérte damen unt heren",
+      "arti": "dengan hormat (pembuka surat)",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "Mit freundlichen Grüßen",
+      "baca": "mit froindlikhen grüsen",
+      "arti": "salam hormat (penutup)",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Kata benda dalam bahasa Jerman selalu diawali huruf kapital."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "c1",
+      "tema": "formal",
+      "nama": "Jerman",
+      "lang": "de-DE"
+    }
+  ],
+  "jumlahSoal": 8
+}

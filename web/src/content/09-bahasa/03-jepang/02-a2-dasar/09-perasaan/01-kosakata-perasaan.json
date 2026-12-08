@@ -1,0 +1,103 @@
+{
+  "judul": "Perasaan",
+  "ikon": "😊",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨嬉しい⁩, ⁨悲しい⁩, ⁨怒っている⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"perasaan\" dalam bahasa Jepang",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jepang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "😊 Perasaan",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "嬉しい",
+      "baca": "ureshii",
+      "arti": "senang",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "悲しい",
+      "baca": "kanashii",
+      "arti": "sedih",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "怒っている",
+      "baca": "okotte iru",
+      "arti": "marah",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "怖い",
+      "baca": "kowai",
+      "arti": "takut",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "疲れた",
+      "baca": "tsukareta",
+      "arti": "lelah",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "驚いた",
+      "baca": "odoroita",
+      "arti": "terkejut",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "緊張している",
+      "baca": "kinchō shite iru",
+      "arti": "gugup",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "誇らしい",
+      "baca": "hokorashii",
+      "arti": "bangga",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "愛",
+      "baca": "ai",
+      "arti": "cinta",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "心配",
+      "baca": "shinpai",
+      "arti": "khawatir",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Kuasai hiragana dulu (46 huruf), lalu katakana, baru kanji."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a2",
+      "tema": "perasaan",
+      "nama": "Jepang",
+      "lang": "ja-JP"
+    }
+  ],
+  "jumlahSoal": 8
+}

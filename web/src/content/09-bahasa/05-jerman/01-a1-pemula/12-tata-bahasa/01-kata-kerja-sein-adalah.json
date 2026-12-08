@@ -1,0 +1,42 @@
+{
+  "judul": "Kata kerja sein (adalah)",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind.",
+  "tujuan": [
+    "Memahami: Kata kerja sein (adalah)",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "Ich bin Student.\nSie ist Lehrerin."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Er ___ mein Bruder.",
+      "pilihan": [
+        "ist",
+        "bin",
+        "bist",
+        "sind"
+      ],
+      "jawaban": 0,
+      "penjelasan": "ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind.",
+      "tanpaSuara": true
+    }
+  ]
+}

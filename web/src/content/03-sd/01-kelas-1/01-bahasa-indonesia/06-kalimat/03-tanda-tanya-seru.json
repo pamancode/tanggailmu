@@ -1,0 +1,139 @@
+{
+  "judul": "Tanda Tanya dan Tanda Seru",
+  "ikon": "❓",
+  "menit": 6,
+  "ringkasan": "Tanda tanya (?) untuk kalimat bertanya, tanda seru (!) untuk ajakan atau perintah.",
+  "tujuan": [
+    "Membedakan kalimat berita, tanya, dan perintah"
+  ],
+  "langkah": [
+    {
+      "jenis": "contoh",
+      "judul": "Kalimat tanya ❓",
+      "isi": "Siapa namamu?\nDi mana rumahmu?"
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Kalimat perintah/ajakan ❗",
+      "isi": "Ayo belajar!\nTutup pintunya!"
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Kata tanya",
+      "butir": [
+        "apa",
+        "siapa",
+        "di mana",
+        "kapan",
+        "mengapa",
+        "bagaimana"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Kapan kamu datang\" sebaiknya diakhiri tanda…",
+      "pilihan": [
+        "?",
+        ".",
+        "!",
+        ","
+      ],
+      "jawaban": 0,
+      "penjelasan": "Tanda tanya (?) untuk kalimat bertanya, tanda seru (!) untuk ajakan atau perintah."
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Ayo kita bermain\" sebaiknya diakhiri tanda…",
+      "pilihan": [
+        "!",
+        "?",
+        ",",
+        "-"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Tanda tanya (?) untuk kalimat bertanya, tanda seru (!) untuk ajakan atau perintah."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Siapa namamu",
+          "?"
+        ],
+        [
+          "Di mana rumahmu",
+          "?"
+        ],
+        [
+          "Kapan kamu datang",
+          "?"
+        ],
+        [
+          "Apa warna kesukaanmu",
+          "?"
+        ],
+        [
+          "Ayo kita belajar",
+          "!"
+        ],
+        [
+          "Tolong tutup pintunya",
+          "!"
+        ],
+        [
+          "Ayo bermain bola",
+          "!"
+        ],
+        [
+          "Adik minum susu",
+          "."
+        ],
+        [
+          "Ibu memasak di dapur",
+          "."
+        ],
+        [
+          "Mengapa kamu sedih",
+          "?"
+        ],
+        [
+          "Jangan buang sampah sembarangan",
+          "!"
+        ],
+        [
+          "Ayah membaca koran",
+          "."
+        ]
+      ],
+      "tanyaB": [
+        "Kalimat \"{a}\" sebaiknya diakhiri tanda…",
+        "Tanda baca yang tepat untuk \"{a}\" adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "tanda baca",
+      "benar": [
+        "Tanda tanya dipakai untuk kalimat bertanya.",
+        "Tanda seru dipakai untuk ajakan atau perintah.",
+        "Tanda titik dipakai untuk kalimat berita.",
+        "\"Siapa\" adalah kata tanya.",
+        "\"Di mana\" adalah kata tanya.",
+        "\"Kapan\" adalah kata tanya."
+      ],
+      "salah": [
+        "Tanda tanya dipakai untuk kalimat berita.",
+        "Tanda seru dipakai untuk bertanya.",
+        "\"Ayo\" adalah kata tanya.",
+        "Kalimat tanya diakhiri tanda titik.",
+        "\"Meja\" adalah kata tanya.",
+        "Tanda titik dipakai untuk bertanya."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

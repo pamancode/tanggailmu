@@ -1,0 +1,98 @@
+{
+  "judul": "Pecahan Desimal",
+  "ikon": "🔟",
+  "menit": 5,
+  "ringkasan": "Pecahan berpenyebut 10 atau 100 dapat ditulis sebagai desimal: 3/10 = 0,3.",
+  "tujuan": [
+    "Mengubah pecahan persepuluhan dan perseratusan menjadi desimal"
+  ],
+  "langkah": [
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "3/10 = 0,3 (nol koma tiga)\n25/100 = 0,25\n7/100 = 0,07"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Di Indonesia, tanda desimal ditulis dengan koma."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "7/10 dalam bentuk desimal adalah…",
+      "pilihan": [
+        "0,7",
+        "0,07",
+        "7,0",
+        "0,17"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Pecahan berpenyebut 10 atau 100 dapat ditulis sebagai desimal: 3/10 = 0,3."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "pecahan",
+      "mode": [
+        "desimal"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "1/2",
+          "0,5"
+        ],
+        [
+          "1/4",
+          "0,25"
+        ],
+        [
+          "3/4",
+          "0,75"
+        ],
+        [
+          "1/5",
+          "0,2"
+        ],
+        [
+          "2/5",
+          "0,4"
+        ],
+        [
+          "3/5",
+          "0,6"
+        ],
+        [
+          "4/5",
+          "0,8"
+        ],
+        [
+          "1/10",
+          "0,1"
+        ],
+        [
+          "1/20",
+          "0,05"
+        ],
+        [
+          "1/25",
+          "0,04"
+        ],
+        [
+          "1/50",
+          "0,02"
+        ]
+      ],
+      "tanyaB": [
+        "Pecahan {a} dalam bentuk desimal adalah…"
+      ],
+      "tanyaA": [
+        "Desimal {b} dalam bentuk pecahan biasa paling sederhana adalah…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

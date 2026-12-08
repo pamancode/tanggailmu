@@ -1,0 +1,103 @@
+{
+  "judul": "Kesehatan",
+  "ikon": "🩺",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨아프다⁩, ⁨의사⁩, ⁨약⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"kesehatan\" dalam bahasa Korea",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Korea"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🩺 Kesehatan",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "아프다",
+      "baca": "apeuda",
+      "arti": "sakit",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "의사",
+      "baca": "uisa",
+      "arti": "dokter",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "약",
+      "baca": "yak",
+      "arti": "obat",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "열",
+      "baca": "yeol",
+      "arti": "demam",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "두통",
+      "baca": "dutong",
+      "arti": "sakit kepala",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "기침",
+      "baca": "gichim",
+      "arti": "batuk",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "쉬다",
+      "baca": "swida",
+      "arti": "beristirahat",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "건강하다",
+      "baca": "geonganghada",
+      "arti": "sehat",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "약국",
+      "baca": "yakguk",
+      "arti": "apotek",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "상처",
+      "baca": "sangcheo",
+      "arti": "luka",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Hangeul bisa dikuasai dalam beberapa hari: 14 konsonan dan 10 vokal dasar."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a2",
+      "tema": "kesehatan",
+      "nama": "Korea",
+      "lang": "ko-KR"
+    }
+  ],
+  "jumlahSoal": 8
+}

@@ -1,0 +1,11 @@
+{
+  "jenis": "mapel",
+  "nama": "Seni Rupa",
+  "ikon": "🎨",
+  "warna": "#a855f7",
+  "keterangan": "Garis, bentuk, warna, kolase, dan karya tiga dimensi",
+  "lencana": {
+    "nama": "Lulus Seni Rupa Kelas 1",
+    "ikon": "🎨"
+  }
+}

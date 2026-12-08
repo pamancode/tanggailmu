@@ -1,0 +1,183 @@
+{
+  "judul": "Mengukur Berat: kg",
+  "ikon": "⚖️",
+  "menit": 5,
+  "ringkasan": "Berat diukur dengan timbangan dalam satuan kilogram (kg).",
+  "tujuan": [
+    "Membandingkan berat benda",
+    "Membaca berat dalam kilogram"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "isi": "Alat untuk mengukur berat adalah timbangan. Satuannya kilogram (kg)."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "Sekarung beras 5 kg lebih berat daripada sekantong gula 1 kg."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Alat untuk mengukur berat adalah…",
+      "pilihan": [
+        "timbangan",
+        "penggaris",
+        "jam",
+        "meteran"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Berat diukur dengan timbangan dalam satuan kilogram (kg)."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "konversi",
+      "satuan": [
+        [
+          "kg",
+          "g",
+          1000
+        ]
+      ],
+      "maks": 5
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "beras 5 kg atau beras 2 kg",
+          "beras 5 kg"
+        ],
+        [
+          "semangka 3 kg atau jeruk 1 kg",
+          "semangka 3 kg"
+        ],
+        [
+          "gula 2 kg atau garam 1 kg",
+          "gula 2 kg"
+        ],
+        [
+          "tepung 4 kg atau tepung 6 kg",
+          "tepung 6 kg"
+        ],
+        [
+          "ikan 1 kg atau daging 3 kg",
+          "daging 3 kg"
+        ],
+        [
+          "kentang 7 kg atau bawang 2 kg",
+          "kentang 7 kg"
+        ]
+      ],
+      "tanyaB": [
+        "Mana yang lebih berat: {a}?"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "mengukur berat",
+      "benar": [
+        "Timbangan dipakai untuk mengukur berat.",
+        "1 kilogram sama dengan 1.000 gram.",
+        "Sekarung beras 10 kg lebih berat dari 1 kg gula.",
+        "Satuan baku berat adalah kilogram."
+      ],
+      "salah": [
+        "Penggaris dipakai untuk mengukur berat.",
+        "1 kilogram sama dengan 10 gram.",
+        "Kilogram adalah satuan panjang.",
+        "Jam dipakai untuk mengukur berat."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "timbangan badan",
+          "mengukur berat badan"
+        ],
+        [
+          "timbangan kue",
+          "menimbang bahan kue"
+        ],
+        [
+          "timbangan gantung",
+          "menimbang barang di pasar"
+        ],
+        [
+          "penggaris",
+          "mengukur panjang"
+        ],
+        [
+          "meteran",
+          "mengukur panjang"
+        ],
+        [
+          "jam",
+          "mengukur waktu"
+        ]
+      ],
+      "tanyaB": [
+        "Kegunaan {a} adalah…"
+      ],
+      "tanyaA": [
+        "Alat untuk {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "sekarung beras",
+          "kilogram (kg)"
+        ],
+        [
+          "semangka",
+          "kilogram (kg)"
+        ],
+        [
+          "kambing",
+          "kilogram (kg)"
+        ],
+        [
+          "berat badanmu",
+          "kilogram (kg)"
+        ],
+        [
+          "sekeranjang mangga",
+          "kilogram (kg)"
+        ],
+        [
+          "sebuah karet gelang",
+          "gram (g)"
+        ],
+        [
+          "sebutir permen",
+          "gram (g)"
+        ],
+        [
+          "sebuah koin",
+          "gram (g)"
+        ],
+        [
+          "sebatang pensil",
+          "gram (g)"
+        ],
+        [
+          "selembar kertas",
+          "gram (g)"
+        ]
+      ],
+      "tanyaB": [
+        "Satuan yang paling cocok untuk berat {a} adalah…"
+      ],
+      "tanyaA": [
+        "Benda yang beratnya cocok diukur dalam {b} adalah…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

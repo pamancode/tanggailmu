@@ -1,0 +1,68 @@
+{
+  "judul": "Kolokasi alami",
+  "ikon": "🧩",
+  "menit": 9,
+  "ringkasan": "Pasangan kata yang lazim dipakai penutur asli: make a decision, do homework, …",
+  "tujuan": [
+    "Memahami: Kolokasi alami",
+    "Menjawab 3 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Pasangan kata yang lazim dipakai penutur asli: make a decision, do homework, heavy rain, strong coffee, take a photo."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "make a mistake / do your best\nheavy traffic / strong wind"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Kolokasi yang benar adalah…",
+      "pilihan": [
+        "make a decision",
+        "do a decision",
+        "take a decision making",
+        "have decide"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Pasangan kata yang lazim dipakai penutur asli: make a decision, do homework, heavy rain, strong coffee, take a photo.",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Kolokasi yang benar adalah…",
+      "pilihan": [
+        "heavy rain",
+        "strong rain",
+        "big rain",
+        "thick rain"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Pasangan kata yang lazim dipakai penutur asli: make a decision, do homework, heavy rain, strong coffee, take a photo.",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Kolokasi yang benar adalah…",
+      "pilihan": [
+        "do the homework",
+        "make the homework",
+        "take the homework",
+        "play the homework"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Pasangan kata yang lazim dipakai penutur asli: make a decision, do homework, heavy rain, strong coffee, take a photo.",
+      "tanpaSuara": true
+    }
+  ]
+}

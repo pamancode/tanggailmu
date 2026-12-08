@@ -1,0 +1,188 @@
+{
+  "menit": 4,
+  "latihan": [
+    {
+      "jenis": "hitung-benda",
+      "benda": "🐥",
+      "kiri": 2,
+      "pilihan": [
+        2,
+        1,
+        3
+      ],
+      "jawaban": 0
+    }
+  ],
+  "jumlahSoal": 10,
+  "judul": "Angka 1, 2, 3",
+  "ikon": "1️⃣",
+  "ringkasan": "Menghitung sampai tiga.",
+  "langkah": [
+    {
+      "jenis": "teks",
+      "isi": "Ayo hitung bersama!"
+    },
+    {
+      "jenis": "kartu-angka",
+      "angka": 1,
+      "benda": "🍎"
+    },
+    {
+      "jenis": "kartu-angka",
+      "angka": 2,
+      "benda": "🐥"
+    },
+    {
+      "jenis": "kartu-angka",
+      "angka": 3,
+      "benda": "⭐"
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "hitung-benda",
+      "min": 1,
+      "maks": 3
+    },
+    {
+      "jenis": "dengar-angka",
+      "maks": 3
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "🍎",
+          "1"
+        ],
+        [
+          "🍎🍎",
+          "2"
+        ],
+        [
+          "🍎🍎🍎",
+          "3"
+        ],
+        [
+          "⭐",
+          "1"
+        ],
+        [
+          "⭐⭐",
+          "2"
+        ],
+        [
+          "⭐⭐⭐",
+          "3"
+        ],
+        [
+          "🐟",
+          "1"
+        ],
+        [
+          "🐟🐟",
+          "2"
+        ],
+        [
+          "🐟🐟🐟",
+          "3"
+        ],
+        [
+          "🎈",
+          "1"
+        ],
+        [
+          "🎈🎈",
+          "2"
+        ],
+        [
+          "🎈🎈🎈",
+          "3"
+        ],
+        [
+          "🚗",
+          "1"
+        ],
+        [
+          "🚗🚗",
+          "2"
+        ],
+        [
+          "🚗🚗🚗",
+          "3"
+        ],
+        [
+          "🌸",
+          "1"
+        ],
+        [
+          "🌸🌸",
+          "2"
+        ],
+        [
+          "🌸🌸🌸",
+          "3"
+        ],
+        [
+          "🐥",
+          "1"
+        ],
+        [
+          "🐥🐥",
+          "2"
+        ],
+        [
+          "🐥🐥🐥",
+          "3"
+        ],
+        [
+          "🍌",
+          "1"
+        ],
+        [
+          "🍌🍌",
+          "2"
+        ],
+        [
+          "🍌🍌🍌",
+          "3"
+        ],
+        [
+          "⚽",
+          "1"
+        ],
+        [
+          "⚽⚽",
+          "2"
+        ],
+        [
+          "⚽⚽⚽",
+          "3"
+        ],
+        [
+          "🧸",
+          "1"
+        ],
+        [
+          "🧸🧸",
+          "2"
+        ],
+        [
+          "🧸🧸🧸",
+          "3"
+        ]
+      ],
+      "tanyaB": [
+        "Ada berapa? {a}",
+        "Hitung bendanya: {a}"
+      ],
+      "tanyaA": [
+        "Mana yang jumlahnya {b}?"
+      ]
+    }
+  ],
+  "tujuan": [
+    "Menghitung benda sampai 3",
+    "Mengenali angka 1, 2, 3"
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "judul": "Nuansa & Gaya Bahasa",
+  "ikon": "🎭",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨understatement⁩, ⁨irony⁩, ⁨figure of speech⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"nuansa & gaya bahasa\" dalam bahasa Inggris",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Inggris"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🎭 Nuansa & Gaya Bahasa",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": suku kata dipisah tanda \"-\", dan yang ditulis HURUF BESAR diucapkan lebih keras/panjang. é dibaca seperti \"enak\", e seperti \"emas\". th = ujung lidah di antara gigi. Huruf ganda (ii, uu) dibaca panjang."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "understatement",
+      "baca": "AN-der-STÉIT-ment",
+      "arti": "pernyataan yang dikecilkan",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "irony",
+      "baca": "AI-re-ni",
+      "arti": "ironi",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "figure of speech",
+      "baca": "FI-ger ov spiich",
+      "arti": "kiasan",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "innuendo",
+      "baca": "IN-yu-ÉN-dou",
+      "arti": "sindiran halus",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "long-winded",
+      "baca": "long WIN-did",
+      "arti": "berbelit-belit",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "succinct",
+      "baca": "sek-SINGKT",
+      "arti": "ringkas dan padat",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ambiguous",
+      "baca": "ém-BI-gyu-es",
+      "arti": "bermakna ganda",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "meticulous",
+      "baca": "me-TI-kyu-les",
+      "arti": "sangat teliti",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "sardonic tone",
+      "baca": "sar-DO-nik toun",
+      "arti": "nada sinis",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "eloquent",
+      "baca": "É-le-kwent",
+      "arti": "fasih",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Pakai kata baru dalam kalimatmu sendiri hari ini juga."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "c2",
+      "tema": "nuansa",
+      "nama": "Inggris",
+      "lang": "en-US"
+    }
+  ],
+  "jumlahSoal": 8
+}

@@ -1,0 +1,77 @@
+{
+  "menit": 4,
+  "latihan": [
+    {
+      "jenis": "pilih-gambar",
+      "tanya": "Mana pesawat?",
+      "pilihan": [
+        {
+          "gambar": "✈️"
+        },
+        {
+          "gambar": "🚗"
+        },
+        {
+          "gambar": "🚌"
+        }
+      ],
+      "jawaban": 0
+    }
+  ],
+  "jumlahSoal": 5,
+  "judul": "Kendaraan",
+  "ikon": "🚗",
+  "ringkasan": "Mobil, bus, kereta, pesawat.",
+  "langkah": [
+    {
+      "jenis": "teks",
+      "isi": "Ayo naik kendaraan! Brum brum!"
+    },
+    {
+      "jenis": "kata",
+      "kata": "mobil",
+      "suku": [
+        "mo",
+        "bil"
+      ],
+      "gambar": "🚗"
+    },
+    {
+      "jenis": "kata",
+      "kata": "bus",
+      "suku": [
+        "bus"
+      ],
+      "gambar": "🚌"
+    },
+    {
+      "jenis": "kata",
+      "kata": "kereta",
+      "suku": [
+        "ke",
+        "re",
+        "ta"
+      ],
+      "gambar": "🚆"
+    },
+    {
+      "jenis": "kata",
+      "kata": "pesawat",
+      "suku": [
+        "pe",
+        "sa",
+        "wat"
+      ],
+      "gambar": "✈️"
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "dengar-gambar"
+    }
+  ],
+  "tujuan": [
+    "Mengenal nama kendaraan",
+    "Membedakan kendaraan darat dan udara"
+  ]
+}

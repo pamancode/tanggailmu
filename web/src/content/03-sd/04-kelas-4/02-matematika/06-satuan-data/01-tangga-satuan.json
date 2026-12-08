@@ -1,0 +1,105 @@
+{
+  "judul": "Tangga Satuan Panjang dan Berat",
+  "ikon": "🪜",
+  "menit": 5,
+  "ringkasan": "Setiap turun satu anak tangga dikali 10; naik satu tangga dibagi 10.",
+  "tujuan": [
+    "Mengubah satuan panjang km–hm–dam–m–dm–cm–mm",
+    "Mengubah satuan berat kg–hg–dag–g"
+  ],
+  "langkah": [
+    {
+      "jenis": "contoh",
+      "judul": "Tangga satuan panjang",
+      "isi": "km → hm → dam → m → dm → cm → mm\nTurun 1 tangga: × 10\nNaik 1 tangga: : 10"
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Tangga satuan berat",
+      "isi": "kg → hg → dag → g → dg → cg → mg\n1 hg = 1 ons = 100 g"
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "3 hm = … m",
+      "pilihan": [
+        "300",
+        "30",
+        "3.000",
+        "3"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Setiap turun satu anak tangga dikali 10; naik satu tangga dibagi 10."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "konversi",
+      "satuan": [
+        [
+          "km",
+          "hm",
+          10
+        ],
+        [
+          "hm",
+          "dam",
+          10
+        ],
+        [
+          "dam",
+          "m",
+          10
+        ],
+        [
+          "km",
+          "m",
+          1000
+        ],
+        [
+          "hm",
+          "m",
+          100
+        ],
+        [
+          "m",
+          "dm",
+          10
+        ],
+        [
+          "m",
+          "cm",
+          100
+        ],
+        [
+          "m",
+          "mm",
+          1000
+        ],
+        [
+          "kg",
+          "hg",
+          10
+        ],
+        [
+          "kg",
+          "dag",
+          100
+        ],
+        [
+          "kg",
+          "g",
+          1000
+        ],
+        [
+          "hg",
+          "g",
+          100
+        ]
+      ],
+      "maks": 20
+    }
+  ],
+  "jumlahSoal": 6
+}

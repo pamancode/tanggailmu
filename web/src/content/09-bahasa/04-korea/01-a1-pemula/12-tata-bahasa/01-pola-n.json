@@ -1,0 +1,42 @@
+{
+  "judul": "Pola N입니다",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "N + 입니다 = adalah N (formal). Pertanyaan: N입니까?",
+  "tujuan": [
+    "Memahami: Pola N입니다",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "N + 입니다 = adalah N (formal). Pertanyaan: N입니까?"
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "저는 학생입니다. = Saya adalah murid."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Saya guru\" = 저는 선생님___.",
+      "pilihan": [
+        "입니다",
+        "을",
+        "에",
+        "가"
+      ],
+      "jawaban": 0,
+      "penjelasan": "N + 입니다 = adalah N (formal). Pertanyaan: N입니까?",
+      "tanpaSuara": true
+    }
+  ]
+}

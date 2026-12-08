@@ -1,0 +1,151 @@
+{
+  "judul": "Dongeng: Timun Mas",
+  "ikon": "🥒",
+  "menit": 10,
+  "ringkasan": "Dongeng dari Jawa Tengah tentang gadis pemberani yang lolos dari raksasa.",
+  "tujuan": [
+    "Menceritakan kembali isi dongeng",
+    "Menyebutkan tokoh, latar, dan amanat"
+  ],
+  "langkah": [
+    {
+      "jenis": "kalimat",
+      "kalimat": "Mbok Srini mendapat biji timun dari raksasa, dengan janji anaknya kelak diserahkan.",
+      "gambar": "👵"
+    },
+    {
+      "jenis": "kalimat",
+      "kalimat": "Dari timun emas lahirlah bayi perempuan yang diberi nama Timun Mas.",
+      "gambar": "🥒"
+    },
+    {
+      "jenis": "kalimat",
+      "kalimat": "Saat Timun Mas remaja, raksasa datang menagih janji.",
+      "gambar": "👹"
+    },
+    {
+      "jenis": "kalimat",
+      "kalimat": "Mbok Srini memberi Timun Mas bekal: biji timun, jarum, garam, dan terasi.",
+      "gambar": "🎒"
+    },
+    {
+      "jenis": "kalimat",
+      "kalimat": "Biji timun menjadi ladang timun, jarum menjadi hutan bambu, garam menjadi lautan, dan terasi menjadi lumpur mendidih.",
+      "gambar": "🌊"
+    },
+    {
+      "jenis": "kalimat",
+      "kalimat": "Raksasa tenggelam di lumpur. Timun Mas pulang dan hidup bahagia bersama ibunya.",
+      "gambar": "🏡"
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Unsur cerita",
+      "butir": [
+        "Tokoh: Timun Mas, Mbok Srini, raksasa",
+        "Latar: desa dan hutan",
+        "Amanat: berani, cerdik, dan sayang kepada orang tua"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Bekal terakhir yang dilemparkan Timun Mas adalah…",
+      "pilihan": [
+        "terasi",
+        "jarum",
+        "garam",
+        "biji timun"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Dongeng dari Jawa Tengah tentang gadis pemberani yang lolos dari raksasa."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "biji timun",
+          "ladang timun"
+        ],
+        [
+          "jarum",
+          "hutan bambu"
+        ],
+        [
+          "garam",
+          "lautan"
+        ],
+        [
+          "terasi",
+          "lumpur mendidih"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam dongeng Timun Mas, {a} berubah menjadi…"
+      ],
+      "tanyaA": [
+        "Dalam dongeng Timun Mas, yang berubah menjadi {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Siapa ibu Timun Mas?",
+          "Mbok Srini"
+        ],
+        [
+          "Siapa tokoh jahat dalam cerita?",
+          "raksasa"
+        ],
+        [
+          "Dari mana Timun Mas lahir?",
+          "dari buah timun emas"
+        ],
+        [
+          "Apa yang ditagih raksasa?",
+          "janji menyerahkan anak"
+        ],
+        [
+          "Bagaimana akhir cerita?",
+          "raksasa tenggelam di lumpur"
+        ],
+        [
+          "Apa amanat cerita?",
+          "berani, cerdik, dan sayang orang tua"
+        ],
+        [
+          "Dongeng ini berasal dari…",
+          "Jawa Tengah"
+        ]
+      ],
+      "tanyaB": [
+        "Dongeng Timun Mas: {a}"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "dongeng Timun Mas",
+      "benar": [
+        "Timun Mas lahir dari buah timun emas.",
+        "Raksasa menagih janji Mbok Srini.",
+        "Garam berubah menjadi lautan.",
+        "Jarum berubah menjadi hutan bambu.",
+        "Raksasa tenggelam di lumpur mendidih.",
+        "Timun Mas hidup bahagia bersama ibunya."
+      ],
+      "salah": [
+        "Timun Mas lahir dari buah semangka.",
+        "Mbok Srini adalah raksasa.",
+        "Garam berubah menjadi gunung.",
+        "Terasi berubah menjadi hutan bambu.",
+        "Timun Mas dimakan raksasa.",
+        "Raksasa menjadi teman baik Timun Mas."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

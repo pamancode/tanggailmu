@@ -1,0 +1,193 @@
+{
+  "judul": "Globalisasi, Ekspor, dan Impor",
+  "ikon": "🚢",
+  "menit": 5,
+  "ringkasan": "Globalisasi membuat hubungan antarnegara makin mudah; perdagangan antarnegara meliputi ekspor dan impor.",
+  "tujuan": [
+    "Membedakan ekspor dan impor",
+    "Menyebutkan dampak positif dan negatif globalisasi"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Perdagangan internasional",
+      "butir": [
+        "Ekspor: menjual barang ke luar negeri",
+        "Impor: membeli barang dari luar negeri",
+        "Contoh ekspor Indonesia: kelapa sawit, batu bara, karet, kopi",
+        "Contoh impor Indonesia: gandum, kedelai, mesin"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Dampak globalisasi",
+      "butir": [
+        "Positif: komunikasi mudah, ilmu pengetahuan cepat menyebar",
+        "Negatif: budaya asing yang tidak sesuai dapat masuk, gaya hidup konsumtif"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Menjual barang ke luar negeri disebut…",
+      "pilihan": [
+        "ekspor",
+        "impor",
+        "produksi",
+        "distribusi"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Globalisasi membuat hubungan antarnegara makin mudah; perdagangan antarnegara meliputi ekspor dan impor."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "ekspor",
+          "menjual barang ke luar negeri"
+        ],
+        [
+          "impor",
+          "membeli barang dari luar negeri"
+        ],
+        [
+          "eksportir",
+          "orang atau perusahaan yang melakukan ekspor"
+        ],
+        [
+          "importir",
+          "orang atau perusahaan yang melakukan impor"
+        ]
+      ],
+      "tanyaB": [
+        "{a} adalah…"
+      ],
+      "tanyaA": [
+        "Istilah untuk {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "menghadapi globalisasi",
+      "benar": [
+        "Memakai internet untuk belajar.",
+        "Tetap bangga memakai produk dalam negeri.",
+        "Menyaring budaya asing yang tidak sesuai.",
+        "Mempelajari bahasa asing tanpa melupakan bahasa Indonesia.",
+        "Melestarikan kesenian daerah."
+      ],
+      "salah": [
+        "Meniru semua budaya asing tanpa memilah.",
+        "Malu memakai bahasa daerah.",
+        "Membeli barang impor hanya untuk gengsi.",
+        "Bermain gim daring sampai lupa belajar.",
+        "Menganggap budaya sendiri kuno dan memalukan."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Memakai internet untuk belajar.",
+          "sikap yang baik"
+        ],
+        [
+          "Tetap bangga memakai produk dalam negeri.",
+          "sikap yang baik"
+        ],
+        [
+          "Menyaring budaya asing yang tidak sesuai.",
+          "sikap yang baik"
+        ],
+        [
+          "Mempelajari bahasa asing tanpa melupakan bahasa Indonesia.",
+          "sikap yang baik"
+        ],
+        [
+          "Melestarikan kesenian daerah.",
+          "sikap yang baik"
+        ],
+        [
+          "Meniru semua budaya asing tanpa memilah.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Malu memakai bahasa daerah.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Membeli barang impor hanya untuk gengsi.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Bermain gim daring sampai lupa belajar.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Menganggap budaya sendiri kuno dan memalukan.",
+          "sikap yang tidak baik"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" termasuk…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "kelapa sawit",
+          "komoditas ekspor Indonesia"
+        ],
+        [
+          "batu bara",
+          "komoditas ekspor Indonesia"
+        ],
+        [
+          "karet",
+          "komoditas ekspor Indonesia"
+        ],
+        [
+          "kopi",
+          "komoditas ekspor Indonesia"
+        ],
+        [
+          "gandum",
+          "komoditas impor Indonesia"
+        ],
+        [
+          "kedelai",
+          "komoditas impor Indonesia"
+        ]
+      ],
+      "tanyaB": [
+        "Bagi Indonesia, {a} termasuk…"
+      ],
+      "tanyaA": [
+        "Contoh {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "globalisasi",
+      "benar": [
+        "Globalisasi membuat komunikasi antarnegara lebih mudah.",
+        "Internet adalah salah satu sarana globalisasi.",
+        "Ekspor dapat menambah pendapatan negara.",
+        "Impor dilakukan untuk memenuhi kebutuhan yang belum tercukupi di dalam negeri.",
+        "Budaya asing perlu disaring sesuai nilai Pancasila."
+      ],
+      "salah": [
+        "Globalisasi membuat komunikasi antarnegara mustahil.",
+        "Ekspor berarti membeli barang dari luar negeri.",
+        "Impor berarti menjual barang ke luar negeri.",
+        "Semua budaya asing harus ditiru tanpa disaring.",
+        "Globalisasi hanya terjadi di desa terpencil."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

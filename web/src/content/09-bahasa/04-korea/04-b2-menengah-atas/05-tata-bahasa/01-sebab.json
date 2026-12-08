@@ -1,0 +1,42 @@
+{
+  "judul": "Sebab -아서/어서",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "Menyatakan sebab (tidak untuk perintah/ajakan).",
+  "tujuan": [
+    "Memahami: Sebab -아서/어서",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Menyatakan sebab (tidak untuk perintah/ajakan)."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "배가 아파서 병원에 갔어요. = Karena sakit perut, saya ke rumah sakit."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Karena sibuk\" = 바빠___",
+      "pilihan": [
+        "서",
+        "고",
+        "면",
+        "지만"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Menyatakan sebab (tidak untuk perintah/ajakan).",
+      "tanpaSuara": true
+    }
+  ]
+}

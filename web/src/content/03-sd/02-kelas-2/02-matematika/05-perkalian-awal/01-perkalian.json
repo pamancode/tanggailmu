@@ -1,0 +1,97 @@
+{
+  "judul": "Perkalian sebagai Penjumlahan Berulang",
+  "ikon": "✖️",
+  "menit": 7,
+  "ringkasan": "3 × 4 artinya 4 + 4 + 4 = 12.",
+  "tujuan": [
+    "Mengubah penjumlahan berulang menjadi perkalian",
+    "Menghafal perkalian 1 sampai 5"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Apa itu perkalian?",
+      "isi": "Perkalian adalah penjumlahan berulang. 3 × 4 dibaca \"tiga kali empat\", artinya 4 dijumlahkan sebanyak 3 kali."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "3 × 4 = 4 + 4 + 4 = 12\n2 × 5 = 5 + 5 = 10"
+    },
+    {
+      "jenis": "hitung-benda",
+      "benda": "🍬",
+      "kiri": 4,
+      "operasi": "+",
+      "kanan": 4
+    },
+    {
+      "jenis": "tips",
+      "isi": "Urutan perkalian boleh ditukar: 3 × 4 = 4 × 3 = 12."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "4 + 4 + 4 sama dengan…",
+      "pilihan": [
+        "3 × 4",
+        "4 × 4",
+        "3 + 4",
+        "4 × 1"
+      ],
+      "jawaban": 0,
+      "penjelasan": "3 × 4 artinya 4 + 4 + 4 = 12."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "kali",
+      "maks": 5
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "2 + 2 + 2",
+          "3 × 2"
+        ],
+        [
+          "5 + 5",
+          "2 × 5"
+        ],
+        [
+          "3 + 3 + 3 + 3",
+          "4 × 3"
+        ],
+        [
+          "4 + 4 + 4 + 4 + 4",
+          "5 × 4"
+        ],
+        [
+          "1 + 1 + 1",
+          "3 × 1"
+        ],
+        [
+          "5 + 5 + 5",
+          "3 × 5"
+        ],
+        [
+          "2 + 2 + 2 + 2",
+          "4 × 2"
+        ],
+        [
+          "4 + 4",
+          "2 × 4"
+        ]
+      ],
+      "tanyaB": [
+        "{a} sama dengan…"
+      ],
+      "tanyaA": [
+        "{b} sama dengan…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

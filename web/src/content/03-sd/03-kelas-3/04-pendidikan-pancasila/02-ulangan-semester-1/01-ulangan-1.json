@@ -1,0 +1,162 @@
+{
+  "judul": "Penilaian Akhir Semester 1",
+  "ikon": "📝",
+  "menit": 5,
+  "ringkasan": "Soal campuran dari semua bab Pendidikan Pancasila semester 1. Kerjakan dengan tenang ya!",
+  "tujuan": [
+    "Mengerjakan soal campuran Pendidikan Pancasila semester 1",
+    "Mengetahui bab mana yang perlu diulang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Siap ulangan?",
+      "isi": "Ulangan ini berisi soal dari semua bab Pendidikan Pancasila semester 1: Makna Sila Pancasila."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Baca soal pelan-pelan. Kalau ragu, buka lagi bab yang berhubungan, lalu coba ulangi ulangan ini."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "pendidikan-pancasila-s1"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "bintang",
+          "cahaya kerohanian dari Tuhan"
+        ],
+        [
+          "rantai",
+          "hubungan manusia yang saling membantu"
+        ],
+        [
+          "pohon beringin",
+          "tempat berteduh bagi semua, lambang persatuan"
+        ],
+        [
+          "kepala banteng",
+          "hewan yang suka berkumpul, lambang musyawarah"
+        ],
+        [
+          "padi dan kapas",
+          "pangan dan sandang, lambang keadilan sosial"
+        ]
+      ],
+      "tanyaB": [
+        "Simbol {a} bermakna…"
+      ],
+      "tanyaA": [
+        "Simbol yang bermakna \"{b}\" adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "bintang",
+          "sila pertama"
+        ],
+        [
+          "rantai",
+          "sila kedua"
+        ],
+        [
+          "pohon beringin",
+          "sila ketiga"
+        ],
+        [
+          "kepala banteng",
+          "sila keempat"
+        ],
+        [
+          "padi dan kapas",
+          "sila kelima"
+        ]
+      ],
+      "tanyaB": [
+        "Simbol {a} adalah lambang…"
+      ],
+      "tanyaA": [
+        "Simbol {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "simbol Pancasila",
+      "benar": [
+        "Bintang bermakna cahaya kerohanian.",
+        "Rantai melambangkan hubungan manusia yang saling membantu.",
+        "Pohon beringin melambangkan persatuan.",
+        "Kepala banteng melambangkan musyawarah.",
+        "Padi dan kapas melambangkan keadilan sosial.",
+        "Rantai terdiri atas mata rantai bulat dan persegi."
+      ],
+      "salah": [
+        "Bintang melambangkan musyawarah.",
+        "Pohon beringin melambangkan keadilan sosial.",
+        "Kepala banteng melambangkan kerohanian.",
+        "Padi dan kapas melambangkan persatuan.",
+        "Rantai melambangkan hewan yang suka berkumpul.",
+        "Bintang adalah simbol sila kelima."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "beribadah sesuai agama",
+          "norma agama"
+        ],
+        [
+          "berdoa sebelum makan",
+          "norma agama"
+        ],
+        [
+          "berkata jujur",
+          "norma kesusilaan"
+        ],
+        [
+          "tidak mengambil milik orang lain",
+          "norma kesusilaan"
+        ],
+        [
+          "memberi salam kepada orang tua",
+          "norma kesopanan"
+        ],
+        [
+          "makan tidak berbicara keras",
+          "norma kesopanan"
+        ],
+        [
+          "berjalan membungkuk di depan orang tua",
+          "norma kesopanan"
+        ],
+        [
+          "memakai helm saat naik motor",
+          "norma hukum"
+        ],
+        [
+          "berhenti saat lampu merah",
+          "norma hukum"
+        ],
+        [
+          "membayar pajak",
+          "norma hukum"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" diatur oleh…"
+      ],
+      "tanyaA": [
+        "Contoh {b} adalah…"
+      ]
+    }
+  ],
+  "jumlahSoal": 15
+}

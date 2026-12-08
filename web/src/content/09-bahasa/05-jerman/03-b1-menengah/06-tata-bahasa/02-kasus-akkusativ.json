@@ -1,0 +1,42 @@
+{
+  "judul": "Kasus Akkusativ",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "Artikel maskulin der berubah menjadi den untuk objek langsung.",
+  "tujuan": [
+    "Memahami: Kasus Akkusativ",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Artikel maskulin der berubah menjadi den untuk objek langsung."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "Ich sehe den Hund."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Ich kaufe ___ Tisch. (der Tisch)",
+      "pilihan": [
+        "den",
+        "der",
+        "dem",
+        "des"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Artikel maskulin der berubah menjadi den untuk objek langsung.",
+      "tanpaSuara": true
+    }
+  ]
+}

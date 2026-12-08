@@ -1,0 +1,42 @@
+{
+  "judul": "Sonkeigo vs kenjōgo",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "Sonkeigo meninggikan lawan bicara; kenjōgo merendahkan diri sendiri.",
+  "tujuan": [
+    "Memahami: Sonkeigo vs kenjōgo",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Sonkeigo meninggikan lawan bicara; kenjōgo merendahkan diri sendiri."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "社長が いらっしゃいました。(meninggikan direktur)\n私が まいります。(merendahkan diri)"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Bentuk merendah dari いく adalah…",
+      "pilihan": [
+        "まいる",
+        "いらっしゃる",
+        "おっしゃる",
+        "めしあがる"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Sonkeigo meninggikan lawan bicara; kenjōgo merendahkan diri sendiri.",
+      "tanpaSuara": true
+    }
+  ]
+}

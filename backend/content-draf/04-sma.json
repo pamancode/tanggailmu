@@ -1,0 +1,87 @@
+{
+  "id": "sma",
+  "name": "SMA",
+  "tagline": "Siap melangkah jauh",
+  "description": "Materi Sekolah Menengah Atas kelas 10–12: matematika, fisika, dan sejarah.",
+  "icon": "🎓",
+  "color": "#8b5cf6",
+  "order": 4,
+  "subjects": [
+    {
+      "id": "sma-matematika",
+      "name": "Matematika",
+      "icon": "📈",
+      "lessons": [
+        {
+          "id": "sma-mtk-kuadrat",
+          "title": "Persamaan Kuadrat",
+          "summary": "Menyelesaikan ax² + bx + c = 0 dengan pemfaktoran dan rumus ABC.",
+          "minutes": 15,
+          "blocks": [
+            { "type": "paragraph", "text": "Persamaan kuadrat berbentuk ax² + bx + c = 0 dengan a ≠ 0. Penyelesaiannya disebut akar-akar persamaan." },
+            { "type": "heading", "text": "Cara 1: Pemfaktoran" },
+            { "type": "example", "title": "x² − 5x + 6 = 0", "text": "Cari dua bilangan yang hasil kalinya 6 dan jumlahnya −5 → −2 dan −3.\n(x − 2)(x − 3) = 0\nx = 2 atau x = 3" },
+            { "type": "heading", "text": "Cara 2: Rumus ABC" },
+            { "type": "example", "title": "Rumus", "text": "x = (−b ± √(b² − 4ac)) / 2a\nD = b² − 4ac disebut diskriminan." },
+            { "type": "list", "items": ["D > 0 → dua akar real berbeda", "D = 0 → dua akar real kembar", "D < 0 → tidak punya akar real"] }
+          ],
+          "quiz": [
+            { "question": "Akar-akar x² − 7x + 10 = 0 adalah…", "options": ["2 dan 5", "−2 dan −5", "1 dan 10"], "answer": 0, "explanation": "(x − 2)(x − 5) = 0." },
+            { "question": "Diskriminan x² + 2x + 5 = 0 adalah…", "options": ["24", "−16", "16"], "answer": 1, "explanation": "D = 2² − 4·1·5 = 4 − 20 = −16." },
+            { "question": "Jika D < 0, persamaan kuadrat…", "options": ["Punya dua akar kembar", "Punya dua akar real berbeda", "Tidak punya akar real"], "answer": 2 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sma-fisika",
+      "name": "Fisika",
+      "icon": "🍎",
+      "lessons": [
+        {
+          "id": "sma-fis-newton",
+          "title": "Hukum Newton tentang Gerak",
+          "summary": "Tiga hukum yang menjelaskan hubungan gaya dan gerak.",
+          "minutes": 15,
+          "blocks": [
+            { "type": "heading", "text": "Hukum I (Kelembaman)" },
+            { "type": "paragraph", "text": "Benda diam akan tetap diam, dan benda bergerak lurus beraturan akan tetap bergerak, selama resultan gaya padanya nol (ΣF = 0). Contoh: penumpang terdorong ke depan saat bus mengerem mendadak." },
+            { "type": "heading", "text": "Hukum II" },
+            { "type": "paragraph", "text": "Percepatan benda sebanding dengan resultan gaya dan berbanding terbalik dengan massanya." },
+            { "type": "example", "title": "Rumus dan contoh", "text": "ΣF = m · a\nGaya 20 N mendorong troli bermassa 4 kg di lantai licin.\na = F / m = 20 / 4 = 5 m/s²" },
+            { "type": "heading", "text": "Hukum III (Aksi–Reaksi)" },
+            { "type": "paragraph", "text": "Setiap aksi menimbulkan reaksi yang sama besar dan berlawanan arah, bekerja pada dua benda berbeda. Contoh: saat mendayung, dayung mendorong air ke belakang, air mendorong perahu ke depan." }
+          ],
+          "quiz": [
+            { "question": "Gaya 30 N bekerja pada benda 6 kg. Percepatannya…", "options": ["180 m/s²", "5 m/s²", "0,2 m/s²"], "answer": 1 },
+            { "question": "Penumpang terdorong ke depan saat bus mengerem adalah contoh hukum Newton ke…", "options": ["I", "II", "III"], "answer": 0 },
+            { "question": "Roket meluncur karena gas disemburkan ke bawah. Ini contoh hukum Newton ke…", "options": ["I", "II", "III"], "answer": 2 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sma-sejarah",
+      "name": "Sejarah Indonesia",
+      "icon": "🇮🇩",
+      "lessons": [
+        {
+          "id": "sma-sej-proklamasi",
+          "title": "Proklamasi Kemerdekaan",
+          "summary": "Peristiwa-peristiwa menjelang dan saat proklamasi 17 Agustus 1945.",
+          "minutes": 12,
+          "blocks": [
+            { "type": "paragraph", "text": "Setelah Jepang menyerah kepada Sekutu pada Agustus 1945, terjadi kekosongan kekuasaan di Indonesia. Para pemuda mendesak agar kemerdekaan segera diproklamasikan." },
+            { "type": "list", "items": ["16 Agustus 1945 — Peristiwa Rengasdengklok: golongan muda membawa Soekarno dan Hatta ke Rengasdengklok agar tidak terpengaruh Jepang.", "Malam 16–17 Agustus — Naskah proklamasi dirumuskan di rumah Laksamana Maeda, lalu diketik oleh Sayuti Melik.", "17 Agustus 1945 — Proklamasi dibacakan Soekarno didampingi Hatta di Jalan Pegangsaan Timur 56, Jakarta.", "Bendera Merah Putih yang dikibarkan dijahit oleh Fatmawati."] },
+            { "type": "tip", "text": "Sehari kemudian, 18 Agustus 1945, PPKI mengesahkan UUD 1945 serta memilih Soekarno sebagai presiden dan Hatta sebagai wakil presiden." }
+          ],
+          "quiz": [
+            { "question": "Naskah proklamasi diketik oleh…", "options": ["Sayuti Melik", "Sukarni", "Ahmad Soebardjo"], "answer": 0 },
+            { "question": "Proklamasi dibacakan di…", "options": ["Rengasdengklok", "Jalan Pegangsaan Timur 56", "Rumah Laksamana Maeda"], "answer": 1 },
+            { "question": "UUD 1945 disahkan PPKI pada tanggal…", "options": ["17 Agustus 1945", "16 Agustus 1945", "18 Agustus 1945"], "answer": 2 }
+          ]
+        }
+      ]
+    }
+  ]
+}

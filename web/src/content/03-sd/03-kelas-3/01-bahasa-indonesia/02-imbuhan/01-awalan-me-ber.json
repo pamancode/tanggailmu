@@ -1,0 +1,165 @@
+{
+  "judul": "Awalan me- dan ber-",
+  "ikon": "➕",
+  "menit": 6,
+  "ringkasan": "Awalan me- dan ber- membentuk kata kerja: baca → membaca, main → bermain.",
+  "tujuan": [
+    "Membentuk kata dengan awalan me- dan ber-",
+    "Memahami arti kata berimbuhan"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Awalan me-",
+      "butir": [
+        "baca → membaca",
+        "tulis → menulis",
+        "sapu → menyapu",
+        "pukul → memukul",
+        "gambar → menggambar"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Awalan ber-",
+      "butir": [
+        "main → bermain",
+        "lari → berlari",
+        "sepeda → bersepeda",
+        "renang → berenang",
+        "ajar → belajar"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "Huruf awal k, p, t, s biasanya luluh: tulis → menulis, sapu → menyapu, pukul → memukul, kirim → mengirim."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Kata dasar \"tulis\" mendapat awalan me- menjadi…",
+      "pilihan": [
+        "menulis",
+        "metulis",
+        "mentulis",
+        "mengtulis"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Awalan me- dan ber- membentuk kata kerja: baca → membaca, main → bermain."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "baca",
+          "membaca"
+        ],
+        [
+          "tulis",
+          "menulis"
+        ],
+        [
+          "sapu",
+          "menyapu"
+        ],
+        [
+          "pukul",
+          "memukul"
+        ],
+        [
+          "gambar",
+          "menggambar"
+        ],
+        [
+          "kirim",
+          "mengirim"
+        ],
+        [
+          "tanam",
+          "menanam"
+        ],
+        [
+          "siram",
+          "menyiram"
+        ],
+        [
+          "potong",
+          "memotong"
+        ],
+        [
+          "dengar",
+          "mendengar"
+        ],
+        [
+          "lihat",
+          "melihat"
+        ],
+        [
+          "cuci",
+          "mencuci"
+        ]
+      ],
+      "tanyaB": [
+        "Kata \"{a}\" diberi awalan me- menjadi…"
+      ],
+      "tanyaA": [
+        "Kata dasar dari \"{b}\" adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "main",
+          "bermain"
+        ],
+        [
+          "lari",
+          "berlari"
+        ],
+        [
+          "sepeda",
+          "bersepeda"
+        ],
+        [
+          "renang",
+          "berenang"
+        ],
+        [
+          "ajar",
+          "belajar"
+        ],
+        [
+          "nyanyi",
+          "bernyanyi"
+        ],
+        [
+          "kerja",
+          "bekerja"
+        ],
+        [
+          "jalan",
+          "berjalan"
+        ],
+        [
+          "doa",
+          "berdoa"
+        ],
+        [
+          "cerita",
+          "bercerita"
+        ]
+      ],
+      "tanyaB": [
+        "Kata \"{a}\" diberi awalan ber- menjadi…"
+      ],
+      "tanyaA": [
+        "Kata dasar dari \"{b}\" adalah…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

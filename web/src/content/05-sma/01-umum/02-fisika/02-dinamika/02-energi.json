@@ -1,0 +1,129 @@
+{
+  "menit": 7,
+  "latihan": [],
+  "jumlahSoal": 10,
+  "judul": "Usaha dan Energi",
+  "ikon": "⚡",
+  "ringkasan": "Energi kinetik, potensial, daya.",
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Rumus penting",
+      "butir": [
+        "Energi kinetik: Ek = ½ m v²",
+        "Energi potensial: Ep = m g h",
+        "Usaha: W = F × s",
+        "Daya: P = W : t"
+      ]
+    },
+    {
+      "jenis": "teks",
+      "isi": "Hukum kekekalan energi: energi tidak bisa diciptakan atau dimusnahkan, hanya berubah bentuk."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "energi"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "energi kinetik",
+          "Ek = ½·m·v²"
+        ],
+        [
+          "energi potensial gravitasi",
+          "Ep = m·g·h"
+        ],
+        [
+          "usaha",
+          "W = F·s"
+        ],
+        [
+          "daya",
+          "P = W / t"
+        ],
+        [
+          "energi mekanik",
+          "Em = Ep + Ek"
+        ],
+        [
+          "momentum",
+          "p = m·v"
+        ]
+      ],
+      "tanyaB": [
+        "Rumus {a} adalah…"
+      ],
+      "tanyaA": [
+        "Rumus {b} digunakan untuk menghitung…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "usaha dan energi",
+      "benar": [
+        "Energi tidak dapat diciptakan atau dimusnahkan.",
+        "Pada benda jatuh bebas tanpa gesekan, energi mekaniknya tetap.",
+        "Benda diam tidak memiliki energi kinetik.",
+        "Semakin tinggi benda, semakin besar energi potensialnya.",
+        "Satuan usaha sama dengan satuan energi, yaitu joule.",
+        "1 watt sama dengan 1 joule per sekon."
+      ],
+      "salah": [
+        "Energi dapat diciptakan dari ketiadaan.",
+        "Benda diam memiliki energi kinetik terbesar.",
+        "Satuan daya adalah joule.",
+        "Energi potensial tidak bergantung pada ketinggian.",
+        "Usaha bernilai nol jika gaya searah perpindahan.",
+        "1 watt sama dengan 1 newton per meter."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "m = 2 kg, v = 3 m/s → Ek",
+          "9 J"
+        ],
+        [
+          "m = 4 kg, v = 5 m/s → Ek",
+          "50 J"
+        ],
+        [
+          "m = 1 kg, v = 10 m/s → Ek",
+          "50 J"
+        ],
+        [
+          "m = 2 kg, h = 5 m, g = 10 m/s² → Ep",
+          "100 J"
+        ],
+        [
+          "m = 3 kg, h = 10 m, g = 10 m/s² → Ep",
+          "300 J"
+        ],
+        [
+          "F = 20 N, s = 4 m → W",
+          "80 J"
+        ],
+        [
+          "W = 600 J, t = 30 s → P",
+          "20 W"
+        ],
+        [
+          "F = 15 N, s = 10 m → W",
+          "150 J"
+        ]
+      ],
+      "tanyaB": [
+        "Hitung: {a} = …"
+      ]
+    }
+  ],
+  "tujuan": [
+    "Menghitung energi kinetik dan potensial",
+    "Memahami hukum kekekalan energi"
+  ]
+}

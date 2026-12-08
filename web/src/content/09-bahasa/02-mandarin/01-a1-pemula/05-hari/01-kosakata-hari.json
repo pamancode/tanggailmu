@@ -1,0 +1,110 @@
+{
+  "judul": "Hari & Waktu",
+  "ikon": "📅",
+  "menit": 8,
+  "ringkasan": "11 kata & frasa: ⁨星期一⁩, ⁨星期二⁩, ⁨星期三⁩, …",
+  "tujuan": [
+    "Mengenal 11 kata & frasa bertema \"hari & waktu\" dalam bahasa Mandarin",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Mandarin"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "📅 Hari & Waktu",
+      "isi": "Di pelajaran ini ada 11 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "星期一",
+      "baca": "xīngqīyī",
+      "arti": "Senin",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "星期二",
+      "baca": "xīngqī'èr",
+      "arti": "Selasa",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "星期三",
+      "baca": "xīngqīsān",
+      "arti": "Rabu",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "星期四",
+      "baca": "xīngqīsì",
+      "arti": "Kamis",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "星期五",
+      "baca": "xīngqīwǔ",
+      "arti": "Jumat",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "星期六",
+      "baca": "xīngqīliù",
+      "arti": "Sabtu",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "星期天",
+      "baca": "xīngqītiān",
+      "arti": "hari Minggu",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "早上",
+      "baca": "zǎoshang",
+      "arti": "pagi",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "晚上",
+      "baca": "wǎnshang",
+      "arti": "malam",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "星期",
+      "baca": "xīngqī",
+      "arti": "minggu (7 hari)",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "小时",
+      "baca": "xiǎoshí",
+      "arti": "jam (60 menit)",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Mandarin punya 4 nada. Nada mengubah arti: mā (ibu), mǎ (kuda)."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "hari",
+      "nama": "Mandarin",
+      "lang": "zh-CN"
+    }
+  ],
+  "jumlahSoal": 8
+}

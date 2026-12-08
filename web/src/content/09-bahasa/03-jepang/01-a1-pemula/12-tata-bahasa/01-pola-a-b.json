@@ -1,0 +1,42 @@
+{
+  "judul": "Pola A は B です",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "は (dibaca \"wa\") menandai topik, です berarti \"adalah\" (sopan).",
+  "tujuan": [
+    "Memahami: Pola A は B です",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "は (dibaca \"wa\") menandai topik, です berarti \"adalah\" (sopan)."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "わたしは がくせいです。(Watashi wa gakusei desu.) = Saya murid."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Partikel penanda topik adalah…",
+      "pilihan": [
+        "は (wa)",
+        "を (o)",
+        "に (ni)",
+        "で (de)"
+      ],
+      "jawaban": 0,
+      "penjelasan": "は (dibaca \"wa\") menandai topik, です berarti \"adalah\" (sopan).",
+      "tanpaSuara": true
+    }
+  ]
+}

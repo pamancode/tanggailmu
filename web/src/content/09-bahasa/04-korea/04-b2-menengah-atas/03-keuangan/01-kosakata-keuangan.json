@@ -1,0 +1,103 @@
+{
+  "judul": "Keuangan",
+  "ikon": "💰",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨돈⁩, ⁨저축⁩, ⁨대출⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"keuangan\" dalam bahasa Korea",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Korea"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "💰 Keuangan",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "돈",
+      "baca": "don",
+      "arti": "uang",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "저축",
+      "baca": "jeochuk",
+      "arti": "tabungan",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "대출",
+      "baca": "daechul",
+      "arti": "pinjaman",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "이자",
+      "baca": "ija",
+      "arti": "bunga (bank)",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "세금",
+      "baca": "segeum",
+      "arti": "pajak",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "예산",
+      "baca": "yesan",
+      "arti": "anggaran",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "투자",
+      "baca": "tuja",
+      "arti": "investasi",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "빚",
+      "baca": "bit",
+      "arti": "utang",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "보험",
+      "baca": "boheom",
+      "arti": "asuransi",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "이익",
+      "baca": "iik",
+      "arti": "keuntungan",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Hangeul bisa dikuasai dalam beberapa hari: 14 konsonan dan 10 vokal dasar."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "b2",
+      "tema": "keuangan",
+      "nama": "Korea",
+      "lang": "ko-KR"
+    }
+  ],
+  "jumlahSoal": 8
+}

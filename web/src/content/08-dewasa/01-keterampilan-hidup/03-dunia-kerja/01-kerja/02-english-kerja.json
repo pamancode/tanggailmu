@@ -1,0 +1,22 @@
+{
+  "menit": 7,
+  "latihan": [],
+  "jumlahSoal": 8,
+  "judul": "Bahasa Inggris untuk Kerja",
+  "ikon": "🗣️",
+  "ringkasan": "Kosakata kantor dan sehari-hari.",
+  "langkah": [
+    {
+      "jenis": "teks",
+      "isi": "Kosakata praktis untuk kantor, toko, dan pabrik."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "kosakata"
+    }
+  ],
+  "tujuan": [
+    "Menguasai kosakata bahasa Inggris untuk kerja"
+  ]
+}

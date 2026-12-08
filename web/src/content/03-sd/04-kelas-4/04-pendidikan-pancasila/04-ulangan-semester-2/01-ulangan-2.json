@@ -1,0 +1,307 @@
+{
+  "judul": "Penilaian Akhir Tahun",
+  "ikon": "📝",
+  "menit": 5,
+  "ringkasan": "Soal campuran dari semua bab Pendidikan Pancasila semester 2. Kerjakan dengan tenang ya!",
+  "tujuan": [
+    "Mengerjakan soal campuran Pendidikan Pancasila semester 2",
+    "Mengetahui bab mana yang perlu diulang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Siap ulangan?",
+      "isi": "Ulangan ini berisi soal dari semua bab Pendidikan Pancasila semester 2: Bersatu dalam Keberagaman."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Baca soal pelan-pelan. Kalau ragu, buka lagi bab yang berhubungan, lalu coba ulangi ulangan ini."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "pendidikan-pancasila-s2"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "arti Bhinneka Tunggal Ika",
+          "berbeda-beda tetapi tetap satu jua"
+        ],
+        [
+          "kitab asal semboyan",
+          "Sutasoma"
+        ],
+        [
+          "pengarang Kitab Sutasoma",
+          "Mpu Tantular"
+        ],
+        [
+          "letak semboyan pada lambang negara",
+          "pita yang dicengkeram Garuda"
+        ],
+        [
+          "bahasa asal semboyan",
+          "Jawa Kuno"
+        ]
+      ],
+      "tanyaB": [
+        "Tentang semboyan negara: {a} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "menghargai perbedaan",
+      "benar": [
+        "Berteman dengan siapa saja tanpa memandang suku.",
+        "Menghormati teman yang berbeda agama.",
+        "Belajar lagu dan tarian dari daerah lain.",
+        "Tidak menertawakan logat bicara teman.",
+        "Bekerja sama dalam kelompok dengan teman yang berbeda."
+      ],
+      "salah": [
+        "Mengejek logat bahasa daerah teman.",
+        "Hanya mau berteman dengan yang satu suku.",
+        "Menganggap budaya daerah sendiri paling hebat.",
+        "Menolak bekerja kelompok dengan teman berbeda agama.",
+        "Memberi julukan buruk karena warna kulit."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Berteman dengan siapa saja tanpa memandang suku.",
+          "sikap yang baik"
+        ],
+        [
+          "Menghormati teman yang berbeda agama.",
+          "sikap yang baik"
+        ],
+        [
+          "Belajar lagu dan tarian dari daerah lain.",
+          "sikap yang baik"
+        ],
+        [
+          "Tidak menertawakan logat bicara teman.",
+          "sikap yang baik"
+        ],
+        [
+          "Bekerja sama dalam kelompok dengan teman yang berbeda.",
+          "sikap yang baik"
+        ],
+        [
+          "Mengejek logat bahasa daerah teman.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Hanya mau berteman dengan yang satu suku.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Menganggap budaya daerah sendiri paling hebat.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Menolak bekerja kelompok dengan teman berbeda agama.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Memberi julukan buruk karena warna kulit.",
+          "sikap yang tidak baik"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" termasuk…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Garuda Pancasila",
+          "lambang negara"
+        ],
+        [
+          "Bhinneka Tunggal Ika",
+          "semboyan negara"
+        ],
+        [
+          "Bahasa Indonesia",
+          "bahasa negara"
+        ],
+        [
+          "Indonesia Raya",
+          "lagu kebangsaan"
+        ],
+        [
+          "Sang Saka Merah Putih",
+          "bendera negara"
+        ]
+      ],
+      "tanyaB": [
+        "{a} adalah…"
+      ],
+      "tanyaA": [
+        "{b} Indonesia adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "keberagaman Indonesia",
+      "benar": [
+        "Indonesia memiliki ratusan suku bangsa.",
+        "Indonesia memiliki ratusan bahasa daerah.",
+        "Bahasa Indonesia mempersatukan berbagai suku bangsa.",
+        "Keberagaman adalah kekayaan bangsa.",
+        "Perbedaan suku tidak boleh menjadi alasan bermusuhan."
+      ],
+      "salah": [
+        "Indonesia hanya memiliki satu suku bangsa.",
+        "Keberagaman membuat kita harus saling bermusuhan.",
+        "Bahasa daerah dilarang dipakai di rumah.",
+        "Semua orang Indonesia harus berasal dari daerah yang sama.",
+        "Perbedaan agama adalah alasan untuk saling mengejek."
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "bermusyawarah",
+      "benar": [
+        "Menyampaikan pendapat dengan sopan.",
+        "Mendengarkan pendapat teman sampai selesai.",
+        "Menerima hasil keputusan bersama.",
+        "Mengutamakan kepentingan bersama.",
+        "Mengacungkan tangan sebelum berbicara."
+      ],
+      "salah": [
+        "Memotong pembicaraan teman.",
+        "Memaksakan pendapat sendiri.",
+        "Marah ketika usulnya tidak dipilih.",
+        "Mengejek pendapat teman.",
+        "Tidak mau melaksanakan hasil musyawarah."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Menyampaikan pendapat dengan sopan.",
+          "sikap yang baik"
+        ],
+        [
+          "Mendengarkan pendapat teman sampai selesai.",
+          "sikap yang baik"
+        ],
+        [
+          "Menerima hasil keputusan bersama.",
+          "sikap yang baik"
+        ],
+        [
+          "Mengutamakan kepentingan bersama.",
+          "sikap yang baik"
+        ],
+        [
+          "Mengacungkan tangan sebelum berbicara.",
+          "sikap yang baik"
+        ],
+        [
+          "Memotong pembicaraan teman.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Memaksakan pendapat sendiri.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Marah ketika usulnya tidak dipilih.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Mengejek pendapat teman.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Tidak mau melaksanakan hasil musyawarah.",
+          "sikap yang tidak baik"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" termasuk…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "gotong royong",
+      "benar": [
+        "Kerja bakti adalah contoh gotong royong.",
+        "Gotong royong meringankan pekerjaan.",
+        "Gotong royong mempererat persatuan.",
+        "Piket kelas adalah bentuk gotong royong di sekolah."
+      ],
+      "salah": [
+        "Gotong royong membuat pekerjaan lebih berat.",
+        "Gotong royong hanya dilakukan oleh orang kaya.",
+        "Gotong royong berarti bekerja sendirian.",
+        "Kerja bakti merugikan warga."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "kerja bakti membersihkan selokan",
+          "gotong royong"
+        ],
+        [
+          "piket kelas bersama",
+          "gotong royong"
+        ],
+        [
+          "membangun pos ronda bersama warga",
+          "gotong royong"
+        ],
+        [
+          "memilih ketua kelas bersama",
+          "musyawarah"
+        ],
+        [
+          "menentukan tempat karya wisata bersama",
+          "musyawarah"
+        ],
+        [
+          "rapat warga menentukan jadwal ronda",
+          "musyawarah"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" adalah contoh…"
+      ],
+      "tanyaA": [
+        "Contoh {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "musyawarah",
+      "benar": [
+        "Musyawarah dilakukan untuk mencapai mufakat.",
+        "Mufakat berarti kesepakatan bersama.",
+        "Dalam musyawarah, setiap orang boleh menyampaikan pendapat.",
+        "Jika mufakat tidak tercapai, keputusan dapat diambil dengan pemungutan suara.",
+        "Hasil musyawarah harus dilaksanakan bersama."
+      ],
+      "salah": [
+        "Dalam musyawarah, hanya ketua yang boleh berpendapat.",
+        "Hasil musyawarah boleh diabaikan jika kita tidak setuju.",
+        "Mufakat berarti keputusan satu orang saja.",
+        "Musyawarah dilakukan dengan cara bertengkar.",
+        "Pendapat teman yang berbeda harus ditertawakan."
+      ]
+    }
+  ],
+  "jumlahSoal": 15
+}

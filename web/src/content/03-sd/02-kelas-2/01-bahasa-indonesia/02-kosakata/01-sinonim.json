@@ -1,0 +1,129 @@
+{
+  "judul": "Persamaan Kata (Sinonim)",
+  "ikon": "🟰",
+  "menit": 6,
+  "ringkasan": "Sinonim adalah kata yang artinya sama atau mirip.",
+  "tujuan": [
+    "Menyebutkan persamaan kata",
+    "Mengganti kata dengan sinonimnya dalam kalimat"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Apa itu sinonim?",
+      "isi": "Sinonim adalah kata-kata yang artinya sama atau hampir sama."
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Contoh sinonim",
+      "butir": [
+        "pandai = pintar",
+        "senang = gembira",
+        "indah = cantik",
+        "sulit = sukar",
+        "cepat = lekas",
+        "sedih = duka",
+        "melihat = memandang",
+        "berbicara = berkata"
+      ]
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Dalam kalimat",
+      "isi": "Dina anak yang pandai. → Dina anak yang pintar."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Sinonim kata \"senang\" adalah…",
+      "pilihan": [
+        "gembira",
+        "sedih",
+        "marah",
+        "takut"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Sinonim adalah kata yang artinya sama atau mirip."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "pandai",
+          "pintar"
+        ],
+        [
+          "senang",
+          "gembira"
+        ],
+        [
+          "indah",
+          "cantik"
+        ],
+        [
+          "sulit",
+          "sukar"
+        ],
+        [
+          "cepat",
+          "lekas"
+        ],
+        [
+          "sedih",
+          "duka"
+        ],
+        [
+          "melihat",
+          "memandang"
+        ],
+        [
+          "berbicara",
+          "berkata"
+        ],
+        [
+          "bohong",
+          "dusta"
+        ],
+        [
+          "awal",
+          "mula"
+        ],
+        [
+          "hadiah",
+          "kado"
+        ],
+        [
+          "baju",
+          "pakaian"
+        ],
+        [
+          "rumah",
+          "tempat tinggal"
+        ],
+        [
+          "murid",
+          "siswa"
+        ],
+        [
+          "ibu",
+          "bunda"
+        ],
+        [
+          "ayah",
+          "bapak"
+        ]
+      ],
+      "tanyaB": [
+        "Persamaan kata \"{a}\" adalah…",
+        "Kata yang artinya sama dengan \"{a}\" adalah…"
+      ],
+      "tanyaA": [
+        "Persamaan kata \"{b}\" adalah…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

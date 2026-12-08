@@ -1,0 +1,2677 @@
+{
+  "kamus": [
+    {
+      "id": "halo",
+      "asing": "안녕하세요",
+      "baca": "annyeonghaseyo",
+      "tema": "salam",
+      "level": "a1"
+    },
+    {
+      "id": "terima kasih",
+      "asing": "감사합니다",
+      "baca": "gamsahamnida",
+      "tema": "salam",
+      "level": "a1"
+    },
+    {
+      "id": "maaf",
+      "asing": "죄송합니다",
+      "baca": "joesonghamnida",
+      "tema": "salam",
+      "level": "a1"
+    },
+    {
+      "id": "selamat jalan (diucapkan kepada orang yang pergi)",
+      "asing": "안녕히 가세요",
+      "baca": "annyeonghi gaseyo",
+      "tema": "salam",
+      "level": "a1"
+    },
+    {
+      "id": "senang bertemu",
+      "asing": "반갑습니다",
+      "baca": "bangapseumnida",
+      "tema": "salam",
+      "level": "a1"
+    },
+    {
+      "id": "nama saya ...",
+      "asing": "제 이름은 ...입니다",
+      "baca": "je ireumeun ...imnida",
+      "tema": "salam",
+      "level": "a1"
+    },
+    {
+      "id": "ya",
+      "asing": "네",
+      "baca": "ne",
+      "tema": "salam",
+      "level": "a1"
+    },
+    {
+      "id": "tidak",
+      "asing": "아니요",
+      "baca": "aniyo",
+      "tema": "salam",
+      "level": "a1"
+    },
+    {
+      "id": "selamat makan",
+      "asing": "잘 먹겠습니다",
+      "baca": "jal meokgesseumnida",
+      "tema": "salam",
+      "level": "a1"
+    },
+    {
+      "id": "permisi (memanggil orang)",
+      "asing": "저기요",
+      "baca": "jeogiyo",
+      "tema": "salam",
+      "level": "a1"
+    },
+    {
+      "id": "satu",
+      "asing": "일",
+      "baca": "il",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "dua",
+      "asing": "이",
+      "baca": "i",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "tiga",
+      "asing": "삼",
+      "baca": "sam",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "empat",
+      "asing": "사",
+      "baca": "sa",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "lima",
+      "asing": "오",
+      "baca": "o",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "enam",
+      "asing": "육",
+      "baca": "yuk",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "tujuh",
+      "asing": "칠",
+      "baca": "chil",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "delapan",
+      "asing": "팔",
+      "baca": "pal",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "sembilan",
+      "asing": "구",
+      "baca": "gu",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "sepuluh",
+      "asing": "십",
+      "baca": "sip",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "ayah",
+      "asing": "아버지",
+      "baca": "abeoji",
+      "tema": "keluarga",
+      "level": "a1"
+    },
+    {
+      "id": "ibu",
+      "asing": "어머니",
+      "baca": "eomeoni",
+      "tema": "keluarga",
+      "level": "a1"
+    },
+    {
+      "id": "kakak laki-laki (dari laki-laki)",
+      "asing": "형",
+      "baca": "hyeong",
+      "tema": "keluarga",
+      "level": "a1"
+    },
+    {
+      "id": "kakak laki-laki (dari perempuan)",
+      "asing": "오빠",
+      "baca": "oppa",
+      "tema": "keluarga",
+      "level": "a1"
+    },
+    {
+      "id": "kakak perempuan (dari perempuan)",
+      "asing": "언니",
+      "baca": "eonni",
+      "tema": "keluarga",
+      "level": "a1"
+    },
+    {
+      "id": "kakak perempuan (dari laki-laki)",
+      "asing": "누나",
+      "baca": "nuna",
+      "tema": "keluarga",
+      "level": "a1"
+    },
+    {
+      "id": "adik",
+      "asing": "동생",
+      "baca": "dongsaeng",
+      "tema": "keluarga",
+      "level": "a1"
+    },
+    {
+      "id": "teman",
+      "asing": "친구",
+      "baca": "chingu",
+      "tema": "keluarga",
+      "level": "a1"
+    },
+    {
+      "id": "guru",
+      "asing": "선생님",
+      "baca": "seonsaengnim",
+      "tema": "keluarga",
+      "level": "a1"
+    },
+    {
+      "id": "murid",
+      "asing": "학생",
+      "baca": "haksaeng",
+      "tema": "keluarga",
+      "level": "a1"
+    },
+    {
+      "id": "merah",
+      "asing": "빨간색",
+      "baca": "ppalgansaek",
+      "tema": "warna",
+      "level": "a1"
+    },
+    {
+      "id": "biru",
+      "asing": "파란색",
+      "baca": "paransaek",
+      "tema": "warna",
+      "level": "a1"
+    },
+    {
+      "id": "kuning",
+      "asing": "노란색",
+      "baca": "noransaek",
+      "tema": "warna",
+      "level": "a1"
+    },
+    {
+      "id": "hijau",
+      "asing": "초록색",
+      "baca": "choroksaek",
+      "tema": "warna",
+      "level": "a1"
+    },
+    {
+      "id": "putih",
+      "asing": "흰색",
+      "baca": "huinsaek",
+      "tema": "warna",
+      "level": "a1"
+    },
+    {
+      "id": "hitam",
+      "asing": "검은색",
+      "baca": "geomeunsaek",
+      "tema": "warna",
+      "level": "a1"
+    },
+    {
+      "id": "oranye",
+      "asing": "주황색",
+      "baca": "juhwangsaek",
+      "tema": "warna",
+      "level": "a1"
+    },
+    {
+      "id": "ungu",
+      "asing": "보라색",
+      "baca": "borasaek",
+      "tema": "warna",
+      "level": "a1"
+    },
+    {
+      "id": "cokelat",
+      "asing": "갈색",
+      "baca": "galsaek",
+      "tema": "warna",
+      "level": "a1"
+    },
+    {
+      "id": "abu-abu",
+      "asing": "회색",
+      "baca": "hoesaek",
+      "tema": "warna",
+      "level": "a1"
+    },
+    {
+      "id": "Senin",
+      "asing": "월요일",
+      "baca": "woryoil",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "Selasa",
+      "asing": "화요일",
+      "baca": "hwayoil",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "Rabu",
+      "asing": "수요일",
+      "baca": "suyoil",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "Kamis",
+      "asing": "목요일",
+      "baca": "mogyoil",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "Jumat",
+      "asing": "금요일",
+      "baca": "geumyoil",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "Sabtu",
+      "asing": "토요일",
+      "baca": "toyoil",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "hari Minggu",
+      "asing": "일요일",
+      "baca": "iryoil",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "pagi",
+      "asing": "아침",
+      "baca": "achim",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "malam",
+      "asing": "밤",
+      "baca": "bam",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "minggu (7 hari)",
+      "asing": "주",
+      "baca": "ju",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "jam (60 menit)",
+      "asing": "시간",
+      "baca": "sigan",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "kepala",
+      "asing": "머리",
+      "baca": "meori",
+      "tema": "tubuh",
+      "level": "a1"
+    },
+    {
+      "id": "mata",
+      "asing": "눈",
+      "baca": "nun",
+      "tema": "tubuh",
+      "level": "a1"
+    },
+    {
+      "id": "telinga",
+      "asing": "귀",
+      "baca": "gwi",
+      "tema": "tubuh",
+      "level": "a1"
+    },
+    {
+      "id": "hidung",
+      "asing": "코",
+      "baca": "ko",
+      "tema": "tubuh",
+      "level": "a1"
+    },
+    {
+      "id": "mulut",
+      "asing": "입",
+      "baca": "ip",
+      "tema": "tubuh",
+      "level": "a1"
+    },
+    {
+      "id": "tangan",
+      "asing": "손",
+      "baca": "son",
+      "tema": "tubuh",
+      "level": "a1"
+    },
+    {
+      "id": "kaki",
+      "asing": "발",
+      "baca": "bal",
+      "tema": "tubuh",
+      "level": "a1"
+    },
+    {
+      "id": "rambut",
+      "asing": "머리카락",
+      "baca": "meorikarak",
+      "tema": "tubuh",
+      "level": "a1"
+    },
+    {
+      "id": "gigi",
+      "asing": "치아",
+      "baca": "chia",
+      "tema": "tubuh",
+      "level": "a1"
+    },
+    {
+      "id": "perut",
+      "asing": "배",
+      "baca": "bae",
+      "tema": "tubuh",
+      "level": "a1"
+    },
+    {
+      "id": "kucing",
+      "asing": "고양이",
+      "baca": "goyangi",
+      "tema": "hewan",
+      "level": "a1"
+    },
+    {
+      "id": "anjing",
+      "asing": "개",
+      "baca": "gae",
+      "tema": "hewan",
+      "level": "a1"
+    },
+    {
+      "id": "burung",
+      "asing": "새",
+      "baca": "sae",
+      "tema": "hewan",
+      "level": "a1"
+    },
+    {
+      "id": "ikan",
+      "asing": "물고기",
+      "baca": "mulgogi",
+      "tema": "hewan",
+      "level": "a1"
+    },
+    {
+      "id": "sapi",
+      "asing": "소",
+      "baca": "so",
+      "tema": "hewan",
+      "level": "a1"
+    },
+    {
+      "id": "kuda",
+      "asing": "말",
+      "baca": "mal",
+      "tema": "hewan",
+      "level": "a1"
+    },
+    {
+      "id": "ayam",
+      "asing": "닭",
+      "baca": "dak",
+      "tema": "hewan",
+      "level": "a1"
+    },
+    {
+      "id": "gajah",
+      "asing": "코끼리",
+      "baca": "kokkiri",
+      "tema": "hewan",
+      "level": "a1"
+    },
+    {
+      "id": "monyet",
+      "asing": "원숭이",
+      "baca": "wonsungi",
+      "tema": "hewan",
+      "level": "a1"
+    },
+    {
+      "id": "harimau",
+      "asing": "호랑이",
+      "baca": "horangi",
+      "tema": "hewan",
+      "level": "a1"
+    },
+    {
+      "id": "rumah",
+      "asing": "집",
+      "baca": "jip",
+      "tema": "rumah",
+      "level": "a1"
+    },
+    {
+      "id": "kamar",
+      "asing": "방",
+      "baca": "bang",
+      "tema": "rumah",
+      "level": "a1"
+    },
+    {
+      "id": "pintu",
+      "asing": "문",
+      "baca": "mun",
+      "tema": "rumah",
+      "level": "a1"
+    },
+    {
+      "id": "jendela",
+      "asing": "창문",
+      "baca": "changmun",
+      "tema": "rumah",
+      "level": "a1"
+    },
+    {
+      "id": "meja",
+      "asing": "책상",
+      "baca": "chaeksang",
+      "tema": "rumah",
+      "level": "a1"
+    },
+    {
+      "id": "kursi",
+      "asing": "의자",
+      "baca": "uija",
+      "tema": "rumah",
+      "level": "a1"
+    },
+    {
+      "id": "tempat tidur",
+      "asing": "침대",
+      "baca": "chimdae",
+      "tema": "rumah",
+      "level": "a1"
+    },
+    {
+      "id": "dapur",
+      "asing": "부엌",
+      "baca": "bueok",
+      "tema": "rumah",
+      "level": "a1"
+    },
+    {
+      "id": "kamar mandi",
+      "asing": "욕실",
+      "baca": "yoksil",
+      "tema": "rumah",
+      "level": "a1"
+    },
+    {
+      "id": "lampu",
+      "asing": "전등",
+      "baca": "jeondeung",
+      "tema": "rumah",
+      "level": "a1"
+    },
+    {
+      "id": "buku",
+      "asing": "책",
+      "baca": "chaek",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "pena",
+      "asing": "펜",
+      "baca": "pen",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "pensil",
+      "asing": "연필",
+      "baca": "yeonpil",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "tas",
+      "asing": "가방",
+      "baca": "gabang",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "sekolah",
+      "asing": "학교",
+      "baca": "hakgyo",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "ruang kelas",
+      "asing": "교실",
+      "baca": "gyosil",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "penghapus",
+      "asing": "지우개",
+      "baca": "jiugae",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "pelajaran",
+      "asing": "수업",
+      "baca": "sueop",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "pekerjaan rumah (PR)",
+      "asing": "숙제",
+      "baca": "sukje",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "kertas",
+      "asing": "종이",
+      "baca": "jongi",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "makan",
+      "asing": "먹다",
+      "baca": "meokda",
+      "tema": "kerja-dasar",
+      "level": "a1"
+    },
+    {
+      "id": "minum",
+      "asing": "마시다",
+      "baca": "masida",
+      "tema": "kerja-dasar",
+      "level": "a1"
+    },
+    {
+      "id": "tidur",
+      "asing": "자다",
+      "baca": "jada",
+      "tema": "kerja-dasar",
+      "level": "a1"
+    },
+    {
+      "id": "pergi",
+      "asing": "가다",
+      "baca": "gada",
+      "tema": "kerja-dasar",
+      "level": "a1"
+    },
+    {
+      "id": "datang",
+      "asing": "오다",
+      "baca": "oda",
+      "tema": "kerja-dasar",
+      "level": "a1"
+    },
+    {
+      "id": "melihat",
+      "asing": "보다",
+      "baca": "boda",
+      "tema": "kerja-dasar",
+      "level": "a1"
+    },
+    {
+      "id": "mendengar",
+      "asing": "듣다",
+      "baca": "deutda",
+      "tema": "kerja-dasar",
+      "level": "a1"
+    },
+    {
+      "id": "berbicara",
+      "asing": "말하다",
+      "baca": "malhada",
+      "tema": "kerja-dasar",
+      "level": "a1"
+    },
+    {
+      "id": "membaca",
+      "asing": "읽다",
+      "baca": "ikda",
+      "tema": "kerja-dasar",
+      "level": "a1"
+    },
+    {
+      "id": "menulis",
+      "asing": "쓰다",
+      "baca": "sseuda",
+      "tema": "kerja-dasar",
+      "level": "a1"
+    },
+    {
+      "id": "besar",
+      "asing": "크다",
+      "baca": "keuda",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "kecil",
+      "asing": "작다",
+      "baca": "jakda",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "panjang",
+      "asing": "길다",
+      "baca": "gilda",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "pendek",
+      "asing": "짧다",
+      "baca": "jjalda",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "panas (cuaca)",
+      "asing": "덥다",
+      "baca": "deopda",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "dingin (cuaca)",
+      "asing": "춥다",
+      "baca": "chupda",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "baru",
+      "asing": "새로운",
+      "baca": "saeroun",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "lama, tua (barang)",
+      "asing": "오래된",
+      "baca": "oraedoen",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "cantik",
+      "asing": "아름답다",
+      "baca": "areumdapda",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "mudah",
+      "asing": "쉽다",
+      "baca": "swipda",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "sulit",
+      "asing": "어렵다",
+      "baca": "eoryeopda",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "nasi",
+      "asing": "밥",
+      "baca": "bap",
+      "tema": "makanan",
+      "level": "a2"
+    },
+    {
+      "id": "air",
+      "asing": "물",
+      "baca": "mul",
+      "tema": "makanan",
+      "level": "a2"
+    },
+    {
+      "id": "kimchi",
+      "asing": "김치",
+      "baca": "gimchi",
+      "tema": "makanan",
+      "level": "a2"
+    },
+    {
+      "id": "daging",
+      "asing": "고기",
+      "baca": "gogi",
+      "tema": "makanan",
+      "level": "a2"
+    },
+    {
+      "id": "kopi",
+      "asing": "커피",
+      "baca": "keopi",
+      "tema": "makanan",
+      "level": "a2"
+    },
+    {
+      "id": "makan",
+      "asing": "먹다",
+      "baca": "meokda",
+      "tema": "makanan",
+      "level": "a2"
+    },
+    {
+      "id": "minum",
+      "asing": "마시다",
+      "baca": "masida",
+      "tema": "makanan",
+      "level": "a2"
+    },
+    {
+      "id": "enak",
+      "asing": "맛있어요",
+      "baca": "masisseoyo",
+      "tema": "makanan",
+      "level": "a2"
+    },
+    {
+      "id": "pedas",
+      "asing": "매워요",
+      "baca": "maewoyo",
+      "tema": "makanan",
+      "level": "a2"
+    },
+    {
+      "id": "restoran",
+      "asing": "식당",
+      "baca": "sikdang",
+      "tema": "makanan",
+      "level": "a2"
+    },
+    {
+      "id": "hari ini",
+      "asing": "오늘",
+      "baca": "oneul",
+      "tema": "kegiatan",
+      "level": "a2"
+    },
+    {
+      "id": "besok",
+      "asing": "내일",
+      "baca": "naeil",
+      "tema": "kegiatan",
+      "level": "a2"
+    },
+    {
+      "id": "kemarin",
+      "asing": "어제",
+      "baca": "eoje",
+      "tema": "kegiatan",
+      "level": "a2"
+    },
+    {
+      "id": "pergi",
+      "asing": "가다",
+      "baca": "gada",
+      "tema": "kegiatan",
+      "level": "a2"
+    },
+    {
+      "id": "datang",
+      "asing": "오다",
+      "baca": "oda",
+      "tema": "kegiatan",
+      "level": "a2"
+    },
+    {
+      "id": "belajar",
+      "asing": "공부하다",
+      "baca": "gongbuhada",
+      "tema": "kegiatan",
+      "level": "a2"
+    },
+    {
+      "id": "bekerja",
+      "asing": "일하다",
+      "baca": "ilhada",
+      "tema": "kegiatan",
+      "level": "a2"
+    },
+    {
+      "id": "tidur",
+      "asing": "자다",
+      "baca": "jada",
+      "tema": "kegiatan",
+      "level": "a2"
+    },
+    {
+      "id": "menonton",
+      "asing": "보다",
+      "baca": "boda",
+      "tema": "kegiatan",
+      "level": "a2"
+    },
+    {
+      "id": "rumah",
+      "asing": "집",
+      "baca": "jip",
+      "tema": "kegiatan",
+      "level": "a2"
+    },
+    {
+      "id": "berapa harganya?",
+      "asing": "얼마예요?",
+      "baca": "eolmayeyo?",
+      "tema": "belanja",
+      "level": "a2"
+    },
+    {
+      "id": "mahal",
+      "asing": "비싸요",
+      "baca": "bissayo",
+      "tema": "belanja",
+      "level": "a2"
+    },
+    {
+      "id": "murah",
+      "asing": "싸요",
+      "baca": "ssayo",
+      "tema": "belanja",
+      "level": "a2"
+    },
+    {
+      "id": "tolong beri ini",
+      "asing": "이거 주세요",
+      "baca": "igeo juseyo",
+      "tema": "belanja",
+      "level": "a2"
+    },
+    {
+      "id": "toko",
+      "asing": "가게",
+      "baca": "gage",
+      "tema": "belanja",
+      "level": "a2"
+    },
+    {
+      "id": "stasiun",
+      "asing": "역",
+      "baca": "yeok",
+      "tema": "belanja",
+      "level": "a2"
+    },
+    {
+      "id": "toilet",
+      "asing": "화장실",
+      "baca": "hwajangsil",
+      "tema": "belanja",
+      "level": "a2"
+    },
+    {
+      "id": "di mana?",
+      "asing": "어디예요?",
+      "baca": "eodiyeyo?",
+      "tema": "belanja",
+      "level": "a2"
+    },
+    {
+      "id": "kanan",
+      "asing": "오른쪽",
+      "baca": "oreunjjok",
+      "tema": "belanja",
+      "level": "a2"
+    },
+    {
+      "id": "kiri",
+      "asing": "왼쪽",
+      "baca": "oenjjok",
+      "tema": "belanja",
+      "level": "a2"
+    },
+    {
+      "id": "kemeja",
+      "asing": "셔츠",
+      "baca": "syeocheu",
+      "tema": "pakaian",
+      "level": "a2"
+    },
+    {
+      "id": "celana",
+      "asing": "바지",
+      "baca": "baji",
+      "tema": "pakaian",
+      "level": "a2"
+    },
+    {
+      "id": "sepatu",
+      "asing": "신발",
+      "baca": "sinbal",
+      "tema": "pakaian",
+      "level": "a2"
+    },
+    {
+      "id": "topi",
+      "asing": "모자",
+      "baca": "moja",
+      "tema": "pakaian",
+      "level": "a2"
+    },
+    {
+      "id": "rok",
+      "asing": "치마",
+      "baca": "chima",
+      "tema": "pakaian",
+      "level": "a2"
+    },
+    {
+      "id": "jaket",
+      "asing": "재킷",
+      "baca": "jaekit",
+      "tema": "pakaian",
+      "level": "a2"
+    },
+    {
+      "id": "kaus kaki",
+      "asing": "양말",
+      "baca": "yangmal",
+      "tema": "pakaian",
+      "level": "a2"
+    },
+    {
+      "id": "gaun",
+      "asing": "드레스",
+      "baca": "deureseu",
+      "tema": "pakaian",
+      "level": "a2"
+    },
+    {
+      "id": "memakai (pakaian)",
+      "asing": "입다",
+      "baca": "ipda",
+      "tema": "pakaian",
+      "level": "a2"
+    },
+    {
+      "id": "ukuran",
+      "asing": "사이즈",
+      "baca": "saijeu",
+      "tema": "pakaian",
+      "level": "a2"
+    },
+    {
+      "id": "cuaca",
+      "asing": "날씨",
+      "baca": "nalssi",
+      "tema": "cuaca",
+      "level": "a2"
+    },
+    {
+      "id": "hujan",
+      "asing": "비",
+      "baca": "bi",
+      "tema": "cuaca",
+      "level": "a2"
+    },
+    {
+      "id": "matahari",
+      "asing": "해",
+      "baca": "hae",
+      "tema": "cuaca",
+      "level": "a2"
+    },
+    {
+      "id": "awan",
+      "asing": "구름",
+      "baca": "gureum",
+      "tema": "cuaca",
+      "level": "a2"
+    },
+    {
+      "id": "angin",
+      "asing": "바람",
+      "baca": "baram",
+      "tema": "cuaca",
+      "level": "a2"
+    },
+    {
+      "id": "salju",
+      "asing": "눈",
+      "baca": "nun",
+      "tema": "cuaca",
+      "level": "a2"
+    },
+    {
+      "id": "cerah",
+      "asing": "맑다",
+      "baca": "makda",
+      "tema": "cuaca",
+      "level": "a2"
+    },
+    {
+      "id": "berawan",
+      "asing": "흐리다",
+      "baca": "heurida",
+      "tema": "cuaca",
+      "level": "a2"
+    },
+    {
+      "id": "badai",
+      "asing": "폭풍",
+      "baca": "pokpung",
+      "tema": "cuaca",
+      "level": "a2"
+    },
+    {
+      "id": "suhu",
+      "asing": "기온",
+      "baca": "gion",
+      "tema": "cuaca",
+      "level": "a2"
+    },
+    {
+      "id": "bus",
+      "asing": "버스",
+      "baca": "beoseu",
+      "tema": "kota",
+      "level": "a2"
+    },
+    {
+      "id": "kereta",
+      "asing": "기차",
+      "baca": "gicha",
+      "tema": "kota",
+      "level": "a2"
+    },
+    {
+      "id": "mobil",
+      "asing": "자동차",
+      "baca": "jadongcha",
+      "tema": "kota",
+      "level": "a2"
+    },
+    {
+      "id": "sepeda",
+      "asing": "자전거",
+      "baca": "jajeongeo",
+      "tema": "kota",
+      "level": "a2"
+    },
+    {
+      "id": "rumah sakit",
+      "asing": "병원",
+      "baca": "byeongwon",
+      "tema": "kota",
+      "level": "a2"
+    },
+    {
+      "id": "bank",
+      "asing": "은행",
+      "baca": "eunhaeng",
+      "tema": "kota",
+      "level": "a2"
+    },
+    {
+      "id": "taman",
+      "asing": "공원",
+      "baca": "gongwon",
+      "tema": "kota",
+      "level": "a2"
+    },
+    {
+      "id": "jalan raya",
+      "asing": "길",
+      "baca": "gil",
+      "tema": "kota",
+      "level": "a2"
+    },
+    {
+      "id": "jembatan",
+      "asing": "다리",
+      "baca": "dari",
+      "tema": "kota",
+      "level": "a2"
+    },
+    {
+      "id": "sakit",
+      "asing": "아프다",
+      "baca": "apeuda",
+      "tema": "kesehatan",
+      "level": "a2"
+    },
+    {
+      "id": "dokter",
+      "asing": "의사",
+      "baca": "uisa",
+      "tema": "kesehatan",
+      "level": "a2"
+    },
+    {
+      "id": "obat",
+      "asing": "약",
+      "baca": "yak",
+      "tema": "kesehatan",
+      "level": "a2"
+    },
+    {
+      "id": "demam",
+      "asing": "열",
+      "baca": "yeol",
+      "tema": "kesehatan",
+      "level": "a2"
+    },
+    {
+      "id": "sakit kepala",
+      "asing": "두통",
+      "baca": "dutong",
+      "tema": "kesehatan",
+      "level": "a2"
+    },
+    {
+      "id": "batuk",
+      "asing": "기침",
+      "baca": "gichim",
+      "tema": "kesehatan",
+      "level": "a2"
+    },
+    {
+      "id": "beristirahat",
+      "asing": "쉬다",
+      "baca": "swida",
+      "tema": "kesehatan",
+      "level": "a2"
+    },
+    {
+      "id": "sehat",
+      "asing": "건강하다",
+      "baca": "geonganghada",
+      "tema": "kesehatan",
+      "level": "a2"
+    },
+    {
+      "id": "apotek",
+      "asing": "약국",
+      "baca": "yakguk",
+      "tema": "kesehatan",
+      "level": "a2"
+    },
+    {
+      "id": "luka",
+      "asing": "상처",
+      "baca": "sangcheo",
+      "tema": "kesehatan",
+      "level": "a2"
+    },
+    {
+      "id": "musik",
+      "asing": "음악",
+      "baca": "eumak",
+      "tema": "hobi",
+      "level": "a2"
+    },
+    {
+      "id": "olahraga",
+      "asing": "운동",
+      "baca": "undong",
+      "tema": "hobi",
+      "level": "a2"
+    },
+    {
+      "id": "menyanyi",
+      "asing": "노래하다",
+      "baca": "noraehada",
+      "tema": "hobi",
+      "level": "a2"
+    },
+    {
+      "id": "menari",
+      "asing": "춤추다",
+      "baca": "chumchuda",
+      "tema": "hobi",
+      "level": "a2"
+    },
+    {
+      "id": "berenang",
+      "asing": "수영하다",
+      "baca": "suyeonghada",
+      "tema": "hobi",
+      "level": "a2"
+    },
+    {
+      "id": "memasak",
+      "asing": "요리하다",
+      "baca": "yorihada",
+      "tema": "hobi",
+      "level": "a2"
+    },
+    {
+      "id": "film",
+      "asing": "영화",
+      "baca": "yeonghwa",
+      "tema": "hobi",
+      "level": "a2"
+    },
+    {
+      "id": "menggambar",
+      "asing": "그리다",
+      "baca": "geurida",
+      "tema": "hobi",
+      "level": "a2"
+    },
+    {
+      "id": "sepak bola",
+      "asing": "축구",
+      "baca": "chukgu",
+      "tema": "hobi",
+      "level": "a2"
+    },
+    {
+      "id": "bermain",
+      "asing": "놀다",
+      "baca": "nolda",
+      "tema": "hobi",
+      "level": "a2"
+    },
+    {
+      "id": "senang",
+      "asing": "기쁘다",
+      "baca": "gippeuda",
+      "tema": "perasaan",
+      "level": "a2"
+    },
+    {
+      "id": "sedih",
+      "asing": "슬프다",
+      "baca": "seulpeuda",
+      "tema": "perasaan",
+      "level": "a2"
+    },
+    {
+      "id": "marah",
+      "asing": "화나다",
+      "baca": "hwanada",
+      "tema": "perasaan",
+      "level": "a2"
+    },
+    {
+      "id": "takut",
+      "asing": "두렵다",
+      "baca": "duryeopda",
+      "tema": "perasaan",
+      "level": "a2"
+    },
+    {
+      "id": "lelah",
+      "asing": "피곤하다",
+      "baca": "pigonhada",
+      "tema": "perasaan",
+      "level": "a2"
+    },
+    {
+      "id": "terkejut",
+      "asing": "놀라다",
+      "baca": "nollada",
+      "tema": "perasaan",
+      "level": "a2"
+    },
+    {
+      "id": "gugup",
+      "asing": "긴장하다",
+      "baca": "ginjanghada",
+      "tema": "perasaan",
+      "level": "a2"
+    },
+    {
+      "id": "bangga",
+      "asing": "자랑스럽다",
+      "baca": "jarangseureopda",
+      "tema": "perasaan",
+      "level": "a2"
+    },
+    {
+      "id": "cinta",
+      "asing": "사랑",
+      "baca": "sarang",
+      "tema": "perasaan",
+      "level": "a2"
+    },
+    {
+      "id": "khawatir",
+      "asing": "걱정하다",
+      "baca": "geokjeonghada",
+      "tema": "perasaan",
+      "level": "a2"
+    },
+    {
+      "id": "bandara",
+      "asing": "공항",
+      "baca": "gonghang",
+      "tema": "perjalanan",
+      "level": "b1"
+    },
+    {
+      "id": "tiket",
+      "asing": "표",
+      "baca": "pyo",
+      "tema": "perjalanan",
+      "level": "b1"
+    },
+    {
+      "id": "hotel",
+      "asing": "호텔",
+      "baca": "hotel",
+      "tema": "perjalanan",
+      "level": "b1"
+    },
+    {
+      "id": "paspor",
+      "asing": "여권",
+      "baca": "yeogwon",
+      "tema": "perjalanan",
+      "level": "b1"
+    },
+    {
+      "id": "reservasi",
+      "asing": "예약",
+      "baca": "yeyak",
+      "tema": "perjalanan",
+      "level": "b1"
+    },
+    {
+      "id": "bagasi",
+      "asing": "짐",
+      "baca": "jim",
+      "tema": "perjalanan",
+      "level": "b1"
+    },
+    {
+      "id": "perjalanan",
+      "asing": "여행",
+      "baca": "yeohaeng",
+      "tema": "perjalanan",
+      "level": "b1"
+    },
+    {
+      "id": "peta",
+      "asing": "지도",
+      "baca": "jido",
+      "tema": "perjalanan",
+      "level": "b1"
+    },
+    {
+      "id": "kereta bawah tanah",
+      "asing": "지하철",
+      "baca": "jihacheol",
+      "tema": "perjalanan",
+      "level": "b1"
+    },
+    {
+      "id": "tempat wisata",
+      "asing": "관광지",
+      "baca": "gwangwangji",
+      "tema": "perjalanan",
+      "level": "b1"
+    },
+    {
+      "id": "perusahaan",
+      "asing": "회사",
+      "baca": "hoesa",
+      "tema": "kerja",
+      "level": "b1"
+    },
+    {
+      "id": "rapat",
+      "asing": "회의",
+      "baca": "hoeui",
+      "tema": "kerja",
+      "level": "b1"
+    },
+    {
+      "id": "rekan kerja",
+      "asing": "동료",
+      "baca": "dongnyo",
+      "tema": "kerja",
+      "level": "b1"
+    },
+    {
+      "id": "atasan",
+      "asing": "상사",
+      "baca": "sangsa",
+      "tema": "kerja",
+      "level": "b1"
+    },
+    {
+      "id": "gaji",
+      "asing": "월급",
+      "baca": "wolgeup",
+      "tema": "kerja",
+      "level": "b1"
+    },
+    {
+      "id": "wawancara",
+      "asing": "면접",
+      "baca": "myeonjeop",
+      "tema": "kerja",
+      "level": "b1"
+    },
+    {
+      "id": "lembur",
+      "asing": "야근",
+      "baca": "yageun",
+      "tema": "kerja",
+      "level": "b1"
+    },
+    {
+      "id": "laporan",
+      "asing": "보고서",
+      "baca": "bogoseo",
+      "tema": "kerja",
+      "level": "b1"
+    },
+    {
+      "id": "terima kasih atas kerja kerasnya",
+      "asing": "수고하셨습니다",
+      "baca": "sugohasyeotseumnida",
+      "tema": "kerja",
+      "level": "b1"
+    },
+    {
+      "id": "pelanggan",
+      "asing": "고객",
+      "baca": "gogaek",
+      "tema": "kerja",
+      "level": "b1"
+    },
+    {
+      "id": "komputer",
+      "asing": "컴퓨터",
+      "baca": "keompyuteo",
+      "tema": "teknologi",
+      "level": "b1"
+    },
+    {
+      "id": "ponsel",
+      "asing": "휴대폰",
+      "baca": "hyudaepon",
+      "tema": "teknologi",
+      "level": "b1"
+    },
+    {
+      "id": "kata sandi",
+      "asing": "비밀번호",
+      "baca": "bimilbeonho",
+      "tema": "teknologi",
+      "level": "b1"
+    },
+    {
+      "id": "mengunduh",
+      "asing": "다운로드하다",
+      "baca": "daunrodeuhada",
+      "tema": "teknologi",
+      "level": "b1"
+    },
+    {
+      "id": "layar",
+      "asing": "화면",
+      "baca": "hwamyeon",
+      "tema": "teknologi",
+      "level": "b1"
+    },
+    {
+      "id": "pesan",
+      "asing": "메시지",
+      "baca": "mesiji",
+      "tema": "teknologi",
+      "level": "b1"
+    },
+    {
+      "id": "aplikasi",
+      "asing": "앱",
+      "baca": "aep",
+      "tema": "teknologi",
+      "level": "b1"
+    },
+    {
+      "id": "mengirim",
+      "asing": "보내다",
+      "baca": "bonaeda",
+      "tema": "teknologi",
+      "level": "b1"
+    },
+    {
+      "id": "menyimpan",
+      "asing": "저장하다",
+      "baca": "jeojanghada",
+      "tema": "teknologi",
+      "level": "b1"
+    },
+    {
+      "id": "internet",
+      "asing": "인터넷",
+      "baca": "inteonet",
+      "tema": "teknologi",
+      "level": "b1"
+    },
+    {
+      "id": "gunung",
+      "asing": "산",
+      "baca": "san",
+      "tema": "alam",
+      "level": "b1"
+    },
+    {
+      "id": "laut",
+      "asing": "바다",
+      "baca": "bada",
+      "tema": "alam",
+      "level": "b1"
+    },
+    {
+      "id": "sungai",
+      "asing": "강",
+      "baca": "gang",
+      "tema": "alam",
+      "level": "b1"
+    },
+    {
+      "id": "hutan",
+      "asing": "숲",
+      "baca": "sup",
+      "tema": "alam",
+      "level": "b1"
+    },
+    {
+      "id": "pantai",
+      "asing": "해변",
+      "baca": "haebyeon",
+      "tema": "alam",
+      "level": "b1"
+    },
+    {
+      "id": "pohon",
+      "asing": "나무",
+      "baca": "namu",
+      "tema": "alam",
+      "level": "b1"
+    },
+    {
+      "id": "bunga",
+      "asing": "꽃",
+      "baca": "kkot",
+      "tema": "alam",
+      "level": "b1"
+    },
+    {
+      "id": "sampah",
+      "asing": "쓰레기",
+      "baca": "sseuregi",
+      "tema": "alam",
+      "level": "b1"
+    },
+    {
+      "id": "polusi",
+      "asing": "오염",
+      "baca": "oyeom",
+      "tema": "alam",
+      "level": "b1"
+    },
+    {
+      "id": "mendaur ulang",
+      "asing": "재활용하다",
+      "baca": "jaehwaryonghada",
+      "tema": "alam",
+      "level": "b1"
+    },
+    {
+      "id": "ramah",
+      "asing": "친절하다",
+      "baca": "chinjeolhada",
+      "tema": "hubungan",
+      "level": "b1"
+    },
+    {
+      "id": "jujur",
+      "asing": "정직하다",
+      "baca": "jeongjikhada",
+      "tema": "hubungan",
+      "level": "b1"
+    },
+    {
+      "id": "sabar",
+      "asing": "참을성 있다",
+      "baca": "chameulseong itda",
+      "tema": "hubungan",
+      "level": "b1"
+    },
+    {
+      "id": "malas",
+      "asing": "게으르다",
+      "baca": "geeureuda",
+      "tema": "hubungan",
+      "level": "b1"
+    },
+    {
+      "id": "rajin",
+      "asing": "부지런하다",
+      "baca": "bujireonhada",
+      "tema": "hubungan",
+      "level": "b1"
+    },
+    {
+      "id": "pemalu",
+      "asing": "수줍다",
+      "baca": "sujupda",
+      "tema": "hubungan",
+      "level": "b1"
+    },
+    {
+      "id": "menikah",
+      "asing": "결혼하다",
+      "baca": "gyeolhonhada",
+      "tema": "hubungan",
+      "level": "b1"
+    },
+    {
+      "id": "tetangga",
+      "asing": "이웃",
+      "baca": "iut",
+      "tema": "hubungan",
+      "level": "b1"
+    },
+    {
+      "id": "memercayai",
+      "asing": "믿다",
+      "baca": "mitda",
+      "tema": "hubungan",
+      "level": "b1"
+    },
+    {
+      "id": "bertengkar",
+      "asing": "싸우다",
+      "baca": "ssauda",
+      "tema": "hubungan",
+      "level": "b1"
+    },
+    {
+      "id": "menurut saya",
+      "asing": "제 생각에는",
+      "baca": "je saenggageneun",
+      "tema": "opini",
+      "level": "b2"
+    },
+    {
+      "id": "setuju",
+      "asing": "동의해요",
+      "baca": "donguihaeyo",
+      "tema": "opini",
+      "level": "b2"
+    },
+    {
+      "id": "tidak setuju",
+      "asing": "반대해요",
+      "baca": "bandaehaeyo",
+      "tema": "opini",
+      "level": "b2"
+    },
+    {
+      "id": "pertama",
+      "asing": "먼저",
+      "baca": "meonjeo",
+      "tema": "opini",
+      "level": "b2"
+    },
+    {
+      "id": "selain itu",
+      "asing": "게다가",
+      "baca": "gedaga",
+      "tema": "opini",
+      "level": "b2"
+    },
+    {
+      "id": "namun",
+      "asing": "하지만",
+      "baca": "hajiman",
+      "tema": "opini",
+      "level": "b2"
+    },
+    {
+      "id": "oleh karena itu",
+      "asing": "그래서",
+      "baca": "geuraeseo",
+      "tema": "opini",
+      "level": "b2"
+    },
+    {
+      "id": "misalnya",
+      "asing": "예를 들면",
+      "baca": "yereul deulmyeon",
+      "tema": "opini",
+      "level": "b2"
+    },
+    {
+      "id": "kesimpulannya",
+      "asing": "결론적으로",
+      "baca": "gyeollonjeogeuro",
+      "tema": "opini",
+      "level": "b2"
+    },
+    {
+      "id": "pendapat",
+      "asing": "의견",
+      "baca": "uigyeon",
+      "tema": "opini",
+      "level": "b2"
+    },
+    {
+      "id": "masyarakat",
+      "asing": "사회",
+      "baca": "sahoe",
+      "tema": "masyarakat",
+      "level": "b2"
+    },
+    {
+      "id": "pemerintah",
+      "asing": "정부",
+      "baca": "jeongbu",
+      "tema": "masyarakat",
+      "level": "b2"
+    },
+    {
+      "id": "ekonomi",
+      "asing": "경제",
+      "baca": "gyeongje",
+      "tema": "masyarakat",
+      "level": "b2"
+    },
+    {
+      "id": "lingkungan",
+      "asing": "환경",
+      "baca": "hwangyeong",
+      "tema": "masyarakat",
+      "level": "b2"
+    },
+    {
+      "id": "pendidikan",
+      "asing": "교육",
+      "baca": "gyoyuk",
+      "tema": "masyarakat",
+      "level": "b2"
+    },
+    {
+      "id": "teknologi",
+      "asing": "기술",
+      "baca": "gisul",
+      "tema": "masyarakat",
+      "level": "b2"
+    },
+    {
+      "id": "berita",
+      "asing": "뉴스",
+      "baca": "nyuseu",
+      "tema": "masyarakat",
+      "level": "b2"
+    },
+    {
+      "id": "masalah",
+      "asing": "문제",
+      "baca": "munje",
+      "tema": "masyarakat",
+      "level": "b2"
+    },
+    {
+      "id": "budaya",
+      "asing": "문화",
+      "baca": "munhwa",
+      "tema": "masyarakat",
+      "level": "b2"
+    },
+    {
+      "id": "generasi muda",
+      "asing": "젊은 세대",
+      "baca": "jeolmeun sedae",
+      "tema": "masyarakat",
+      "level": "b2"
+    },
+    {
+      "id": "uang",
+      "asing": "돈",
+      "baca": "don",
+      "tema": "keuangan",
+      "level": "b2"
+    },
+    {
+      "id": "tabungan",
+      "asing": "저축",
+      "baca": "jeochuk",
+      "tema": "keuangan",
+      "level": "b2"
+    },
+    {
+      "id": "pinjaman",
+      "asing": "대출",
+      "baca": "daechul",
+      "tema": "keuangan",
+      "level": "b2"
+    },
+    {
+      "id": "bunga (bank)",
+      "asing": "이자",
+      "baca": "ija",
+      "tema": "keuangan",
+      "level": "b2"
+    },
+    {
+      "id": "pajak",
+      "asing": "세금",
+      "baca": "segeum",
+      "tema": "keuangan",
+      "level": "b2"
+    },
+    {
+      "id": "anggaran",
+      "asing": "예산",
+      "baca": "yesan",
+      "tema": "keuangan",
+      "level": "b2"
+    },
+    {
+      "id": "investasi",
+      "asing": "투자",
+      "baca": "tuja",
+      "tema": "keuangan",
+      "level": "b2"
+    },
+    {
+      "id": "utang",
+      "asing": "빚",
+      "baca": "bit",
+      "tema": "keuangan",
+      "level": "b2"
+    },
+    {
+      "id": "asuransi",
+      "asing": "보험",
+      "baca": "boheom",
+      "tema": "keuangan",
+      "level": "b2"
+    },
+    {
+      "id": "keuntungan",
+      "asing": "이익",
+      "baca": "iik",
+      "tema": "keuangan",
+      "level": "b2"
+    },
+    {
+      "id": "percobaan",
+      "asing": "실험",
+      "baca": "silheom",
+      "tema": "sains",
+      "level": "b2"
+    },
+    {
+      "id": "teori",
+      "asing": "이론",
+      "baca": "iron",
+      "tema": "sains",
+      "level": "b2"
+    },
+    {
+      "id": "bukti",
+      "asing": "증거",
+      "baca": "jeunggeo",
+      "tema": "sains",
+      "level": "b2"
+    },
+    {
+      "id": "ilmuwan",
+      "asing": "과학자",
+      "baca": "gwahakja",
+      "tema": "sains",
+      "level": "b2"
+    },
+    {
+      "id": "penemuan",
+      "asing": "발견",
+      "baca": "balgyeon",
+      "tema": "sains",
+      "level": "b2"
+    },
+    {
+      "id": "data",
+      "asing": "데이터",
+      "baca": "deiteo",
+      "tema": "sains",
+      "level": "b2"
+    },
+    {
+      "id": "laboratorium",
+      "asing": "실험실",
+      "baca": "silheomsil",
+      "tema": "sains",
+      "level": "b2"
+    },
+    {
+      "id": "mengukur",
+      "asing": "측정하다",
+      "baca": "cheukjeonghada",
+      "tema": "sains",
+      "level": "b2"
+    },
+    {
+      "id": "mengamati",
+      "asing": "관찰하다",
+      "baca": "gwanchalhada",
+      "tema": "sains",
+      "level": "b2"
+    },
+    {
+      "id": "hipotesis",
+      "asing": "가설",
+      "baca": "gaseol",
+      "tema": "sains",
+      "level": "b2"
+    },
+    {
+      "id": "makan (hormat)",
+      "asing": "드시다",
+      "baca": "deusida",
+      "tema": "hormat",
+      "level": "c1"
+    },
+    {
+      "id": "tidur (hormat)",
+      "asing": "주무시다",
+      "baca": "jumusida",
+      "tema": "hormat",
+      "level": "c1"
+    },
+    {
+      "id": "ada/berada (hormat)",
+      "asing": "계시다",
+      "baca": "gyesida",
+      "tema": "hormat",
+      "level": "c1"
+    },
+    {
+      "id": "berkata (hormat)",
+      "asing": "말씀하시다",
+      "baca": "malsseumhasida",
+      "tema": "hormat",
+      "level": "c1"
+    },
+    {
+      "id": "umur (hormat)",
+      "asing": "연세",
+      "baca": "yeonse",
+      "tema": "hormat",
+      "level": "c1"
+    },
+    {
+      "id": "rumah (hormat)",
+      "asing": "댁",
+      "baca": "daek",
+      "tema": "hormat",
+      "level": "c1"
+    },
+    {
+      "id": "memberi (merendah)",
+      "asing": "드리다",
+      "baca": "deurida",
+      "tema": "hormat",
+      "level": "c1"
+    },
+    {
+      "id": "bertanya (merendah)",
+      "asing": "여쭙다",
+      "baca": "yeojjupda",
+      "tema": "hormat",
+      "level": "c1"
+    },
+    {
+      "id": "menganalisis",
+      "asing": "분석하다",
+      "baca": "bunseokhada",
+      "tema": "formal",
+      "level": "c1"
+    },
+    {
+      "id": "penelitian",
+      "asing": "연구",
+      "baca": "yeongu",
+      "tema": "formal",
+      "level": "c1"
+    },
+    {
+      "id": "hasil",
+      "asing": "결과",
+      "baca": "gyeolgwa",
+      "tema": "formal",
+      "level": "c1"
+    },
+    {
+      "id": "berdasarkan",
+      "asing": "바탕으로",
+      "baca": "batangeuro",
+      "tema": "formal",
+      "level": "c1"
+    },
+    {
+      "id": "secara signifikan",
+      "asing": "상당히",
+      "baca": "sangdanghi",
+      "tema": "formal",
+      "level": "c1"
+    },
+    {
+      "id": "hipotesis",
+      "asing": "가설",
+      "baca": "gaseol",
+      "tema": "formal",
+      "level": "c1"
+    },
+    {
+      "id": "data",
+      "asing": "자료",
+      "baca": "jaryo",
+      "tema": "formal",
+      "level": "c1"
+    },
+    {
+      "id": "kesimpulan",
+      "asing": "결론",
+      "baca": "gyeollon",
+      "tema": "formal",
+      "level": "c1"
+    },
+    {
+      "id": "mempertimbangkan",
+      "asing": "고려하다",
+      "baca": "goryeohada",
+      "tema": "kerja-lanjut",
+      "level": "c1"
+    },
+    {
+      "id": "menekankan",
+      "asing": "강조하다",
+      "baca": "gangjohada",
+      "tema": "kerja-lanjut",
+      "level": "c1"
+    },
+    {
+      "id": "mengusulkan",
+      "asing": "제안하다",
+      "baca": "jeanhada",
+      "tema": "kerja-lanjut",
+      "level": "c1"
+    },
+    {
+      "id": "mencapai",
+      "asing": "달성하다",
+      "baca": "dalseonghada",
+      "tema": "kerja-lanjut",
+      "level": "c1"
+    },
+    {
+      "id": "mengatasi",
+      "asing": "극복하다",
+      "baca": "geukbokhada",
+      "tema": "kerja-lanjut",
+      "level": "c1"
+    },
+    {
+      "id": "mendukung",
+      "asing": "지지하다",
+      "baca": "jijihada",
+      "tema": "kerja-lanjut",
+      "level": "c1"
+    },
+    {
+      "id": "menolak",
+      "asing": "거절하다",
+      "baca": "geojeolhada",
+      "tema": "kerja-lanjut",
+      "level": "c1"
+    },
+    {
+      "id": "membandingkan",
+      "asing": "비교하다",
+      "baca": "bigyohada",
+      "tema": "kerja-lanjut",
+      "level": "c1"
+    },
+    {
+      "id": "mengembangkan",
+      "asing": "개발하다",
+      "baca": "gaebalhada",
+      "tema": "kerja-lanjut",
+      "level": "c1"
+    },
+    {
+      "id": "memengaruhi",
+      "asing": "영향을 미치다",
+      "baca": "yeonghyangeul michida",
+      "tema": "kerja-lanjut",
+      "level": "c1"
+    },
+    {
+      "id": "kebebasan",
+      "asing": "자유",
+      "baca": "jayu",
+      "tema": "abstrak",
+      "level": "c1"
+    },
+    {
+      "id": "keadilan",
+      "asing": "정의",
+      "baca": "jeongui",
+      "tema": "abstrak",
+      "level": "c1"
+    },
+    {
+      "id": "tanggung jawab",
+      "asing": "책임",
+      "baca": "chaegim",
+      "tema": "abstrak",
+      "level": "c1"
+    },
+    {
+      "id": "kesempatan",
+      "asing": "기회",
+      "baca": "gihoe",
+      "tema": "abstrak",
+      "level": "c1"
+    },
+    {
+      "id": "tantangan",
+      "asing": "도전",
+      "baca": "dojeon",
+      "tema": "abstrak",
+      "level": "c1"
+    },
+    {
+      "id": "kemajuan",
+      "asing": "발전",
+      "baca": "baljeon",
+      "tema": "abstrak",
+      "level": "c1"
+    },
+    {
+      "id": "keberlanjutan",
+      "asing": "지속 가능성",
+      "baca": "jisok ganeungseong",
+      "tema": "abstrak",
+      "level": "c1"
+    },
+    {
+      "id": "kesetaraan",
+      "asing": "평등",
+      "baca": "pyeongdeung",
+      "tema": "abstrak",
+      "level": "c1"
+    },
+    {
+      "id": "kepercayaan",
+      "asing": "신뢰",
+      "baca": "sinroe",
+      "tema": "abstrak",
+      "level": "c1"
+    },
+    {
+      "id": "kebijaksanaan",
+      "asing": "지혜",
+      "baca": "jihye",
+      "tema": "abstrak",
+      "level": "c1"
+    },
+    {
+      "id": "sedikit demi sedikit menjadi bukit",
+      "asing": "티끌 모아 태산",
+      "baca": "tikkeul moa taesan",
+      "tema": "sokdam",
+      "level": "c2"
+    },
+    {
+      "id": "monyet pun bisa jatuh dari pohon",
+      "asing": "원숭이도 나무에서 떨어진다",
+      "baca": "wonsungido namueseo tteoreojinda",
+      "tema": "sokdam",
+      "level": "c2"
+    },
+    {
+      "id": "mirip sekali (seperti kue ikan cetakan)",
+      "asing": "붕어빵",
+      "baca": "bungeoppang",
+      "tema": "sokdam",
+      "level": "c2"
+    },
+    {
+      "id": "awal adalah setengah dari segalanya",
+      "asing": "시작이 반이다",
+      "baca": "sijagi banida",
+      "tema": "sokdam",
+      "level": "c2"
+    },
+    {
+      "id": "kata yang baik dibalas kata yang baik",
+      "asing": "가는 말이 고와야 오는 말이 곱다",
+      "baca": "ganeun mari gowaya oneun mari gopda",
+      "tema": "sokdam",
+      "level": "c2"
+    },
+    {
+      "id": "rumput tetangga lebih hijau",
+      "asing": "남의 떡이 커 보인다",
+      "baca": "namui tteogi keo boinda",
+      "tema": "sokdam",
+      "level": "c2"
+    },
+    {
+      "id": "perasaan sedih mendalam (khas Korea)",
+      "asing": "한",
+      "baca": "han",
+      "tema": "nuansa",
+      "level": "c2"
+    },
+    {
+      "id": "rasa kebersamaan hangat",
+      "asing": "정",
+      "baca": "jeong",
+      "tema": "nuansa",
+      "level": "c2"
+    },
+    {
+      "id": "peka membaca suasana",
+      "asing": "눈치",
+      "baca": "nunchi",
+      "tema": "nuansa",
+      "level": "c2"
+    },
+    {
+      "id": "harga diri",
+      "asing": "체면",
+      "baca": "chemyeon",
+      "tema": "nuansa",
+      "level": "c2"
+    },
+    {
+      "id": "bahasa santai",
+      "asing": "반말",
+      "baca": "banmal",
+      "tema": "nuansa",
+      "level": "c2"
+    },
+    {
+      "id": "bahasa sopan",
+      "asing": "존댓말",
+      "baca": "jondaenmal",
+      "tema": "nuansa",
+      "level": "c2"
+    },
+    {
+      "id": "bercanda",
+      "asing": "농담",
+      "baca": "nongdam",
+      "tema": "nuansa",
+      "level": "c2"
+    },
+    {
+      "id": "ungkapan kiasan",
+      "asing": "비유",
+      "baca": "biyu",
+      "tema": "nuansa",
+      "level": "c2"
+    },
+    {
+      "id": "nostalgia",
+      "asing": "향수",
+      "baca": "hyangsu",
+      "tema": "perasaan-halus",
+      "level": "c2"
+    },
+    {
+      "id": "keraguan",
+      "asing": "의심",
+      "baca": "uisim",
+      "tema": "perasaan-halus",
+      "level": "c2"
+    },
+    {
+      "id": "kekaguman",
+      "asing": "감탄",
+      "baca": "gamtan",
+      "tema": "perasaan-halus",
+      "level": "c2"
+    },
+    {
+      "id": "penyesalan",
+      "asing": "후회",
+      "baca": "huhoe",
+      "tema": "perasaan-halus",
+      "level": "c2"
+    },
+    {
+      "id": "rasa syukur",
+      "asing": "감사",
+      "baca": "gamsa",
+      "tema": "perasaan-halus",
+      "level": "c2"
+    },
+    {
+      "id": "rasa malu",
+      "asing": "수치심",
+      "baca": "suchisim",
+      "tema": "perasaan-halus",
+      "level": "c2"
+    },
+    {
+      "id": "kecemburuan",
+      "asing": "질투",
+      "baca": "jiltu",
+      "tema": "perasaan-halus",
+      "level": "c2"
+    },
+    {
+      "id": "kelegaan",
+      "asing": "안도",
+      "baca": "ando",
+      "tema": "perasaan-halus",
+      "level": "c2"
+    },
+    {
+      "id": "keputusasaan",
+      "asing": "절망",
+      "baca": "jeolmang",
+      "tema": "perasaan-halus",
+      "level": "c2"
+    },
+    {
+      "id": "kerendahan hati",
+      "asing": "겸손",
+      "baca": "gyeomson",
+      "tema": "perasaan-halus",
+      "level": "c2"
+    },
+    {
+      "id": "perjanjian (antarnegara)",
+      "asing": "조약",
+      "baca": "joyak",
+      "tema": "hukum",
+      "level": "c2"
+    },
+    {
+      "id": "undang-undang",
+      "asing": "법률",
+      "baca": "beomnyul",
+      "tema": "hukum",
+      "level": "c2"
+    },
+    {
+      "id": "hak asasi manusia",
+      "asing": "인권",
+      "baca": "ingwon",
+      "tema": "hukum",
+      "level": "c2"
+    },
+    {
+      "id": "kedaulatan",
+      "asing": "주권",
+      "baca": "jugwon",
+      "tema": "hukum",
+      "level": "c2"
+    },
+    {
+      "id": "warga negara",
+      "asing": "시민",
+      "baca": "simin",
+      "tema": "hukum",
+      "level": "c2"
+    },
+    {
+      "id": "pengadilan",
+      "asing": "법원",
+      "baca": "beobwon",
+      "tema": "hukum",
+      "level": "c2"
+    },
+    {
+      "id": "saksi",
+      "asing": "증인",
+      "baca": "jeungin",
+      "tema": "hukum",
+      "level": "c2"
+    },
+    {
+      "id": "konstitusi",
+      "asing": "헌법",
+      "baca": "heonbeop",
+      "tema": "hukum",
+      "level": "c2"
+    },
+    {
+      "id": "pemungutan suara",
+      "asing": "투표",
+      "baca": "tupyo",
+      "tema": "hukum",
+      "level": "c2"
+    },
+    {
+      "id": "hakim",
+      "asing": "판사",
+      "baca": "pansa",
+      "tema": "hukum",
+      "level": "c2"
+    }
+  ],
+  "fakta": [
+    {
+      "kelompok": "a1",
+      "tanya": "\"Saya guru\" = 저는 선생님___.",
+      "jawab": "입니다",
+      "salah": [
+        "을",
+        "에",
+        "가"
+      ],
+      "penjelasan": "Pola N입니다: N + 입니다 = adalah N (formal). Pertanyaan: N입니까?",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a1",
+      "tanya": "Partikel topik setelah 저 (vokal) adalah…",
+      "jawab": "는",
+      "salah": [
+        "은",
+        "을",
+        "이"
+      ],
+      "penjelasan": "Partikel topik 은/는: 는 setelah vokal, 은 setelah konsonan.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a2",
+      "tanya": "Bentuk sopan 먹다 adalah…",
+      "jawab": "먹어요",
+      "salah": [
+        "먹아요",
+        "먹해요",
+        "먹요"
+      ],
+      "penjelasan": "Akhiran sopan -아요/-어요: Batang berakhir vokal ㅏ/ㅗ + 아요, lainnya + 어요; 하다 → 해요.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a2",
+      "tanya": "\"Makan nasi\" = 밥___ 먹어요.",
+      "jawab": "을",
+      "salah": [
+        "를",
+        "는",
+        "에"
+      ],
+      "penjelasan": "Partikel objek 을/를: 를 setelah vokal, 을 setelah konsonan.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b1",
+      "tanya": "Bentuk lampau 하다 (sopan) adalah…",
+      "jawab": "했어요",
+      "salah": [
+        "하었어요",
+        "핬어요",
+        "해요"
+      ],
+      "penjelasan": "Lampau -았/었어요: 가다 → 갔어요, 먹다 → 먹었어요, 하다 → 했어요.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b1",
+      "tanya": "\"Ingin makan\" = 먹___ 싶어요",
+      "jawab": "고",
+      "salah": [
+        "어",
+        "아",
+        "지"
+      ],
+      "penjelasan": "Ingin -고 싶어요: Batang kata kerja + 고 싶어요 = ingin …",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b2",
+      "tanya": "\"Karena sibuk\" = 바빠___",
+      "jawab": "서",
+      "salah": [
+        "고",
+        "면",
+        "지만"
+      ],
+      "penjelasan": "Sebab -아서/어서: Menyatakan sebab (tidak untuk perintah/ajakan).",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b2",
+      "tanya": "Bentuk \"jika makan\" adalah…",
+      "jawab": "먹으면",
+      "salah": [
+        "먹면",
+        "먹어면",
+        "먹고면"
+      ],
+      "penjelasan": "Pengandaian -(으)면: Jika/kalau: 가다 → 가면, 먹다 → 먹으면.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c1",
+      "tanya": "Bentuk hormat 가다 (sopan) adalah…",
+      "jawab": "가세요",
+      "salah": [
+        "가요",
+        "갔어요",
+        "가자"
+      ],
+      "penjelasan": "Sisipan hormat -(으)시-: Ditambahkan pada kata kerja untuk menghormati subjek.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c1",
+      "tanya": "Arti -는데도 adalah…",
+      "jawab": "meskipun",
+      "salah": [
+        "karena",
+        "supaya",
+        "setelah"
+      ],
+      "penjelasan": "-(으)ㄴ/는데도: Meskipun … (berlawanan dengan harapan).",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c2",
+      "tanya": "Kepada nenek, cara bertanya \"sudah makan?\" yang tepat adalah…",
+      "jawab": "식사하셨어요?",
+      "salah": [
+        "밥 먹었어?",
+        "먹었냐?",
+        "밥 먹어"
+      ],
+      "penjelasan": "반말 vs 존댓말: Banmal (santai) hanya untuk teman akrab/lebih muda; jondaenmal untuk orang lain.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c2",
+      "tanya": "Akhiran gaya tulis berita adalah…",
+      "jawab": "-다",
+      "salah": [
+        "-요",
+        "-니",
+        "-자"
+      ],
+      "penjelasan": "Gaya tulis -다: Tulisan resmi/berita memakai akhiran -다 (한다체).",
+      "tanpaSuara": true
+    }
+  ]
+}

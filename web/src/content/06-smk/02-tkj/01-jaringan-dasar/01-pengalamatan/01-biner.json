@@ -1,0 +1,28 @@
+{
+  "menit": 7,
+  "latihan": [],
+  "jumlahSoal": 8,
+  "judul": "Bilangan Biner",
+  "ikon": "0️⃣",
+  "ringkasan": "Dasar dari alamat IP.",
+  "langkah": [
+    {
+      "jenis": "teks",
+      "isi": "Komputer menyimpan data dalam biner (0 dan 1). Setiap oktet IPv4 berisi 8 bit, nilainya 0–255."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Nilai tiap posisi bit",
+      "isi": "128 64 32 16 8 4 2 1\n11000000 = 128 + 64 = 192"
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "biner"
+    }
+  ],
+  "tujuan": [
+    "Mengubah bilangan desimal ⇄ biner",
+    "Memahami oktet alamat IP"
+  ]
+}

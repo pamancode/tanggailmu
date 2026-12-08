@@ -1,0 +1,187 @@
+{
+  "judul": "Mengenal Batik",
+  "ikon": "🧵",
+  "menit": 6,
+  "ringkasan": "Batik dibuat dengan menorehkan malam (lilin) pada kain; batik diakui UNESCO pada 2009.",
+  "tujuan": [
+    "Menyebutkan alat dan bahan membatik",
+    "Menjelaskan langkah membatik sederhana"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Alat dan bahan",
+      "butir": [
+        "Canting: alat untuk menorehkan malam",
+        "Malam: lilin batik",
+        "Kain mori: kain putih",
+        "Wajan dan kompor kecil: memanaskan malam",
+        "Pewarna"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Langkah membatik tulis",
+      "butir": [
+        "Membuat pola di kain",
+        "Menorehkan malam dengan canting",
+        "Mewarnai kain",
+        "Melorod: merebus kain untuk menghilangkan malam"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "Hari Batik Nasional diperingati setiap 2 Oktober."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Alat untuk menorehkan malam pada kain disebut…",
+      "pilihan": [
+        "canting",
+        "kuas",
+        "pahat",
+        "gunting"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Batik dibuat dengan menorehkan malam (lilin) pada kain; batik diakui UNESCO pada 2009."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "canting",
+          "menorehkan malam pada kain"
+        ],
+        [
+          "malam",
+          "lilin untuk menutup bagian kain"
+        ],
+        [
+          "kain mori",
+          "kain putih bahan batik"
+        ],
+        [
+          "wajan kecil",
+          "memanaskan malam"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam membatik, {a} berguna untuk…"
+      ],
+      "tanyaA": [
+        "Dalam membatik, alat atau bahan untuk {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "membuat pola",
+          "langkah pertama"
+        ],
+        [
+          "menorehkan malam",
+          "langkah kedua"
+        ],
+        [
+          "mewarnai kain",
+          "langkah ketiga"
+        ],
+        [
+          "melorod (menghilangkan malam)",
+          "langkah keempat"
+        ]
+      ],
+      "tanyaB": [
+        "Pada batik tulis, {a} adalah…"
+      ],
+      "tanyaA": [
+        "Pada batik tulis, {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "batik",
+      "benar": [
+        "Hari Batik Nasional diperingati setiap 2 Oktober.",
+        "Batik diakui UNESCO sebagai warisan budaya Indonesia pada tahun 2009.",
+        "Motif Mega Mendung berasal dari Cirebon.",
+        "Batik tulis dibuat dengan canting.",
+        "Melorod berarti menghilangkan malam dari kain."
+      ],
+      "salah": [
+        "Hari Batik Nasional diperingati setiap 17 Agustus.",
+        "Batik tulis dibuat dengan mesin cetak.",
+        "Malam adalah pewarna kain.",
+        "Canting dipakai untuk menggunting kain.",
+        "Motif Mega Mendung berasal dari Papua."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "batik tulis",
+          "dibuat dengan canting"
+        ],
+        [
+          "batik cap",
+          "dibuat dengan cap (stempel) tembaga"
+        ],
+        [
+          "batik printing",
+          "dibuat dengan mesin cetak"
+        ]
+      ],
+      "tanyaB": [
+        "{a}…"
+      ],
+      "tanyaA": [
+        "Batik yang {b} disebut…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "alat dan cara membatik",
+      "benar": [
+        "Malam harus dipanaskan sebelum dipakai dengan canting.",
+        "Bagian kain yang tertutup malam tidak terkena warna.",
+        "Batik cap dibuat lebih cepat daripada batik tulis.",
+        "Kain mori adalah bahan kain untuk membatik.",
+        "Batik dapat dipakai sebagai pakaian resmi."
+      ],
+      "salah": [
+        "Malam dipakai dalam keadaan beku dan keras.",
+        "Bagian kain yang tertutup malam akan paling banyak menyerap warna.",
+        "Batik tulis dibuat lebih cepat daripada batik printing.",
+        "Canting dipakai untuk merebus kain.",
+        "Batik hanya boleh dipakai oleh orang tua."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Mega Mendung",
+          "Cirebon"
+        ],
+        [
+          "Tumpal",
+          "pinggiran kain berbentuk deretan segitiga"
+        ],
+        [
+          "Kawung",
+          "bentuk bulatan seperti buah aren yang tersusun"
+        ]
+      ],
+      "tanyaB": [
+        "Motif batik {a} dikenal berasal dari atau berbentuk…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

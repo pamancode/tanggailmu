@@ -1,0 +1,75 @@
+{
+  "judul": "Peribahasa (속담)",
+  "ikon": "📜",
+  "menit": 8,
+  "ringkasan": "6 kata & frasa: ⁨티끌 모아 태산⁩, ⁨원숭이도 나무에서 떨어진다⁩, ⁨붕어빵⁩, …",
+  "tujuan": [
+    "Mengenal 6 kata & frasa bertema \"peribahasa (속담)\" dalam bahasa Korea",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Korea"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "📜 Peribahasa (속담)",
+      "isi": "Di pelajaran ini ada 6 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "티끌 모아 태산",
+      "baca": "tikkeul moa taesan",
+      "arti": "sedikit demi sedikit menjadi bukit",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "원숭이도 나무에서 떨어진다",
+      "baca": "wonsungido namueseo tteoreojinda",
+      "arti": "monyet pun bisa jatuh dari pohon",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "붕어빵",
+      "baca": "bungeoppang",
+      "arti": "mirip sekali (seperti kue ikan cetakan)",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "시작이 반이다",
+      "baca": "sijagi banida",
+      "arti": "awal adalah setengah dari segalanya",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "가는 말이 고와야 오는 말이 곱다",
+      "baca": "ganeun mari gowaya oneun mari gopda",
+      "arti": "kata yang baik dibalas kata yang baik",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "남의 떡이 커 보인다",
+      "baca": "namui tteogi keo boinda",
+      "arti": "rumput tetangga lebih hijau",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Hangeul bisa dikuasai dalam beberapa hari: 14 konsonan dan 10 vokal dasar."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "c2",
+      "tema": "sokdam",
+      "nama": "Korea",
+      "lang": "ko-KR"
+    }
+  ],
+  "jumlahSoal": 8
+}

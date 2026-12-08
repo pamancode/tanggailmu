@@ -1,0 +1,75 @@
+{
+  "judul": "Peribahasa (Kotowaza)",
+  "ikon": "📜",
+  "menit": 8,
+  "ringkasan": "6 kata & frasa: ⁨ちりもつもればやまとなる⁩, ⁨さるもきからおちる⁩, ⁨でるくいはうたれる⁩, …",
+  "tujuan": [
+    "Mengenal 6 kata & frasa bertema \"peribahasa (kotowaza)\" dalam bahasa Jepang",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jepang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "📜 Peribahasa (Kotowaza)",
+      "isi": "Di pelajaran ini ada 6 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ちりもつもればやまとなる",
+      "baca": "chiri mo tsumoreba yama to naru",
+      "arti": "sedikit demi sedikit lama-lama menjadi bukit",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "さるもきからおちる",
+      "baca": "saru mo ki kara ochiru",
+      "arti": "monyet pun bisa jatuh dari pohon",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "でるくいはうたれる",
+      "baca": "deru kui wa utareru",
+      "arti": "pasak yang menonjol akan dipalu",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "はなよりだんご",
+      "baca": "hana yori dango",
+      "arti": "kue lebih dipentingkan daripada bunga (pilih yang nyata)",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "いしのうえにもさんねん",
+      "baca": "ishi no ue ni mo sannen",
+      "arti": "di atas batu pun tiga tahun (kesabaran)",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ときはかねなり",
+      "baca": "toki wa kane nari",
+      "arti": "waktu adalah uang",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Kuasai hiragana dulu (46 huruf), lalu katakana, baru kanji."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "c2",
+      "tema": "kotowaza",
+      "nama": "Jepang",
+      "lang": "ja-JP"
+    }
+  ],
+  "jumlahSoal": 8
+}

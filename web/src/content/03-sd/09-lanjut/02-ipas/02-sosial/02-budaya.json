@@ -1,0 +1,143 @@
+{
+  "menit": 7,
+  "latihan": [],
+  "jumlahSoal": 10,
+  "judul": "Keragaman Budaya Nusantara",
+  "ikon": "🏠",
+  "ringkasan": "Pulau, rumah adat, satwa khas.",
+  "langkah": [
+    {
+      "jenis": "teks",
+      "isi": "Indonesia punya lebih dari 17.000 pulau dan ratusan suku bangsa, masing-masing dengan rumah adat, tarian, dan bahasa daerah."
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Contoh rumah adat",
+      "butir": [
+        "Rumah Gadang: Sumatra Barat",
+        "Joglo: Jawa Tengah",
+        "Honai: Papua",
+        "Tongkonan: Sulawesi Selatan"
+      ]
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "budaya"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Rumah Gadang",
+          "Sumatra Barat"
+        ],
+        [
+          "Tongkonan",
+          "Sulawesi Selatan (Toraja)"
+        ],
+        [
+          "Honai",
+          "Papua"
+        ],
+        [
+          "Joglo",
+          "Jawa Tengah"
+        ],
+        [
+          "Rumah Panjang (Betang)",
+          "Kalimantan Barat"
+        ],
+        [
+          "Bolon",
+          "Sumatra Utara (Batak)"
+        ],
+        [
+          "Krong Bade",
+          "Aceh"
+        ]
+      ],
+      "tanyaB": [
+        "Rumah adat {a} berasal dari…"
+      ],
+      "tanyaA": [
+        "Rumah adat dari {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Tari Saman",
+          "Aceh"
+        ],
+        [
+          "Tari Kecak",
+          "Bali"
+        ],
+        [
+          "Tari Piring",
+          "Sumatra Barat"
+        ],
+        [
+          "Tari Jaipong",
+          "Jawa Barat"
+        ],
+        [
+          "Tari Pendet",
+          "Bali"
+        ],
+        [
+          "Tari Reog",
+          "Jawa Timur (Ponorogo)"
+        ],
+        [
+          "Tari Tor-Tor",
+          "Sumatra Utara"
+        ]
+      ],
+      "tanyaB": [
+        "{a} berasal dari…"
+      ],
+      "tanyaA": [
+        "Tarian dari {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "komodo",
+          "Nusa Tenggara Timur"
+        ],
+        [
+          "orangutan",
+          "Kalimantan dan Sumatra"
+        ],
+        [
+          "badak bercula satu",
+          "Ujung Kulon, Banten"
+        ],
+        [
+          "burung cendrawasih",
+          "Papua"
+        ],
+        [
+          "anoa",
+          "Sulawesi"
+        ]
+      ],
+      "tanyaB": [
+        "Habitat asli {a} ada di…"
+      ],
+      "tanyaA": [
+        "Satwa khas {b} adalah…"
+      ]
+    }
+  ],
+  "tujuan": [
+    "Mengenal rumah adat dari berbagai daerah",
+    "Menghargai keragaman budaya"
+  ]
+}

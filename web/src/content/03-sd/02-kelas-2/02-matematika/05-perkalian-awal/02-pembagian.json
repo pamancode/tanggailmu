@@ -1,0 +1,79 @@
+{
+  "judul": "Pembagian sebagai Berbagi Sama Banyak",
+  "ikon": "➗",
+  "menit": 5,
+  "ringkasan": "12 : 3 artinya 12 benda dibagi rata kepada 3 anak, masing-masing 4.",
+  "tujuan": [
+    "Membagi benda sama banyak",
+    "Menghubungkan pembagian dengan perkalian"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Berbagi rata",
+      "isi": "Pembagian artinya berbagi sama banyak. 12 : 3 = 4 karena 3 × 4 = 12."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "10 permen dibagi rata untuk 2 anak → setiap anak dapat 5 permen.\n10 : 2 = 5"
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "15 : 3 = …",
+      "pilihan": [
+        "5",
+        "3",
+        "12",
+        "45"
+      ],
+      "jawaban": 0,
+      "penjelasan": "12 : 3 artinya 12 benda dibagi rata kepada 3 anak, masing-masing 4."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "bagi",
+      "maks": 5
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "8 kue dibagi rata untuk 2 anak",
+          "4 kue"
+        ],
+        [
+          "12 pensil dibagi rata untuk 3 anak",
+          "4 pensil"
+        ],
+        [
+          "10 jeruk dibagi rata untuk 5 anak",
+          "2 jeruk"
+        ],
+        [
+          "15 kelereng dibagi rata untuk 3 anak",
+          "5 kelereng"
+        ],
+        [
+          "20 permen dibagi rata untuk 4 anak",
+          "5 permen"
+        ],
+        [
+          "6 apel dibagi rata untuk 3 anak",
+          "2 apel"
+        ],
+        [
+          "16 buku dibagi rata untuk 4 anak",
+          "4 buku"
+        ]
+      ],
+      "tanyaB": [
+        "{a}. Setiap anak mendapat…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

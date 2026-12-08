@@ -1,0 +1,107 @@
+{
+  "judul": "Kegiatan & Waktu",
+  "ikon": "⏰",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨aujourd'hui⁩, ⁨demain⁩, ⁨hier⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"kegiatan & waktu\" dalam bahasa Prancis",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Prancis"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "⏰ Kegiatan & Waktu",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": ang/ong/eng = bunyi sengau lewat hidung (g hampir tidak terdengar). zh = seperti \"s\" pada kata Inggris \"measure\". ü = bibir dibulatkan sambil bilang \"i\"; ö = bibir bulat sambil bilang \"e\". r diucapkan di tenggorokan, seperti berkumur pelan. é seperti \"enak\", e seperti \"emas\". Huruf terakhir kata Prancis sering tidak dibaca."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "aujourd'hui",
+      "baca": "ozhurdwi",
+      "arti": "hari ini",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "demain",
+      "baca": "demeng",
+      "arti": "besok",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "hier",
+      "baca": "iyér",
+      "arti": "kemarin",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "travailler",
+      "baca": "travayé",
+      "arti": "bekerja",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "étudier",
+      "baca": "étüdyé",
+      "arti": "belajar",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "dormir",
+      "baca": "dormir",
+      "arti": "tidur",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "aller",
+      "baca": "alé",
+      "arti": "pergi",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le week-end",
+      "baca": "le wikénd",
+      "arti": "akhir pekan",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "tous les jours",
+      "baca": "tu lé zhur",
+      "arti": "setiap hari",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "maintenant",
+      "baca": "mengtnang",
+      "arti": "sekarang",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Kata benda punya jenis: le (maskulin), la (feminin)."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a2",
+      "tema": "kegiatan",
+      "nama": "Prancis",
+      "lang": "fr-FR"
+    }
+  ],
+  "jumlahSoal": 8
+}

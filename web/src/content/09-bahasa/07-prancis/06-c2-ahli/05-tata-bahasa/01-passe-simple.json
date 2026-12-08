@@ -1,0 +1,42 @@
+{
+  "judul": "Passé simple",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "Bentuk lampau sastra (dipakai dalam novel & sejarah).",
+  "tujuan": [
+    "Memahami: Passé simple",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Bentuk lampau sastra (dipakai dalam novel & sejarah)."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "Il fut un grand roi.\nElle ouvrit la porte."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Passé simple dari \"il est\" (être) adalah…",
+      "pilihan": [
+        "il fut",
+        "il était",
+        "il a été",
+        "il sera"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Bentuk lampau sastra (dipakai dalam novel & sejarah).",
+      "tanpaSuara": true
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "judul": "Ir a + infinitif",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "Rencana dekat: voy a + kata kerja.",
+  "tujuan": [
+    "Memahami: Ir a + infinitif",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Rencana dekat: voy a + kata kerja."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "Voy a estudiar esta noche."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Kami akan makan\" = ___ a comer.",
+      "pilihan": [
+        "Vamos",
+        "Voy",
+        "Van",
+        "Vas"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Rencana dekat: voy a + kata kerja.",
+      "tanpaSuara": true
+    }
+  ]
+}

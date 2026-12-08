@@ -1,0 +1,11 @@
+{
+  "jenis": "mapel",
+  "nama": "Pendidikan Pancasila",
+  "ikon": "🦅",
+  "warna": "#dc2626",
+  "keterangan": "Simbol Pancasila, aturan, identitas diri, dan gotong royong",
+  "lencana": {
+    "nama": "Lulus Pendidikan Pancasila Kelas 1",
+    "ikon": "🦅"
+  }
+}

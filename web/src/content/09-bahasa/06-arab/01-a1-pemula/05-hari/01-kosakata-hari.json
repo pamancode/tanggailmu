@@ -1,0 +1,110 @@
+{
+  "judul": "Hari & Waktu",
+  "ikon": "📅",
+  "menit": 8,
+  "ringkasan": "11 kata & frasa: ⁨الاثنين⁩, ⁨الثلاثاء⁩, ⁨الأربعاء⁩, …",
+  "tujuan": [
+    "Mengenal 11 kata & frasa bertema \"hari & waktu\" dalam bahasa Arab",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Arab"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "📅 Hari & Waktu",
+      "isi": "Di pelajaran ini ada 11 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "الاثنين",
+      "baca": "al-ithnayn",
+      "arti": "Senin",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "الثلاثاء",
+      "baca": "ath-thulāthāʾ",
+      "arti": "Selasa",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "الأربعاء",
+      "baca": "al-arbiʿāʾ",
+      "arti": "Rabu",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "الخميس",
+      "baca": "al-khamīs",
+      "arti": "Kamis",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "الجمعة",
+      "baca": "al-jumuʿah",
+      "arti": "Jumat",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "السبت",
+      "baca": "as-sabt",
+      "arti": "Sabtu",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "الأحد",
+      "baca": "al-aḥad",
+      "arti": "hari Minggu",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "صباح",
+      "baca": "ṣabāḥ",
+      "arti": "pagi",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ليل",
+      "baca": "layl",
+      "arti": "malam",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "أسبوع",
+      "baca": "usbūʿ",
+      "arti": "minggu (7 hari)",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ساعة",
+      "baca": "sāʿah",
+      "arti": "jam (60 menit)",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Bahasa Arab ditulis dari kanan ke kiri."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "hari",
+      "nama": "Arab",
+      "lang": "ar-SA"
+    }
+  ],
+  "jumlahSoal": 8
+}

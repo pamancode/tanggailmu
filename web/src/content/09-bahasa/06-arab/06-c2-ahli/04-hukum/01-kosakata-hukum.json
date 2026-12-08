@@ -1,0 +1,103 @@
+{
+  "judul": "Hukum & Kenegaraan",
+  "ikon": "🏛️",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨معاهدة⁩, ⁨قانون⁩, ⁨حقوق الإنسان⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"hukum & kenegaraan\" dalam bahasa Arab",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Arab"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🏛️ Hukum & Kenegaraan",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "معاهدة",
+      "baca": "muʿāhadah",
+      "arti": "perjanjian (antarnegara)",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "قانون",
+      "baca": "qānūn",
+      "arti": "undang-undang",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "حقوق الإنسان",
+      "baca": "ḥuqūq al-insān",
+      "arti": "hak asasi manusia",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "سيادة",
+      "baca": "siyādah",
+      "arti": "kedaulatan",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "مواطن",
+      "baca": "muwāṭin",
+      "arti": "warga negara",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "محكمة",
+      "baca": "maḥkamah",
+      "arti": "pengadilan",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "شاهد",
+      "baca": "shāhid",
+      "arti": "saksi",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "دستور",
+      "baca": "dustūr",
+      "arti": "konstitusi",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "تصويت",
+      "baca": "taṣwīt",
+      "arti": "pemungutan suara",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "قاضي",
+      "baca": "qāḍī",
+      "arti": "hakim",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Banyak kata Indonesia berasal dari bahasa Arab (kitab, ilmu, waktu) — manfaatkan itu!"
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "c2",
+      "tema": "hukum",
+      "nama": "Arab",
+      "lang": "ar-SA"
+    }
+  ],
+  "jumlahSoal": 8
+}

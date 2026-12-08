@@ -1,0 +1,93 @@
+{
+  "judul": "Ungkapan (Redewendungen)",
+  "ikon": "💡",
+  "menit": 8,
+  "ringkasan": "8 kata & frasa: ⁨ein Kinderspiel⁩, ⁨Daumen drücken⁩, ⁨keine Ahnung haben⁩, …",
+  "tujuan": [
+    "Mengenal 8 kata & frasa bertema \"ungkapan (redewendungen)\" dalam bahasa Jerman",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jerman"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "💡 Ungkapan (Redewendungen)",
+      "isi": "Di pelajaran ini ada 8 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": é dibaca seperti \"enak\", e seperti \"emas\". kh = h kasar dari tenggorokan (seperti \"akhir\"). sy = \"sy\" seperti \"syarat\". ü = bibir dibulatkan seperti mau bilang \"u\" tetapi lidah bilang \"i\"; ö = bibir bulat sambil bilang \"e\". Huruf ganda (aa, ii, éé) dibaca panjang. r di akhir kata hampir tidak terdengar."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ein Kinderspiel",
+      "baca": "ain kindersypiil",
+      "arti": "sangat mudah",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "Daumen drücken",
+      "baca": "daumen drüken",
+      "arti": "mendoakan semoga berhasil",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "keine Ahnung haben",
+      "baca": "kaine aanung haben",
+      "arti": "tidak tahu apa-apa",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "Quatsch",
+      "baca": "kvac",
+      "arti": "omong kosong",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "den Gürtel enger schnallen",
+      "baca": "dén gürtel enga synalen",
+      "arti": "menghemat",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "zwei Fliegen mit einer Klappe schlagen",
+      "baca": "tsvai fliigen mit aina klape sylagen",
+      "arti": "sekali dayung dua pulau terlampaui",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "alles hat ein Ende, nur die Wurst hat zwei",
+      "baca": "ales hat ain ende, nur dii vurst hat tsvai",
+      "arti": "semuanya punya akhir, hanya sosis punya dua",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "in der Klemme sitzen",
+      "baca": "in dér kleme zitsen",
+      "arti": "sedang dalam kesulitan",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Setiap kata benda punya artikel: der (maskulin), die (feminin), das (netral). Hafalkan bersama katanya."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "c1",
+      "tema": "redewendung",
+      "nama": "Jerman",
+      "lang": "de-DE"
+    }
+  ],
+  "jumlahSoal": 8
+}

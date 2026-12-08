@@ -1,0 +1,103 @@
+{
+  "judul": "Pakaian",
+  "ikon": "👕",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨셔츠⁩, ⁨바지⁩, ⁨신발⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"pakaian\" dalam bahasa Korea",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Korea"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "👕 Pakaian",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "셔츠",
+      "baca": "syeocheu",
+      "arti": "kemeja",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "바지",
+      "baca": "baji",
+      "arti": "celana",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "신발",
+      "baca": "sinbal",
+      "arti": "sepatu",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "모자",
+      "baca": "moja",
+      "arti": "topi",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "치마",
+      "baca": "chima",
+      "arti": "rok",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "재킷",
+      "baca": "jaekit",
+      "arti": "jaket",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "양말",
+      "baca": "yangmal",
+      "arti": "kaus kaki",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "드레스",
+      "baca": "deureseu",
+      "arti": "gaun",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "입다",
+      "baca": "ipda",
+      "arti": "memakai (pakaian)",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "사이즈",
+      "baca": "saijeu",
+      "arti": "ukuran",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Akhiran -요 membuat kalimat sopan."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a2",
+      "tema": "pakaian",
+      "nama": "Korea",
+      "lang": "ko-KR"
+    }
+  ],
+  "jumlahSoal": 8
+}

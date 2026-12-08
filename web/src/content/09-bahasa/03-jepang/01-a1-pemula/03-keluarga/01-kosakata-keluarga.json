@@ -1,0 +1,103 @@
+{
+  "judul": "Keluarga & Orang",
+  "ikon": "👨‍👩‍👧",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨ちち⁩, ⁨はは⁩, ⁨あに⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"keluarga & orang\" dalam bahasa Jepang",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jepang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "👨‍👩‍👧 Keluarga & Orang",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ちち",
+      "baca": "chichi",
+      "arti": "ayah (sendiri)",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "はは",
+      "baca": "haha",
+      "arti": "ibu (sendiri)",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "あに",
+      "baca": "ani",
+      "arti": "kakak laki-laki",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "あね",
+      "baca": "ane",
+      "arti": "kakak perempuan",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ともだち",
+      "baca": "tomodachi",
+      "arti": "teman",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "せんせい",
+      "baca": "sensei",
+      "arti": "guru",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "がくせい",
+      "baca": "gakusei",
+      "arti": "murid",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "わたし",
+      "baca": "watashi",
+      "arti": "saya",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ひと",
+      "baca": "hito",
+      "arti": "orang",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "こども",
+      "baca": "kodomo",
+      "arti": "anak",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Kuasai hiragana dulu (46 huruf), lalu katakana, baru kanji."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "keluarga",
+      "nama": "Jepang",
+      "lang": "ja-JP"
+    }
+  ],
+  "jumlahSoal": 8
+}

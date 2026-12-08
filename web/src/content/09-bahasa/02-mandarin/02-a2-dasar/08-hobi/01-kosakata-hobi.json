@@ -1,0 +1,103 @@
+{
+  "judul": "Hobi & Waktu Luang",
+  "ikon": "⚽",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨音乐⁩, ⁨运动⁩, ⁨唱歌⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"hobi & waktu luang\" dalam bahasa Mandarin",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Mandarin"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "⚽ Hobi & Waktu Luang",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "音乐",
+      "baca": "yīnyuè",
+      "arti": "musik",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "运动",
+      "baca": "yùndòng",
+      "arti": "olahraga",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "唱歌",
+      "baca": "chànggē",
+      "arti": "menyanyi",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "跳舞",
+      "baca": "tiàowǔ",
+      "arti": "menari",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "游泳",
+      "baca": "yóuyǒng",
+      "arti": "berenang",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "做饭",
+      "baca": "zuòfàn",
+      "arti": "memasak",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "电影",
+      "baca": "diànyǐng",
+      "arti": "film",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "画画",
+      "baca": "huàhuà",
+      "arti": "menggambar",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "足球",
+      "baca": "zúqiú",
+      "arti": "sepak bola",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "玩",
+      "baca": "wán",
+      "arti": "bermain",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Hafalkan pinyin dan nadanya bersama hanzi-nya."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a2",
+      "tema": "hobi",
+      "nama": "Mandarin",
+      "lang": "zh-CN"
+    }
+  ],
+  "jumlahSoal": 8
+}

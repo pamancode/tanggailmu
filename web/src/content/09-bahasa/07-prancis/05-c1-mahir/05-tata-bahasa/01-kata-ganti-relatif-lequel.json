@@ -1,0 +1,42 @@
+{
+  "judul": "Kata ganti relatif lequel",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "lequel/laquelle/lesquels setelah preposisi.",
+  "tujuan": [
+    "Memahami: Kata ganti relatif lequel",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "lequel/laquelle/lesquels setelah preposisi."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "Le stylo avec lequel j'écris."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "La raison pour ___ je suis venu. (la raison, feminin)",
+      "pilihan": [
+        "laquelle",
+        "lequel",
+        "lesquels",
+        "que"
+      ],
+      "jawaban": 0,
+      "penjelasan": "lequel/laquelle/lesquels setelah preposisi.",
+      "tanpaSuara": true
+    }
+  ]
+}

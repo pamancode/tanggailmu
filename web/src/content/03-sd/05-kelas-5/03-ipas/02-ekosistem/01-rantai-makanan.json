@@ -1,0 +1,141 @@
+{
+  "judul": "Rantai Makanan dan Simbiosis",
+  "ikon": "🐍",
+  "menit": 5,
+  "ringkasan": "Peristiwa makan dan dimakan membentuk rantai makanan; simbiosis adalah hubungan erat dua makhluk hidup.",
+  "tujuan": [
+    "Menyusun rantai makanan",
+    "Membedakan jenis simbiosis"
+  ],
+  "langkah": [
+    {
+      "jenis": "contoh",
+      "judul": "Contoh rantai makanan",
+      "isi": "padi → tikus → ular → elang"
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Jenis simbiosis",
+      "butir": [
+        "Mutualisme: saling menguntungkan (lebah dan bunga)",
+        "Komensalisme: satu untung, yang lain tidak dirugikan (anggrek dan pohon)",
+        "Parasitisme: satu untung, yang lain dirugikan (benalu dan pohon mangga)"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Hubungan lebah dan bunga termasuk simbiosis…",
+      "pilihan": [
+        "mutualisme",
+        "parasitisme",
+        "komensalisme",
+        "kompetisi"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Peristiwa makan dan dimakan membentuk rantai makanan; simbiosis adalah hubungan erat dua makhluk hidup."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "lebah dan bunga",
+          "simbiosis mutualisme"
+        ],
+        [
+          "kupu-kupu dan bunga",
+          "simbiosis mutualisme"
+        ],
+        [
+          "burung jalak dan kerbau",
+          "simbiosis mutualisme"
+        ],
+        [
+          "anggrek dan pohon tempatnya menempel",
+          "simbiosis komensalisme"
+        ],
+        [
+          "ikan remora dan ikan hiu",
+          "simbiosis komensalisme"
+        ],
+        [
+          "benalu dan pohon mangga",
+          "simbiosis parasitisme"
+        ],
+        [
+          "kutu dan kucing",
+          "simbiosis parasitisme"
+        ],
+        [
+          "nyamuk dan manusia",
+          "simbiosis parasitisme"
+        ],
+        [
+          "tali putri dan tanaman inangnya",
+          "simbiosis parasitisme"
+        ]
+      ],
+      "tanyaB": [
+        "Hubungan {a} termasuk…"
+      ],
+      "tanyaA": [
+        "Contoh {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "padi → tikus → ular → …",
+          "elang"
+        ],
+        [
+          "daun → ulat → burung → …",
+          "elang"
+        ],
+        [
+          "fitoplankton → zooplankton → ikan kecil → …",
+          "ikan besar"
+        ],
+        [
+          "rumput → kambing → …",
+          "harimau"
+        ]
+      ],
+      "tanyaB": [
+        "Lanjutan rantai makanan \"{a}\" yang tepat adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "produsen",
+          "membuat makanan sendiri"
+        ],
+        [
+          "konsumen tingkat I",
+          "pemakan produsen (herbivora)"
+        ],
+        [
+          "konsumen tingkat II",
+          "pemakan konsumen tingkat I"
+        ],
+        [
+          "pengurai",
+          "menguraikan sisa makhluk hidup yang mati"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam ekosistem, {a} adalah…"
+      ],
+      "tanyaA": [
+        "Dalam ekosistem, makhluk hidup yang {b} disebut…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

@@ -1,0 +1,122 @@
+{
+  "judul": "Ratusan, Puluhan, Satuan",
+  "ikon": "🧱",
+  "menit": 7,
+  "ringkasan": "Bilangan tiga angka terdiri atas ratusan, puluhan, dan satuan.",
+  "tujuan": [
+    "Membaca dan menulis bilangan sampai 1.000",
+    "Menentukan nilai tempat ratusan, puluhan, satuan"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Nilai tempat",
+      "isi": "Sepuluh puluhan = 1 ratusan = 100. Bilangan 345 terdiri atas 3 ratusan, 4 puluhan, dan 5 satuan."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Uraian",
+      "isi": "345 = 300 + 40 + 5\nDibaca: tiga ratus empat puluh lima"
+    },
+    {
+      "jenis": "nilai-tempat",
+      "angka": 58
+    },
+    {
+      "jenis": "tips",
+      "isi": "Angka paling kiri pada bilangan tiga angka adalah ratusan."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Nilai angka 7 pada 732 adalah…",
+      "pilihan": [
+        "700",
+        "70",
+        "7",
+        "32"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Bilangan tiga angka terdiri atas ratusan, puluhan, dan satuan."
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Bilangan 609 dibaca…",
+      "pilihan": [
+        "enam ratus sembilan",
+        "enam puluh sembilan",
+        "enam ratus sembilan puluh",
+        "sembilan ratus enam"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Bilangan tiga angka terdiri atas ratusan, puluhan, dan satuan."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "nilai-angka",
+      "maks": 999
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "125",
+          "seratus dua puluh lima"
+        ],
+        [
+          "210",
+          "dua ratus sepuluh"
+        ],
+        [
+          "348",
+          "tiga ratus empat puluh delapan"
+        ],
+        [
+          "407",
+          "empat ratus tujuh"
+        ],
+        [
+          "560",
+          "lima ratus enam puluh"
+        ],
+        [
+          "615",
+          "enam ratus lima belas"
+        ],
+        [
+          "789",
+          "tujuh ratus delapan puluh sembilan"
+        ],
+        [
+          "890",
+          "delapan ratus sembilan puluh"
+        ],
+        [
+          "903",
+          "sembilan ratus tiga"
+        ],
+        [
+          "1.000",
+          "seribu"
+        ],
+        [
+          "111",
+          "seratus sebelas"
+        ],
+        [
+          "999",
+          "sembilan ratus sembilan puluh sembilan"
+        ]
+      ],
+      "tanyaB": [
+        "Bilangan {a} dibaca…"
+      ],
+      "tanyaA": [
+        "\"{b}\" ditulis…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

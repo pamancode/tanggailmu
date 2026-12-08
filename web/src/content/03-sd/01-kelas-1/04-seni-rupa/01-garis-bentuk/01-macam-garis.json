@@ -1,0 +1,189 @@
+{
+  "judul": "Macam-Macam Garis",
+  "ikon": "〰️",
+  "menit": 6,
+  "ringkasan": "Garis lurus, lengkung, zig-zag, dan bergelombang.",
+  "tujuan": [
+    "Menyebutkan macam garis",
+    "Menggambar dengan berbagai garis"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Macam garis",
+      "butir": [
+        "— Garis lurus",
+        "⌒ Garis lengkung",
+        "〰️ Garis bergelombang",
+        "⚡ Garis zig-zag"
+      ]
+    },
+    {
+      "jenis": "teks",
+      "judul": "Garis di sekitar kita",
+      "isi": "Semua gambar dibuat dari garis. Rumah dari garis lurus, matahari dari garis lengkung."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Coba gambar ombak laut dengan garis bergelombang!"
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Garis yang cocok untuk menggambar ombak adalah…",
+      "pilihan": [
+        "bergelombang",
+        "lurus",
+        "putus-putus",
+        "titik-titik"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Garis lurus, lengkung, zig-zag, dan bergelombang."
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Gambar petir biasanya memakai garis…",
+      "pilihan": [
+        "zig-zag",
+        "lengkung",
+        "lurus mendatar",
+        "bergelombang"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Garis lurus, lengkung, zig-zag, dan bergelombang."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "ombak laut",
+          "bergelombang"
+        ],
+        [
+          "petir",
+          "zig-zag"
+        ],
+        [
+          "tiang bendera",
+          "lurus"
+        ],
+        [
+          "pelangi",
+          "lengkung"
+        ],
+        [
+          "gigi gergaji",
+          "zig-zag"
+        ],
+        [
+          "rambut keriting",
+          "bergelombang"
+        ],
+        [
+          "penggaris",
+          "lurus"
+        ],
+        [
+          "bulan sabit",
+          "lengkung"
+        ],
+        [
+          "ular berjalan",
+          "bergelombang"
+        ]
+      ],
+      "tanyaB": [
+        "Garis yang cocok untuk menggambar {a} adalah garis…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "garis",
+      "benar": [
+        "Garis lurus tidak berbelok.",
+        "Garis zig-zag berbentuk patah-patah.",
+        "Garis lengkung berbentuk melengkung.",
+        "Gambar dibuat dari garis.",
+        "Ombak cocok digambar dengan garis bergelombang."
+      ],
+      "salah": [
+        "Garis lurus berbentuk bergelombang.",
+        "Garis zig-zag berbentuk melingkar.",
+        "Gambar tidak memakai garis.",
+        "Petir digambar dengan garis lengkung saja.",
+        "Garis lengkung sama dengan garis lurus."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "garis lurus",
+          "—"
+        ],
+        [
+          "garis lengkung",
+          "⌒"
+        ],
+        [
+          "garis bergelombang",
+          "〰️"
+        ],
+        [
+          "garis zig-zag",
+          "⚡"
+        ],
+        [
+          "garis putus-putus",
+          "- - -"
+        ],
+        [
+          "garis titik-titik",
+          "· · ·"
+        ]
+      ],
+      "tanyaB": [
+        "Bentuk {a} adalah…"
+      ],
+      "tanyaA": [
+        "Garis \"{b}\" disebut…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "tiang listrik",
+          "lurus"
+        ],
+        [
+          "senyum",
+          "lengkung"
+        ],
+        [
+          "sungai berkelok",
+          "bergelombang"
+        ],
+        [
+          "tepi meja",
+          "lurus"
+        ],
+        [
+          "pinggiran piring",
+          "lengkung"
+        ],
+        [
+          "pagar runcing",
+          "zig-zag"
+        ]
+      ],
+      "tanyaB": [
+        "Garis untuk menggambar {a} adalah garis…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

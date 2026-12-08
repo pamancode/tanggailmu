@@ -1,0 +1,83 @@
+{
+  "judul": "KPK dan FPB",
+  "ikon": "🔗",
+  "menit": 6,
+  "ringkasan": "KPK = kelipatan persekutuan terkecil; FPB = faktor persekutuan terbesar.",
+  "tujuan": [
+    "Menentukan KPK dan FPB dua bilangan",
+    "Memakai KPK dan FPB dalam soal cerita"
+  ],
+  "langkah": [
+    {
+      "jenis": "contoh",
+      "judul": "KPK 4 dan 6",
+      "isi": "Kelipatan 4: 4, 8, 12, 16, 20, 24\nKelipatan 6: 6, 12, 18, 24\nKelipatan persekutuan: 12, 24, … → KPK = 12"
+    },
+    {
+      "jenis": "contoh",
+      "judul": "FPB 12 dan 18",
+      "isi": "Faktor 12: 1, 2, 3, 4, 6, 12\nFaktor 18: 1, 2, 3, 6, 9, 18\nFaktor persekutuan: 1, 2, 3, 6 → FPB = 6"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Soal \"bersamaan lagi\" biasanya memakai KPK. Soal \"dibagi sama banyak sebanyak-banyaknya\" memakai FPB."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "KPK dari 4 dan 6 adalah…",
+      "pilihan": [
+        "12",
+        "24",
+        "2",
+        "10"
+      ],
+      "jawaban": 0,
+      "penjelasan": "KPK = kelipatan persekutuan terkecil; FPB = faktor persekutuan terbesar."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "faktor-kelipatan",
+      "maks": 60,
+      "mode": [
+        "kpk",
+        "fpb"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Lampu A berkedip setiap 4 detik dan lampu B setiap 6 detik. Jika berkedip bersamaan sekarang, keduanya berkedip bersamaan lagi setelah…",
+          "12 detik"
+        ],
+        [
+          "Andi berenang setiap 3 hari dan Budi setiap 5 hari. Hari ini berenang bersama. Mereka berenang bersama lagi setelah…",
+          "15 hari"
+        ],
+        [
+          "Bus A berangkat setiap 10 menit dan bus B setiap 15 menit. Setelah berangkat bersama, keduanya berangkat bersama lagi setelah…",
+          "30 menit"
+        ],
+        [
+          "Ada 12 apel dan 18 jeruk dibagi ke keranjang sama banyak. Banyak keranjang paling banyak adalah…",
+          "6 keranjang"
+        ],
+        [
+          "Ada 20 buku dan 30 pensil dibagikan sama banyak kepada siswa. Banyak siswa paling banyak adalah…",
+          "10 siswa"
+        ],
+        [
+          "Ada 16 kue cokelat dan 24 kue keju dimasukkan ke kotak sama banyak. Banyak kotak paling banyak adalah…",
+          "8 kotak"
+        ]
+      ],
+      "tanyaB": [
+        "{a}"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

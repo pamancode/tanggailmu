@@ -1,0 +1,107 @@
+{
+  "judul": "Sains & Penelitian",
+  "ikon": "🔬",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨experiment⁩, ⁨theory⁩, ⁨evidence⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"sains & penelitian\" dalam bahasa Inggris",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Inggris"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🔬 Sains & Penelitian",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": suku kata dipisah tanda \"-\", dan yang ditulis HURUF BESAR diucapkan lebih keras/panjang. é dibaca seperti \"enak\", e seperti \"emas\". th = ujung lidah di antara gigi. Huruf ganda (ii, uu) dibaca panjang."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "experiment",
+      "baca": "ik-SPÉ-ri-ment",
+      "arti": "percobaan",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "theory",
+      "baca": "THI-e-ri",
+      "arti": "teori",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "evidence",
+      "baca": "É-vi-dens",
+      "arti": "bukti",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "scientist",
+      "baca": "SAI-en-tist",
+      "arti": "ilmuwan",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "discovery",
+      "baca": "dis-KA-ve-ri",
+      "arti": "penemuan",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "data",
+      "baca": "DÉI-te",
+      "arti": "data",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "laboratory",
+      "baca": "le-BO-re-tri",
+      "arti": "laboratorium",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "to measure",
+      "baca": "tu MÉ-zyer",
+      "arti": "mengukur",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "to observe",
+      "baca": "tu eb-ZERV",
+      "arti": "mengamati",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "hypothesis",
+      "baca": "hai-PO-the-sis",
+      "arti": "hipotesis",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Pakai kata baru dalam kalimatmu sendiri hari ini juga."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "b2",
+      "tema": "sains",
+      "nama": "Inggris",
+      "lang": "en-US"
+    }
+  ],
+  "jumlahSoal": 8
+}

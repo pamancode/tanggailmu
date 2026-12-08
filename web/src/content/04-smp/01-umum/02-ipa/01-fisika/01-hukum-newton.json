@@ -1,0 +1,28 @@
+{
+  "menit": 7,
+  "latihan": [],
+  "jumlahSoal": 8,
+  "judul": "Hukum Newton II",
+  "ikon": "🍎",
+  "ringkasan": "F = m × a.",
+  "langkah": [
+    {
+      "jenis": "teks",
+      "isi": "Hukum Newton II: gaya (F) sama dengan massa (m) dikali percepatan (a)."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "Massa 10 kg, percepatan 2 m/s²\nF = 10 × 2 = 20 N"
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "newton"
+    }
+  ],
+  "tujuan": [
+    "Menuliskan rumus F = m × a",
+    "Menghitung gaya, massa, atau percepatan"
+  ]
+}

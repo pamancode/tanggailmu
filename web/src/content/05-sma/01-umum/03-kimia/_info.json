@@ -1,0 +1,11 @@
+{
+  "jenis": "mapel",
+  "nama": "Kimia",
+  "ikon": "⚗️",
+  "warna": "#f59e0b",
+  "keterangan": "Atom, sistem periodik, ikatan, asam-basa",
+  "lencana": {
+    "nama": "Kimiawan Muda",
+    "ikon": "⚗️"
+  }
+}

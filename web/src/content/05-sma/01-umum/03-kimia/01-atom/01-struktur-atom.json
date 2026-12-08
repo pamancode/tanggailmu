@@ -1,0 +1,161 @@
+{
+  "menit": 7,
+  "latihan": [],
+  "jumlahSoal": 10,
+  "judul": "Struktur Atom",
+  "ikon": "⚛️",
+  "ringkasan": "Proton, neutron, elektron.",
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Partikel penyusun atom",
+      "butir": [
+        "Proton (+) di inti atom",
+        "Neutron (netral) di inti atom",
+        "Elektron (−) mengelilingi inti"
+      ]
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Nomor atom & nomor massa",
+      "isi": "Natrium: nomor atom 11, nomor massa 23\nProton = 11, elektron = 11, neutron = 23 − 11 = 12"
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "atom"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "proton",
+          "partikel bermuatan positif di inti atom"
+        ],
+        [
+          "neutron",
+          "partikel tidak bermuatan di inti atom"
+        ],
+        [
+          "elektron",
+          "partikel bermuatan negatif yang mengelilingi inti"
+        ]
+      ],
+      "tanyaB": [
+        "{a} adalah…"
+      ],
+      "tanyaA": [
+        "{b} disebut…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Dalton",
+          "atom digambarkan seperti bola pejal yang tidak dapat dibagi"
+        ],
+        [
+          "Thomson",
+          "model roti kismis: elektron tersebar dalam bola positif"
+        ],
+        [
+          "Rutherford",
+          "atom memiliki inti kecil bermuatan positif"
+        ],
+        [
+          "Bohr",
+          "elektron beredar pada lintasan (kulit) dengan energi tertentu"
+        ]
+      ],
+      "tanyaB": [
+        "Teori atom {a} menyatakan…"
+      ],
+      "tanyaA": [
+        "Teori \"{b}\" dikemukakan oleh…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "¹²₆C",
+          "6 proton, 6 neutron, 6 elektron"
+        ],
+        [
+          "²³₁₁Na",
+          "11 proton, 12 neutron, 11 elektron"
+        ],
+        [
+          "¹⁶₈O",
+          "8 proton, 8 neutron, 8 elektron"
+        ],
+        [
+          "⁴⁰₂₀Ca",
+          "20 proton, 20 neutron, 20 elektron"
+        ],
+        [
+          "³⁵₁₇Cl",
+          "17 proton, 18 neutron, 17 elektron"
+        ],
+        [
+          "²⁷₁₃Al",
+          "13 proton, 14 neutron, 13 elektron"
+        ],
+        [
+          "¹⁴₇N",
+          "7 proton, 7 neutron, 7 elektron"
+        ],
+        [
+          "²⁴₁₂Mg",
+          "12 proton, 12 neutron, 12 elektron"
+        ],
+        [
+          "³⁹₁₉K",
+          "19 proton, 20 neutron, 19 elektron"
+        ],
+        [
+          "⁵⁶₂₆Fe",
+          "26 proton, 30 neutron, 26 elektron"
+        ],
+        [
+          "¹⁹₉F",
+          "9 proton, 10 neutron, 9 elektron"
+        ]
+      ],
+      "tanyaB": [
+        "Atom netral {a} memiliki…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "struktur atom",
+      "benar": [
+        "Konfigurasi elektron Na (nomor atom 11) adalah 2 8 1.",
+        "Atom Mg (nomor atom 12) memiliki 2 elektron valensi.",
+        "Ion Na⁺ terbentuk karena atom Na melepas 1 elektron.",
+        "Ion Cl⁻ terbentuk karena atom Cl menerima 1 elektron.",
+        "Nomor atom menunjukkan jumlah proton.",
+        "Nomor massa = jumlah proton + neutron.",
+        "Isotop memiliki nomor atom sama tetapi nomor massa berbeda.",
+        "Pada atom netral, jumlah elektron sama dengan jumlah proton.",
+        "Elektron valensi adalah elektron pada kulit terluar."
+      ],
+      "salah": [
+        "Konfigurasi elektron Na (nomor atom 11) adalah 2 9.",
+        "Ion Na⁺ terbentuk karena atom Na menerima 1 elektron.",
+        "Atom Mg (nomor atom 12) memiliki 4 elektron valensi.",
+        "Nomor atom menunjukkan jumlah neutron.",
+        "Nomor massa = jumlah elektron saja.",
+        "Isotop memiliki nomor atom berbeda.",
+        "Elektron berada di dalam inti atom.",
+        "Neutron bermuatan negatif."
+      ]
+    }
+  ],
+  "tujuan": [
+    "Menentukan jumlah proton, neutron, elektron",
+    "Memahami sistem periodik"
+  ]
+}

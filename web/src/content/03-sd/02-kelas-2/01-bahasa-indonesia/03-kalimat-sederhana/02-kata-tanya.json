@@ -1,0 +1,125 @@
+{
+  "judul": "Kata Tanya",
+  "ikon": "❓",
+  "menit": 5,
+  "ringkasan": "Apa, siapa, di mana, kapan, mengapa, bagaimana, dan berapa.",
+  "tujuan": [
+    "Memilih kata tanya yang tepat",
+    "Membuat kalimat tanya"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Kata tanya dan gunanya",
+      "butir": [
+        "Siapa → menanyakan orang",
+        "Apa → menanyakan benda atau hal",
+        "Di mana → menanyakan tempat",
+        "Kapan → menanyakan waktu",
+        "Mengapa → menanyakan alasan",
+        "Bagaimana → menanyakan cara atau keadaan",
+        "Berapa → menanyakan jumlah"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Kata tanya untuk menanyakan tempat adalah…",
+      "pilihan": [
+        "di mana",
+        "kapan",
+        "siapa",
+        "berapa"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Apa, siapa, di mana, kapan, mengapa, bagaimana, dan berapa."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Siapa",
+          "orang"
+        ],
+        [
+          "Di mana",
+          "tempat"
+        ],
+        [
+          "Kapan",
+          "waktu"
+        ],
+        [
+          "Mengapa",
+          "alasan"
+        ],
+        [
+          "Bagaimana",
+          "cara atau keadaan"
+        ],
+        [
+          "Berapa",
+          "jumlah"
+        ]
+      ],
+      "tanyaB": [
+        "Kata tanya \"{a}\" dipakai untuk menanyakan…"
+      ],
+      "tanyaA": [
+        "Kata tanya untuk menanyakan {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Di mana rumahmu?",
+          "tempat"
+        ],
+        [
+          "Kapan kamu berulang tahun?",
+          "waktu"
+        ],
+        [
+          "Berapa umurmu?",
+          "jumlah"
+        ],
+        [
+          "Mengapa kamu terlambat?",
+          "alasan"
+        ],
+        [
+          "Bagaimana cara membuat layang-layang?",
+          "cara"
+        ],
+        [
+          "Siapa nama gurumu?",
+          "orang"
+        ],
+        [
+          "Di mana kamu bersekolah?",
+          "tempat"
+        ],
+        [
+          "Kapan kita libur?",
+          "waktu"
+        ],
+        [
+          "Berapa kakimu?",
+          "jumlah"
+        ],
+        [
+          "Mengapa daun berwarna hijau?",
+          "alasan"
+        ]
+      ],
+      "tanyaB": [
+        "Kalimat \"{a}\" menanyakan…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

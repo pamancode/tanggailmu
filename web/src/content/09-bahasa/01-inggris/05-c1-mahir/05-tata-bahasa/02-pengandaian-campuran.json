@@ -1,0 +1,42 @@
+{
+  "judul": "Pengandaian campuran",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "Menggabungkan masa lalu dan sekarang: If + past perfect, would + verb.",
+  "tujuan": [
+    "Memahami: Pengandaian campuran",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Menggabungkan masa lalu dan sekarang: If + past perfect, would + verb."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "If I had studied medicine, I would be a doctor now."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "If she ___ the train, she would be here now.",
+      "pilihan": [
+        "had caught",
+        "caught",
+        "has caught",
+        "catches"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Menggabungkan masa lalu dan sekarang: If + past perfect, would + verb.",
+      "tanpaSuara": true
+    }
+  ]
+}

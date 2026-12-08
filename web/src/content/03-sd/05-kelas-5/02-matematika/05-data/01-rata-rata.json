@@ -1,0 +1,119 @@
+{
+  "judul": "Rata-Rata, Modus, dan Diagram",
+  "ikon": "📊",
+  "menit": 5,
+  "ringkasan": "Rata-rata = jumlah data : banyak data; modus = data yang paling sering muncul.",
+  "tujuan": [
+    "Menghitung rata-rata",
+    "Menentukan modus",
+    "Membaca diagram"
+  ],
+  "langkah": [
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "Nilai: 7, 8, 8, 9, 8\nJumlah = 40, banyak data = 5\nRata-rata = 40 : 5 = 8\nModus = 8 (muncul 3 kali)"
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Rata-rata dari 6, 7, 8 adalah…",
+      "pilihan": [
+        "7",
+        "21",
+        "8",
+        "6"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Rata-rata = jumlah data : banyak data; modus = data yang paling sering muncul."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "data",
+      "maks": 15
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "4, 6, 8",
+          "6"
+        ],
+        [
+          "5, 7, 9",
+          "7"
+        ],
+        [
+          "2, 4, 6, 8",
+          "5"
+        ],
+        [
+          "10, 20, 30",
+          "20"
+        ],
+        [
+          "7, 7, 8, 10",
+          "8"
+        ],
+        [
+          "3, 5, 7, 9, 11",
+          "7"
+        ],
+        [
+          "6, 6, 6, 6",
+          "6"
+        ],
+        [
+          "9, 8, 10, 9",
+          "9"
+        ],
+        [
+          "12, 15, 18",
+          "15"
+        ],
+        [
+          "1, 2, 3, 4, 5, 6, 7",
+          "4"
+        ]
+      ],
+      "tanyaB": [
+        "Rata-rata dari data {a} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "5, 6, 6, 7, 8",
+          "6"
+        ],
+        [
+          "3, 3, 3, 4, 5",
+          "3"
+        ],
+        [
+          "9, 8, 9, 7, 9",
+          "9"
+        ],
+        [
+          "2, 4, 4, 5, 2, 4",
+          "4"
+        ],
+        [
+          "10, 7, 7, 8",
+          "7"
+        ],
+        [
+          "1, 5, 5, 5, 2",
+          "5"
+        ]
+      ],
+      "tanyaB": [
+        "Modus dari data {a} adalah…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

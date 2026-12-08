@@ -1,0 +1,73 @@
+{
+  "judul": "Debit Air",
+  "ikon": "🚰",
+  "menit": 5,
+  "ringkasan": "Debit = volume : waktu, misalnya liter per menit.",
+  "tujuan": [
+    "Menghitung debit, volume, dan waktu aliran"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Rumus",
+      "butir": [
+        "Debit = volume : waktu",
+        "Volume = debit × waktu",
+        "Waktu = volume : debit"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Satuan volume",
+      "butir": [
+        "1 liter = 1 dm³",
+        "1 liter = 1.000 ml",
+        "1 m³ = 1.000 liter"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Kran mengalirkan 5 liter per menit. Dalam 4 menit air yang keluar…",
+      "pilihan": [
+        "20 liter",
+        "9 liter",
+        "1 liter",
+        "54 liter"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Debit = volume : waktu, misalnya liter per menit."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "terapan",
+      "mode": [
+        "debit"
+      ]
+    },
+    {
+      "jenis": "konversi",
+      "satuan": [
+        [
+          "liter",
+          "ml",
+          1000
+        ],
+        [
+          "m³",
+          "liter",
+          1000
+        ],
+        [
+          "m³",
+          "dm³",
+          1000
+        ]
+      ],
+      "maks": 10
+    }
+  ],
+  "jumlahSoal": 6
+}

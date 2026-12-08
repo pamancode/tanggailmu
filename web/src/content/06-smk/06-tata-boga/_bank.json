@@ -1,0 +1,104 @@
+{
+  "fakta": [
+    {
+      "kelompok": "boga",
+      "tanya": "Teknik memasak dengan minyak banyak hingga bahan terendam disebut…",
+      "jawab": "Deep frying",
+      "salah": [
+        "Sautéing",
+        "Steaming",
+        "Baking"
+      ]
+    },
+    {
+      "kelompok": "boga",
+      "tanya": "Teknik memasak dengan uap air disebut…",
+      "jawab": "Mengukus",
+      "salah": [
+        "Menggoreng",
+        "Memanggang",
+        "Merebus"
+      ]
+    },
+    {
+      "kelompok": "boga",
+      "tanya": "Suhu zona bahaya pertumbuhan bakteri pada makanan adalah…",
+      "jawab": "5–60 °C",
+      "salah": [
+        "0–4 °C",
+        "70–100 °C",
+        "di bawah −18 °C"
+      ]
+    },
+    {
+      "kelompok": "boga",
+      "tanya": "Prinsip FIFO di dapur artinya…",
+      "jawab": "Bahan yang masuk dulu dipakai dulu",
+      "salah": [
+        "Bahan terbaru dipakai dulu",
+        "Semua bahan dibuang tiap hari",
+        "Bahan dibekukan semua"
+      ]
+    },
+    {
+      "kelompok": "boga",
+      "tanya": "Talenan warna merah biasanya untuk…",
+      "jawab": "Daging mentah",
+      "salah": [
+        "Sayuran",
+        "Roti",
+        "Buah"
+      ]
+    },
+    {
+      "kelompok": "boga",
+      "tanya": "Bahan pengembang pada roti adalah…",
+      "jawab": "Ragi",
+      "salah": [
+        "Garam",
+        "Gula halus",
+        "Maizena"
+      ]
+    },
+    {
+      "kelompok": "boga",
+      "tanya": "Mise en place artinya…",
+      "jawab": "Menyiapkan semua bahan & alat sebelum memasak",
+      "salah": [
+        "Menghias piring",
+        "Mencuci piring",
+        "Mencicipi makanan"
+      ]
+    },
+    {
+      "kelompok": "boga",
+      "tanya": "Makanan pembuka disebut…",
+      "jawab": "Appetizer",
+      "salah": [
+        "Dessert",
+        "Main course",
+        "Beverage"
+      ]
+    },
+    {
+      "kelompok": "boga",
+      "tanya": "Makanan penutup disebut…",
+      "jawab": "Dessert",
+      "salah": [
+        "Appetizer",
+        "Soup",
+        "Entrée"
+      ]
+    },
+    {
+      "kelompok": "boga",
+      "tanya": "Cuci tangan yang benar dilakukan minimal selama…",
+      "jawab": "20 detik",
+      "salah": [
+        "2 detik",
+        "5 menit",
+        "1 detik"
+      ]
+    }
+  ]
+}

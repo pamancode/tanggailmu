@@ -1,0 +1,146 @@
+{
+  "judul": "Senam Lantai: Guling Depan dan Sikap Lilin",
+  "ikon": "🤸",
+  "menit": 6,
+  "ringkasan": "Gerakan dasar senam lantai di atas matras.",
+  "tujuan": [
+    "Melakukan guling depan dengan aman",
+    "Melakukan sikap lilin"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Guling depan",
+      "butir": [
+        "Jongkok, kedua tangan di matras",
+        "Masukkan dagu ke dada",
+        "Dorong dengan kaki, berguling ke depan",
+        "Kembali ke posisi jongkok"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Sikap lilin",
+      "butir": [
+        "Berbaring telentang",
+        "Angkat kedua kaki lurus ke atas",
+        "Topang pinggang dengan kedua tangan"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "Senam lantai selalu dilakukan di atas matras dan dengan pengawasan guru."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Saat guling depan, dagu harus…",
+      "pilihan": [
+        "dimasukkan ke dada",
+        "diangkat ke atas",
+        "menyentuh matras lebih dulu",
+        "ditolehkan ke samping"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Gerakan dasar senam lantai di atas matras."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "jongkok dengan tangan di matras",
+          "guling depan langkah 1"
+        ],
+        [
+          "memasukkan dagu ke dada",
+          "guling depan langkah 2"
+        ],
+        [
+          "mendorong dengan kaki lalu berguling",
+          "guling depan langkah 3"
+        ],
+        [
+          "kembali ke posisi jongkok",
+          "guling depan langkah 4"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" adalah…"
+      ],
+      "tanyaA": [
+        "Gerakan untuk {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "senam lantai",
+      "benar": [
+        "Senam lantai dilakukan di atas matras.",
+        "Saat guling depan, dagu dimasukkan ke dada.",
+        "Pada sikap lilin, pinggang ditopang dengan tangan.",
+        "Senam lantai melatih kelenturan tubuh.",
+        "Pemanasan dilakukan sebelum senam."
+      ],
+      "salah": [
+        "Senam lantai dilakukan di atas aspal.",
+        "Saat guling depan, kepala bagian atas yang menumpu.",
+        "Sikap lilin dilakukan sambil berdiri.",
+        "Senam lantai tidak memerlukan pemanasan.",
+        "Guling depan dilakukan dengan dagu diangkat."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "guling depan",
+          "berguling ke depan dengan dagu masuk ke dada"
+        ],
+        [
+          "guling belakang",
+          "berguling ke belakang dengan tangan menumpu di samping telinga"
+        ],
+        [
+          "sikap lilin",
+          "berbaring lalu mengangkat kaki lurus ke atas dengan pinggang ditopang"
+        ],
+        [
+          "kayang",
+          "melengkungkan badan ke belakang dengan tangan dan kaki menumpu"
+        ],
+        [
+          "berdiri dengan kepala",
+          "kepala dan tangan menumpu, kaki lurus ke atas"
+        ]
+      ],
+      "tanyaB": [
+        "Gerakan {a} adalah…"
+      ],
+      "tanyaA": [
+        "Gerakan \"{b}\" disebut…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "keselamatan senam lantai",
+      "benar": [
+        "Senam lantai dilakukan di atas matras.",
+        "Pemanasan dilakukan sebelum senam lantai.",
+        "Guru atau teman membantu menjaga saat latihan.",
+        "Pakaian olahraga membuat gerakan lebih leluasa.",
+        "Benda tajam di saku dikeluarkan sebelum senam."
+      ],
+      "salah": [
+        "Senam lantai dilakukan di atas lantai keramik tanpa alas.",
+        "Pemanasan tidak diperlukan sebelum senam.",
+        "Berguling sambil membawa pensil di saku itu aman.",
+        "Senam lantai sebaiknya dilakukan sendirian tanpa pengawasan.",
+        "Memakai rok panjang membuat senam lebih aman."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

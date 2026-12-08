@@ -1,0 +1,104 @@
+{
+  "judul": "Hak dan Kewajiban Anak",
+  "ikon": "🧒",
+  "menit": 6,
+  "ringkasan": "Hak adalah sesuatu yang boleh kita terima; kewajiban adalah sesuatu yang harus kita kerjakan.",
+  "tujuan": [
+    "Membedakan hak dan kewajiban",
+    "Melaksanakan kewajiban di rumah dan sekolah"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Hak anak",
+      "butir": [
+        "Mendapat kasih sayang",
+        "Mendapat pendidikan",
+        "Bermain dan beristirahat",
+        "Mendapat makanan bergizi"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Kewajiban anak",
+      "butir": [
+        "Belajar dengan rajin",
+        "Membantu orang tua",
+        "Mematuhi aturan",
+        "Menjaga kebersihan"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "Laksanakan kewajiban dulu, baru menuntut hak."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Belajar dengan rajin termasuk…",
+      "pilihan": [
+        "kewajiban",
+        "hak",
+        "hukuman",
+        "hadiah"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Hak adalah sesuatu yang boleh kita terima; kewajiban adalah sesuatu yang harus kita kerjakan."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "mendapat kasih sayang orang tua",
+          "hak"
+        ],
+        [
+          "mendapat pendidikan",
+          "hak"
+        ],
+        [
+          "bermain dan beristirahat",
+          "hak"
+        ],
+        [
+          "mendapat makanan bergizi",
+          "hak"
+        ],
+        [
+          "mendapat perlindungan",
+          "hak"
+        ],
+        [
+          "belajar dengan rajin",
+          "kewajiban"
+        ],
+        [
+          "membantu orang tua",
+          "kewajiban"
+        ],
+        [
+          "mematuhi aturan sekolah",
+          "kewajiban"
+        ],
+        [
+          "menjaga kebersihan kelas",
+          "kewajiban"
+        ],
+        [
+          "mengerjakan tugas dari guru",
+          "kewajiban"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" termasuk…"
+      ],
+      "tanyaA": [
+        "Contoh {b} anak adalah…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

@@ -1,0 +1,164 @@
+{
+  "fakta": [
+    {
+      "kelompok": "jaringan",
+      "tanya": "Lapisan ke-3 model OSI adalah…",
+      "jawab": "Network",
+      "salah": [
+        "Transport",
+        "Data Link",
+        "Session"
+      ]
+    },
+    {
+      "kelompok": "jaringan",
+      "tanya": "Perangkat yang menghubungkan jaringan berbeda adalah…",
+      "jawab": "Router",
+      "salah": [
+        "Hub",
+        "Repeater",
+        "Kabel UTP"
+      ]
+    },
+    {
+      "kelompok": "jaringan",
+      "tanya": "Port bawaan HTTPS adalah…",
+      "jawab": "443",
+      "salah": [
+        "80",
+        "22",
+        "21"
+      ]
+    },
+    {
+      "kelompok": "jaringan",
+      "tanya": "Port bawaan HTTP adalah…",
+      "jawab": "80",
+      "salah": [
+        "443",
+        "25",
+        "53"
+      ]
+    },
+    {
+      "kelompok": "jaringan",
+      "tanya": "Port bawaan SSH adalah…",
+      "jawab": "22",
+      "salah": [
+        "23",
+        "21",
+        "110"
+      ]
+    },
+    {
+      "kelompok": "jaringan",
+      "tanya": "Layanan yang menerjemahkan nama domain ke alamat IP adalah…",
+      "jawab": "DNS",
+      "salah": [
+        "DHCP",
+        "FTP",
+        "SMTP"
+      ]
+    },
+    {
+      "kelompok": "jaringan",
+      "tanya": "Layanan pemberi alamat IP otomatis adalah…",
+      "jawab": "DHCP",
+      "salah": [
+        "DNS",
+        "NAT",
+        "ARP"
+      ]
+    },
+    {
+      "kelompok": "jaringan",
+      "tanya": "Panjang alamat IPv4 adalah…",
+      "jawab": "32 bit",
+      "salah": [
+        "64 bit",
+        "128 bit",
+        "16 bit"
+      ]
+    },
+    {
+      "kelompok": "jaringan",
+      "tanya": "Panjang alamat IPv6 adalah…",
+      "jawab": "128 bit",
+      "salah": [
+        "32 bit",
+        "64 bit",
+        "256 bit"
+      ]
+    },
+    {
+      "kelompok": "jaringan",
+      "tanya": "Urutan warna kabel T568B dimulai dari…",
+      "jawab": "Putih oranye",
+      "salah": [
+        "Putih hijau",
+        "Biru",
+        "Cokelat"
+      ]
+    },
+    {
+      "kelompok": "jaringan",
+      "tanya": "Kabel straight dipakai untuk menghubungkan…",
+      "jawab": "PC ke switch",
+      "salah": [
+        "PC ke PC",
+        "Switch ke switch (lama)",
+        "Router ke router"
+      ]
+    },
+    {
+      "kelompok": "jaringan",
+      "tanya": "Topologi dengan satu perangkat pusat disebut topologi…",
+      "jawab": "Star",
+      "salah": [
+        "Bus",
+        "Ring",
+        "Mesh"
+      ]
+    },
+    {
+      "kelompok": "jaringan",
+      "tanya": "Perintah untuk menguji koneksi ke host lain adalah…",
+      "jawab": "ping",
+      "salah": [
+        "ls",
+        "mkdir",
+        "cat"
+      ]
+    },
+    {
+      "kelompok": "jaringan",
+      "tanya": "Protokol pengiriman email adalah…",
+      "jawab": "SMTP",
+      "salah": [
+        "POP3",
+        "HTTP",
+        "SNMP"
+      ]
+    },
+    {
+      "kelompok": "jaringan",
+      "tanya": "Alamat 127.0.0.1 disebut…",
+      "jawab": "Loopback",
+      "salah": [
+        "Broadcast",
+        "Gateway",
+        "Multicast"
+      ]
+    },
+    {
+      "kelompok": "jaringan",
+      "tanya": "Rentang IP privat kelas C adalah…",
+      "jawab": "192.168.0.0/16",
+      "salah": [
+        "10.0.0.0/8",
+        "8.8.8.0/24",
+        "200.0.0.0/8"
+      ]
+    }
+  ]
+}

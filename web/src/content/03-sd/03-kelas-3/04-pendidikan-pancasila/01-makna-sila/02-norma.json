@@ -1,0 +1,89 @@
+{
+  "judul": "Norma dan Aturan",
+  "ikon": "📜",
+  "menit": 5,
+  "ringkasan": "Norma agama, kesusilaan, kesopanan, dan hukum mengatur kehidupan bersama.",
+  "tujuan": [
+    "Menyebutkan jenis norma dan contohnya"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Jenis norma",
+      "butir": [
+        "Norma agama: berasal dari Tuhan (beribadah)",
+        "Norma kesusilaan: berasal dari hati nurani (jujur, tidak mencuri)",
+        "Norma kesopanan: berasal dari kebiasaan masyarakat (memberi salam, berbicara sopan)",
+        "Norma hukum: dibuat negara, ada sanksi tegas (memakai helm, lampu lalu lintas)"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Memakai helm saat naik motor diatur oleh norma…",
+      "pilihan": [
+        "hukum",
+        "agama",
+        "kesopanan",
+        "kesusilaan"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Norma agama, kesusilaan, kesopanan, dan hukum mengatur kehidupan bersama."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "beribadah sesuai agama",
+          "norma agama"
+        ],
+        [
+          "berdoa sebelum makan",
+          "norma agama"
+        ],
+        [
+          "berkata jujur",
+          "norma kesusilaan"
+        ],
+        [
+          "tidak mengambil milik orang lain",
+          "norma kesusilaan"
+        ],
+        [
+          "memberi salam kepada orang tua",
+          "norma kesopanan"
+        ],
+        [
+          "makan tidak berbicara keras",
+          "norma kesopanan"
+        ],
+        [
+          "berjalan membungkuk di depan orang tua",
+          "norma kesopanan"
+        ],
+        [
+          "memakai helm saat naik motor",
+          "norma hukum"
+        ],
+        [
+          "berhenti saat lampu merah",
+          "norma hukum"
+        ],
+        [
+          "membayar pajak",
+          "norma hukum"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" diatur oleh…"
+      ],
+      "tanyaA": [
+        "Contoh {b} adalah…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

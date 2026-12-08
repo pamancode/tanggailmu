@@ -1,0 +1,110 @@
+{
+  "judul": "Sekolah & Alat Tulis",
+  "ikon": "🎒",
+  "menit": 8,
+  "ringkasan": "11 kata & frasa: ⁨كتاب⁩, ⁨قلم⁩, ⁨قلم رصاص⁩, …",
+  "tujuan": [
+    "Mengenal 11 kata & frasa bertema \"sekolah & alat tulis\" dalam bahasa Arab",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Arab"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🎒 Sekolah & Alat Tulis",
+      "isi": "Di pelajaran ini ada 11 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "كتاب",
+      "baca": "kitāb",
+      "arti": "buku",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "قلم",
+      "baca": "qalam",
+      "arti": "pena",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "قلم رصاص",
+      "baca": "qalam raṣāṣ",
+      "arti": "pensil",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "حقيبة",
+      "baca": "ḥaqībah",
+      "arti": "tas",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "مدرسة",
+      "baca": "madrasah",
+      "arti": "sekolah",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "طالب",
+      "baca": "ṭālib",
+      "arti": "murid",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "فصل",
+      "baca": "faṣl",
+      "arti": "ruang kelas",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ممحاة",
+      "baca": "mimḥāh",
+      "arti": "penghapus",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "درس",
+      "baca": "dars",
+      "arti": "pelajaran",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "واجب منزلي",
+      "baca": "wājib manzilī",
+      "arti": "pekerjaan rumah (PR)",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ورق",
+      "baca": "waraq",
+      "arti": "kertas",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Bahasa Arab ditulis dari kanan ke kiri."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "sekolah",
+      "nama": "Arab",
+      "lang": "ar-SA"
+    }
+  ],
+  "jumlahSoal": 8
+}

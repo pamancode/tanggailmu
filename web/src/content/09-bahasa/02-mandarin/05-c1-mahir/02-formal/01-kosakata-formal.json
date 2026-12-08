@@ -1,0 +1,89 @@
+{
+  "judul": "Bahasa Formal",
+  "ikon": "🎓",
+  "menit": 8,
+  "ringkasan": "8 kata & frasa: ⁨分析⁩, ⁨研究⁩, ⁨显著⁩, …",
+  "tujuan": [
+    "Mengenal 8 kata & frasa bertema \"bahasa formal\" dalam bahasa Mandarin",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Mandarin"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🎓 Bahasa Formal",
+      "isi": "Di pelajaran ini ada 8 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "分析",
+      "baca": "fēnxī",
+      "arti": "menganalisis",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "研究",
+      "baca": "yánjiū",
+      "arti": "penelitian",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "显著",
+      "baca": "xiǎnzhù",
+      "arti": "secara signifikan",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "根据",
+      "baca": "gēnjù",
+      "arti": "berdasarkan",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "从而",
+      "baca": "cóng'ér",
+      "arti": "dengan demikian",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "假设",
+      "baca": "jiǎshè",
+      "arti": "hipotesis",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "结论",
+      "baca": "jiélùn",
+      "arti": "kesimpulan",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "数据",
+      "baca": "shùjù",
+      "arti": "data",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Hafalkan pinyin dan nadanya bersama hanzi-nya."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "c1",
+      "tema": "formal",
+      "nama": "Mandarin",
+      "lang": "zh-CN"
+    }
+  ],
+  "jumlahSoal": 8
+}

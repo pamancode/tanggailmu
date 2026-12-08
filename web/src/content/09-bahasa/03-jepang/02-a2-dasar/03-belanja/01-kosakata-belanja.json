@@ -1,0 +1,103 @@
+{
+  "judul": "Belanja & Tempat",
+  "ikon": "🛒",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨いくらですか⁩, ⁨これ⁩, ⁨それ⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"belanja & tempat\" dalam bahasa Jepang",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jepang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🛒 Belanja & Tempat",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "いくらですか",
+      "baca": "ikura desu ka",
+      "arti": "berapa?",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "これ",
+      "baca": "kore",
+      "arti": "ini",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "それ",
+      "baca": "sore",
+      "arti": "itu",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "たかい",
+      "baca": "takai",
+      "arti": "mahal",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "やすい",
+      "baca": "yasui",
+      "arti": "murah",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "みせ",
+      "baca": "mise",
+      "arti": "toko",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "えき",
+      "baca": "eki",
+      "arti": "stasiun",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "トイレ",
+      "baca": "toire",
+      "arti": "toilet",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "どこですか",
+      "baca": "doko desu ka",
+      "arti": "di mana?",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "これをください",
+      "baca": "kore o kudasai",
+      "arti": "minta ini",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Kuasai hiragana dulu (46 huruf), lalu katakana, baru kanji."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a2",
+      "tema": "belanja",
+      "nama": "Jepang",
+      "lang": "ja-JP"
+    }
+  ],
+  "jumlahSoal": 8
+}

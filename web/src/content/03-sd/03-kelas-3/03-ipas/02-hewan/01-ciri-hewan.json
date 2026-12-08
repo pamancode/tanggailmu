@@ -1,0 +1,157 @@
+{
+  "judul": "Ciri, Makanan, dan Perkembangbiakan Hewan",
+  "ikon": "🐔",
+  "menit": 5,
+  "ringkasan": "Hewan berkembang biak dengan bertelur, melahirkan, atau bertelur-melahirkan.",
+  "tujuan": [
+    "Mengelompokkan hewan menurut cara berkembang biak",
+    "Mengelompokkan hewan menurut makanannya"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Cara berkembang biak",
+      "butir": [
+        "Bertelur (ovipar): ayam, ikan mas, katak, penyu",
+        "Melahirkan (vivipar): kucing, sapi, kambing, paus",
+        "Bertelur dan melahirkan (ovovivipar): kadal tertentu, ikan hiu tertentu"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Menurut makanan",
+      "butir": [
+        "Herbivora: pemakan tumbuhan",
+        "Karnivora: pemakan daging",
+        "Omnivora: pemakan segala"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Paus berkembang biak dengan cara…",
+      "pilihan": [
+        "melahirkan",
+        "bertelur",
+        "membelah diri",
+        "spora"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Hewan berkembang biak dengan bertelur, melahirkan, atau bertelur-melahirkan."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "ayam",
+          "bertelur"
+        ],
+        [
+          "bebek",
+          "bertelur"
+        ],
+        [
+          "ikan mas",
+          "bertelur"
+        ],
+        [
+          "katak",
+          "bertelur"
+        ],
+        [
+          "penyu",
+          "bertelur"
+        ],
+        [
+          "buaya",
+          "bertelur"
+        ],
+        [
+          "kucing",
+          "melahirkan"
+        ],
+        [
+          "sapi",
+          "melahirkan"
+        ],
+        [
+          "kambing",
+          "melahirkan"
+        ],
+        [
+          "paus",
+          "melahirkan"
+        ],
+        [
+          "kelelawar",
+          "melahirkan"
+        ],
+        [
+          "lumba-lumba",
+          "melahirkan"
+        ]
+      ],
+      "tanyaB": [
+        "{a} berkembang biak dengan cara…"
+      ],
+      "tanyaA": [
+        "Hewan yang berkembang biak dengan cara {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "kambing",
+          "herbivora"
+        ],
+        [
+          "kerbau",
+          "herbivora"
+        ],
+        [
+          "kelinci",
+          "herbivora"
+        ],
+        [
+          "ulat",
+          "herbivora"
+        ],
+        [
+          "harimau",
+          "karnivora"
+        ],
+        [
+          "elang",
+          "karnivora"
+        ],
+        [
+          "buaya",
+          "karnivora"
+        ],
+        [
+          "ayam",
+          "omnivora"
+        ],
+        [
+          "tikus",
+          "omnivora"
+        ],
+        [
+          "beruang",
+          "omnivora"
+        ]
+      ],
+      "tanyaB": [
+        "Menurut makanannya, {a} termasuk…"
+      ],
+      "tanyaA": [
+        "Contoh hewan {b} adalah…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

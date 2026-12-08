@@ -1,0 +1,410 @@
+{
+  "judul": "Penilaian Akhir Semester 1",
+  "ikon": "📝",
+  "menit": 5,
+  "ringkasan": "Soal campuran dari semua bab Bahasa Indonesia semester 1. Kerjakan dengan tenang ya!",
+  "tujuan": [
+    "Mengerjakan soal campuran Bahasa Indonesia semester 1",
+    "Mengetahui bab mana yang perlu diulang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Siap ulangan?",
+      "isi": "Ulangan ini berisi soal dari semua bab Bahasa Indonesia semester 1: Membaca Pemahaman, Kata Berimbuhan, Dongeng Nusantara."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Baca soal pelan-pelan. Kalau ragu, buka lagi bab yang berhubungan, lalu coba ulangi ulangan ini."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "bahasa-indonesia-s1"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Pantai Kuta sangat indah. Pasirnya putih. Ombaknya cocok untuk berselancar. Banyak wisatawan datang setiap hari.",
+          "Pantai Kuta sangat indah"
+        ],
+        [
+          "Ibu bangun paling pagi. Ibu memasak sarapan. Setelah itu ibu menyapu halaman. Ibu memang rajin bekerja.",
+          "Ibu rajin bekerja"
+        ],
+        [
+          "Sayur bermanfaat bagi tubuh. Sayur mengandung vitamin. Sayur juga membantu pencernaan.",
+          "sayur bermanfaat bagi tubuh"
+        ],
+        [
+          "Sekolahku bersih dan rapi. Halamannya disapu setiap pagi. Tempat sampah ada di setiap kelas.",
+          "sekolahku bersih dan rapi"
+        ],
+        [
+          "Hari Minggu kami bergotong royong. Bapak-bapak membersihkan selokan. Ibu-ibu menyiapkan makanan. Anak-anak memungut sampah.",
+          "warga bergotong royong pada hari Minggu"
+        ],
+        [
+          "Ayam berkokok di pagi hari. Ayam bertelur. Ayam adalah unggas yang banyak dipelihara.",
+          "ayam unggas yang banyak dipelihara"
+        ],
+        [
+          "Perpustakaan sekolah kami nyaman. Ruangannya sejuk. Bukunya tersusun rapi di rak.",
+          "perpustakaan sekolah yang nyaman"
+        ],
+        [
+          "Olahraga membuat tubuh sehat. Jantung menjadi kuat. Badan terasa segar dan tidur lebih nyenyak.",
+          "olahraga membuat tubuh sehat"
+        ],
+        [
+          "Pak Budi seorang petani. Setiap pagi ia pergi ke sawah. Ia menanam padi dan menyiram sayuran.",
+          "Pak Budi seorang petani"
+        ],
+        [
+          "Hujan turun sangat deras. Jalan-jalan tergenang air. Anak-anak memakai jas hujan ke sekolah.",
+          "hujan turun sangat deras"
+        ]
+      ],
+      "tanyaB": [
+        "Paragraf: \"{a}\" Ide pokoknya adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "ide pokok",
+      "benar": [
+        "Setiap paragraf memiliki satu ide pokok.",
+        "Kalimat utama memuat ide pokok.",
+        "Kalimat penjelas menjelaskan kalimat utama.",
+        "Paragraf deduktif memiliki kalimat utama di awal.",
+        "Paragraf induktif memiliki kalimat utama di akhir."
+      ],
+      "salah": [
+        "Satu paragraf harus memiliki lima ide pokok.",
+        "Kalimat penjelas selalu berada di judul.",
+        "Paragraf deduktif memiliki kalimat utama di akhir.",
+        "Ide pokok tidak berhubungan dengan isi paragraf.",
+        "Paragraf induktif memiliki kalimat utama di awal."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "kalimat utama di awal paragraf",
+          "paragraf deduktif"
+        ],
+        [
+          "kalimat utama di akhir paragraf",
+          "paragraf induktif"
+        ],
+        [
+          "kalimat utama di awal dan akhir paragraf",
+          "paragraf campuran"
+        ]
+      ],
+      "tanyaB": [
+        "Paragraf dengan {a} disebut…"
+      ],
+      "tanyaA": [
+        "Letak kalimat utama pada {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "apotek",
+          "apotik"
+        ],
+        [
+          "aktivitas",
+          "aktifitas"
+        ],
+        [
+          "jadwal",
+          "jadual"
+        ],
+        [
+          "nasihat",
+          "nasehat"
+        ],
+        [
+          "izin",
+          "ijin"
+        ],
+        [
+          "karier",
+          "karir"
+        ],
+        [
+          "kualitas",
+          "kwalitas"
+        ],
+        [
+          "risiko",
+          "resiko"
+        ],
+        [
+          "sistem",
+          "sistim"
+        ],
+        [
+          "telur",
+          "telor"
+        ],
+        [
+          "silakan",
+          "silahkan"
+        ],
+        [
+          "cabai",
+          "cabe"
+        ],
+        [
+          "praktik",
+          "praktek"
+        ],
+        [
+          "zaman",
+          "jaman"
+        ],
+        [
+          "Februari",
+          "Pebruari"
+        ],
+        [
+          "hakikat",
+          "hakekat"
+        ]
+      ],
+      "tanyaB": [
+        "Kata \"{a}\" adalah bentuk baku. Bentuk tidak bakunya adalah…"
+      ],
+      "tanyaA": [
+        "Bentuk baku dari kata \"{b}\" adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "kata baku",
+      "benar": [
+        "\"apotek\" adalah kata baku.",
+        "\"aktivitas\" adalah kata baku.",
+        "\"jadwal\" adalah kata baku.",
+        "\"nasihat\" adalah kata baku.",
+        "\"izin\" adalah kata baku.",
+        "\"karier\" adalah kata baku.",
+        "\"kualitas\" adalah kata baku.",
+        "\"risiko\" adalah kata baku."
+      ],
+      "salah": [
+        "\"apotik\" adalah kata baku.",
+        "\"aktifitas\" adalah kata baku.",
+        "\"jadual\" adalah kata baku.",
+        "\"nasehat\" adalah kata baku.",
+        "\"ijin\" adalah kata baku.",
+        "\"karir\" adalah kata baku.",
+        "\"kwalitas\" adalah kata baku.",
+        "\"resiko\" adalah kata baku."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "baca",
+          "membaca"
+        ],
+        [
+          "tulis",
+          "menulis"
+        ],
+        [
+          "sapu",
+          "menyapu"
+        ],
+        [
+          "pukul",
+          "memukul"
+        ],
+        [
+          "gambar",
+          "menggambar"
+        ],
+        [
+          "kirim",
+          "mengirim"
+        ],
+        [
+          "tanam",
+          "menanam"
+        ],
+        [
+          "siram",
+          "menyiram"
+        ],
+        [
+          "potong",
+          "memotong"
+        ],
+        [
+          "dengar",
+          "mendengar"
+        ],
+        [
+          "lihat",
+          "melihat"
+        ],
+        [
+          "cuci",
+          "mencuci"
+        ]
+      ],
+      "tanyaB": [
+        "Kata \"{a}\" diberi awalan me- menjadi…"
+      ],
+      "tanyaA": [
+        "Kata dasar dari \"{b}\" adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "main",
+          "bermain"
+        ],
+        [
+          "lari",
+          "berlari"
+        ],
+        [
+          "sepeda",
+          "bersepeda"
+        ],
+        [
+          "renang",
+          "berenang"
+        ],
+        [
+          "ajar",
+          "belajar"
+        ],
+        [
+          "nyanyi",
+          "bernyanyi"
+        ],
+        [
+          "kerja",
+          "bekerja"
+        ],
+        [
+          "jalan",
+          "berjalan"
+        ],
+        [
+          "doa",
+          "berdoa"
+        ],
+        [
+          "cerita",
+          "bercerita"
+        ]
+      ],
+      "tanyaB": [
+        "Kata \"{a}\" diberi awalan ber- menjadi…"
+      ],
+      "tanyaA": [
+        "Kata dasar dari \"{b}\" adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "biji timun",
+          "ladang timun"
+        ],
+        [
+          "jarum",
+          "hutan bambu"
+        ],
+        [
+          "garam",
+          "lautan"
+        ],
+        [
+          "terasi",
+          "lumpur mendidih"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam dongeng Timun Mas, {a} berubah menjadi…"
+      ],
+      "tanyaA": [
+        "Dalam dongeng Timun Mas, yang berubah menjadi {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Siapa ibu Timun Mas?",
+          "Mbok Srini"
+        ],
+        [
+          "Siapa tokoh jahat dalam cerita?",
+          "raksasa"
+        ],
+        [
+          "Dari mana Timun Mas lahir?",
+          "dari buah timun emas"
+        ],
+        [
+          "Apa yang ditagih raksasa?",
+          "janji menyerahkan anak"
+        ],
+        [
+          "Bagaimana akhir cerita?",
+          "raksasa tenggelam di lumpur"
+        ],
+        [
+          "Apa amanat cerita?",
+          "berani, cerdik, dan sayang orang tua"
+        ],
+        [
+          "Dongeng ini berasal dari…",
+          "Jawa Tengah"
+        ]
+      ],
+      "tanyaB": [
+        "Dongeng Timun Mas: {a}"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "dongeng Timun Mas",
+      "benar": [
+        "Timun Mas lahir dari buah timun emas.",
+        "Raksasa menagih janji Mbok Srini.",
+        "Garam berubah menjadi lautan.",
+        "Jarum berubah menjadi hutan bambu.",
+        "Raksasa tenggelam di lumpur mendidih.",
+        "Timun Mas hidup bahagia bersama ibunya."
+      ],
+      "salah": [
+        "Timun Mas lahir dari buah semangka.",
+        "Mbok Srini adalah raksasa.",
+        "Garam berubah menjadi gunung.",
+        "Terasi berubah menjadi hutan bambu.",
+        "Timun Mas dimakan raksasa.",
+        "Raksasa menjadi teman baik Timun Mas."
+      ]
+    }
+  ],
+  "jumlahSoal": 15
+}

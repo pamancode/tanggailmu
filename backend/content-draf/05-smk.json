@@ -1,0 +1,85 @@
+{
+  "id": "smk",
+  "name": "SMK",
+  "tagline": "Terampil dan siap kerja",
+  "description": "Materi kejuruan: teknologi informasi, kewirausahaan, dan keselamatan kerja.",
+  "icon": "🛠️",
+  "color": "#10b981",
+  "order": 5,
+  "subjects": [
+    {
+      "id": "smk-tkj",
+      "name": "Teknik Komputer & Jaringan",
+      "icon": "🖧",
+      "lessons": [
+        {
+          "id": "smk-tkj-ip-address",
+          "title": "Dasar IP Address (IPv4)",
+          "summary": "Mengenal alamat IP, subnet mask, dan IP privat.",
+          "minutes": 15,
+          "blocks": [
+            { "type": "paragraph", "text": "IP address adalah alamat unik setiap perangkat di jaringan, seperti alamat rumah. IPv4 terdiri dari 32 bit yang ditulis dalam 4 oktet desimal, masing-masing bernilai 0–255. Contoh: 192.168.1.10." },
+            { "type": "heading", "text": "Subnet mask" },
+            { "type": "paragraph", "text": "Subnet mask menentukan bagian alamat yang menjadi alamat jaringan (network) dan bagian yang menjadi alamat perangkat (host). Contoh: 255.255.255.0 atau ditulis /24." },
+            { "type": "example", "title": "Contoh jaringan /24", "text": "Alamat jaringan: 192.168.1.0\nHost yang bisa dipakai: 192.168.1.1 – 192.168.1.254 (254 host)\nAlamat broadcast: 192.168.1.255" },
+            { "type": "heading", "text": "Rentang IP privat" },
+            { "type": "list", "items": ["10.0.0.0 – 10.255.255.255 (10.0.0.0/8)", "172.16.0.0 – 172.31.255.255 (172.16.0.0/12)", "192.168.0.0 – 192.168.255.255 (192.168.0.0/16)"] },
+            { "type": "tip", "text": "Jumlah host dalam satu subnet = 2^(jumlah bit host) − 2. Untuk /24 ada 8 bit host: 2⁸ − 2 = 254." }
+          ],
+          "quiz": [
+            { "question": "Nilai maksimum satu oktet IPv4 adalah…", "options": ["255", "256", "999"], "answer": 0 },
+            { "question": "Subnet mask /24 sama dengan…", "options": ["255.255.0.0", "255.255.255.0", "255.0.0.0"], "answer": 1 },
+            { "question": "Mana yang termasuk IP privat?", "options": ["8.8.8.8", "192.168.5.20", "172.40.1.1"], "answer": 1 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "smk-wirausaha",
+      "name": "Kewirausahaan",
+      "icon": "💼",
+      "lessons": [
+        {
+          "id": "smk-pkk-bep",
+          "title": "Menghitung Titik Impas (BEP)",
+          "summary": "Berapa banyak produk yang harus terjual agar usaha tidak rugi.",
+          "minutes": 12,
+          "blocks": [
+            { "type": "paragraph", "text": "Break Even Point (BEP) atau titik impas adalah keadaan ketika pendapatan sama dengan total biaya: usaha tidak untung dan tidak rugi." },
+            { "type": "list", "items": ["Biaya tetap: tidak berubah walau produksi naik/turun (sewa tempat, gaji tetap).", "Biaya variabel: berubah sesuai jumlah produksi (bahan baku, kemasan)."] },
+            { "type": "example", "title": "Rumus dan contoh", "text": "BEP (unit) = Biaya tetap / (Harga jual per unit − Biaya variabel per unit)\n\nUsaha keripik: biaya tetap Rp1.500.000/bulan, harga jual Rp10.000/bungkus, biaya variabel Rp7.000/bungkus.\nBEP = 1.500.000 / (10.000 − 7.000) = 500 bungkus per bulan.\nPenjualan di atas 500 bungkus = untung." },
+            { "type": "tip", "text": "Selisih harga jual dan biaya variabel disebut margin kontribusi. Makin besar margin, makin cepat usaha mencapai BEP." }
+          ],
+          "quiz": [
+            { "question": "Sewa tempat usaha termasuk biaya…", "options": ["Tetap", "Variabel", "Pendapatan"], "answer": 0 },
+            { "question": "Biaya tetap Rp2.000.000, harga jual Rp25.000, biaya variabel Rp15.000. BEP-nya…", "options": ["80 unit", "200 unit", "133 unit"], "answer": 1, "explanation": "2.000.000 / (25.000 − 15.000) = 200 unit." },
+            { "question": "Saat BEP, usaha dalam keadaan…", "options": ["Untung besar", "Rugi", "Tidak untung dan tidak rugi"], "answer": 2 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "smk-k3",
+      "name": "K3 (Keselamatan Kerja)",
+      "icon": "⛑️",
+      "lessons": [
+        {
+          "id": "smk-k3-apd",
+          "title": "Alat Pelindung Diri (APD)",
+          "summary": "Mengenal APD dan kapan harus memakainya.",
+          "minutes": 8,
+          "blocks": [
+            { "type": "paragraph", "text": "K3 (Keselamatan dan Kesehatan Kerja) bertujuan mencegah kecelakaan dan penyakit akibat kerja. Salah satu caranya adalah memakai Alat Pelindung Diri (APD)." },
+            { "type": "list", "items": ["Helm keselamatan — melindungi kepala dari benda jatuh.", "Kacamata pengaman — melindungi mata dari percikan dan serpihan.", "Penutup telinga (earplug/earmuff) — di area bising.", "Masker/respirator — dari debu, asap, dan uap kimia.", "Sarung tangan — dari benda tajam, panas, atau bahan kimia.", "Sepatu keselamatan — dari benda berat dan paku."] },
+            { "type": "tip", "text": "APD adalah perlindungan terakhir. Yang utama tetap menghilangkan bahaya, memakai alat yang aman, dan mengikuti prosedur kerja." }
+          ],
+          "quiz": [
+            { "question": "Saat menggerinda logam, APD yang paling penting untuk mata adalah…", "options": ["Kacamata pengaman", "Helm", "Sepatu boot"], "answer": 0 },
+            { "question": "Earplug dipakai di area yang…", "options": ["Berdebu", "Bising", "Licin"], "answer": 1 },
+            { "question": "K3 adalah singkatan dari…", "options": ["Kerja, Keras, Kuat", "Keselamatan dan Kesehatan Kerja", "Keamanan Kantor Kita"], "answer": 1 }
+          ]
+        }
+      ]
+    }
+  ]
+}

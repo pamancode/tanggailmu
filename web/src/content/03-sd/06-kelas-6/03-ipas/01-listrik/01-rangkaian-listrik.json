@@ -1,0 +1,213 @@
+{
+  "judul": "Konduktor, Isolator, dan Rangkaian Listrik",
+  "ikon": "🔌",
+  "menit": 6,
+  "ringkasan": "Listrik mengalir pada rangkaian tertutup; ada rangkaian seri dan paralel.",
+  "tujuan": [
+    "Membedakan konduktor dan isolator",
+    "Membedakan rangkaian seri dan paralel",
+    "Memakai listrik dengan aman dan hemat"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Bahan",
+      "butir": [
+        "Konduktor (menghantarkan listrik): tembaga, besi, aluminium, air",
+        "Isolator (tidak menghantarkan listrik): plastik, karet, kayu kering, kaca"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Rangkaian",
+      "butir": [
+        "Rangkaian seri: lampu disusun berderet dalam satu jalur; jika satu lampu putus, semua padam",
+        "Rangkaian paralel: lampu disusun bercabang; jika satu lampu putus, lampu lain tetap menyala"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "Jangan menyentuh sakelar atau colokan dengan tangan basah."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Lampu di rumah biasanya dirangkai secara paralel agar…",
+      "pilihan": [
+        "jika satu padam, yang lain tetap menyala",
+        "semua lampu padam bersamaan",
+        "listrik tidak mengalir",
+        "lampu lebih redup"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Listrik mengalir pada rangkaian tertutup; ada rangkaian seri dan paralel."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "tembaga",
+          "konduktor"
+        ],
+        [
+          "besi",
+          "konduktor"
+        ],
+        [
+          "aluminium",
+          "konduktor"
+        ],
+        [
+          "air",
+          "konduktor"
+        ],
+        [
+          "plastik",
+          "isolator"
+        ],
+        [
+          "karet",
+          "isolator"
+        ],
+        [
+          "kayu kering",
+          "isolator"
+        ],
+        [
+          "kaca",
+          "isolator"
+        ]
+      ],
+      "tanyaB": [
+        "{a} termasuk…"
+      ],
+      "tanyaA": [
+        "Contoh bahan {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "rangkaian seri",
+          "jika satu lampu putus, semua lampu padam"
+        ],
+        [
+          "rangkaian paralel",
+          "jika satu lampu putus, lampu lain tetap menyala"
+        ]
+      ],
+      "tanyaB": [
+        "Pada {a},…"
+      ],
+      "tanyaA": [
+        "Rangkaian yang {b} disebut…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "baterai",
+          "energi kimia"
+        ],
+        [
+          "aki",
+          "energi kimia"
+        ],
+        [
+          "panel surya",
+          "energi cahaya matahari"
+        ],
+        [
+          "PLTA",
+          "energi air"
+        ],
+        [
+          "PLTB (kincir angin)",
+          "energi angin"
+        ],
+        [
+          "dinamo sepeda",
+          "energi gerak"
+        ]
+      ],
+      "tanyaB": [
+        "Sumber listrik {a} mengubah… menjadi listrik"
+      ],
+      "tanyaA": [
+        "Sumber listrik dari {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "memakai listrik",
+      "benar": [
+        "Mematikan lampu saat tidak dipakai.",
+        "Mencabut colokan dengan memegang kepala stekernya.",
+        "Tidak menyentuh sakelar dengan tangan basah.",
+        "Tidak menumpuk banyak colokan di satu stopkontak.",
+        "Melapor kepada orang dewasa jika ada kabel terkelupas."
+      ],
+      "salah": [
+        "Mencabut colokan dengan menarik kabelnya.",
+        "Bermain layang-layang di dekat kabel listrik.",
+        "Menyentuh stopkontak dengan tangan basah.",
+        "Memasukkan benda logam ke lubang stopkontak.",
+        "Membiarkan AC dan lampu menyala saat pergi."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Mematikan lampu saat tidak dipakai.",
+          "sikap yang baik"
+        ],
+        [
+          "Mencabut colokan dengan memegang kepala stekernya.",
+          "sikap yang baik"
+        ],
+        [
+          "Tidak menyentuh sakelar dengan tangan basah.",
+          "sikap yang baik"
+        ],
+        [
+          "Tidak menumpuk banyak colokan di satu stopkontak.",
+          "sikap yang baik"
+        ],
+        [
+          "Melapor kepada orang dewasa jika ada kabel terkelupas.",
+          "sikap yang baik"
+        ],
+        [
+          "Mencabut colokan dengan menarik kabelnya.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Bermain layang-layang di dekat kabel listrik.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Menyentuh stopkontak dengan tangan basah.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Memasukkan benda logam ke lubang stopkontak.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Membiarkan AC dan lampu menyala saat pergi.",
+          "sikap yang tidak baik"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" termasuk…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

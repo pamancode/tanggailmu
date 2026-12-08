@@ -1,0 +1,42 @@
+{
+  "judul": "Kalimat pengandaian tipe 1",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "If + present, will + verb. Untuk kemungkinan nyata di masa depan.",
+  "tujuan": [
+    "Memahami: Kalimat pengandaian tipe 1",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "If + present, will + verb. Untuk kemungkinan nyata di masa depan."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "If it rains, I will stay at home."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "If you study hard, you ___ pass the exam.",
+      "pilihan": [
+        "will",
+        "would",
+        "are",
+        "did"
+      ],
+      "jawaban": 0,
+      "penjelasan": "If + present, will + verb. Untuk kemungkinan nyata di masa depan.",
+      "tanpaSuara": true
+    }
+  ]
+}

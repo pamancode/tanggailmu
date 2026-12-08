@@ -1,0 +1,232 @@
+{
+  "judul": "Penilaian Akhir Tahun",
+  "ikon": "📝",
+  "menit": 5,
+  "ringkasan": "Soal campuran dari semua bab Bahasa Indonesia semester 2. Kerjakan dengan tenang ya!",
+  "tujuan": [
+    "Mengerjakan soal campuran Bahasa Indonesia semester 2",
+    "Mengetahui bab mana yang perlu diulang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Siap ulangan?",
+      "isi": "Ulangan ini berisi soal dari semua bab Bahasa Indonesia semester 2: Teks Biografi, Surat Resmi."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Baca soal pelan-pelan. Kalau ragu, buka lagi bab yang berhubungan, lalu coba ulangi ulangan ini."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "bahasa-indonesia-s2"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "R.A. Kartini",
+          "memperjuangkan pendidikan bagi perempuan"
+        ],
+        [
+          "Ki Hajar Dewantara",
+          "mendirikan Taman Siswa dan disebut Bapak Pendidikan Nasional"
+        ],
+        [
+          "Cut Nyak Dhien",
+          "memimpin perlawanan rakyat Aceh melawan Belanda"
+        ],
+        [
+          "Pangeran Diponegoro",
+          "memimpin Perang Jawa (1825–1830)"
+        ],
+        [
+          "Bung Tomo",
+          "membakar semangat arek-arek Surabaya pada pertempuran 10 November 1945"
+        ],
+        [
+          "Dewi Sartika",
+          "mendirikan sekolah perempuan di Bandung"
+        ]
+      ],
+      "tanyaB": [
+        "Tokoh {a} dikenal karena…"
+      ],
+      "tanyaA": [
+        "Tokoh yang dikenal karena {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Hari Kartini",
+          "21 April"
+        ],
+        [
+          "Hari Pendidikan Nasional",
+          "2 Mei"
+        ],
+        [
+          "Hari Pahlawan",
+          "10 November"
+        ],
+        [
+          "Hari Sumpah Pemuda",
+          "28 Oktober"
+        ],
+        [
+          "Hari Kebangkitan Nasional",
+          "20 Mei"
+        ],
+        [
+          "Hari Ibu",
+          "22 Desember"
+        ]
+      ],
+      "tanyaB": [
+        "{a} diperingati setiap tanggal…"
+      ],
+      "tanyaA": [
+        "Hari besar yang diperingati setiap tanggal {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "orientasi",
+          "pengenalan tokoh"
+        ],
+        [
+          "peristiwa penting",
+          "perjalanan hidup dan karya tokoh"
+        ],
+        [
+          "reorientasi",
+          "penutup atau penilaian penulis tentang tokoh"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam biografi, {a} berisi…"
+      ],
+      "tanyaA": [
+        "Bagian biografi yang berisi {b} disebut…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "biografi",
+      "benar": [
+        "Biografi berisi riwayat hidup seseorang.",
+        "Biografi ditulis berdasarkan fakta.",
+        "Autobiografi ditulis oleh tokoh itu sendiri.",
+        "Biografi dapat memberi teladan bagi pembaca.",
+        "R.A. Kartini lahir di Jepara."
+      ],
+      "salah": [
+        "Biografi berisi cerita khayalan.",
+        "Autobiografi ditulis oleh orang lain.",
+        "Biografi tidak boleh memuat tanggal lahir tokoh.",
+        "R.A. Kartini lahir di Aceh.",
+        "Ki Hajar Dewantara dikenal sebagai Bapak Koperasi."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "kop surat",
+          "nama dan alamat lembaga pengirim"
+        ],
+        [
+          "perihal",
+          "pokok atau maksud surat"
+        ],
+        [
+          "lampiran",
+          "keterangan berkas yang disertakan"
+        ],
+        [
+          "nomor surat",
+          "kode urutan surat yang dikeluarkan lembaga"
+        ],
+        [
+          "salam pembuka",
+          "kata pembuka seperti \"Dengan hormat,\""
+        ],
+        [
+          "nama terang",
+          "nama lengkap penanda tangan surat"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam surat resmi, {a} berisi…"
+      ],
+      "tanyaA": [
+        "Bagian surat resmi yang berisi {b} disebut…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Dengan hormat,",
+          "surat resmi"
+        ],
+        [
+          "Hormat kami,",
+          "surat resmi"
+        ],
+        [
+          "Perihal: Undangan Rapat Orang Tua",
+          "surat resmi"
+        ],
+        [
+          "Nomor: 012/SD-M/IX/2026",
+          "surat resmi"
+        ],
+        [
+          "Halo, Sahabatku Rina!",
+          "surat pribadi"
+        ],
+        [
+          "Salam rindu dari Bandung,",
+          "surat pribadi"
+        ],
+        [
+          "Kangen banget sama kamu!",
+          "surat pribadi"
+        ]
+      ],
+      "tanyaB": [
+        "Ungkapan \"{a}\" biasanya dipakai dalam…"
+      ],
+      "tanyaA": [
+        "Contoh ungkapan dalam {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "surat resmi",
+      "benar": [
+        "Surat resmi memakai bahasa baku.",
+        "Surat resmi biasanya memiliki kop surat.",
+        "Perihal menunjukkan maksud surat.",
+        "Surat resmi ditandatangani oleh pihak yang berwenang.",
+        "Surat undangan rapat dari sekolah termasuk surat resmi."
+      ],
+      "salah": [
+        "Surat resmi boleh memakai bahasa gaul.",
+        "Surat resmi tidak memerlukan tanggal.",
+        "Perihal berisi nama penerima surat.",
+        "Surat untuk sahabat termasuk surat resmi.",
+        "Kop surat ditulis paling bawah setelah tanda tangan."
+      ]
+    }
+  ],
+  "jumlahSoal": 15
+}

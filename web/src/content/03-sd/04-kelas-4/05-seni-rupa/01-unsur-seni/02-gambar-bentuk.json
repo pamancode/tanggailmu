@@ -1,0 +1,126 @@
+{
+  "judul": "Menggambar Bentuk dan Gelap Terang",
+  "ikon": "🍎",
+  "menit": 5,
+  "ringkasan": "Menggambar benda seperti aslinya dengan memperhatikan gelap terang.",
+  "tujuan": [
+    "Menggambar benda dengan gelap terang",
+    "Menyebutkan teknik arsir"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Teknik arsir",
+      "butir": [
+        "Arsir sejajar: garis searah",
+        "Arsir silang: garis saling menyilang",
+        "Pointilis: titik-titik",
+        "Dussel: digosok sampai rata"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "Bagian yang menghadap sumber cahaya paling terang; bagian yang membelakangi cahaya paling gelap."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Teknik arsir dengan titik-titik disebut…",
+      "pilihan": [
+        "pointilis",
+        "dussel",
+        "arsir silang",
+        "arsir sejajar"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Menggambar benda seperti aslinya dengan memperhatikan gelap terang."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "arsir sejajar",
+          "garis-garis searah"
+        ],
+        [
+          "arsir silang",
+          "garis-garis saling menyilang"
+        ],
+        [
+          "pointilis",
+          "titik-titik"
+        ],
+        [
+          "dussel",
+          "goresan pensil yang digosok sampai rata"
+        ]
+      ],
+      "tanyaB": [
+        "Teknik {a} dibuat dengan…"
+      ],
+      "tanyaA": [
+        "Teknik arsir dengan {b} disebut…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "gelap terang",
+      "benar": [
+        "Bagian benda yang terkena cahaya digambar paling terang.",
+        "Bayangan benda berada di sisi yang berlawanan dengan sumber cahaya.",
+        "Arsir yang lebih rapat membuat gambar tampak lebih gelap.",
+        "Gelap terang membuat gambar tampak bervolume."
+      ],
+      "salah": [
+        "Bagian yang terkena cahaya digambar paling gelap.",
+        "Bayangan selalu berada di arah sumber cahaya.",
+        "Arsir yang lebih rapat membuat gambar tampak lebih terang.",
+        "Gelap terang membuat gambar tampak datar."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "bagian yang menghadap sumber cahaya",
+          "paling terang"
+        ],
+        [
+          "bagian yang membelakangi sumber cahaya",
+          "paling gelap"
+        ],
+        [
+          "bayangan benda",
+          "berada di sisi yang berlawanan dengan sumber cahaya"
+        ]
+      ],
+      "tanyaB": [
+        "Saat menggambar bentuk, {a}…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "menggambar bentuk",
+      "benar": [
+        "Menggambar bentuk berarti menggambar benda seperti aslinya.",
+        "Arsir silang dibuat dengan garis yang saling menyilang.",
+        "Pointilis dibuat dengan titik-titik.",
+        "Dussel dibuat dengan menggosok goresan pensil.",
+        "Pensil 2B lebih lunak dan lebih hitam daripada pensil HB.",
+        "Objek gambar bentuk dapat berupa buah, botol, atau gelas."
+      ],
+      "salah": [
+        "Pointilis dibuat dengan garis menyilang.",
+        "Dussel dibuat dengan titik-titik kecil.",
+        "Menggambar bentuk berarti menggambar khayalan bebas tanpa melihat benda.",
+        "Pensil HB lebih hitam daripada pensil 6B.",
+        "Arsir sejajar dibuat dengan garis berlawanan arah tak beraturan.",
+        "Menggambar bentuk tidak memerlukan gelap terang."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

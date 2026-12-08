@@ -1,0 +1,110 @@
+{
+  "judul": "Hari & Waktu",
+  "ikon": "📅",
+  "menit": 8,
+  "ringkasan": "11 kata & frasa: ⁨월요일⁩, ⁨화요일⁩, ⁨수요일⁩, …",
+  "tujuan": [
+    "Mengenal 11 kata & frasa bertema \"hari & waktu\" dalam bahasa Korea",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Korea"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "📅 Hari & Waktu",
+      "isi": "Di pelajaran ini ada 11 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "월요일",
+      "baca": "woryoil",
+      "arti": "Senin",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "화요일",
+      "baca": "hwayoil",
+      "arti": "Selasa",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "수요일",
+      "baca": "suyoil",
+      "arti": "Rabu",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "목요일",
+      "baca": "mogyoil",
+      "arti": "Kamis",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "금요일",
+      "baca": "geumyoil",
+      "arti": "Jumat",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "토요일",
+      "baca": "toyoil",
+      "arti": "Sabtu",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "일요일",
+      "baca": "iryoil",
+      "arti": "hari Minggu",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "아침",
+      "baca": "achim",
+      "arti": "pagi",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "밤",
+      "baca": "bam",
+      "arti": "malam",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "주",
+      "baca": "ju",
+      "arti": "minggu (7 hari)",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "시간",
+      "baca": "sigan",
+      "arti": "jam (60 menit)",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Hangeul bisa dikuasai dalam beberapa hari: 14 konsonan dan 10 vokal dasar."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "hari",
+      "nama": "Korea",
+      "lang": "ko-KR"
+    }
+  ],
+  "jumlahSoal": 8
+}

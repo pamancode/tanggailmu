@@ -1,0 +1,453 @@
+{
+  "judul": "Penilaian Akhir Tahun",
+  "ikon": "📝",
+  "menit": 5,
+  "ringkasan": "Soal campuran dari semua bab IPAS semester 2. Kerjakan dengan tenang ya!",
+  "tujuan": [
+    "Mengerjakan soal campuran IPAS semester 2",
+    "Mengetahui bab mana yang perlu diulang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Siap ulangan?",
+      "isi": "Ulangan ini berisi soal dari semua bab IPAS semester 2: Bumi dan Siklus Air, Sejarah Indonesia, Kegiatan Ekonomi."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Baca soal pelan-pelan. Kalau ragu, buka lagi bab yang berhubungan, lalu coba ulangi ulangan ini."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "ipas-s2"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "evaporasi",
+          "penguapan air laut, sungai, dan danau"
+        ],
+        [
+          "transpirasi",
+          "penguapan air dari tumbuhan"
+        ],
+        [
+          "kondensasi",
+          "pengembunan uap air menjadi awan"
+        ],
+        [
+          "presipitasi",
+          "turunnya hujan"
+        ],
+        [
+          "infiltrasi",
+          "meresapnya air ke dalam tanah"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam siklus air, {a} adalah…"
+      ],
+      "tanyaA": [
+        "Dalam siklus air, {b} disebut…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "menghemat dan menjaga air",
+      "benar": [
+        "Menutup kran setelah dipakai.",
+        "Menyiram tanaman dengan air bekas mencuci sayur.",
+        "Membuat lubang biopori.",
+        "Menanam pohon di sekitar rumah.",
+        "Tidak membuang sampah ke sungai."
+      ],
+      "salah": [
+        "Membiarkan kran menetes terus.",
+        "Mandi berjam-jam sambil bermain air.",
+        "Membuang sampah ke sungai.",
+        "Menebang pohon sembarangan.",
+        "Menutup semua tanah halaman dengan semen."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Menutup kran setelah dipakai.",
+          "sikap yang baik"
+        ],
+        [
+          "Menyiram tanaman dengan air bekas mencuci sayur.",
+          "sikap yang baik"
+        ],
+        [
+          "Membuat lubang biopori.",
+          "sikap yang baik"
+        ],
+        [
+          "Menanam pohon di sekitar rumah.",
+          "sikap yang baik"
+        ],
+        [
+          "Tidak membuang sampah ke sungai.",
+          "sikap yang baik"
+        ],
+        [
+          "Membiarkan kran menetes terus.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Mandi berjam-jam sambil bermain air.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Membuang sampah ke sungai.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Menebang pohon sembarangan.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Menutup semua tanah halaman dengan semen.",
+          "sikap yang tidak baik"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" termasuk…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "siklus air",
+      "benar": [
+        "Panas matahari menyebabkan air menguap.",
+        "Awan terbentuk dari uap air yang mengembun.",
+        "Hujan adalah bagian dari siklus air.",
+        "Air hujan sebagian meresap ke dalam tanah.",
+        "Tumbuhan juga menguapkan air melalui daunnya.",
+        "Siklus air terjadi terus-menerus."
+      ],
+      "salah": [
+        "Awan terbentuk dari asap kendaraan saja.",
+        "Air hujan tidak pernah meresap ke tanah.",
+        "Siklus air hanya terjadi sekali setahun.",
+        "Penguapan terjadi karena air membeku.",
+        "Tumbuhan tidak berhubungan dengan siklus air.",
+        "Kondensasi adalah turunnya hujan ke tanah."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Kutai",
+          "Kalimantan Timur"
+        ],
+        [
+          "Tarumanegara",
+          "Jawa Barat"
+        ],
+        [
+          "Sriwijaya",
+          "Sumatra Selatan"
+        ],
+        [
+          "Majapahit",
+          "Jawa Timur"
+        ],
+        [
+          "Samudra Pasai",
+          "Aceh"
+        ],
+        [
+          "Demak",
+          "Jawa Tengah"
+        ],
+        [
+          "Gowa-Tallo",
+          "Sulawesi Selatan"
+        ],
+        [
+          "Ternate",
+          "Maluku Utara"
+        ]
+      ],
+      "tanyaB": [
+        "Kerajaan {a} terletak di wilayah…"
+      ],
+      "tanyaA": [
+        "Kerajaan yang terletak di wilayah {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Kutai",
+          "kerajaan Hindu"
+        ],
+        [
+          "Tarumanegara",
+          "kerajaan Hindu"
+        ],
+        [
+          "Majapahit",
+          "kerajaan Hindu"
+        ],
+        [
+          "Sriwijaya",
+          "kerajaan Buddha"
+        ],
+        [
+          "Samudra Pasai",
+          "kerajaan Islam"
+        ],
+        [
+          "Demak",
+          "kerajaan Islam"
+        ],
+        [
+          "Gowa-Tallo",
+          "kerajaan Islam"
+        ],
+        [
+          "Ternate",
+          "kerajaan Islam"
+        ]
+      ],
+      "tanyaB": [
+        "Kerajaan {a} adalah…"
+      ],
+      "tanyaA": [
+        "Contoh {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "prasasti Yupa",
+          "Kutai"
+        ],
+        [
+          "prasasti Ciaruteun",
+          "Tarumanegara"
+        ],
+        [
+          "Sumpah Palapa",
+          "Majapahit"
+        ],
+        [
+          "Masjid Agung Demak",
+          "Demak"
+        ],
+        [
+          "prasasti Kedukan Bukit",
+          "Sriwijaya"
+        ]
+      ],
+      "tanyaB": [
+        "{a} adalah peninggalan Kerajaan…"
+      ],
+      "tanyaA": [
+        "Peninggalan Kerajaan {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Berdirinya Budi Utomo",
+          "20 Mei 1908"
+        ],
+        [
+          "Sumpah Pemuda",
+          "28 Oktober 1928"
+        ],
+        [
+          "Peristiwa Rengasdengklok",
+          "16 Agustus 1945"
+        ],
+        [
+          "Proklamasi Kemerdekaan",
+          "17 Agustus 1945"
+        ],
+        [
+          "Pengesahan Pancasila dan UUD 1945 oleh PPKI",
+          "18 Agustus 1945"
+        ]
+      ],
+      "tanyaB": [
+        "{a} terjadi pada…"
+      ],
+      "tanyaA": [
+        "Peristiwa pada {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "mengetik naskah proklamasi",
+          "Sayuti Melik"
+        ],
+        [
+          "menjahit bendera pusaka",
+          "Fatmawati"
+        ],
+        [
+          "membacakan teks proklamasi",
+          "Soekarno"
+        ],
+        [
+          "mendampingi Soekarno sebagai proklamator",
+          "Mohammad Hatta"
+        ]
+      ],
+      "tanyaB": [
+        "Tokoh yang {a} adalah…"
+      ],
+      "tanyaA": [
+        "Peran {b} dalam proklamasi adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "proklamasi",
+      "benar": [
+        "Proklamasi dibacakan di Jalan Pegangsaan Timur 56, Jakarta.",
+        "Proklamasi dibacakan pada hari Jumat, 17 Agustus 1945.",
+        "Bendera pusaka dijahit oleh Fatmawati.",
+        "Soekarno dan Hatta disebut proklamator.",
+        "Hari Kebangkitan Nasional diperingati setiap 20 Mei."
+      ],
+      "salah": [
+        "Proklamasi dibacakan di Rengasdengklok.",
+        "Proklamasi dibacakan pada 28 Oktober 1928.",
+        "Naskah proklamasi diketik oleh Fatmawati.",
+        "Sumpah Pemuda terjadi pada tahun 1945.",
+        "Budi Utomo berdiri pada 17 Agustus 1945."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Budi Utomo",
+          "Hari Kebangkitan Nasional (20 Mei)"
+        ],
+        [
+          "Sumpah Pemuda",
+          "Hari Sumpah Pemuda (28 Oktober)"
+        ],
+        [
+          "Proklamasi Kemerdekaan",
+          "Hari Kemerdekaan (17 Agustus)"
+        ],
+        [
+          "Pertempuran 10 November 1945 di Surabaya",
+          "Hari Pahlawan (10 November)"
+        ]
+      ],
+      "tanyaB": [
+        "Peristiwa {a} diperingati sebagai…"
+      ],
+      "tanyaA": [
+        "{b} memperingati peristiwa…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "Sumpah Pemuda",
+      "benar": [
+        "Sumpah Pemuda diikrarkan pada 28 Oktober 1928.",
+        "Sumpah Pemuda berisi ikrar satu tanah air, satu bangsa, dan menjunjung bahasa persatuan.",
+        "Lagu Indonesia Raya pertama kali diperdengarkan pada Kongres Pemuda II.",
+        "Budi Utomo didirikan oleh para pelajar STOVIA.",
+        "Hari Pahlawan diperingati setiap 10 November."
+      ],
+      "salah": [
+        "Sumpah Pemuda diikrarkan pada 17 Agustus 1945.",
+        "Sumpah Pemuda berisi ikrar lima bahasa persatuan.",
+        "Budi Utomo didirikan pada tahun 1945.",
+        "Hari Pahlawan diperingati setiap 20 Mei.",
+        "Lagu Indonesia Raya diciptakan oleh Ismail Marzuki."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "petani menanam padi",
+          "produksi"
+        ],
+        [
+          "penjahit membuat baju",
+          "produksi"
+        ],
+        [
+          "pabrik membuat sepatu",
+          "produksi"
+        ],
+        [
+          "ibu membuat kue untuk dijual",
+          "produksi"
+        ],
+        [
+          "sopir truk mengantar beras ke toko",
+          "distribusi"
+        ],
+        [
+          "pedagang menjual sayur di pasar",
+          "distribusi"
+        ],
+        [
+          "kurir mengantar paket",
+          "distribusi"
+        ],
+        [
+          "keluarga makan nasi",
+          "konsumsi"
+        ],
+        [
+          "siswa memakai seragam baru",
+          "konsumsi"
+        ],
+        [
+          "ayah membeli bensin untuk motornya",
+          "konsumsi"
+        ]
+      ],
+      "tanyaB": [
+        "Kegiatan \"{a}\" termasuk…"
+      ],
+      "tanyaA": [
+        "Contoh kegiatan {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "koperasi",
+      "benar": [
+        "Koperasi berasaskan kekeluargaan.",
+        "Bapak Koperasi Indonesia adalah Mohammad Hatta.",
+        "Hari Koperasi diperingati setiap 12 Juli.",
+        "Anggota koperasi membayar simpanan pokok saat mendaftar.",
+        "Keuntungan koperasi disebut sisa hasil usaha (SHU)."
+      ],
+      "salah": [
+        "Koperasi dimiliki oleh satu orang saja.",
+        "Bapak Koperasi Indonesia adalah Soekarno.",
+        "Hari Koperasi diperingati setiap 17 Agustus.",
+        "Koperasi bertujuan menguntungkan satu orang.",
+        "Anggota koperasi tidak boleh ikut rapat anggota."
+      ]
+    }
+  ],
+  "jumlahSoal": 15
+}

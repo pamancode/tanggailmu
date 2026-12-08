@@ -1,0 +1,42 @@
+{
+  "judul": "Kalimat dengan 是 (shì)",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "是 berarti \"adalah\". Pola: A 是 B.",
+  "tujuan": [
+    "Memahami: Kalimat dengan 是 (shì)",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "是 berarti \"adalah\". Pola: A 是 B."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "我是学生。(Wǒ shì xuésheng.) = Saya adalah murid."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Dia adalah guru\" = 她___老师。",
+      "pilihan": [
+        "是",
+        "的",
+        "吗",
+        "不"
+      ],
+      "jawaban": 0,
+      "penjelasan": "是 berarti \"adalah\". Pola: A 是 B.",
+      "tanpaSuara": true
+    }
+  ]
+}

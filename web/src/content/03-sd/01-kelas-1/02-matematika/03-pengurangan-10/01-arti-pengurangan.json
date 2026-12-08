@@ -1,0 +1,94 @@
+{
+  "judul": "Apa Itu Pengurangan?",
+  "ikon": "➖",
+  "menit": 7,
+  "ringkasan": "Pengurangan artinya mengambil sebagian benda dari kelompoknya.",
+  "tujuan": [
+    "Memahami arti pengurangan",
+    "Mengurangkan dengan bantuan gambar benda"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Mengambil",
+      "isi": "Pengurangan artinya mengambil atau memisahkan. Tandanya \"−\" dibaca \"kurang\"."
+    },
+    {
+      "jenis": "hitung-benda",
+      "benda": "🍪",
+      "kiri": 5,
+      "operasi": "-",
+      "kanan": 2
+    },
+    {
+      "jenis": "hitung-benda",
+      "benda": "🎈",
+      "kiri": 6,
+      "operasi": "-",
+      "kanan": 3
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "7 − 2 = 5\nDibaca: tujuh kurang dua sama dengan lima."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "6 − 2 = …",
+      "pilihan": [
+        "4",
+        "8",
+        "3",
+        "5"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Pengurangan artinya mengambil sebagian benda dari kelompoknya."
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Tanda \"−\" dibaca…",
+      "pilihan": [
+        "kurang",
+        "tambah",
+        "sama dengan",
+        "kali"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Pengurangan artinya mengambil sebagian benda dari kelompoknya."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "kurang",
+      "maks": 10,
+      "benda": true
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "pengurangan",
+      "benar": [
+        "5 − 2 = 3",
+        "8 − 4 = 4",
+        "7 − 1 = 6",
+        "10 − 5 = 5",
+        "6 − 6 = 0",
+        "9 − 3 = 6",
+        "4 − 0 = 4",
+        "3 − 1 = 2"
+      ],
+      "salah": [
+        "5 − 2 = 4",
+        "8 − 4 = 5",
+        "7 − 1 = 8",
+        "10 − 5 = 6",
+        "6 − 6 = 1",
+        "9 − 3 = 5",
+        "4 − 0 = 0",
+        "3 − 1 = 4"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

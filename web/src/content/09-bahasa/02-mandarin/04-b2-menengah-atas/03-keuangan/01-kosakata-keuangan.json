@@ -1,0 +1,103 @@
+{
+  "judul": "Keuangan",
+  "ikon": "💰",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨钱⁩, ⁨存款⁩, ⁨贷款⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"keuangan\" dalam bahasa Mandarin",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Mandarin"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "💰 Keuangan",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "钱",
+      "baca": "qián",
+      "arti": "uang",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "存款",
+      "baca": "cúnkuǎn",
+      "arti": "tabungan",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "贷款",
+      "baca": "dàikuǎn",
+      "arti": "pinjaman",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "利息",
+      "baca": "lìxī",
+      "arti": "bunga (bank)",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "税",
+      "baca": "shuì",
+      "arti": "pajak",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "预算",
+      "baca": "yùsuàn",
+      "arti": "anggaran",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "投资",
+      "baca": "tóuzī",
+      "arti": "investasi",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "债务",
+      "baca": "zhàiwù",
+      "arti": "utang",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "保险",
+      "baca": "bǎoxiǎn",
+      "arti": "asuransi",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "利润",
+      "baca": "lìrùn",
+      "arti": "keuntungan",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Mandarin punya 4 nada. Nada mengubah arti: mā (ibu), mǎ (kuda)."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "b2",
+      "tema": "keuangan",
+      "nama": "Mandarin",
+      "lang": "zh-CN"
+    }
+  ],
+  "jumlahSoal": 8
+}

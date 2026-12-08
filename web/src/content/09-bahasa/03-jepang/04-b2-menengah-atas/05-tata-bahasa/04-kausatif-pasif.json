@@ -1,0 +1,55 @@
+{
+  "judul": "Kausatif-pasif ～させられる",
+  "ikon": "🧩",
+  "menit": 8,
+  "ringkasan": "Dipaksa melakukan sesuatu (tidak mau). Gabungan kausatif + pasif.",
+  "tujuan": [
+    "Memahami: Kausatif-pasif ～させられる",
+    "Menjawab 2 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Dipaksa melakukan sesuatu (tidak mau). Gabungan kausatif + pasif."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "こどもの とき、ピアノを ならわせられました。= Waktu kecil, saya dipaksa belajar piano.\nざんぎょうさせられた。= Dipaksa lembur."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Dipaksa minum\" (のむ) adalah…",
+      "pilihan": [
+        "のませられる (nomaserareru)",
+        "のまれる (nomareru)",
+        "のませる (nomaseru)",
+        "のめる (nomeru)"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Dipaksa melakukan sesuatu (tidak mau). Gabungan kausatif + pasif.",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Makna ～させられる adalah…",
+      "pilihan": [
+        "dipaksa melakukan",
+        "menyuruh melakukan",
+        "bisa melakukan",
+        "sedang melakukan"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Dipaksa melakukan sesuatu (tidak mau). Gabungan kausatif + pasif.",
+      "tanpaSuara": true
+    }
+  ]
+}

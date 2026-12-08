@@ -1,0 +1,37 @@
+{
+  "judul": "Ujian Tingkat C1",
+  "ikon": "🏁",
+  "menit": 10,
+  "ringkasan": "Campuran semua kosakata & tata bahasa di tingkat ini.",
+  "tujuan": [
+    "Mengukur penguasaan tingkat C1 · Mahir",
+    "Dapat 4–5 bintang? Kamu siap naik ke tingkat berikutnya!"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🏁 Siap ujian?",
+      "isi": "Ujian ini berisi 10 soal acak dari semua tema dan tata bahasa tingkat C1. Santai saja, kamu bisa mengulang kapan pun."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "c1",
+      "nama": "Prancis",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "kamus",
+      "level": "c1",
+      "nama": "Prancis",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "fakta",
+      "kelompok": "c1"
+    }
+  ],
+  "jumlahSoal": 10
+}

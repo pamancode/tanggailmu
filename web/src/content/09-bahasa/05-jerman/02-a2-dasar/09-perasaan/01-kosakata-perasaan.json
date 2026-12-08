@@ -1,0 +1,107 @@
+{
+  "judul": "Perasaan",
+  "ikon": "😊",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨glücklich⁩, ⁨traurig⁩, ⁨wütend⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"perasaan\" dalam bahasa Jerman",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jerman"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "😊 Perasaan",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": é dibaca seperti \"enak\", e seperti \"emas\". kh = h kasar dari tenggorokan (seperti \"akhir\"). sy = \"sy\" seperti \"syarat\". ü = bibir dibulatkan seperti mau bilang \"u\" tetapi lidah bilang \"i\"; ö = bibir bulat sambil bilang \"e\". Huruf ganda (aa, ii, éé) dibaca panjang. r di akhir kata hampir tidak terdengar."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "glücklich",
+      "baca": "glüklikh",
+      "arti": "senang",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "traurig",
+      "baca": "traurikh",
+      "arti": "sedih",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "wütend",
+      "baca": "vütent",
+      "arti": "marah",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ängstlich",
+      "baca": "éngstlikh",
+      "arti": "takut",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "müde",
+      "baca": "müde",
+      "arti": "lelah",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "überrascht",
+      "baca": "überasyt",
+      "arti": "terkejut",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "nervös",
+      "baca": "nerfös",
+      "arti": "gugup",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "stolz",
+      "baca": "sytolts",
+      "arti": "bangga",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "die Liebe",
+      "baca": "dii liibe",
+      "arti": "cinta",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "besorgt",
+      "baca": "bezorgt",
+      "arti": "khawatir",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Setiap kata benda punya artikel: der (maskulin), die (feminin), das (netral). Hafalkan bersama katanya."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a2",
+      "tema": "perasaan",
+      "nama": "Jerman",
+      "lang": "de-DE"
+    }
+  ],
+  "jumlahSoal": 8
+}

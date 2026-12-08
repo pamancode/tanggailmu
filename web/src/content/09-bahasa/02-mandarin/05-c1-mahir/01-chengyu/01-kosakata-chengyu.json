@@ -1,0 +1,89 @@
+{
+  "judul": "Chengyu (Idiom 4 Karakter)",
+  "ikon": "🀄",
+  "menit": 8,
+  "ringkasan": "8 kata & frasa: ⁨一举两得⁩, ⁨坚持不懈⁩, ⁨一目了然⁩, …",
+  "tujuan": [
+    "Mengenal 8 kata & frasa bertema \"chengyu (idiom 4 karakter)\" dalam bahasa Mandarin",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Mandarin"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🀄 Chengyu (Idiom 4 Karakter)",
+      "isi": "Di pelajaran ini ada 8 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "一举两得",
+      "baca": "yì jǔ liǎng dé",
+      "arti": "sekali dayung dua pulau terlampaui",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "坚持不懈",
+      "baca": "jiānchí bú xiè",
+      "arti": "pantang menyerah",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "一目了然",
+      "baca": "yí mù liǎo rán",
+      "arti": "sekali lihat langsung paham",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "半途而废",
+      "baca": "bàn tú ér fèi",
+      "arti": "berhenti di tengah jalan",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "胸有成竹",
+      "baca": "xiōng yǒu chéng zhú",
+      "arti": "sudah punya rencana matang",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "精益求精",
+      "baca": "jīng yì qiú jīng",
+      "arti": "terus menyempurnakan diri",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "三心二意",
+      "baca": "sān xīn èr yì",
+      "arti": "bimbang, tidak fokus",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "如鱼得水",
+      "baca": "rú yú dé shuǐ",
+      "arti": "seperti ikan mendapat air (merasa sangat cocok)",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Mandarin punya 4 nada. Nada mengubah arti: mā (ibu), mǎ (kuda)."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "c1",
+      "tema": "chengyu",
+      "nama": "Mandarin",
+      "lang": "zh-CN"
+    }
+  ],
+  "jumlahSoal": 8
+}

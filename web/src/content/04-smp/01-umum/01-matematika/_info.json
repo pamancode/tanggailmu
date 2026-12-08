@@ -1,0 +1,11 @@
+{
+  "jenis": "mapel",
+  "nama": "Matematika",
+  "ikon": "📐",
+  "warna": "#3b82f6",
+  "keterangan": "Bilangan bulat, aljabar, persen, kuadrat",
+  "lencana": {
+    "nama": "Ahli Aljabar",
+    "ikon": "📐"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "jenis": "mapel",
+  "nama": "Matematika",
+  "ikon": "🔢",
+  "warna": "#3b82f6",
+  "keterangan": "Bilangan sampai 1.000, + dan −, perkalian awal, ukuran, pecahan, waktu, uang, data",
+  "lencana": {
+    "nama": "Lulus Matematika Kelas 2",
+    "ikon": "🔢"
+  }
+}

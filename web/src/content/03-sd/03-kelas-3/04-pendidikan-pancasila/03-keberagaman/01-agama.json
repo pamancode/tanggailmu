@@ -1,0 +1,144 @@
+{
+  "judul": "Keberagaman Agama",
+  "ikon": "🙏",
+  "menit": 6,
+  "ringkasan": "Enam agama yang dianut di Indonesia, tempat ibadah, dan hari besarnya; kita saling menghormati.",
+  "tujuan": [
+    "Menyebutkan agama, tempat ibadah, dan hari besarnya",
+    "Menghormati teman yang berbeda agama"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Agama dan tempat ibadah",
+      "butir": [
+        "Islam — masjid",
+        "Kristen Protestan — gereja",
+        "Katolik — gereja",
+        "Hindu — pura",
+        "Buddha — vihara",
+        "Khonghucu — klenteng (litang)"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Contoh hari besar",
+      "butir": [
+        "Islam: Idulfitri, Iduladha",
+        "Kristen dan Katolik: Natal, Paskah",
+        "Hindu: Nyepi, Galungan",
+        "Buddha: Waisak",
+        "Khonghucu: Imlek"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "Hormati teman yang sedang beribadah dan rayakan perbedaan dengan rukun."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Tempat ibadah umat Hindu adalah…",
+      "pilihan": [
+        "pura",
+        "vihara",
+        "masjid",
+        "gereja"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Enam agama yang dianut di Indonesia, tempat ibadah, dan hari besarnya; kita saling menghormati."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Islam",
+          "masjid"
+        ],
+        [
+          "Kristen Protestan",
+          "gereja"
+        ],
+        [
+          "Katolik",
+          "gereja"
+        ],
+        [
+          "Hindu",
+          "pura"
+        ],
+        [
+          "Buddha",
+          "vihara"
+        ],
+        [
+          "Khonghucu",
+          "klenteng"
+        ]
+      ],
+      "tanyaB": [
+        "Tempat ibadah umat {a} adalah…"
+      ],
+      "tanyaA": [
+        "{b} adalah tempat ibadah umat…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Idulfitri",
+          "Islam"
+        ],
+        [
+          "Iduladha",
+          "Islam"
+        ],
+        [
+          "Nyepi",
+          "Hindu"
+        ],
+        [
+          "Galungan",
+          "Hindu"
+        ],
+        [
+          "Waisak",
+          "Buddha"
+        ],
+        [
+          "Imlek",
+          "Khonghucu"
+        ]
+      ],
+      "tanyaB": [
+        "Hari raya {a} dirayakan oleh umat…"
+      ],
+      "tanyaA": [
+        "Hari raya umat {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "kerukunan umat beragama",
+      "benar": [
+        "Menghormati teman yang sedang beribadah.",
+        "Mengucapkan selamat hari raya kepada teman yang merayakan.",
+        "Tidak membuat keributan di dekat tempat ibadah.",
+        "Bermain bersama teman berbeda agama.",
+        "Membantu tetangga yang merayakan hari raya."
+      ],
+      "salah": [
+        "Mengejek cara beribadah orang lain.",
+        "Memaksa teman ikut agama kita.",
+        "Membuat keributan di dekat tempat ibadah.",
+        "Menjauhi teman karena berbeda agama.",
+        "Merusak tempat ibadah."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

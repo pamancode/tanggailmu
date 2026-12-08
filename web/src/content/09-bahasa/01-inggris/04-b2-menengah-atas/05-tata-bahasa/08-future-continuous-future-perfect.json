@@ -1,0 +1,55 @@
+{
+  "judul": "Future Continuous & Future Perfect",
+  "ikon": "🧩",
+  "menit": 8,
+  "ringkasan": "will be + -ing = sedang berlangsung pada waktu tertentu di masa depan. will h…",
+  "tujuan": [
+    "Memahami: Future Continuous & Future Perfect",
+    "Menjawab 2 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "will be + -ing = sedang berlangsung pada waktu tertentu di masa depan. will have + verb 3 = sudah selesai sebelum waktu tertentu."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "This time tomorrow I will be flying to Tokyo.\nBy 2030, I will have finished my degree."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "By next June, they ___ the bridge.",
+      "pilihan": [
+        "will have built",
+        "will be building",
+        "will build",
+        "have built"
+      ],
+      "jawaban": 0,
+      "penjelasan": "will be + -ing = sedang berlangsung pada waktu tertentu di masa depan. will have + verb 3 = sudah selesai sebelum waktu tertentu.",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "At 9 pm tonight, I ___ my favourite show.",
+      "pilihan": [
+        "will be watching",
+        "will have watched",
+        "watch",
+        "am watched"
+      ],
+      "jawaban": 0,
+      "penjelasan": "will be + -ing = sedang berlangsung pada waktu tertentu di masa depan. will have + verb 3 = sudah selesai sebelum waktu tertentu.",
+      "tanpaSuara": true
+    }
+  ]
+}

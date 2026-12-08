@@ -1,0 +1,89 @@
+{
+  "judul": "Keigo (Bahasa Hormat)",
+  "ikon": "🙇",
+  "menit": 8,
+  "ringkasan": "8 kata & frasa: ⁨いらっしゃる⁩, ⁨おっしゃる⁩, ⁨ごらんになる⁩, …",
+  "tujuan": [
+    "Mengenal 8 kata & frasa bertema \"keigo (bahasa hormat)\" dalam bahasa Jepang",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jepang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🙇 Keigo (Bahasa Hormat)",
+      "isi": "Di pelajaran ini ada 8 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "いらっしゃる",
+      "baca": "irassharu",
+      "arti": "datang/pergi/ada (hormat)",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "おっしゃる",
+      "baca": "ossharu",
+      "arti": "berkata (hormat)",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ごらんになる",
+      "baca": "goran ni naru",
+      "arti": "melihat (hormat)",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "めしあがる",
+      "baca": "meshiagaru",
+      "arti": "makan (hormat)",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "まいる",
+      "baca": "mairu",
+      "arti": "pergi/datang (merendah)",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "もうす",
+      "baca": "mōsu",
+      "arti": "berkata (merendah)",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "はいけんする",
+      "baca": "haiken suru",
+      "arti": "melihat (merendah)",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "かしこまりました",
+      "baca": "kashikomarimashita",
+      "arti": "mengerti (merendah)",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Kuasai hiragana dulu (46 huruf), lalu katakana, baru kanji."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "c1",
+      "tema": "keigo",
+      "nama": "Jepang",
+      "lang": "ja-JP"
+    }
+  ],
+  "jumlahSoal": 8
+}

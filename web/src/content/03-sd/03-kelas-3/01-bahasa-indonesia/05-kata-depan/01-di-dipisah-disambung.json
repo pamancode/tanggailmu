@@ -1,0 +1,177 @@
+{
+  "judul": "\"di\" Dipisah atau Disambung?",
+  "ikon": "✂️",
+  "menit": 6,
+  "ringkasan": "Kata depan \"di\" (tempat) ditulis terpisah; awalan \"di-\" (kata kerja) ditulis serangkai.",
+  "tujuan": [
+    "Membedakan kata depan di dan awalan di-",
+    "Menulis keduanya dengan benar"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Kata depan → dipisah",
+      "butir": [
+        "di rumah",
+        "di sekolah",
+        "di atas meja",
+        "di pasar"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Awalan → disambung",
+      "butir": [
+        "dimakan",
+        "dibaca",
+        "ditulis",
+        "disapu"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cek: jika diikuti tempat → pisah. Jika bisa diganti \"me-\" (dimakan → memakan) → sambung."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Penulisan yang benar adalah…",
+      "pilihan": [
+        "Buku itu dibaca di kelas.",
+        "Buku itu di baca dikelas.",
+        "Buku itu dibaca dikelas.",
+        "Buku itu di baca di kelas."
+      ],
+      "jawaban": 0,
+      "penjelasan": "Kata depan \"di\" (tempat) ditulis terpisah; awalan \"di-\" (kata kerja) ditulis serangkai."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "di rumah",
+          "kata depan (ditulis terpisah)"
+        ],
+        [
+          "di pasar",
+          "kata depan (ditulis terpisah)"
+        ],
+        [
+          "di atas",
+          "kata depan (ditulis terpisah)"
+        ],
+        [
+          "di sekolah",
+          "kata depan (ditulis terpisah)"
+        ],
+        [
+          "di kebun",
+          "kata depan (ditulis terpisah)"
+        ],
+        [
+          "di bawah",
+          "kata depan (ditulis terpisah)"
+        ],
+        [
+          "dimakan",
+          "awalan (ditulis serangkai)"
+        ],
+        [
+          "dibaca",
+          "awalan (ditulis serangkai)"
+        ],
+        [
+          "ditulis",
+          "awalan (ditulis serangkai)"
+        ],
+        [
+          "disapu",
+          "awalan (ditulis serangkai)"
+        ],
+        [
+          "dimasak",
+          "awalan (ditulis serangkai)"
+        ],
+        [
+          "dicuci",
+          "awalan (ditulis serangkai)"
+        ]
+      ],
+      "tanyaB": [
+        "\"di\" pada \"{a}\" adalah…"
+      ],
+      "tanyaA": [
+        "Contoh {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "penulisan kalimat tentang kue",
+      "benar": [
+        "Kue dimakan di meja."
+      ],
+      "salah": [
+        "Kue di makan dimeja.",
+        "Kue dimakan dimeja.",
+        "Kue di makan di meja.",
+        "Kue dimakan di-meja."
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "penulisan kalimat tentang surat",
+      "benar": [
+        "Surat ditulis di kantor."
+      ],
+      "salah": [
+        "Surat di tulis dikantor.",
+        "Surat ditulis dikantor.",
+        "Surat di tulis di kantor.",
+        "Surat ditulis di-kantor."
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "penulisan kalimat tentang lantai",
+      "benar": [
+        "Lantai disapu di dapur."
+      ],
+      "salah": [
+        "Lantai di sapu didapur.",
+        "Lantai disapu didapur.",
+        "Lantai di sapu di dapur.",
+        "Lantai disapu di-dapur."
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "penulisan kalimat tentang baju",
+      "benar": [
+        "Baju dicuci di sungai."
+      ],
+      "salah": [
+        "Baju di cuci disungai.",
+        "Baju dicuci disungai.",
+        "Baju di cuci di sungai.",
+        "Baju dicuci di-sungai."
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "penulisan kalimat tentang sayur",
+      "benar": [
+        "Sayur dimasak di dapur."
+      ],
+      "salah": [
+        "Sayur di masak didapur.",
+        "Sayur dimasak didapur.",
+        "Sayur di masak di dapur.",
+        "Sayur dimasak di-dapur."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

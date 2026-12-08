@@ -1,0 +1,11 @@
+{
+  "jenis": "mapel",
+  "nama": "Seni Rupa",
+  "ikon": "🎨",
+  "warna": "#a855f7",
+  "keterangan": "Aliran seni lukis, pelukis Indonesia, karya dari bahan bekas, dan pameran",
+  "lencana": {
+    "nama": "Lulus Seni Rupa Kelas 6",
+    "ikon": "🎨"
+  }
+}

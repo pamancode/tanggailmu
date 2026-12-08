@@ -1,0 +1,103 @@
+{
+  "judul": "Keluarga",
+  "ikon": "👨‍👩‍👧",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨أب⁩, ⁨أم⁩, ⁨أخ⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"keluarga\" dalam bahasa Arab",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Arab"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "👨‍👩‍👧 Keluarga",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "أب",
+      "baca": "ab",
+      "arti": "ayah",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "أم",
+      "baca": "umm",
+      "arti": "ibu",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "أخ",
+      "baca": "akh",
+      "arti": "saudara laki-laki",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "أخت",
+      "baca": "ukht",
+      "arti": "saudara perempuan",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "جد",
+      "baca": "jadd",
+      "arti": "kakek",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "جدة",
+      "baca": "jaddah",
+      "arti": "nenek",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ابن",
+      "baca": "ibn",
+      "arti": "anak laki-laki",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "بنت",
+      "baca": "bint",
+      "arti": "anak perempuan",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "صديق",
+      "baca": "ṣadīq",
+      "arti": "teman",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "معلم",
+      "baca": "muʿallim",
+      "arti": "guru",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Bahasa Arab ditulis dari kanan ke kiri."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "keluarga",
+      "nama": "Arab",
+      "lang": "ar-SA"
+    }
+  ],
+  "jumlahSoal": 8
+}

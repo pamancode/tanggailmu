@@ -1,0 +1,42 @@
+{
+  "judul": "Subjuntivo imperfecto",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "Untuk pengandaian tidak nyata & setelah ojalá: hablara, comiera.",
+  "tujuan": [
+    "Memahami: Subjuntivo imperfecto",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Untuk pengandaian tidak nyata & setelah ojalá: hablara, comiera."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "Ojalá tuviera más tiempo."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Si yo ___ (saber) la respuesta, te la diría.",
+      "pilihan": [
+        "supiera",
+        "sé",
+        "sabré",
+        "sabía"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Untuk pengandaian tidak nyata & setelah ojalá: hablara, comiera.",
+      "tanpaSuara": true
+    }
+  ]
+}

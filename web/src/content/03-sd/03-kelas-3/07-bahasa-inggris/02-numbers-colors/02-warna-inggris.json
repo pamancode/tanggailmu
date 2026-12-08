@@ -1,0 +1,151 @@
+{
+  "judul": "Colors",
+  "ikon": "🎨",
+  "menit": 13,
+  "ringkasan": "Nama-nama warna dalam bahasa Inggris.",
+  "tujuan": [
+    "Menyebutkan warna dalam bahasa Inggris"
+  ],
+  "langkah": [
+    {
+      "jenis": "frasa",
+      "asing": "red",
+      "baca": "réd",
+      "arti": "merah",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "blue",
+      "baca": "bluu",
+      "arti": "biru",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "green",
+      "baca": "griin",
+      "arti": "hijau",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "yellow",
+      "baca": "YÉ-lou",
+      "arti": "kuning",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "black",
+      "baca": "blék",
+      "arti": "hitam",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "white",
+      "baca": "wait",
+      "arti": "putih",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "pink",
+      "baca": "pingk",
+      "arti": "merah muda",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "orange",
+      "baca": "O-rinj",
+      "arti": "oranye",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "purple",
+      "baca": "PER-pel",
+      "arti": "ungu",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "brown",
+      "baca": "braun",
+      "arti": "cokelat",
+      "lang": "en-US"
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Yellow\" artinya…",
+      "pilihan": [
+        "kuning",
+        "hijau",
+        "merah",
+        "biru"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Nama-nama warna dalam bahasa Inggris."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "red",
+          "merah"
+        ],
+        [
+          "blue",
+          "biru"
+        ],
+        [
+          "green",
+          "hijau"
+        ],
+        [
+          "yellow",
+          "kuning"
+        ],
+        [
+          "black",
+          "hitam"
+        ],
+        [
+          "white",
+          "putih"
+        ],
+        [
+          "pink",
+          "merah muda"
+        ],
+        [
+          "orange",
+          "oranye"
+        ],
+        [
+          "purple",
+          "ungu"
+        ],
+        [
+          "brown",
+          "cokelat"
+        ]
+      ],
+      "tanyaB": [
+        "Arti kata \"{a}\" adalah…",
+        "\"{a}\" dalam bahasa Indonesia adalah…"
+      ],
+      "tanyaA": [
+        "Bahasa Inggris dari \"{b}\" adalah…"
+      ],
+      "tanpaSuara": true
+    }
+  ],
+  "jumlahSoal": 6
+}

@@ -1,0 +1,137 @@
+{
+  "judul": "Sifat Bangun Ruang",
+  "ikon": "🎲",
+  "menit": 5,
+  "ringkasan": "Sisi, rusuk, dan titik sudut kubus, balok, prisma, limas, tabung, kerucut, dan bola.",
+  "tujuan": [
+    "Menyebutkan sifat bangun ruang",
+    "Mengenali benda berbentuk bangun ruang"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Sifat bangun ruang",
+      "butir": [
+        "kubus: 6 sisi, 12 rusuk, 8 titik sudut",
+        "balok: 6 sisi, 12 rusuk, 8 titik sudut",
+        "prisma segitiga: 5 sisi, 9 rusuk, 6 titik sudut",
+        "limas segiempat: 5 sisi, 8 rusuk, 5 titik sudut",
+        "limas segitiga: 4 sisi, 6 rusuk, 4 titik sudut",
+        "tabung: 3 sisi, 2 rusuk, tanpa titik sudut",
+        "kerucut: 2 sisi, 1 rusuk, 1 titik puncak",
+        "bola: 1 sisi lengkung, tanpa rusuk"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "Jaring-jaring kubus terdiri atas 6 persegi yang sama besar."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Banyak rusuk kubus adalah…",
+      "pilihan": [
+        "12",
+        "6",
+        "8",
+        "4"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Sisi, rusuk, dan titik sudut kubus, balok, prisma, limas, tabung, kerucut, dan bola."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "kubus",
+          "6 sisi, 12 rusuk, 8 titik sudut"
+        ],
+        [
+          "balok",
+          "6 sisi, 12 rusuk, 8 titik sudut"
+        ],
+        [
+          "prisma segitiga",
+          "5 sisi, 9 rusuk, 6 titik sudut"
+        ],
+        [
+          "limas segiempat",
+          "5 sisi, 8 rusuk, 5 titik sudut"
+        ],
+        [
+          "limas segitiga",
+          "4 sisi, 6 rusuk, 4 titik sudut"
+        ],
+        [
+          "tabung",
+          "3 sisi, 2 rusuk, tanpa titik sudut"
+        ],
+        [
+          "kerucut",
+          "2 sisi, 1 rusuk, 1 titik puncak"
+        ],
+        [
+          "bola",
+          "1 sisi lengkung, tanpa rusuk"
+        ]
+      ],
+      "tanyaB": [
+        "Bangun {a} memiliki…"
+      ],
+      "tanyaA": [
+        "Bangun ruang yang memiliki {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "dadu",
+          "kubus"
+        ],
+        [
+          "kardus mi",
+          "balok"
+        ],
+        [
+          "batu bata",
+          "balok"
+        ],
+        [
+          "kaleng susu",
+          "tabung"
+        ],
+        [
+          "pipa air",
+          "tabung"
+        ],
+        [
+          "topi ulang tahun",
+          "kerucut"
+        ],
+        [
+          "bola sepak",
+          "bola"
+        ],
+        [
+          "tenda pramuka",
+          "prisma segitiga"
+        ],
+        [
+          "piramida di Mesir",
+          "limas segiempat"
+        ]
+      ],
+      "tanyaB": [
+        "Benda {a} berbentuk…"
+      ],
+      "tanyaA": [
+        "Contoh benda berbentuk {b} adalah…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

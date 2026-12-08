@@ -1,0 +1,55 @@
+{
+  "judul": "Fronting (memajukan bagian kalimat)",
+  "ikon": "🧩",
+  "menit": 8,
+  "ringkasan": "Untuk efek gaya, bagian kalimat dipindah ke depan, kadang dengan inversi.",
+  "tujuan": [
+    "Memahami: Fronting (memajukan bagian kalimat)",
+    "Menjawab 2 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Untuk efek gaya, bagian kalimat dipindah ke depan, kadang dengan inversi."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "Strange as it may seem, I enjoyed the exam.\nSo tired was she that she fell asleep at once."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "___ was the noise that nobody could sleep.",
+      "pilihan": [
+        "Such",
+        "So",
+        "Very",
+        "Too"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Untuk efek gaya, bagian kalimat dipindah ke depan, kadang dengan inversi.",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Try ___ he might, he couldn't open the door.",
+      "pilihan": [
+        "as",
+        "so",
+        "though",
+        "like"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Untuk efek gaya, bagian kalimat dipindah ke depan, kadang dengan inversi.",
+      "tanpaSuara": true
+    }
+  ]
+}

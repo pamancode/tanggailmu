@@ -1,0 +1,75 @@
+{
+  "judul": "Peribahasa (Amthāl)",
+  "ikon": "📜",
+  "menit": 8,
+  "ringkasan": "6 kata & frasa: ⁨من جد وجد⁩, ⁨من زرع حصد⁩, ⁨الصبر مفتاح الفرج⁩, …",
+  "tujuan": [
+    "Mengenal 6 kata & frasa bertema \"peribahasa (amthāl)\" dalam bahasa Arab",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Arab"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "📜 Peribahasa (Amthāl)",
+      "isi": "Di pelajaran ini ada 6 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "من جد وجد",
+      "baca": "man jadda wajada",
+      "arti": "siapa yang bersungguh-sungguh akan berhasil",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "من زرع حصد",
+      "baca": "man zaraʿa ḥaṣada",
+      "arti": "siapa yang menanam akan menuai",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "الصبر مفتاح الفرج",
+      "baca": "aṣ-ṣabru miftāḥul faraj",
+      "arti": "sabar adalah kunci kelapangan",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "العلم في الصغر كالنقش على الحجر",
+      "baca": "al-ʿilmu fiṣ-ṣighari kan-naqshi ʿalal-ḥajar",
+      "arti": "ilmu di waktu kecil bagai mengukir di atas batu",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "الصديق وقت الضيق",
+      "baca": "aṣ-ṣadīqu waqtaḍ-ḍīq",
+      "arti": "teman sejati saat sulit",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "الوقت كالسيف",
+      "baca": "al-waqtu kas-sayf",
+      "arti": "waktu bagai pedang",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Bahasa Arab ditulis dari kanan ke kiri."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "c2",
+      "tema": "peribahasa",
+      "nama": "Arab",
+      "lang": "ar-SA"
+    }
+  ],
+  "jumlahSoal": 8
+}

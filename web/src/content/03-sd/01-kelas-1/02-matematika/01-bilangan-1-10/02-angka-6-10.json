@@ -1,0 +1,120 @@
+{
+  "judul": "Angka 6 sampai 10",
+  "ikon": "🙌",
+  "menit": 9,
+  "ringkasan": "Membilang benda dan mengenal lambang bilangan 6–10.",
+  "tujuan": [
+    "Membilang benda sampai 10",
+    "Menulis lambang bilangan 6–10"
+  ],
+  "langkah": [
+    {
+      "jenis": "kartu-angka",
+      "angka": 6,
+      "benda": "⭐"
+    },
+    {
+      "jenis": "kartu-angka",
+      "angka": 7,
+      "benda": "🎈"
+    },
+    {
+      "jenis": "kartu-angka",
+      "angka": 8,
+      "benda": "🚗"
+    },
+    {
+      "jenis": "kartu-angka",
+      "angka": 9,
+      "benda": "🐟"
+    },
+    {
+      "jenis": "kartu-angka",
+      "angka": 10,
+      "benda": "🌸"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Dua tangan punya 10 jari. Pakai jarimu untuk menghitung sampai 10."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Dua tangan punya berapa jari?",
+      "pilihan": [
+        "10",
+        "5",
+        "8",
+        "12"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Membilang benda dan mengenal lambang bilangan 6–10."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "hitung-benda",
+      "min": 6,
+      "maks": 10
+    },
+    {
+      "jenis": "dengar-angka",
+      "maks": 10
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "1",
+          "satu"
+        ],
+        [
+          "2",
+          "dua"
+        ],
+        [
+          "3",
+          "tiga"
+        ],
+        [
+          "4",
+          "empat"
+        ],
+        [
+          "5",
+          "lima"
+        ],
+        [
+          "6",
+          "enam"
+        ],
+        [
+          "7",
+          "tujuh"
+        ],
+        [
+          "8",
+          "delapan"
+        ],
+        [
+          "9",
+          "sembilan"
+        ],
+        [
+          "10",
+          "sepuluh"
+        ]
+      ],
+      "tanyaB": [
+        "Angka {a} dibaca…",
+        "Lambang {a} dibaca…"
+      ],
+      "tanyaA": [
+        "Angka \"{b}\" ditulis…",
+        "Lambang bilangan \"{b}\" adalah…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

@@ -1,0 +1,142 @@
+{
+  "judul": "Jantung dan Peredaran Darah",
+  "ikon": "❤️",
+  "menit": 5,
+  "ringkasan": "Jantung memompa darah ke seluruh tubuh melalui pembuluh darah.",
+  "tujuan": [
+    "Menyebutkan bagian sistem peredaran darah",
+    "Menjaga kesehatan jantung"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Bagian peredaran darah",
+      "butir": [
+        "Jantung: memompa darah",
+        "Pembuluh nadi (arteri): membawa darah keluar dari jantung",
+        "Pembuluh balik (vena): membawa darah kembali ke jantung",
+        "Sel darah merah: mengangkut oksigen",
+        "Sel darah putih: melawan kuman",
+        "Keping darah: membantu pembekuan darah saat luka"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Sel darah yang melawan kuman penyakit adalah…",
+      "pilihan": [
+        "sel darah putih",
+        "sel darah merah",
+        "keping darah",
+        "plasma"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Jantung memompa darah ke seluruh tubuh melalui pembuluh darah."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "jantung",
+          "memompa darah ke seluruh tubuh"
+        ],
+        [
+          "pembuluh nadi (arteri)",
+          "membawa darah keluar dari jantung"
+        ],
+        [
+          "pembuluh balik (vena)",
+          "membawa darah kembali ke jantung"
+        ],
+        [
+          "sel darah merah",
+          "mengangkut oksigen"
+        ],
+        [
+          "sel darah putih",
+          "melawan kuman penyakit"
+        ],
+        [
+          "keping darah",
+          "membantu pembekuan darah saat luka"
+        ]
+      ],
+      "tanyaB": [
+        "Fungsi {a} adalah…"
+      ],
+      "tanyaA": [
+        "Bagian yang berfungsi {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "menjaga kesehatan jantung",
+      "benar": [
+        "Berolahraga secara teratur.",
+        "Makan sayur dan buah.",
+        "Tidur cukup.",
+        "Tidak merokok.",
+        "Mengurangi makanan berlemak dan terlalu asin."
+      ],
+      "salah": [
+        "Merokok.",
+        "Malas bergerak seharian.",
+        "Sering makan gorengan berlebihan.",
+        "Begadang setiap malam.",
+        "Minum minuman manis berlebihan setiap hari."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Berolahraga secara teratur.",
+          "sikap yang baik"
+        ],
+        [
+          "Makan sayur dan buah.",
+          "sikap yang baik"
+        ],
+        [
+          "Tidur cukup.",
+          "sikap yang baik"
+        ],
+        [
+          "Tidak merokok.",
+          "sikap yang baik"
+        ],
+        [
+          "Mengurangi makanan berlemak dan terlalu asin.",
+          "sikap yang baik"
+        ],
+        [
+          "Merokok.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Malas bergerak seharian.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Sering makan gorengan berlebihan.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Begadang setiap malam.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Minum minuman manis berlebihan setiap hari.",
+          "sikap yang tidak baik"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" termasuk…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

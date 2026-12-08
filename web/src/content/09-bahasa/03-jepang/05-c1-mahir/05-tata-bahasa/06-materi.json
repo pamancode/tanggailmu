@@ -1,0 +1,55 @@
+{
+  "judul": "～ものの・～とはいえ・～にしても",
+  "ikon": "🧩",
+  "menit": 8,
+  "ringkasan": "Pola formal \"meskipun…\": ものの (meski…, tetapi hasilnya kurang), とはいえ (walaupun…",
+  "tujuan": [
+    "Memahami: ～ものの・～とはいえ・～にしても",
+    "Menjawab 2 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Pola formal \"meskipun…\": ものの (meski…, tetapi hasilnya kurang), とはいえ (walaupun begitu), にしても (sekalipun)."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "大学を 卒業した ものの、仕事が 見つからない。= Meski sudah lulus kuliah, belum dapat kerja.\n春とはいえ、まだ 寒い。= Walau sudah musim semi, masih dingin."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Meski sudah membeli, belum dipakai\" = 買った ___、まだ 使っていない。",
+      "pilihan": [
+        "ものの (mono no)",
+        "ために (tame ni)",
+        "ように (yō ni)",
+        "ばかりか (bakari ka)"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Pola formal \"meskipun…\": ものの (meski…, tetapi hasilnya kurang), とはいえ (walaupun begitu), にしても (sekalipun).",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Pola ini termasuk gaya…",
+      "pilihan": [
+        "formal/tulis (N2–N1)",
+        "bahasa anak-anak",
+        "bahasa gaul",
+        "logat daerah"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Pola formal \"meskipun…\": ものの (meski…, tetapi hasilnya kurang), とはいえ (walaupun begitu), にしても (sekalipun).",
+      "tanpaSuara": true
+    }
+  ]
+}

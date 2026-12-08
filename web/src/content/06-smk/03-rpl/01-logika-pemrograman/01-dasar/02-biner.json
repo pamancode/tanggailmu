@@ -1,0 +1,23 @@
+{
+  "menit": 7,
+  "latihan": [],
+  "jumlahSoal": 8,
+  "judul": "Sistem Bilangan",
+  "ikon": "0️⃣",
+  "ringkasan": "Desimal ⇄ biner.",
+  "langkah": [
+    {
+      "jenis": "contoh",
+      "judul": "13 ke biner",
+      "isi": "13 = 8 + 4 + 1 → 1101"
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "biner"
+    }
+  ],
+  "tujuan": [
+    "Mengubah bilangan desimal ⇄ biner"
+  ]
+}

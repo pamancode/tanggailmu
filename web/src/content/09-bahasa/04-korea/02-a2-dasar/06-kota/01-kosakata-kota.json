@@ -1,0 +1,96 @@
+{
+  "judul": "Kota & Transportasi",
+  "ikon": "🚌",
+  "menit": 8,
+  "ringkasan": "9 kata & frasa: ⁨버스⁩, ⁨기차⁩, ⁨자동차⁩, …",
+  "tujuan": [
+    "Mengenal 9 kata & frasa bertema \"kota & transportasi\" dalam bahasa Korea",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Korea"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🚌 Kota & Transportasi",
+      "isi": "Di pelajaran ini ada 9 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "버스",
+      "baca": "beoseu",
+      "arti": "bus",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "기차",
+      "baca": "gicha",
+      "arti": "kereta",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "자동차",
+      "baca": "jadongcha",
+      "arti": "mobil",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "자전거",
+      "baca": "jajeongeo",
+      "arti": "sepeda",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "병원",
+      "baca": "byeongwon",
+      "arti": "rumah sakit",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "은행",
+      "baca": "eunhaeng",
+      "arti": "bank",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "공원",
+      "baca": "gongwon",
+      "arti": "taman",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "길",
+      "baca": "gil",
+      "arti": "jalan raya",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "다리",
+      "baca": "dari",
+      "arti": "jembatan",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Akhiran -요 membuat kalimat sopan."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a2",
+      "tema": "kota",
+      "nama": "Korea",
+      "lang": "ko-KR"
+    }
+  ],
+  "jumlahSoal": 8
+}

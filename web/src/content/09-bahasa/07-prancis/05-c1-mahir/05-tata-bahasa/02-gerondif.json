@@ -1,0 +1,42 @@
+{
+  "judul": "Gérondif",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "en + participe présent: sambil/dengan cara.",
+  "tujuan": [
+    "Memahami: Gérondif",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "en + participe présent: sambil/dengan cara."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "J'apprends en écoutant de la musique."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Sambil berjalan\" = en ___",
+      "pilihan": [
+        "marchant",
+        "marcher",
+        "marché",
+        "marche"
+      ],
+      "jawaban": 0,
+      "penjelasan": "en + participe présent: sambil/dengan cara.",
+      "tanpaSuara": true
+    }
+  ]
+}

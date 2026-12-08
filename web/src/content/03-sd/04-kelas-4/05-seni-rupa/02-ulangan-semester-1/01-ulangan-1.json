@@ -1,0 +1,227 @@
+{
+  "judul": "Penilaian Akhir Semester 1",
+  "ikon": "📝",
+  "menit": 5,
+  "ringkasan": "Soal campuran dari semua bab Seni Rupa semester 1. Kerjakan dengan tenang ya!",
+  "tujuan": [
+    "Mengerjakan soal campuran Seni Rupa semester 1",
+    "Mengetahui bab mana yang perlu diulang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Siap ulangan?",
+      "isi": "Ulangan ini berisi soal dari semua bab Seni Rupa semester 1: Unsur Seni Rupa."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Baca soal pelan-pelan. Kalau ragu, buka lagi bab yang berhubungan, lalu coba ulangi ulangan ini."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "seni-rupa-s1"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "titik",
+          "unsur seni rupa yang paling dasar"
+        ],
+        [
+          "garis",
+          "kumpulan titik yang bersambung"
+        ],
+        [
+          "bidang",
+          "garis yang ujung-ujungnya bertemu"
+        ],
+        [
+          "bentuk",
+          "bangun yang memiliki volume (tiga dimensi)"
+        ],
+        [
+          "tekstur",
+          "sifat permukaan benda"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam seni rupa, {a} adalah…"
+      ],
+      "tanyaA": [
+        "Unsur seni rupa yang merupakan {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "kulit batang pohon",
+          "tekstur nyata"
+        ],
+        [
+          "amplas",
+          "tekstur nyata"
+        ],
+        [
+          "kain goni",
+          "tekstur nyata"
+        ],
+        [
+          "gambar kulit harimau di kertas",
+          "tekstur semu"
+        ],
+        [
+          "lukisan batu di kanvas",
+          "tekstur semu"
+        ],
+        [
+          "foto kulit jeruk",
+          "tekstur semu"
+        ]
+      ],
+      "tanyaB": [
+        "Permukaan {a} memiliki…"
+      ],
+      "tanyaA": [
+        "Contoh {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "garis lurus",
+          "kesan tegas dan kaku"
+        ],
+        [
+          "garis lengkung",
+          "kesan lembut dan luwes"
+        ],
+        [
+          "garis zig-zag",
+          "kesan bergerak atau tegang"
+        ],
+        [
+          "garis putus-putus",
+          "kesan tidak tegas"
+        ]
+      ],
+      "tanyaB": [
+        "{a} memberi…"
+      ],
+      "tanyaA": [
+        "Garis yang memberi {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "unsur seni rupa",
+      "benar": [
+        "Titik adalah unsur seni rupa yang paling dasar.",
+        "Garis terbentuk dari titik-titik yang bersambung.",
+        "Bidang terbentuk dari garis yang ujungnya bertemu.",
+        "Tekstur nyata dapat dirasakan dengan cara diraba.",
+        "Tekstur semu hanya terlihat dan tidak terasa saat diraba.",
+        "Garis lengkung memberi kesan lembut.",
+        "Patung memiliki bentuk tiga dimensi."
+      ],
+      "salah": [
+        "Garis adalah unsur seni rupa yang paling dasar.",
+        "Tekstur semu dapat dirasakan saat diraba.",
+        "Gambar kayu di kertas memiliki tekstur nyata.",
+        "Garis lurus memberi kesan lembut dan luwes.",
+        "Bidang terbentuk dari warna yang dicampur.",
+        "Lukisan di kertas memiliki volume nyata.",
+        "Amplas memiliki tekstur semu."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "arsir sejajar",
+          "garis-garis searah"
+        ],
+        [
+          "arsir silang",
+          "garis-garis saling menyilang"
+        ],
+        [
+          "pointilis",
+          "titik-titik"
+        ],
+        [
+          "dussel",
+          "goresan pensil yang digosok sampai rata"
+        ]
+      ],
+      "tanyaB": [
+        "Teknik {a} dibuat dengan…"
+      ],
+      "tanyaA": [
+        "Teknik arsir dengan {b} disebut…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "gelap terang",
+      "benar": [
+        "Bagian benda yang terkena cahaya digambar paling terang.",
+        "Bayangan benda berada di sisi yang berlawanan dengan sumber cahaya.",
+        "Arsir yang lebih rapat membuat gambar tampak lebih gelap.",
+        "Gelap terang membuat gambar tampak bervolume."
+      ],
+      "salah": [
+        "Bagian yang terkena cahaya digambar paling gelap.",
+        "Bayangan selalu berada di arah sumber cahaya.",
+        "Arsir yang lebih rapat membuat gambar tampak lebih terang.",
+        "Gelap terang membuat gambar tampak datar."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "bagian yang menghadap sumber cahaya",
+          "paling terang"
+        ],
+        [
+          "bagian yang membelakangi sumber cahaya",
+          "paling gelap"
+        ],
+        [
+          "bayangan benda",
+          "berada di sisi yang berlawanan dengan sumber cahaya"
+        ]
+      ],
+      "tanyaB": [
+        "Saat menggambar bentuk, {a}…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "menggambar bentuk",
+      "benar": [
+        "Menggambar bentuk berarti menggambar benda seperti aslinya.",
+        "Arsir silang dibuat dengan garis yang saling menyilang.",
+        "Pointilis dibuat dengan titik-titik.",
+        "Dussel dibuat dengan menggosok goresan pensil.",
+        "Pensil 2B lebih lunak dan lebih hitam daripada pensil HB.",
+        "Objek gambar bentuk dapat berupa buah, botol, atau gelas."
+      ],
+      "salah": [
+        "Pointilis dibuat dengan garis menyilang.",
+        "Dussel dibuat dengan titik-titik kecil.",
+        "Menggambar bentuk berarti menggambar khayalan bebas tanpa melihat benda.",
+        "Pensil HB lebih hitam daripada pensil 6B.",
+        "Arsir sejajar dibuat dengan garis berlawanan arah tak beraturan.",
+        "Menggambar bentuk tidak memerlukan gelap terang."
+      ]
+    }
+  ],
+  "jumlahSoal": 15
+}

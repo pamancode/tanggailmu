@@ -1,0 +1,164 @@
+{
+  "judul": "Titik, Garis, Bidang, Warna, dan Tekstur",
+  "ikon": "✏️",
+  "menit": 5,
+  "ringkasan": "Unsur-unsur yang membentuk karya seni rupa.",
+  "tujuan": [
+    "Menyebutkan unsur seni rupa",
+    "Membedakan tekstur nyata dan semu"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Unsur seni rupa",
+      "butir": [
+        "Titik: unsur paling dasar",
+        "Garis: titik-titik yang bersambung",
+        "Bidang: garis yang ujungnya bertemu",
+        "Bentuk: bangun tiga dimensi (bervolume)",
+        "Warna",
+        "Tekstur: sifat permukaan (halus, kasar)"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Tekstur",
+      "butir": [
+        "Tekstur nyata: terasa saat diraba (kulit kayu)",
+        "Tekstur semu: hanya terlihat, tidak terasa (gambar kayu di kertas)"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Unsur seni rupa yang paling dasar adalah…",
+      "pilihan": [
+        "titik",
+        "garis",
+        "bidang",
+        "warna"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Unsur-unsur yang membentuk karya seni rupa."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "titik",
+          "unsur seni rupa yang paling dasar"
+        ],
+        [
+          "garis",
+          "kumpulan titik yang bersambung"
+        ],
+        [
+          "bidang",
+          "garis yang ujung-ujungnya bertemu"
+        ],
+        [
+          "bentuk",
+          "bangun yang memiliki volume (tiga dimensi)"
+        ],
+        [
+          "tekstur",
+          "sifat permukaan benda"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam seni rupa, {a} adalah…"
+      ],
+      "tanyaA": [
+        "Unsur seni rupa yang merupakan {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "kulit batang pohon",
+          "tekstur nyata"
+        ],
+        [
+          "amplas",
+          "tekstur nyata"
+        ],
+        [
+          "kain goni",
+          "tekstur nyata"
+        ],
+        [
+          "gambar kulit harimau di kertas",
+          "tekstur semu"
+        ],
+        [
+          "lukisan batu di kanvas",
+          "tekstur semu"
+        ],
+        [
+          "foto kulit jeruk",
+          "tekstur semu"
+        ]
+      ],
+      "tanyaB": [
+        "Permukaan {a} memiliki…"
+      ],
+      "tanyaA": [
+        "Contoh {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "garis lurus",
+          "kesan tegas dan kaku"
+        ],
+        [
+          "garis lengkung",
+          "kesan lembut dan luwes"
+        ],
+        [
+          "garis zig-zag",
+          "kesan bergerak atau tegang"
+        ],
+        [
+          "garis putus-putus",
+          "kesan tidak tegas"
+        ]
+      ],
+      "tanyaB": [
+        "{a} memberi…"
+      ],
+      "tanyaA": [
+        "Garis yang memberi {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "unsur seni rupa",
+      "benar": [
+        "Titik adalah unsur seni rupa yang paling dasar.",
+        "Garis terbentuk dari titik-titik yang bersambung.",
+        "Bidang terbentuk dari garis yang ujungnya bertemu.",
+        "Tekstur nyata dapat dirasakan dengan cara diraba.",
+        "Tekstur semu hanya terlihat dan tidak terasa saat diraba.",
+        "Garis lengkung memberi kesan lembut.",
+        "Patung memiliki bentuk tiga dimensi."
+      ],
+      "salah": [
+        "Garis adalah unsur seni rupa yang paling dasar.",
+        "Tekstur semu dapat dirasakan saat diraba.",
+        "Gambar kayu di kertas memiliki tekstur nyata.",
+        "Garis lurus memberi kesan lembut dan luwes.",
+        "Bidang terbentuk dari warna yang dicampur.",
+        "Lukisan di kertas memiliki volume nyata.",
+        "Amplas memiliki tekstur semu."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

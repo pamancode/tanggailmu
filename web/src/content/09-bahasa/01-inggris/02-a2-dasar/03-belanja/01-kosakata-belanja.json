@@ -1,0 +1,107 @@
+{
+  "judul": "Belanja & Arah",
+  "ikon": "🛒",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨how much is it?⁩, ⁨cheap⁩, ⁨expensive⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"belanja & arah\" dalam bahasa Inggris",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Inggris"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🛒 Belanja & Arah",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": suku kata dipisah tanda \"-\", dan yang ditulis HURUF BESAR diucapkan lebih keras/panjang. é dibaca seperti \"enak\", e seperti \"emas\". th = ujung lidah di antara gigi. Huruf ganda (ii, uu) dibaca panjang."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "how much is it?",
+      "baca": "hau mach iz it?",
+      "arti": "berapa harganya?",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "cheap",
+      "baca": "chiip",
+      "arti": "murah",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "expensive",
+      "baca": "ik-SPÉN-siv",
+      "arti": "mahal",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "turn left",
+      "baca": "tern léft",
+      "arti": "belok kiri",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "turn right",
+      "baca": "tern rait",
+      "arti": "belok kanan",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "go straight",
+      "baca": "gou stréit",
+      "arti": "lurus",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "near",
+      "baca": "nir",
+      "arti": "dekat",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "far",
+      "baca": "far",
+      "arti": "jauh",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "where is the toilet?",
+      "baca": "wér iz dhe TOI-let?",
+      "arti": "di mana toilet?",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "I want to buy ...",
+      "baca": "ai wont tu bai ...",
+      "arti": "saya mau beli ...",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Dengarkan pengucapan lalu tirukan keras-keras."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a2",
+      "tema": "belanja",
+      "nama": "Inggris",
+      "lang": "en-US"
+    }
+  ],
+  "jumlahSoal": 8
+}

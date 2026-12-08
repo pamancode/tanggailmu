@@ -1,0 +1,110 @@
+{
+  "judul": "Kata Sifat",
+  "ikon": "✨",
+  "menit": 8,
+  "ringkasan": "11 kata & frasa: ⁨크다⁩, ⁨작다⁩, ⁨길다⁩, …",
+  "tujuan": [
+    "Mengenal 11 kata & frasa bertema \"kata sifat\" dalam bahasa Korea",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Korea"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "✨ Kata Sifat",
+      "isi": "Di pelajaran ini ada 11 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "크다",
+      "baca": "keuda",
+      "arti": "besar",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "작다",
+      "baca": "jakda",
+      "arti": "kecil",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "길다",
+      "baca": "gilda",
+      "arti": "panjang",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "짧다",
+      "baca": "jjalda",
+      "arti": "pendek",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "덥다",
+      "baca": "deopda",
+      "arti": "panas (cuaca)",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "춥다",
+      "baca": "chupda",
+      "arti": "dingin (cuaca)",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "새로운",
+      "baca": "saeroun",
+      "arti": "baru",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "오래된",
+      "baca": "oraedoen",
+      "arti": "lama, tua (barang)",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "아름답다",
+      "baca": "areumdapda",
+      "arti": "cantik",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "쉽다",
+      "baca": "swipda",
+      "arti": "mudah",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "어렵다",
+      "baca": "eoryeopda",
+      "arti": "sulit",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Hangeul bisa dikuasai dalam beberapa hari: 14 konsonan dan 10 vokal dasar."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "sifat",
+      "nama": "Korea",
+      "lang": "ko-KR"
+    }
+  ],
+  "jumlahSoal": 8
+}

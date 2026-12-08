@@ -1,0 +1,55 @@
+{
+  "judul": "Memberi & menerima: あげる・くれる・もらう",
+  "ikon": "🧩",
+  "menit": 8,
+  "ringkasan": "あげる = (saya) memberi orang lain. くれる = orang lain memberi (saya/keluarga saya…",
+  "tujuan": [
+    "Memahami: Memberi & menerima: あげる・くれる・もらう",
+    "Menjawab 2 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "あげる = (saya) memberi orang lain. くれる = orang lain memberi (saya/keluarga saya). もらう = menerima."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "わたしは ともだちに はなを あげました。= Saya memberi teman bunga.\nともだちが わたしに ほんを くれました。= Teman memberi saya buku.\nせんせいに じしょを もらいました。= Saya menerima kamus dari guru."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Ibu memberi SAYA uang\" = はは が わたしに おかねを ___。",
+      "pilihan": [
+        "くれました (kuremashita)",
+        "あげました (agemashita)",
+        "もらいました (moraimashita)",
+        "やりました (yarimashita)"
+      ],
+      "jawaban": 0,
+      "penjelasan": "あげる = (saya) memberi orang lain. くれる = orang lain memberi (saya/keluarga saya). もらう = menerima.",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Saya MENERIMA hadiah dari teman\" = ともだちに プレゼントを ___。",
+      "pilihan": [
+        "もらいました (moraimashita)",
+        "くれました (kuremashita)",
+        "あげました (agemashita)",
+        "さしあげました (sashiagemashita)"
+      ],
+      "jawaban": 0,
+      "penjelasan": "あげる = (saya) memberi orang lain. くれる = orang lain memberi (saya/keluarga saya). もらう = menerima.",
+      "tanpaSuara": true
+    }
+  ]
+}

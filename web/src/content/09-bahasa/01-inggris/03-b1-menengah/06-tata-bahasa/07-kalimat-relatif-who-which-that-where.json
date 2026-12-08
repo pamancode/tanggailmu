@@ -1,0 +1,68 @@
+{
+  "judul": "Kalimat relatif: who, which, that, where",
+  "ikon": "🧩",
+  "menit": 9,
+  "ringkasan": "who untuk orang, which untuk benda/hewan, that untuk keduanya (kalimat penent…",
+  "tujuan": [
+    "Memahami: Kalimat relatif: who, which, that, where",
+    "Menjawab 3 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "who untuk orang, which untuk benda/hewan, that untuk keduanya (kalimat penentu), where untuk tempat."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "The man who lives next door is a doctor.\nThe book which I bought is great.\nThis is the town where I was born."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "The girl ___ won the prize is my sister.",
+      "pilihan": [
+        "who",
+        "which",
+        "where",
+        "what"
+      ],
+      "jawaban": 0,
+      "penjelasan": "who untuk orang, which untuk benda/hewan, that untuk keduanya (kalimat penentu), where untuk tempat.",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "That's the restaurant ___ we had dinner.",
+      "pilihan": [
+        "where",
+        "which",
+        "who",
+        "when"
+      ],
+      "jawaban": 0,
+      "penjelasan": "who untuk orang, which untuk benda/hewan, that untuk keduanya (kalimat penentu), where untuk tempat.",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "I lost the pen ___ you gave me.",
+      "pilihan": [
+        "that",
+        "who",
+        "where",
+        "what"
+      ],
+      "jawaban": 0,
+      "penjelasan": "who untuk orang, which untuk benda/hewan, that untuk keduanya (kalimat penentu), where untuk tempat.",
+      "tanpaSuara": true
+    }
+  ]
+}

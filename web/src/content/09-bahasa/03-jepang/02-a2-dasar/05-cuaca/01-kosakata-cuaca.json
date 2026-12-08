@@ -1,0 +1,103 @@
+{
+  "judul": "Cuaca",
+  "ikon": "🌦️",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨天気⁩, ⁨雨⁩, ⁨太陽⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"cuaca\" dalam bahasa Jepang",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jepang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🌦️ Cuaca",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "天気",
+      "baca": "tenki",
+      "arti": "cuaca",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "雨",
+      "baca": "ame",
+      "arti": "hujan",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "太陽",
+      "baca": "taiyō",
+      "arti": "matahari",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "雲",
+      "baca": "kumo",
+      "arti": "awan",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "風",
+      "baca": "kaze",
+      "arti": "angin",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "雪",
+      "baca": "yuki",
+      "arti": "salju",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "晴れ",
+      "baca": "hare",
+      "arti": "cerah",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "曇り",
+      "baca": "kumori",
+      "arti": "berawan",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "嵐",
+      "baca": "arashi",
+      "arti": "badai",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "気温",
+      "baca": "kion",
+      "arti": "suhu",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Kuasai hiragana dulu (46 huruf), lalu katakana, baru kanji."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a2",
+      "tema": "cuaca",
+      "nama": "Jepang",
+      "lang": "ja-JP"
+    }
+  ],
+  "jumlahSoal": 8
+}

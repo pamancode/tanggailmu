@@ -1,0 +1,107 @@
+{
+  "judul": "Konsep Abstrak",
+  "ikon": "⚖️",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨la liberté⁩, ⁨la justice⁩, ⁨la responsabilité⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"konsep abstrak\" dalam bahasa Prancis",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Prancis"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "⚖️ Konsep Abstrak",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": ang/ong/eng = bunyi sengau lewat hidung (g hampir tidak terdengar). zh = seperti \"s\" pada kata Inggris \"measure\". ü = bibir dibulatkan sambil bilang \"i\"; ö = bibir bulat sambil bilang \"e\". r diucapkan di tenggorokan, seperti berkumur pelan. é seperti \"enak\", e seperti \"emas\". Huruf terakhir kata Prancis sering tidak dibaca."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la liberté",
+      "baca": "la libérté",
+      "arti": "kebebasan",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la justice",
+      "baca": "la zhüstis",
+      "arti": "keadilan",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la responsabilité",
+      "baca": "la réspongsabilité",
+      "arti": "tanggung jawab",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "l'occasion",
+      "baca": "lokazyong",
+      "arti": "kesempatan",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le défi",
+      "baca": "le défi",
+      "arti": "tantangan",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "le progrès",
+      "baca": "le progré",
+      "arti": "kemajuan",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la durabilité",
+      "baca": "la dürabilité",
+      "arti": "keberlanjutan",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "l'égalité",
+      "baca": "légalité",
+      "arti": "kesetaraan",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la confiance",
+      "baca": "la kongfyangs",
+      "arti": "kepercayaan",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la sagesse",
+      "baca": "la sazhés",
+      "arti": "kebijaksanaan",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Kata benda punya jenis: le (maskulin), la (feminin)."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "c1",
+      "tema": "abstrak",
+      "nama": "Prancis",
+      "lang": "fr-FR"
+    }
+  ],
+  "jumlahSoal": 8
+}

@@ -1,0 +1,55 @@
+{
+  "judul": "Gaya tulis formal & bahasa berita",
+  "ikon": "🧩",
+  "menit": 8,
+  "ringkasan": "Tulisan resmi/berita memakai ～である, ～とされる (dianggap), ～とみられる (diperkirakan), ～…",
+  "tujuan": [
+    "Memahami: Gaya tulis formal & bahasa berita",
+    "Menjawab 2 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Tulisan resmi/berita memakai ～である, ～とされる (dianggap), ～とみられる (diperkirakan), ～に伴い (seiring dengan), ～を受けて (menanggapi)."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "物価の上昇に伴い、生活費が増加している。= Seiring kenaikan harga, biaya hidup meningkat.\n事故の原因は 調査中とされる。= Penyebab kecelakaan dikatakan masih diselidiki."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Seiring dengan\" dalam gaya berita adalah…",
+      "pilihan": [
+        "～に伴い (ni tomonai)",
+        "～のに (noni)",
+        "～ても (temo)",
+        "～から (kara)"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Tulisan resmi/berita memakai ～である, ～とされる (dianggap), ～とみられる (diperkirakan), ～に伴い (seiring dengan), ～を受けて (menanggapi).",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"～とみられる\" artinya…",
+      "pilihan": [
+        "diperkirakan",
+        "dilarang",
+        "pernah",
+        "bisa"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Tulisan resmi/berita memakai ～である, ～とされる (dianggap), ～とみられる (diperkirakan), ～に伴い (seiring dengan), ～を受けて (menanggapi).",
+      "tanpaSuara": true
+    }
+  ]
+}

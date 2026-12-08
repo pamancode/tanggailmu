@@ -1,0 +1,270 @@
+{
+  "judul": "Penilaian Akhir Semester 1",
+  "ikon": "📝",
+  "menit": 5,
+  "ringkasan": "Soal campuran dari semua bab Seni Rupa semester 1. Kerjakan dengan tenang ya!",
+  "tujuan": [
+    "Mengerjakan soal campuran Seni Rupa semester 1",
+    "Mengetahui bab mana yang perlu diulang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Siap ulangan?",
+      "isi": "Ulangan ini berisi soal dari semua bab Seni Rupa semester 1: Mengenal Warna."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Baca soal pelan-pelan. Kalau ragu, buka lagi bab yang berhubungan, lalu coba ulangi ulangan ini."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "seni-rupa-s1"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "merah + kuning",
+          "oranye"
+        ],
+        [
+          "kuning + biru",
+          "hijau"
+        ],
+        [
+          "merah + biru",
+          "ungu"
+        ]
+      ],
+      "tanyaB": [
+        "{a} menghasilkan warna…"
+      ],
+      "tanyaA": [
+        "Warna {b} dibuat dari campuran…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "merah",
+          "warna panas"
+        ],
+        [
+          "oranye",
+          "warna panas"
+        ],
+        [
+          "kuning",
+          "warna panas"
+        ],
+        [
+          "biru",
+          "warna dingin"
+        ],
+        [
+          "hijau",
+          "warna dingin"
+        ],
+        [
+          "ungu",
+          "warna dingin"
+        ]
+      ],
+      "tanyaB": [
+        "Warna {a} termasuk…"
+      ],
+      "tanyaA": [
+        "Contoh {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "merah",
+          "warna primer"
+        ],
+        [
+          "kuning",
+          "warna primer"
+        ],
+        [
+          "biru",
+          "warna primer"
+        ],
+        [
+          "oranye",
+          "warna sekunder"
+        ],
+        [
+          "hijau",
+          "warna sekunder"
+        ],
+        [
+          "ungu",
+          "warna sekunder"
+        ]
+      ],
+      "tanyaB": [
+        "Warna {a} termasuk…"
+      ],
+      "tanyaA": [
+        "Contoh {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "warna",
+      "benar": [
+        "Merah, kuning, dan biru adalah warna primer.",
+        "Hijau dibuat dari kuning dan biru.",
+        "Oranye dibuat dari merah dan kuning.",
+        "Ungu dibuat dari merah dan biru.",
+        "Merah memberi kesan panas atau semangat.",
+        "Biru memberi kesan sejuk dan tenang.",
+        "Warna sekunder adalah hasil campuran dua warna primer."
+      ],
+      "salah": [
+        "Hijau adalah warna primer.",
+        "Oranye dibuat dari biru dan hijau.",
+        "Ungu dibuat dari kuning dan hijau.",
+        "Biru termasuk warna panas.",
+        "Merah memberi kesan dingin.",
+        "Warna primer dibuat dari campuran warna sekunder.",
+        "Kuning dan biru menghasilkan merah."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "api unggun",
+          "warna panas"
+        ],
+        [
+          "matahari terbenam",
+          "warna panas"
+        ],
+        [
+          "laut dalam",
+          "warna dingin"
+        ],
+        [
+          "hutan lebat",
+          "warna dingin"
+        ],
+        [
+          "langit malam",
+          "warna dingin"
+        ],
+        [
+          "buah jeruk",
+          "warna panas"
+        ]
+      ],
+      "tanyaB": [
+        "Untuk melukis {a}, warna yang cocok adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "membaca cerita",
+          "langkah pertama"
+        ],
+        [
+          "memilih bagian menarik",
+          "langkah kedua"
+        ],
+        [
+          "membuat sketsa dengan pensil",
+          "langkah ketiga"
+        ],
+        [
+          "menebalkan garis",
+          "langkah keempat"
+        ],
+        [
+          "mewarnai",
+          "langkah kelima"
+        ]
+      ],
+      "tanyaB": [
+        "Membuat ilustrasi: \"{a}\" adalah…"
+      ],
+      "tanyaA": [
+        "Membuat ilustrasi: {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "gambar ilustrasi",
+      "benar": [
+        "Gambar ilustrasi menjelaskan isi cerita.",
+        "Komik memakai gambar ilustrasi.",
+        "Sketsa dibuat sebelum mewarnai.",
+        "Ilustrasi membuat cerita lebih mudah dipahami.",
+        "Buku cerita anak biasanya memiliki ilustrasi."
+      ],
+      "salah": [
+        "Gambar ilustrasi tidak berhubungan dengan cerita.",
+        "Mewarnai dilakukan sebelum membuat sketsa.",
+        "Ilustrasi hanya boleh hitam putih.",
+        "Komik tidak memakai gambar.",
+        "Ilustrasi membuat cerita sulit dipahami."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "komik",
+          "gambar berurutan disertai balon kata"
+        ],
+        [
+          "ilustrasi buku cerita",
+          "gambar yang menjelaskan isi cerita"
+        ],
+        [
+          "karikatur",
+          "gambar lucu yang melebih-lebihkan ciri seseorang"
+        ],
+        [
+          "poster",
+          "gambar dan tulisan berisi ajakan"
+        ]
+      ],
+      "tanyaB": [
+        "{a} adalah…"
+      ],
+      "tanyaA": [
+        "Karya berupa {b} disebut…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "jenis gambar",
+      "benar": [
+        "Komik memakai balon kata.",
+        "Karikatur melebih-lebihkan ciri seseorang.",
+        "Poster berisi ajakan.",
+        "Ilustrasi buku cerita menjelaskan isi cerita.",
+        "Gambar ilustrasi bisa dibuat dengan pensil warna."
+      ],
+      "salah": [
+        "Komik tidak pernah memakai gambar.",
+        "Poster tidak boleh memuat tulisan.",
+        "Karikatur harus sangat mirip foto aslinya tanpa dilebihkan.",
+        "Ilustrasi tidak berhubungan dengan cerita.",
+        "Gambar ilustrasi hanya bisa dibuat dengan komputer."
+      ]
+    }
+  ],
+  "jumlahSoal": 15
+}

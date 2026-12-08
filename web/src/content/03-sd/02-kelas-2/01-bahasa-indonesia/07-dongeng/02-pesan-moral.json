@@ -1,0 +1,125 @@
+{
+  "judul": "Pesan dalam Cerita",
+  "ikon": "💡",
+  "menit": 5,
+  "ringkasan": "Setiap cerita punya pesan baik yang bisa kita tiru.",
+  "tujuan": [
+    "Menemukan pesan moral cerita",
+    "Meniru sifat baik tokoh"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Contoh pesan",
+      "butir": [
+        "Semut rajin menyimpan makanan → kita harus rajin dan bersiap untuk masa depan",
+        "Kura-kura yang tekun mengalahkan kelinci yang sombong → jangan sombong, tetap tekun",
+        "Anak yang jujur dipercaya → jujur itu penting"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Pesan cerita kura-kura dan kelinci adalah…",
+      "pilihan": [
+        "jangan sombong dan tetap tekun",
+        "jangan berlari",
+        "kelinci selalu menang",
+        "tidur itu penting saat lomba"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Setiap cerita punya pesan baik yang bisa kita tiru."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Semut rajin mengumpulkan makanan sebelum musim hujan.",
+          "rajin dan bersiap sebelum kesulitan"
+        ],
+        [
+          "Kura-kura terus berjalan pelan tanpa berhenti dan menang lomba.",
+          "tekun dan pantang menyerah"
+        ],
+        [
+          "Kelinci tidur saat lomba karena merasa pasti menang.",
+          "jangan sombong"
+        ],
+        [
+          "Anak gembala berbohong ada serigala sampai tidak dipercaya.",
+          "jangan berbohong"
+        ],
+        [
+          "Tikus kecil menolong singa yang terjerat jaring.",
+          "saling menolong walau kecil"
+        ],
+        [
+          "Burung gagak memasukkan batu ke kendi agar airnya naik.",
+          "berpikir cerdas saat ada masalah"
+        ]
+      ],
+      "tanyaB": [
+        "Cerita: \"{a}\" Pesannya adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Tokoh mengembalikan dompet yang ditemukan.",
+          "jujur"
+        ],
+        [
+          "Tokoh membantu nenek menyeberang jalan.",
+          "suka menolong"
+        ],
+        [
+          "Tokoh berlatih setiap hari sampai bisa.",
+          "tekun"
+        ],
+        [
+          "Tokoh membagi bekalnya kepada teman yang lupa membawa bekal.",
+          "suka berbagi"
+        ],
+        [
+          "Tokoh meminta maaf setelah berbuat salah.",
+          "berani mengakui kesalahan"
+        ],
+        [
+          "Tokoh menyelesaikan tugas tepat waktu.",
+          "disiplin"
+        ],
+        [
+          "Tokoh tidak mengejek teman yang kalah.",
+          "menghargai orang lain"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam cerita, \"{a}\" Sifat baik tokoh itu adalah…"
+      ],
+      "tanyaA": [
+        "Contoh perbuatan yang menunjukkan sifat {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "pesan cerita",
+      "benar": [
+        "Pesan cerita adalah pelajaran baik yang bisa kita tiru.",
+        "Sifat baik tokoh cerita patut dicontoh.",
+        "Sifat buruk tokoh cerita sebaiknya dihindari.",
+        "Satu cerita bisa memiliki lebih dari satu pesan."
+      ],
+      "salah": [
+        "Pesan cerita selalu tentang hal buruk.",
+        "Sifat sombong tokoh patut ditiru.",
+        "Berbohong adalah pesan baik dari cerita.",
+        "Cerita tidak pernah memiliki pesan."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

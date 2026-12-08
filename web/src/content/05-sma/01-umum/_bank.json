@@ -1,0 +1,1342 @@
+{
+  "kosakata": [
+    {
+      "id": "buku",
+      "en": "book"
+    },
+    {
+      "id": "pensil",
+      "en": "pencil"
+    },
+    {
+      "id": "meja",
+      "en": "table"
+    },
+    {
+      "id": "kursi",
+      "en": "chair"
+    },
+    {
+      "id": "pintu",
+      "en": "door"
+    },
+    {
+      "id": "jendela",
+      "en": "window"
+    },
+    {
+      "id": "rumah",
+      "en": "house"
+    },
+    {
+      "id": "sekolah",
+      "en": "school"
+    },
+    {
+      "id": "guru",
+      "en": "teacher"
+    },
+    {
+      "id": "murid",
+      "en": "student"
+    },
+    {
+      "id": "teman",
+      "en": "friend"
+    },
+    {
+      "id": "keluarga",
+      "en": "family"
+    },
+    {
+      "id": "ayah",
+      "en": "father"
+    },
+    {
+      "id": "ibu",
+      "en": "mother"
+    },
+    {
+      "id": "kakak",
+      "en": "older sibling"
+    },
+    {
+      "id": "adik",
+      "en": "younger sibling"
+    },
+    {
+      "id": "kucing",
+      "en": "cat"
+    },
+    {
+      "id": "anjing",
+      "en": "dog"
+    },
+    {
+      "id": "burung",
+      "en": "bird"
+    },
+    {
+      "id": "ikan",
+      "en": "fish"
+    },
+    {
+      "id": "sapi",
+      "en": "cow"
+    },
+    {
+      "id": "kuda",
+      "en": "horse"
+    },
+    {
+      "id": "gajah",
+      "en": "elephant"
+    },
+    {
+      "id": "harimau",
+      "en": "tiger"
+    },
+    {
+      "id": "merah",
+      "en": "red"
+    },
+    {
+      "id": "biru",
+      "en": "blue"
+    },
+    {
+      "id": "hijau",
+      "en": "green"
+    },
+    {
+      "id": "kuning",
+      "en": "yellow"
+    },
+    {
+      "id": "hitam",
+      "en": "black"
+    },
+    {
+      "id": "putih",
+      "en": "white"
+    },
+    {
+      "id": "ungu",
+      "en": "purple"
+    },
+    {
+      "id": "cokelat",
+      "en": "brown"
+    },
+    {
+      "id": "satu",
+      "en": "one"
+    },
+    {
+      "id": "dua",
+      "en": "two"
+    },
+    {
+      "id": "tiga",
+      "en": "three"
+    },
+    {
+      "id": "empat",
+      "en": "four"
+    },
+    {
+      "id": "lima",
+      "en": "five"
+    },
+    {
+      "id": "enam",
+      "en": "six"
+    },
+    {
+      "id": "tujuh",
+      "en": "seven"
+    },
+    {
+      "id": "delapan",
+      "en": "eight"
+    },
+    {
+      "id": "sembilan",
+      "en": "nine"
+    },
+    {
+      "id": "sepuluh",
+      "en": "ten"
+    },
+    {
+      "id": "makan",
+      "en": "eat"
+    },
+    {
+      "id": "minum",
+      "en": "drink"
+    },
+    {
+      "id": "tidur",
+      "en": "sleep"
+    },
+    {
+      "id": "berlari",
+      "en": "run"
+    },
+    {
+      "id": "berjalan",
+      "en": "walk"
+    },
+    {
+      "id": "membaca",
+      "en": "read"
+    },
+    {
+      "id": "menulis",
+      "en": "write"
+    },
+    {
+      "id": "bermain",
+      "en": "play"
+    },
+    {
+      "id": "berenang",
+      "en": "swim"
+    },
+    {
+      "id": "bernyanyi",
+      "en": "sing"
+    },
+    {
+      "id": "menari",
+      "en": "dance"
+    },
+    {
+      "id": "memasak",
+      "en": "cook"
+    },
+    {
+      "id": "besar",
+      "en": "big"
+    },
+    {
+      "id": "kecil",
+      "en": "small"
+    },
+    {
+      "id": "panas",
+      "en": "hot"
+    },
+    {
+      "id": "dingin",
+      "en": "cold"
+    },
+    {
+      "id": "senang",
+      "en": "happy"
+    },
+    {
+      "id": "sedih",
+      "en": "sad"
+    },
+    {
+      "id": "lapar",
+      "en": "hungry"
+    },
+    {
+      "id": "haus",
+      "en": "thirsty"
+    },
+    {
+      "id": "lelah",
+      "en": "tired"
+    },
+    {
+      "id": "cantik",
+      "en": "beautiful"
+    },
+    {
+      "id": "cepat",
+      "en": "fast"
+    },
+    {
+      "id": "lambat",
+      "en": "slow"
+    },
+    {
+      "id": "air",
+      "en": "water"
+    },
+    {
+      "id": "nasi",
+      "en": "rice"
+    },
+    {
+      "id": "roti",
+      "en": "bread"
+    },
+    {
+      "id": "susu",
+      "en": "milk"
+    },
+    {
+      "id": "telur",
+      "en": "egg"
+    },
+    {
+      "id": "buah",
+      "en": "fruit"
+    },
+    {
+      "id": "sayur",
+      "en": "vegetable"
+    },
+    {
+      "id": "apel",
+      "en": "apple"
+    },
+    {
+      "id": "pisang",
+      "en": "banana"
+    },
+    {
+      "id": "jeruk",
+      "en": "orange"
+    },
+    {
+      "id": "matahari",
+      "en": "sun"
+    },
+    {
+      "id": "bulan",
+      "en": "moon"
+    },
+    {
+      "id": "bintang",
+      "en": "star"
+    },
+    {
+      "id": "hujan",
+      "en": "rain"
+    },
+    {
+      "id": "langit",
+      "en": "sky"
+    },
+    {
+      "id": "laut",
+      "en": "sea"
+    },
+    {
+      "id": "gunung",
+      "en": "mountain"
+    },
+    {
+      "id": "sungai",
+      "en": "river"
+    },
+    {
+      "id": "pohon",
+      "en": "tree"
+    },
+    {
+      "id": "bunga",
+      "en": "flower"
+    },
+    {
+      "id": "mata",
+      "en": "eye"
+    },
+    {
+      "id": "telinga",
+      "en": "ear"
+    },
+    {
+      "id": "hidung",
+      "en": "nose"
+    },
+    {
+      "id": "mulut",
+      "en": "mouth"
+    },
+    {
+      "id": "tangan",
+      "en": "hand"
+    },
+    {
+      "id": "kaki",
+      "en": "foot"
+    },
+    {
+      "id": "kepala",
+      "en": "head"
+    },
+    {
+      "id": "rambut",
+      "en": "hair"
+    },
+    {
+      "id": "baju",
+      "en": "shirt"
+    },
+    {
+      "id": "sepatu",
+      "en": "shoes"
+    },
+    {
+      "id": "topi",
+      "en": "hat"
+    },
+    {
+      "id": "tas",
+      "en": "bag"
+    },
+    {
+      "id": "mobil",
+      "en": "car"
+    },
+    {
+      "id": "sepeda",
+      "en": "bicycle"
+    },
+    {
+      "id": "kereta",
+      "en": "train"
+    },
+    {
+      "id": "pesawat",
+      "en": "airplane"
+    },
+    {
+      "id": "kapal",
+      "en": "ship"
+    },
+    {
+      "id": "jalan",
+      "en": "road"
+    },
+    {
+      "id": "kota",
+      "en": "city"
+    },
+    {
+      "id": "desa",
+      "en": "village"
+    },
+    {
+      "id": "pagi",
+      "en": "morning"
+    },
+    {
+      "id": "siang",
+      "en": "afternoon"
+    },
+    {
+      "id": "malam",
+      "en": "night"
+    },
+    {
+      "id": "hari",
+      "en": "day"
+    },
+    {
+      "id": "minggu",
+      "en": "week"
+    },
+    {
+      "id": "tahun",
+      "en": "year"
+    },
+    {
+      "id": "hari ini",
+      "en": "today"
+    },
+    {
+      "id": "besok",
+      "en": "tomorrow"
+    },
+    {
+      "id": "kemarin",
+      "en": "yesterday"
+    },
+    {
+      "id": "dapur",
+      "en": "kitchen"
+    },
+    {
+      "id": "kamar tidur",
+      "en": "bedroom"
+    },
+    {
+      "id": "kamar mandi",
+      "en": "bathroom"
+    },
+    {
+      "id": "taman",
+      "en": "garden"
+    },
+    {
+      "id": "pasar",
+      "en": "market"
+    },
+    {
+      "id": "rumah sakit",
+      "en": "hospital"
+    },
+    {
+      "id": "perpustakaan",
+      "en": "library"
+    },
+    {
+      "id": "dokter",
+      "en": "doctor"
+    },
+    {
+      "id": "polisi",
+      "en": "police"
+    },
+    {
+      "id": "petani",
+      "en": "farmer"
+    },
+    {
+      "id": "ponsel",
+      "en": "mobile phone"
+    },
+    {
+      "id": "komputer",
+      "en": "computer"
+    },
+    {
+      "id": "permainan",
+      "en": "game"
+    },
+    {
+      "id": "musik",
+      "en": "music"
+    },
+    {
+      "id": "film",
+      "en": "movie"
+    },
+    {
+      "id": "bola",
+      "en": "ball"
+    },
+    {
+      "id": "payung",
+      "en": "umbrella"
+    },
+    {
+      "id": "jam",
+      "en": "clock"
+    },
+    {
+      "id": "uang",
+      "en": "money"
+    },
+    {
+      "id": "hadiah",
+      "en": "gift"
+    },
+    {
+      "id": "ulang tahun",
+      "en": "birthday"
+    },
+    {
+      "id": "liburan",
+      "en": "holiday"
+    },
+    {
+      "id": "pantai",
+      "en": "beach"
+    },
+    {
+      "id": "penelitian",
+      "en": "research"
+    },
+    {
+      "id": "hipotesis",
+      "en": "hypothesis"
+    },
+    {
+      "id": "variabel",
+      "en": "variable"
+    },
+    {
+      "id": "data",
+      "en": "data"
+    },
+    {
+      "id": "analisis",
+      "en": "analysis"
+    },
+    {
+      "id": "kesimpulan",
+      "en": "conclusion"
+    },
+    {
+      "id": "pendahuluan",
+      "en": "introduction"
+    },
+    {
+      "id": "metode",
+      "en": "method"
+    },
+    {
+      "id": "sampel",
+      "en": "sample"
+    },
+    {
+      "id": "populasi",
+      "en": "population"
+    },
+    {
+      "id": "teori",
+      "en": "theory"
+    },
+    {
+      "id": "bukti",
+      "en": "evidence"
+    },
+    {
+      "id": "sumber",
+      "en": "source"
+    },
+    {
+      "id": "kutipan",
+      "en": "citation"
+    },
+    {
+      "id": "daftar pustaka",
+      "en": "bibliography"
+    },
+    {
+      "id": "abstrak",
+      "en": "abstract"
+    },
+    {
+      "id": "tujuan penelitian",
+      "en": "research objective"
+    },
+    {
+      "id": "rumusan masalah",
+      "en": "problem statement"
+    },
+    {
+      "id": "tinjauan pustaka",
+      "en": "literature review"
+    },
+    {
+      "id": "temuan",
+      "en": "findings"
+    },
+    {
+      "id": "pembahasan",
+      "en": "discussion"
+    },
+    {
+      "id": "saran",
+      "en": "recommendation"
+    },
+    {
+      "id": "keterbatasan",
+      "en": "limitation"
+    },
+    {
+      "id": "kerangka",
+      "en": "framework"
+    },
+    {
+      "id": "kuesioner",
+      "en": "questionnaire"
+    },
+    {
+      "id": "wawancara",
+      "en": "interview"
+    },
+    {
+      "id": "pengamatan",
+      "en": "observation"
+    },
+    {
+      "id": "percobaan",
+      "en": "experiment"
+    },
+    {
+      "id": "kelompok kontrol",
+      "en": "control group"
+    },
+    {
+      "id": "rata-rata",
+      "en": "mean"
+    },
+    {
+      "id": "simpangan baku",
+      "en": "standard deviation"
+    },
+    {
+      "id": "signifikan",
+      "en": "significant"
+    },
+    {
+      "id": "dosen",
+      "en": "lecturer"
+    },
+    {
+      "id": "mahasiswa",
+      "en": "college student"
+    },
+    {
+      "id": "skripsi",
+      "en": "undergraduate thesis"
+    },
+    {
+      "id": "semester",
+      "en": "semester"
+    },
+    {
+      "id": "tugas akhir",
+      "en": "final project"
+    },
+    {
+      "id": "beasiswa",
+      "en": "scholarship"
+    },
+    {
+      "id": "jurusan",
+      "en": "major"
+    },
+    {
+      "id": "mata kuliah",
+      "en": "course"
+    },
+    {
+      "id": "menganalisis",
+      "en": "analyze"
+    },
+    {
+      "id": "membandingkan",
+      "en": "compare"
+    },
+    {
+      "id": "mengevaluasi",
+      "en": "evaluate"
+    },
+    {
+      "id": "menafsirkan",
+      "en": "interpret"
+    },
+    {
+      "id": "merangkum",
+      "en": "summarize"
+    },
+    {
+      "id": "mendefinisikan",
+      "en": "define"
+    },
+    {
+      "id": "memperkirakan",
+      "en": "estimate"
+    },
+    {
+      "id": "mengidentifikasi",
+      "en": "identify"
+    },
+    {
+      "id": "akibatnya",
+      "en": "consequently"
+    },
+    {
+      "id": "namun",
+      "en": "however"
+    },
+    {
+      "id": "selain itu",
+      "en": "moreover"
+    },
+    {
+      "id": "oleh karena itu",
+      "en": "therefore"
+    },
+    {
+      "id": "sebaliknya",
+      "en": "in contrast"
+    },
+    {
+      "id": "misalnya",
+      "en": "for example"
+    },
+    {
+      "id": "secara umum",
+      "en": "in general"
+    },
+    {
+      "id": "pada akhirnya",
+      "en": "ultimately"
+    }
+  ],
+  "fakta": [
+    {
+      "kelompok": "besaran",
+      "tanya": "Satuan SI untuk massa adalah…",
+      "jawab": "kilogram",
+      "salah": [
+        "gram",
+        "newton",
+        "pon"
+      ]
+    },
+    {
+      "kelompok": "besaran",
+      "tanya": "Satuan SI untuk waktu adalah…",
+      "jawab": "sekon",
+      "salah": [
+        "menit",
+        "jam",
+        "hertz"
+      ]
+    },
+    {
+      "kelompok": "besaran",
+      "tanya": "Contoh besaran vektor adalah…",
+      "jawab": "Kecepatan",
+      "salah": [
+        "Massa",
+        "Suhu",
+        "Waktu"
+      ]
+    },
+    {
+      "kelompok": "besaran",
+      "tanya": "Contoh besaran skalar adalah…",
+      "jawab": "Suhu",
+      "salah": [
+        "Gaya",
+        "Percepatan",
+        "Perpindahan"
+      ]
+    },
+    {
+      "kelompok": "besaran",
+      "tanya": "Besaran vektor memiliki…",
+      "jawab": "Besar dan arah",
+      "salah": [
+        "Besar saja",
+        "Arah saja",
+        "Satuan saja"
+      ]
+    },
+    {
+      "kelompok": "besaran",
+      "tanya": "Jumlah besaran pokok dalam SI adalah…",
+      "jawab": "7",
+      "salah": [
+        "5",
+        "10",
+        "3"
+      ]
+    },
+    {
+      "kelompok": "besaran",
+      "tanya": "Satuan SI untuk suhu adalah…",
+      "jawab": "kelvin",
+      "salah": [
+        "celsius",
+        "fahrenheit",
+        "joule"
+      ]
+    },
+    {
+      "kelompok": "besaran",
+      "tanya": "Satuan SI untuk kuat arus listrik adalah…",
+      "jawab": "ampere",
+      "salah": [
+        "volt",
+        "ohm",
+        "watt"
+      ]
+    },
+    {
+      "kelompok": "energi",
+      "tanya": "Energi kinetik dirumuskan…",
+      "jawab": "½ m v²",
+      "salah": [
+        "m g h",
+        "m a",
+        "F s"
+      ]
+    },
+    {
+      "kelompok": "energi",
+      "tanya": "Energi potensial gravitasi dirumuskan…",
+      "jawab": "m g h",
+      "salah": [
+        "½ m v²",
+        "F : A",
+        "V × I"
+      ]
+    },
+    {
+      "kelompok": "energi",
+      "tanya": "Satuan energi dalam SI adalah…",
+      "jawab": "joule",
+      "salah": [
+        "watt",
+        "newton",
+        "pascal"
+      ]
+    },
+    {
+      "kelompok": "energi",
+      "tanya": "Satuan daya adalah…",
+      "jawab": "watt",
+      "salah": [
+        "joule",
+        "newton",
+        "ampere"
+      ]
+    },
+    {
+      "kelompok": "energi",
+      "tanya": "Usaha dirumuskan…",
+      "jawab": "W = F × s",
+      "salah": [
+        "W = m × a",
+        "W = V × I",
+        "W = m × g"
+      ]
+    },
+    {
+      "kelompok": "energi",
+      "tanya": "Energi tidak dapat diciptakan atau dimusnahkan. Ini disebut hukum…",
+      "jawab": "Kekekalan energi",
+      "salah": [
+        "Newton I",
+        "Ohm",
+        "Archimedes"
+      ]
+    },
+    {
+      "kelompok": "listrik",
+      "tanya": "Daya listrik dirumuskan…",
+      "jawab": "P = V × I",
+      "salah": [
+        "P = V : I",
+        "P = I : R",
+        "P = m × a"
+      ]
+    },
+    {
+      "kelompok": "listrik",
+      "tanya": "Satuan hambatan listrik adalah…",
+      "jawab": "ohm",
+      "salah": [
+        "volt",
+        "ampere",
+        "coulomb"
+      ]
+    },
+    {
+      "kelompok": "listrik",
+      "tanya": "Pada rangkaian seri, kuat arus di setiap hambatan…",
+      "jawab": "Sama besar",
+      "salah": [
+        "Berbeda-beda",
+        "Nol",
+        "Bertambah"
+      ]
+    },
+    {
+      "kelompok": "listrik",
+      "tanya": "Pada rangkaian paralel, tegangan di setiap cabang…",
+      "jawab": "Sama besar",
+      "salah": [
+        "Berbeda-beda",
+        "Nol",
+        "Dijumlahkan"
+      ]
+    },
+    {
+      "kelompok": "atom",
+      "tanya": "Partikel bermuatan negatif dalam atom adalah…",
+      "jawab": "Elektron",
+      "salah": [
+        "Proton",
+        "Neutron",
+        "Inti"
+      ]
+    },
+    {
+      "kelompok": "atom",
+      "tanya": "Nomor atom menyatakan jumlah…",
+      "jawab": "Proton",
+      "salah": [
+        "Neutron",
+        "Nukleon",
+        "Molekul"
+      ]
+    },
+    {
+      "kelompok": "atom",
+      "tanya": "Partikel tidak bermuatan dalam inti atom adalah…",
+      "jawab": "Neutron",
+      "salah": [
+        "Proton",
+        "Elektron",
+        "Positron"
+      ]
+    },
+    {
+      "kelompok": "atom",
+      "tanya": "Unsur dalam satu golongan memiliki jumlah … yang sama.",
+      "jawab": "Elektron valensi",
+      "salah": [
+        "Neutron",
+        "Nomor massa",
+        "Kulit atom"
+      ]
+    },
+    {
+      "kelompok": "atom",
+      "tanya": "Golongan VIIIA disebut…",
+      "jawab": "Gas mulia",
+      "salah": [
+        "Halogen",
+        "Alkali",
+        "Alkali tanah"
+      ]
+    },
+    {
+      "kelompok": "atom",
+      "tanya": "Golongan IA (kecuali H) disebut logam…",
+      "jawab": "Alkali",
+      "salah": [
+        "Alkali tanah",
+        "Transisi",
+        "Mulia"
+      ]
+    },
+    {
+      "kelompok": "atom",
+      "tanya": "Ilmuwan yang menyusun tabel periodik modern berdasarkan sifat unsur adalah…",
+      "jawab": "Mendeleev",
+      "salah": [
+        "Newton",
+        "Darwin",
+        "Einstein"
+      ]
+    },
+    {
+      "kelompok": "ikatan",
+      "tanya": "Ikatan antara logam dan nonlogam umumnya ikatan…",
+      "jawab": "Ion",
+      "salah": [
+        "Kovalen",
+        "Logam",
+        "Hidrogen"
+      ]
+    },
+    {
+      "kelompok": "ikatan",
+      "tanya": "Ikatan dalam molekul H₂O adalah ikatan…",
+      "jawab": "Kovalen",
+      "salah": [
+        "Ion",
+        "Logam",
+        "Van der Waals saja"
+      ]
+    },
+    {
+      "kelompok": "ikatan",
+      "tanya": "Gas mulia memiliki elektron valensi…",
+      "jawab": "8 (kecuali He = 2)",
+      "salah": [
+        "1",
+        "4",
+        "6"
+      ]
+    },
+    {
+      "kelompok": "ikatan",
+      "tanya": "Aturan atom cenderung memiliki 8 elektron terluar disebut aturan…",
+      "jawab": "Oktet",
+      "salah": [
+        "Duplet saja",
+        "Aufbau",
+        "Hund"
+      ]
+    },
+    {
+      "kelompok": "ikatan",
+      "tanya": "NaCl (garam dapur) terbentuk melalui ikatan…",
+      "jawab": "Ion",
+      "salah": [
+        "Kovalen",
+        "Logam",
+        "Hidrogen"
+      ]
+    },
+    {
+      "kelompok": "asam-basa",
+      "tanya": "Larutan dengan pH 3 bersifat…",
+      "jawab": "Asam",
+      "salah": [
+        "Basa",
+        "Netral",
+        "Garam"
+      ]
+    },
+    {
+      "kelompok": "asam-basa",
+      "tanya": "Larutan dengan pH 11 bersifat…",
+      "jawab": "Basa",
+      "salah": [
+        "Asam",
+        "Netral",
+        "Oksidator"
+      ]
+    },
+    {
+      "kelompok": "asam-basa",
+      "tanya": "Air murni memiliki pH…",
+      "jawab": "7",
+      "salah": [
+        "0",
+        "14",
+        "1"
+      ]
+    },
+    {
+      "kelompok": "asam-basa",
+      "tanya": "Reaksi asam dengan basa menghasilkan garam dan air disebut…",
+      "jawab": "Netralisasi",
+      "salah": [
+        "Oksidasi",
+        "Fermentasi",
+        "Elektrolisis"
+      ]
+    },
+    {
+      "kelompok": "asam-basa",
+      "tanya": "Kertas lakmus biru berubah merah dalam larutan…",
+      "jawab": "Asam",
+      "salah": [
+        "Basa",
+        "Netral",
+        "Garam"
+      ]
+    },
+    {
+      "kelompok": "asam-basa",
+      "tanya": "Contoh bahan bersifat basa di rumah adalah…",
+      "jawab": "Sabun",
+      "salah": [
+        "Cuka",
+        "Air jeruk",
+        "Minuman bersoda"
+      ]
+    },
+    {
+      "kelompok": "sel",
+      "tanya": "Organel penghasil energi adalah…",
+      "jawab": "Mitokondria",
+      "salah": [
+        "Ribosom",
+        "Lisosom",
+        "Vakuola"
+      ]
+    },
+    {
+      "kelompok": "sel",
+      "tanya": "Organel tempat fotosintesis adalah…",
+      "jawab": "Kloroplas",
+      "salah": [
+        "Mitokondria",
+        "Nukleus",
+        "Ribosom"
+      ]
+    },
+    {
+      "kelompok": "sel",
+      "tanya": "Organel tempat sintesis protein adalah…",
+      "jawab": "Ribosom",
+      "salah": [
+        "Lisosom",
+        "Badan Golgi",
+        "Vakuola"
+      ]
+    },
+    {
+      "kelompok": "sel",
+      "tanya": "Bagian yang hanya dimiliki sel tumbuhan adalah…",
+      "jawab": "Dinding sel",
+      "salah": [
+        "Membran sel",
+        "Nukleus",
+        "Sitoplasma"
+      ]
+    },
+    {
+      "kelompok": "sel",
+      "tanya": "Pusat pengatur kegiatan sel adalah…",
+      "jawab": "Nukleus",
+      "salah": [
+        "Ribosom",
+        "Sitoplasma",
+        "Membran"
+      ]
+    },
+    {
+      "kelompok": "genetika",
+      "tanya": "Pembawa sifat keturunan adalah…",
+      "jawab": "Gen (DNA)",
+      "salah": [
+        "Ribosom",
+        "Lisosom",
+        "Vakuola"
+      ]
+    },
+    {
+      "kelompok": "genetika",
+      "tanya": "Pembelahan sel yang menghasilkan sel kelamin adalah…",
+      "jawab": "Meiosis",
+      "salah": [
+        "Mitosis",
+        "Amitosis",
+        "Fertilisasi"
+      ]
+    },
+    {
+      "kelompok": "genetika",
+      "tanya": "Jumlah kromosom sel tubuh manusia adalah…",
+      "jawab": "46",
+      "salah": [
+        "23",
+        "44",
+        "48"
+      ]
+    },
+    {
+      "kelompok": "genetika",
+      "tanya": "Bapak genetika adalah…",
+      "jawab": "Gregor Mendel",
+      "salah": [
+        "Charles Darwin",
+        "Louis Pasteur",
+        "Robert Hooke"
+      ]
+    },
+    {
+      "kelompok": "genetika",
+      "tanya": "Mitosis menghasilkan…",
+      "jawab": "2 sel anak identik",
+      "salah": [
+        "4 sel kelamin",
+        "1 sel",
+        "8 sel"
+      ]
+    },
+    {
+      "kelompok": "ekologi",
+      "tanya": "Hubungan yang saling menguntungkan disebut simbiosis…",
+      "jawab": "Mutualisme",
+      "salah": [
+        "Parasitisme",
+        "Komensalisme",
+        "Kompetisi"
+      ]
+    },
+    {
+      "kelompok": "ekologi",
+      "tanya": "Benalu pada pohon mangga adalah contoh simbiosis…",
+      "jawab": "Parasitisme",
+      "salah": [
+        "Mutualisme",
+        "Komensalisme",
+        "Netralisme"
+      ]
+    },
+    {
+      "kelompok": "ekologi",
+      "tanya": "Dalam rantai makanan, tumbuhan berperan sebagai…",
+      "jawab": "Produsen",
+      "salah": [
+        "Konsumen I",
+        "Pengurai",
+        "Predator"
+      ]
+    },
+    {
+      "kelompok": "ekologi",
+      "tanya": "Bakteri dan jamur dalam ekosistem berperan sebagai…",
+      "jawab": "Pengurai",
+      "salah": [
+        "Produsen",
+        "Konsumen puncak",
+        "Herbivora"
+      ]
+    },
+    {
+      "kelompok": "ekologi",
+      "tanya": "Anggrek yang menempel di pohon adalah contoh simbiosis…",
+      "jawab": "Komensalisme",
+      "salah": [
+        "Parasitisme",
+        "Mutualisme",
+        "Predasi"
+      ]
+    },
+    {
+      "kelompok": "tubuh",
+      "tanya": "Pembuluh darah yang membawa darah dari jantung adalah…",
+      "jawab": "Arteri",
+      "salah": [
+        "Vena",
+        "Kapiler",
+        "Limfa"
+      ]
+    },
+    {
+      "kelompok": "tubuh",
+      "tanya": "Tempat pertukaran O₂ dan CO₂ di paru-paru adalah…",
+      "jawab": "Alveolus",
+      "salah": [
+        "Bronkus",
+        "Trakea",
+        "Laring"
+      ]
+    },
+    {
+      "kelompok": "tubuh",
+      "tanya": "Vaksin bekerja dengan cara…",
+      "jawab": "Melatih sistem imun",
+      "salah": [
+        "Membunuh semua bakteri",
+        "Menggantikan darah",
+        "Menurunkan suhu"
+      ]
+    },
+    {
+      "kelompok": "tubuh",
+      "tanya": "Sel darah yang berperan dalam kekebalan tubuh adalah…",
+      "jawab": "Sel darah putih",
+      "salah": [
+        "Sel darah merah",
+        "Keping darah",
+        "Plasma"
+      ]
+    },
+    {
+      "kelompok": "tubuh",
+      "tanya": "Penyerapan sari makanan terutama terjadi di…",
+      "jawab": "Usus halus",
+      "salah": [
+        "Lambung",
+        "Usus besar",
+        "Kerongkongan"
+      ]
+    }
+  ]
+}

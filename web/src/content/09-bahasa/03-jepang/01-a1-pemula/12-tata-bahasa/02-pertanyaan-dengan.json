@@ -1,0 +1,42 @@
+{
+  "judul": "Pertanyaan dengan か",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "Tambahkan か (ka) di akhir kalimat untuk bertanya.",
+  "tujuan": [
+    "Memahami: Pertanyaan dengan か",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Tambahkan か (ka) di akhir kalimat untuk bertanya."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "がくせいですか。= Apakah (Anda) murid?"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Penanda pertanyaan di akhir kalimat adalah…",
+      "pilihan": [
+        "か (ka)",
+        "よ (yo)",
+        "ね (ne)",
+        "の (no)"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Tambahkan か (ka) di akhir kalimat untuk bertanya.",
+      "tanpaSuara": true
+    }
+  ]
+}

@@ -1,0 +1,3750 @@
+{
+  "kamus": [
+    {
+      "id": "halo",
+      "asing": "hello",
+      "baca": "he-LOU",
+      "tema": "salam",
+      "level": "a1"
+    },
+    {
+      "id": "selamat pagi",
+      "asing": "good morning",
+      "baca": "gud MOR-ning",
+      "tema": "salam",
+      "level": "a1"
+    },
+    {
+      "id": "selamat sore/malam (sapaan)",
+      "asing": "good evening",
+      "baca": "gud IIV-ning",
+      "tema": "salam",
+      "level": "a1"
+    },
+    {
+      "id": "apa kabar?",
+      "asing": "how are you?",
+      "baca": "hau ar yuu?",
+      "tema": "salam",
+      "level": "a1"
+    },
+    {
+      "id": "nama saya ...",
+      "asing": "my name is ...",
+      "baca": "mai néim iz ...",
+      "tema": "salam",
+      "level": "a1"
+    },
+    {
+      "id": "senang bertemu denganmu",
+      "asing": "nice to meet you",
+      "baca": "nais tu miit yuu",
+      "tema": "salam",
+      "level": "a1"
+    },
+    {
+      "id": "terima kasih",
+      "asing": "thank you",
+      "baca": "théngk yuu",
+      "tema": "salam",
+      "level": "a1"
+    },
+    {
+      "id": "sampai jumpa",
+      "asing": "goodbye",
+      "baca": "gud-BAI",
+      "tema": "salam",
+      "level": "a1"
+    },
+    {
+      "id": "tolong",
+      "asing": "please",
+      "baca": "pliiz",
+      "tema": "salam",
+      "level": "a1"
+    },
+    {
+      "id": "maaf",
+      "asing": "sorry",
+      "baca": "SO-ri",
+      "tema": "salam",
+      "level": "a1"
+    },
+    {
+      "id": "satu",
+      "asing": "one",
+      "baca": "wan",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "dua",
+      "asing": "two",
+      "baca": "tuu",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "tiga",
+      "asing": "three",
+      "baca": "thrii",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "empat",
+      "asing": "four",
+      "baca": "for",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "lima",
+      "asing": "five",
+      "baca": "faiv",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "enam",
+      "asing": "six",
+      "baca": "siks",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "tujuh",
+      "asing": "seven",
+      "baca": "SÉ-ven",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "delapan",
+      "asing": "eight",
+      "baca": "éit",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "sembilan",
+      "asing": "nine",
+      "baca": "nain",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "sepuluh",
+      "asing": "ten",
+      "baca": "tén",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "dua puluh",
+      "asing": "twenty",
+      "baca": "TWÉN-ti",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "seratus",
+      "asing": "one hundred",
+      "baca": "wan HAN-dred",
+      "tema": "angka",
+      "level": "a1"
+    },
+    {
+      "id": "ayah",
+      "asing": "father",
+      "baca": "FA-dher",
+      "tema": "keluarga",
+      "level": "a1"
+    },
+    {
+      "id": "ibu",
+      "asing": "mother",
+      "baca": "MA-dher",
+      "tema": "keluarga",
+      "level": "a1"
+    },
+    {
+      "id": "kakak/adik laki-laki",
+      "asing": "brother",
+      "baca": "BRA-dher",
+      "tema": "keluarga",
+      "level": "a1"
+    },
+    {
+      "id": "kakak/adik perempuan",
+      "asing": "sister",
+      "baca": "SIS-ter",
+      "tema": "keluarga",
+      "level": "a1"
+    },
+    {
+      "id": "kakek",
+      "asing": "grandfather",
+      "baca": "GRÉND-fa-dher",
+      "tema": "keluarga",
+      "level": "a1"
+    },
+    {
+      "id": "nenek",
+      "asing": "grandmother",
+      "baca": "GRÉND-ma-dher",
+      "tema": "keluarga",
+      "level": "a1"
+    },
+    {
+      "id": "teman",
+      "asing": "friend",
+      "baca": "frénd",
+      "tema": "keluarga",
+      "level": "a1"
+    },
+    {
+      "id": "guru",
+      "asing": "teacher",
+      "baca": "TII-cher",
+      "tema": "keluarga",
+      "level": "a1"
+    },
+    {
+      "id": "anak",
+      "asing": "child",
+      "baca": "chaild",
+      "tema": "keluarga",
+      "level": "a1"
+    },
+    {
+      "id": "bayi",
+      "asing": "baby",
+      "baca": "BÉI-bi",
+      "tema": "keluarga",
+      "level": "a1"
+    },
+    {
+      "id": "merah",
+      "asing": "red",
+      "baca": "réd",
+      "tema": "warna",
+      "level": "a1"
+    },
+    {
+      "id": "biru",
+      "asing": "blue",
+      "baca": "bluu",
+      "tema": "warna",
+      "level": "a1"
+    },
+    {
+      "id": "kuning",
+      "asing": "yellow",
+      "baca": "YÉ-lou",
+      "tema": "warna",
+      "level": "a1"
+    },
+    {
+      "id": "hijau",
+      "asing": "green",
+      "baca": "griin",
+      "tema": "warna",
+      "level": "a1"
+    },
+    {
+      "id": "putih",
+      "asing": "white",
+      "baca": "wait",
+      "tema": "warna",
+      "level": "a1"
+    },
+    {
+      "id": "hitam",
+      "asing": "black",
+      "baca": "blék",
+      "tema": "warna",
+      "level": "a1"
+    },
+    {
+      "id": "oranye",
+      "asing": "orange",
+      "baca": "O-rinj",
+      "tema": "warna",
+      "level": "a1"
+    },
+    {
+      "id": "ungu",
+      "asing": "purple",
+      "baca": "PER-pel",
+      "tema": "warna",
+      "level": "a1"
+    },
+    {
+      "id": "cokelat",
+      "asing": "brown",
+      "baca": "braun",
+      "tema": "warna",
+      "level": "a1"
+    },
+    {
+      "id": "abu-abu",
+      "asing": "gray",
+      "baca": "gréi",
+      "tema": "warna",
+      "level": "a1"
+    },
+    {
+      "id": "Senin",
+      "asing": "Monday",
+      "baca": "MAN-déi",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "Selasa",
+      "asing": "Tuesday",
+      "baca": "TYUUZ-déi",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "Rabu",
+      "asing": "Wednesday",
+      "baca": "WÉNZ-déi",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "Kamis",
+      "asing": "Thursday",
+      "baca": "THERZ-déi",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "Jumat",
+      "asing": "Friday",
+      "baca": "FRAI-déi",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "Sabtu",
+      "asing": "Saturday",
+      "baca": "SÉ-ter-déi",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "hari Minggu",
+      "asing": "Sunday",
+      "baca": "SAN-déi",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "pagi",
+      "asing": "morning",
+      "baca": "MOR-ning",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "malam",
+      "asing": "night",
+      "baca": "nait",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "minggu (7 hari)",
+      "asing": "week",
+      "baca": "wiik",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "jam (60 menit)",
+      "asing": "hour",
+      "baca": "AU-er",
+      "tema": "hari",
+      "level": "a1"
+    },
+    {
+      "id": "kepala",
+      "asing": "head",
+      "baca": "héd",
+      "tema": "tubuh",
+      "level": "a1"
+    },
+    {
+      "id": "mata",
+      "asing": "eye",
+      "baca": "ai",
+      "tema": "tubuh",
+      "level": "a1"
+    },
+    {
+      "id": "telinga",
+      "asing": "ear",
+      "baca": "ir",
+      "tema": "tubuh",
+      "level": "a1"
+    },
+    {
+      "id": "hidung",
+      "asing": "nose",
+      "baca": "nouz",
+      "tema": "tubuh",
+      "level": "a1"
+    },
+    {
+      "id": "mulut",
+      "asing": "mouth",
+      "baca": "mauth",
+      "tema": "tubuh",
+      "level": "a1"
+    },
+    {
+      "id": "tangan",
+      "asing": "hand",
+      "baca": "hénd",
+      "tema": "tubuh",
+      "level": "a1"
+    },
+    {
+      "id": "kaki",
+      "asing": "foot",
+      "baca": "fut",
+      "tema": "tubuh",
+      "level": "a1"
+    },
+    {
+      "id": "rambut",
+      "asing": "hair",
+      "baca": "hér",
+      "tema": "tubuh",
+      "level": "a1"
+    },
+    {
+      "id": "gigi",
+      "asing": "tooth",
+      "baca": "tuuth",
+      "tema": "tubuh",
+      "level": "a1"
+    },
+    {
+      "id": "perut",
+      "asing": "stomach",
+      "baca": "STA-mek",
+      "tema": "tubuh",
+      "level": "a1"
+    },
+    {
+      "id": "kucing",
+      "asing": "cat",
+      "baca": "két",
+      "tema": "hewan",
+      "level": "a1"
+    },
+    {
+      "id": "anjing",
+      "asing": "dog",
+      "baca": "dog",
+      "tema": "hewan",
+      "level": "a1"
+    },
+    {
+      "id": "burung",
+      "asing": "bird",
+      "baca": "berd",
+      "tema": "hewan",
+      "level": "a1"
+    },
+    {
+      "id": "ikan",
+      "asing": "fish",
+      "baca": "fisy",
+      "tema": "hewan",
+      "level": "a1"
+    },
+    {
+      "id": "sapi",
+      "asing": "cow",
+      "baca": "kau",
+      "tema": "hewan",
+      "level": "a1"
+    },
+    {
+      "id": "kuda",
+      "asing": "horse",
+      "baca": "hors",
+      "tema": "hewan",
+      "level": "a1"
+    },
+    {
+      "id": "ayam",
+      "asing": "chicken",
+      "baca": "CHI-ken",
+      "tema": "hewan",
+      "level": "a1"
+    },
+    {
+      "id": "gajah",
+      "asing": "elephant",
+      "baca": "É-le-fent",
+      "tema": "hewan",
+      "level": "a1"
+    },
+    {
+      "id": "monyet",
+      "asing": "monkey",
+      "baca": "MANG-ki",
+      "tema": "hewan",
+      "level": "a1"
+    },
+    {
+      "id": "harimau",
+      "asing": "tiger",
+      "baca": "TAI-ger",
+      "tema": "hewan",
+      "level": "a1"
+    },
+    {
+      "id": "rumah",
+      "asing": "house",
+      "baca": "haus",
+      "tema": "rumah",
+      "level": "a1"
+    },
+    {
+      "id": "kamar",
+      "asing": "room",
+      "baca": "ruum",
+      "tema": "rumah",
+      "level": "a1"
+    },
+    {
+      "id": "pintu",
+      "asing": "door",
+      "baca": "dor",
+      "tema": "rumah",
+      "level": "a1"
+    },
+    {
+      "id": "jendela",
+      "asing": "window",
+      "baca": "WIN-dou",
+      "tema": "rumah",
+      "level": "a1"
+    },
+    {
+      "id": "meja",
+      "asing": "table",
+      "baca": "TÉI-bel",
+      "tema": "rumah",
+      "level": "a1"
+    },
+    {
+      "id": "kursi",
+      "asing": "chair",
+      "baca": "chér",
+      "tema": "rumah",
+      "level": "a1"
+    },
+    {
+      "id": "tempat tidur",
+      "asing": "bed",
+      "baca": "béd",
+      "tema": "rumah",
+      "level": "a1"
+    },
+    {
+      "id": "dapur",
+      "asing": "kitchen",
+      "baca": "KI-chen",
+      "tema": "rumah",
+      "level": "a1"
+    },
+    {
+      "id": "kamar mandi",
+      "asing": "bathroom",
+      "baca": "BÉTH-ruum",
+      "tema": "rumah",
+      "level": "a1"
+    },
+    {
+      "id": "lampu",
+      "asing": "lamp",
+      "baca": "lémp",
+      "tema": "rumah",
+      "level": "a1"
+    },
+    {
+      "id": "buku",
+      "asing": "book",
+      "baca": "buk",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "pena",
+      "asing": "pen",
+      "baca": "pén",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "pensil",
+      "asing": "pencil",
+      "baca": "PÉN-sel",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "tas",
+      "asing": "bag",
+      "baca": "bég",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "sekolah",
+      "asing": "school",
+      "baca": "skuul",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "murid",
+      "asing": "student",
+      "baca": "STYU-dent",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "ruang kelas",
+      "asing": "classroom",
+      "baca": "KLÉS-ruum",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "penghapus",
+      "asing": "eraser",
+      "baca": "i-RÉI-ser",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "pelajaran",
+      "asing": "lesson",
+      "baca": "LÉ-sen",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "pekerjaan rumah (PR)",
+      "asing": "homework",
+      "baca": "HOUM-werk",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "kertas",
+      "asing": "paper",
+      "baca": "PÉI-per",
+      "tema": "sekolah",
+      "level": "a1"
+    },
+    {
+      "id": "makan",
+      "asing": "to eat",
+      "baca": "tu iit",
+      "tema": "kerja-dasar",
+      "level": "a1"
+    },
+    {
+      "id": "minum",
+      "asing": "to drink",
+      "baca": "tu dringk",
+      "tema": "kerja-dasar",
+      "level": "a1"
+    },
+    {
+      "id": "tidur",
+      "asing": "to sleep",
+      "baca": "tu sliip",
+      "tema": "kerja-dasar",
+      "level": "a1"
+    },
+    {
+      "id": "pergi",
+      "asing": "to go",
+      "baca": "tu gou",
+      "tema": "kerja-dasar",
+      "level": "a1"
+    },
+    {
+      "id": "datang",
+      "asing": "to come",
+      "baca": "tu kam",
+      "tema": "kerja-dasar",
+      "level": "a1"
+    },
+    {
+      "id": "melihat",
+      "asing": "to see",
+      "baca": "tu sii",
+      "tema": "kerja-dasar",
+      "level": "a1"
+    },
+    {
+      "id": "mendengar",
+      "asing": "to hear",
+      "baca": "tu hir",
+      "tema": "kerja-dasar",
+      "level": "a1"
+    },
+    {
+      "id": "berbicara",
+      "asing": "to speak",
+      "baca": "tu spiik",
+      "tema": "kerja-dasar",
+      "level": "a1"
+    },
+    {
+      "id": "membaca",
+      "asing": "to read",
+      "baca": "tu riid",
+      "tema": "kerja-dasar",
+      "level": "a1"
+    },
+    {
+      "id": "menulis",
+      "asing": "to write",
+      "baca": "tu rait",
+      "tema": "kerja-dasar",
+      "level": "a1"
+    },
+    {
+      "id": "besar",
+      "asing": "big",
+      "baca": "big",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "kecil",
+      "asing": "small",
+      "baca": "smool",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "panjang",
+      "asing": "long",
+      "baca": "long",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "pendek",
+      "asing": "short",
+      "baca": "syort",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "panas (cuaca)",
+      "asing": "hot",
+      "baca": "hot",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "dingin (cuaca)",
+      "asing": "cold",
+      "baca": "kould",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "baru",
+      "asing": "new",
+      "baca": "nyuu",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "lama, tua (barang)",
+      "asing": "old",
+      "baca": "ould",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "cantik",
+      "asing": "beautiful",
+      "baca": "BYU-ti-fel",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "mudah",
+      "asing": "easy",
+      "baca": "II-zi",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "sulit",
+      "asing": "difficult",
+      "baca": "DI-fi-kelt",
+      "tema": "sifat",
+      "level": "a1"
+    },
+    {
+      "id": "nasi",
+      "asing": "rice",
+      "baca": "rais",
+      "tema": "makanan",
+      "level": "a2"
+    },
+    {
+      "id": "roti",
+      "asing": "bread",
+      "baca": "bréd",
+      "tema": "makanan",
+      "level": "a2"
+    },
+    {
+      "id": "air",
+      "asing": "water",
+      "baca": "WO-ter",
+      "tema": "makanan",
+      "level": "a2"
+    },
+    {
+      "id": "ayam",
+      "asing": "chicken",
+      "baca": "CHI-ken",
+      "tema": "makanan",
+      "level": "a2"
+    },
+    {
+      "id": "sayuran",
+      "asing": "vegetables",
+      "baca": "VÉJ-te-belz",
+      "tema": "makanan",
+      "level": "a2"
+    },
+    {
+      "id": "buah",
+      "asing": "fruit",
+      "baca": "fruut",
+      "tema": "makanan",
+      "level": "a2"
+    },
+    {
+      "id": "lapar",
+      "asing": "hungry",
+      "baca": "HANG-gri",
+      "tema": "makanan",
+      "level": "a2"
+    },
+    {
+      "id": "haus",
+      "asing": "thirsty",
+      "baca": "THERS-ti",
+      "tema": "makanan",
+      "level": "a2"
+    },
+    {
+      "id": "enak",
+      "asing": "delicious",
+      "baca": "di-LI-syes",
+      "tema": "makanan",
+      "level": "a2"
+    },
+    {
+      "id": "sarapan",
+      "asing": "breakfast",
+      "baca": "BRÉK-fest",
+      "tema": "makanan",
+      "level": "a2"
+    },
+    {
+      "id": "bangun tidur",
+      "asing": "wake up",
+      "baca": "wéik ap",
+      "tema": "kegiatan",
+      "level": "a2"
+    },
+    {
+      "id": "mandi",
+      "asing": "take a shower",
+      "baca": "téik e SYAU-er",
+      "tema": "kegiatan",
+      "level": "a2"
+    },
+    {
+      "id": "pergi ke sekolah",
+      "asing": "go to school",
+      "baca": "gou tu skuul",
+      "tema": "kegiatan",
+      "level": "a2"
+    },
+    {
+      "id": "bekerja",
+      "asing": "work",
+      "baca": "werk",
+      "tema": "kegiatan",
+      "level": "a2"
+    },
+    {
+      "id": "memasak",
+      "asing": "cook",
+      "baca": "kuk",
+      "tema": "kegiatan",
+      "level": "a2"
+    },
+    {
+      "id": "belajar",
+      "asing": "study",
+      "baca": "STA-di",
+      "tema": "kegiatan",
+      "level": "a2"
+    },
+    {
+      "id": "menonton TV",
+      "asing": "watch TV",
+      "baca": "woch tii-VII",
+      "tema": "kegiatan",
+      "level": "a2"
+    },
+    {
+      "id": "tidur",
+      "asing": "sleep",
+      "baca": "sliip",
+      "tema": "kegiatan",
+      "level": "a2"
+    },
+    {
+      "id": "setiap hari",
+      "asing": "every day",
+      "baca": "ÉV-ri déi",
+      "tema": "kegiatan",
+      "level": "a2"
+    },
+    {
+      "id": "akhir pekan",
+      "asing": "weekend",
+      "baca": "WIIK-énd",
+      "tema": "kegiatan",
+      "level": "a2"
+    },
+    {
+      "id": "berapa harganya?",
+      "asing": "how much is it?",
+      "baca": "hau mach iz it?",
+      "tema": "belanja",
+      "level": "a2"
+    },
+    {
+      "id": "murah",
+      "asing": "cheap",
+      "baca": "chiip",
+      "tema": "belanja",
+      "level": "a2"
+    },
+    {
+      "id": "mahal",
+      "asing": "expensive",
+      "baca": "ik-SPÉN-siv",
+      "tema": "belanja",
+      "level": "a2"
+    },
+    {
+      "id": "belok kiri",
+      "asing": "turn left",
+      "baca": "tern léft",
+      "tema": "belanja",
+      "level": "a2"
+    },
+    {
+      "id": "belok kanan",
+      "asing": "turn right",
+      "baca": "tern rait",
+      "tema": "belanja",
+      "level": "a2"
+    },
+    {
+      "id": "lurus",
+      "asing": "go straight",
+      "baca": "gou stréit",
+      "tema": "belanja",
+      "level": "a2"
+    },
+    {
+      "id": "dekat",
+      "asing": "near",
+      "baca": "nir",
+      "tema": "belanja",
+      "level": "a2"
+    },
+    {
+      "id": "jauh",
+      "asing": "far",
+      "baca": "far",
+      "tema": "belanja",
+      "level": "a2"
+    },
+    {
+      "id": "di mana toilet?",
+      "asing": "where is the toilet?",
+      "baca": "wér iz dhe TOI-let?",
+      "tema": "belanja",
+      "level": "a2"
+    },
+    {
+      "id": "saya mau beli ...",
+      "asing": "I want to buy ...",
+      "baca": "ai wont tu bai ...",
+      "tema": "belanja",
+      "level": "a2"
+    },
+    {
+      "id": "kemeja",
+      "asing": "shirt",
+      "baca": "syert",
+      "tema": "pakaian",
+      "level": "a2"
+    },
+    {
+      "id": "celana",
+      "asing": "trousers",
+      "baca": "TRAU-zerz",
+      "tema": "pakaian",
+      "level": "a2"
+    },
+    {
+      "id": "sepatu",
+      "asing": "shoes",
+      "baca": "syuuz",
+      "tema": "pakaian",
+      "level": "a2"
+    },
+    {
+      "id": "topi",
+      "asing": "hat",
+      "baca": "hét",
+      "tema": "pakaian",
+      "level": "a2"
+    },
+    {
+      "id": "rok",
+      "asing": "skirt",
+      "baca": "skert",
+      "tema": "pakaian",
+      "level": "a2"
+    },
+    {
+      "id": "jaket",
+      "asing": "jacket",
+      "baca": "JÉ-ket",
+      "tema": "pakaian",
+      "level": "a2"
+    },
+    {
+      "id": "kaus kaki",
+      "asing": "socks",
+      "baca": "soks",
+      "tema": "pakaian",
+      "level": "a2"
+    },
+    {
+      "id": "gaun",
+      "asing": "dress",
+      "baca": "drés",
+      "tema": "pakaian",
+      "level": "a2"
+    },
+    {
+      "id": "memakai (pakaian)",
+      "asing": "to wear",
+      "baca": "tu wér",
+      "tema": "pakaian",
+      "level": "a2"
+    },
+    {
+      "id": "ukuran",
+      "asing": "size",
+      "baca": "saiz",
+      "tema": "pakaian",
+      "level": "a2"
+    },
+    {
+      "id": "cuaca",
+      "asing": "weather",
+      "baca": "WÉ-dher",
+      "tema": "cuaca",
+      "level": "a2"
+    },
+    {
+      "id": "hujan",
+      "asing": "rain",
+      "baca": "réin",
+      "tema": "cuaca",
+      "level": "a2"
+    },
+    {
+      "id": "matahari",
+      "asing": "sun",
+      "baca": "san",
+      "tema": "cuaca",
+      "level": "a2"
+    },
+    {
+      "id": "awan",
+      "asing": "cloud",
+      "baca": "klaud",
+      "tema": "cuaca",
+      "level": "a2"
+    },
+    {
+      "id": "angin",
+      "asing": "wind",
+      "baca": "wind",
+      "tema": "cuaca",
+      "level": "a2"
+    },
+    {
+      "id": "salju",
+      "asing": "snow",
+      "baca": "snou",
+      "tema": "cuaca",
+      "level": "a2"
+    },
+    {
+      "id": "cerah",
+      "asing": "sunny",
+      "baca": "SA-ni",
+      "tema": "cuaca",
+      "level": "a2"
+    },
+    {
+      "id": "berawan",
+      "asing": "cloudy",
+      "baca": "KLAU-di",
+      "tema": "cuaca",
+      "level": "a2"
+    },
+    {
+      "id": "badai",
+      "asing": "storm",
+      "baca": "storm",
+      "tema": "cuaca",
+      "level": "a2"
+    },
+    {
+      "id": "suhu",
+      "asing": "temperature",
+      "baca": "TÉM-pre-cher",
+      "tema": "cuaca",
+      "level": "a2"
+    },
+    {
+      "id": "bus",
+      "asing": "bus",
+      "baca": "bas",
+      "tema": "kota",
+      "level": "a2"
+    },
+    {
+      "id": "kereta",
+      "asing": "train",
+      "baca": "tréin",
+      "tema": "kota",
+      "level": "a2"
+    },
+    {
+      "id": "mobil",
+      "asing": "car",
+      "baca": "kar",
+      "tema": "kota",
+      "level": "a2"
+    },
+    {
+      "id": "sepeda",
+      "asing": "bicycle",
+      "baca": "BAI-si-kel",
+      "tema": "kota",
+      "level": "a2"
+    },
+    {
+      "id": "rumah sakit",
+      "asing": "hospital",
+      "baca": "HOS-pi-tel",
+      "tema": "kota",
+      "level": "a2"
+    },
+    {
+      "id": "bank",
+      "asing": "bank",
+      "baca": "béngk",
+      "tema": "kota",
+      "level": "a2"
+    },
+    {
+      "id": "restoran",
+      "asing": "restaurant",
+      "baca": "RÉS-te-ront",
+      "tema": "kota",
+      "level": "a2"
+    },
+    {
+      "id": "taman",
+      "asing": "park",
+      "baca": "park",
+      "tema": "kota",
+      "level": "a2"
+    },
+    {
+      "id": "jalan raya",
+      "asing": "street",
+      "baca": "striit",
+      "tema": "kota",
+      "level": "a2"
+    },
+    {
+      "id": "jembatan",
+      "asing": "bridge",
+      "baca": "brij",
+      "tema": "kota",
+      "level": "a2"
+    },
+    {
+      "id": "sakit",
+      "asing": "sick",
+      "baca": "sik",
+      "tema": "kesehatan",
+      "level": "a2"
+    },
+    {
+      "id": "dokter",
+      "asing": "doctor",
+      "baca": "DOK-ter",
+      "tema": "kesehatan",
+      "level": "a2"
+    },
+    {
+      "id": "obat",
+      "asing": "medicine",
+      "baca": "MÉD-sin",
+      "tema": "kesehatan",
+      "level": "a2"
+    },
+    {
+      "id": "demam",
+      "asing": "fever",
+      "baca": "FII-ver",
+      "tema": "kesehatan",
+      "level": "a2"
+    },
+    {
+      "id": "sakit kepala",
+      "asing": "headache",
+      "baca": "HÉD-éik",
+      "tema": "kesehatan",
+      "level": "a2"
+    },
+    {
+      "id": "batuk",
+      "asing": "cough",
+      "baca": "kof",
+      "tema": "kesehatan",
+      "level": "a2"
+    },
+    {
+      "id": "beristirahat",
+      "asing": "to rest",
+      "baca": "tu rést",
+      "tema": "kesehatan",
+      "level": "a2"
+    },
+    {
+      "id": "sehat",
+      "asing": "healthy",
+      "baca": "HÉL-thi",
+      "tema": "kesehatan",
+      "level": "a2"
+    },
+    {
+      "id": "apotek",
+      "asing": "pharmacy",
+      "baca": "FAR-me-si",
+      "tema": "kesehatan",
+      "level": "a2"
+    },
+    {
+      "id": "luka",
+      "asing": "wound",
+      "baca": "wuund",
+      "tema": "kesehatan",
+      "level": "a2"
+    },
+    {
+      "id": "musik",
+      "asing": "music",
+      "baca": "MYU-zik",
+      "tema": "hobi",
+      "level": "a2"
+    },
+    {
+      "id": "olahraga",
+      "asing": "sport",
+      "baca": "sport",
+      "tema": "hobi",
+      "level": "a2"
+    },
+    {
+      "id": "menyanyi",
+      "asing": "to sing",
+      "baca": "tu sing",
+      "tema": "hobi",
+      "level": "a2"
+    },
+    {
+      "id": "menari",
+      "asing": "to dance",
+      "baca": "tu déns",
+      "tema": "hobi",
+      "level": "a2"
+    },
+    {
+      "id": "berenang",
+      "asing": "to swim",
+      "baca": "tu swim",
+      "tema": "hobi",
+      "level": "a2"
+    },
+    {
+      "id": "film",
+      "asing": "movie",
+      "baca": "MUU-vi",
+      "tema": "hobi",
+      "level": "a2"
+    },
+    {
+      "id": "menggambar",
+      "asing": "to draw",
+      "baca": "tu droo",
+      "tema": "hobi",
+      "level": "a2"
+    },
+    {
+      "id": "sepak bola",
+      "asing": "football",
+      "baca": "FUT-bool",
+      "tema": "hobi",
+      "level": "a2"
+    },
+    {
+      "id": "bermain",
+      "asing": "to play",
+      "baca": "tu pléi",
+      "tema": "hobi",
+      "level": "a2"
+    },
+    {
+      "id": "senang",
+      "asing": "happy",
+      "baca": "HÉ-pi",
+      "tema": "perasaan",
+      "level": "a2"
+    },
+    {
+      "id": "sedih",
+      "asing": "sad",
+      "baca": "séd",
+      "tema": "perasaan",
+      "level": "a2"
+    },
+    {
+      "id": "marah",
+      "asing": "angry",
+      "baca": "ÉNG-gri",
+      "tema": "perasaan",
+      "level": "a2"
+    },
+    {
+      "id": "takut",
+      "asing": "afraid",
+      "baca": "e-FRÉID",
+      "tema": "perasaan",
+      "level": "a2"
+    },
+    {
+      "id": "lelah",
+      "asing": "tired",
+      "baca": "TAI-erd",
+      "tema": "perasaan",
+      "level": "a2"
+    },
+    {
+      "id": "terkejut",
+      "asing": "surprised",
+      "baca": "ser-PRAIZD",
+      "tema": "perasaan",
+      "level": "a2"
+    },
+    {
+      "id": "gugup",
+      "asing": "nervous",
+      "baca": "NER-ves",
+      "tema": "perasaan",
+      "level": "a2"
+    },
+    {
+      "id": "bangga",
+      "asing": "proud",
+      "baca": "praud",
+      "tema": "perasaan",
+      "level": "a2"
+    },
+    {
+      "id": "cinta",
+      "asing": "love",
+      "baca": "lav",
+      "tema": "perasaan",
+      "level": "a2"
+    },
+    {
+      "id": "khawatir",
+      "asing": "worried",
+      "baca": "WA-rid",
+      "tema": "perasaan",
+      "level": "a2"
+    },
+    {
+      "id": "paspor",
+      "asing": "passport",
+      "baca": "PÉS-port",
+      "tema": "perjalanan",
+      "level": "b1"
+    },
+    {
+      "id": "tiket pesawat",
+      "asing": "plane ticket",
+      "baca": "pléin TI-ket",
+      "tema": "perjalanan",
+      "level": "b1"
+    },
+    {
+      "id": "bandara",
+      "asing": "airport",
+      "baca": "ÉR-port",
+      "tema": "perjalanan",
+      "level": "b1"
+    },
+    {
+      "id": "pemesanan",
+      "asing": "reservation",
+      "baca": "RÉ-zer-VÉI-syen",
+      "tema": "perjalanan",
+      "level": "b1"
+    },
+    {
+      "id": "bagasi",
+      "asing": "luggage",
+      "baca": "LA-gij",
+      "tema": "perjalanan",
+      "level": "b1"
+    },
+    {
+      "id": "tertunda",
+      "asing": "delayed",
+      "baca": "di-LÉID",
+      "tema": "perjalanan",
+      "level": "b1"
+    },
+    {
+      "id": "tempat wisata",
+      "asing": "tourist attraction",
+      "baca": "TU-rist e-TRÉK-syen",
+      "tema": "perjalanan",
+      "level": "b1"
+    },
+    {
+      "id": "penginapan",
+      "asing": "accommodation",
+      "baca": "e-KO-me-DÉI-syen",
+      "tema": "perjalanan",
+      "level": "b1"
+    },
+    {
+      "id": "pulang-pergi",
+      "asing": "round trip",
+      "baca": "raund trip",
+      "tema": "perjalanan",
+      "level": "b1"
+    },
+    {
+      "id": "jadwal keberangkatan",
+      "asing": "departure schedule",
+      "baca": "di-PAR-cher SKÉ-jul",
+      "tema": "perjalanan",
+      "level": "b1"
+    },
+    {
+      "id": "wawancara kerja",
+      "asing": "job interview",
+      "baca": "job IN-ter-vyu",
+      "tema": "kerja",
+      "level": "b1"
+    },
+    {
+      "id": "pengalaman",
+      "asing": "experience",
+      "baca": "ik-SPI-ri-ens",
+      "tema": "kerja",
+      "level": "b1"
+    },
+    {
+      "id": "tenggat waktu",
+      "asing": "deadline",
+      "baca": "DÉD-lain",
+      "tema": "kerja",
+      "level": "b1"
+    },
+    {
+      "id": "rapat",
+      "asing": "meeting",
+      "baca": "MII-ting",
+      "tema": "kerja",
+      "level": "b1"
+    },
+    {
+      "id": "rekan kerja",
+      "asing": "colleague",
+      "baca": "KO-liig",
+      "tema": "kerja",
+      "level": "b1"
+    },
+    {
+      "id": "gaji",
+      "asing": "salary",
+      "baca": "SÉ-le-ri",
+      "tema": "kerja",
+      "level": "b1"
+    },
+    {
+      "id": "melamar pekerjaan",
+      "asing": "apply for a job",
+      "baca": "e-PLAI for e job",
+      "tema": "kerja",
+      "level": "b1"
+    },
+    {
+      "id": "tanggung jawab",
+      "asing": "responsibility",
+      "baca": "ri-SPON-se-BI-le-ti",
+      "tema": "kerja",
+      "level": "b1"
+    },
+    {
+      "id": "naik jabatan",
+      "asing": "get promoted",
+      "baca": "gét pre-MOU-tid",
+      "tema": "kerja",
+      "level": "b1"
+    },
+    {
+      "id": "kerja jarak jauh",
+      "asing": "remote work",
+      "baca": "ri-MOUT werk",
+      "tema": "kerja",
+      "level": "b1"
+    },
+    {
+      "id": "komputer",
+      "asing": "computer",
+      "baca": "kem-PYU-ter",
+      "tema": "teknologi",
+      "level": "b1"
+    },
+    {
+      "id": "ponsel",
+      "asing": "mobile phone",
+      "baca": "MOU-bail foun",
+      "tema": "teknologi",
+      "level": "b1"
+    },
+    {
+      "id": "kata sandi",
+      "asing": "password",
+      "baca": "PÉS-werd",
+      "tema": "teknologi",
+      "level": "b1"
+    },
+    {
+      "id": "mengunduh",
+      "asing": "to download",
+      "baca": "tu DAUN-loud",
+      "tema": "teknologi",
+      "level": "b1"
+    },
+    {
+      "id": "layar",
+      "asing": "screen",
+      "baca": "skriin",
+      "tema": "teknologi",
+      "level": "b1"
+    },
+    {
+      "id": "pesan",
+      "asing": "message",
+      "baca": "MÉ-sij",
+      "tema": "teknologi",
+      "level": "b1"
+    },
+    {
+      "id": "aplikasi",
+      "asing": "app",
+      "baca": "ép",
+      "tema": "teknologi",
+      "level": "b1"
+    },
+    {
+      "id": "mengirim",
+      "asing": "to send",
+      "baca": "tu sénd",
+      "tema": "teknologi",
+      "level": "b1"
+    },
+    {
+      "id": "menyimpan",
+      "asing": "to save",
+      "baca": "tu séiv",
+      "tema": "teknologi",
+      "level": "b1"
+    },
+    {
+      "id": "internet",
+      "asing": "internet",
+      "baca": "IN-ter-nét",
+      "tema": "teknologi",
+      "level": "b1"
+    },
+    {
+      "id": "gunung",
+      "asing": "mountain",
+      "baca": "MAUN-ten",
+      "tema": "alam",
+      "level": "b1"
+    },
+    {
+      "id": "laut",
+      "asing": "sea",
+      "baca": "sii",
+      "tema": "alam",
+      "level": "b1"
+    },
+    {
+      "id": "sungai",
+      "asing": "river",
+      "baca": "RI-ver",
+      "tema": "alam",
+      "level": "b1"
+    },
+    {
+      "id": "hutan",
+      "asing": "forest",
+      "baca": "FO-rest",
+      "tema": "alam",
+      "level": "b1"
+    },
+    {
+      "id": "pantai",
+      "asing": "beach",
+      "baca": "biich",
+      "tema": "alam",
+      "level": "b1"
+    },
+    {
+      "id": "pohon",
+      "asing": "tree",
+      "baca": "trii",
+      "tema": "alam",
+      "level": "b1"
+    },
+    {
+      "id": "bunga",
+      "asing": "flower",
+      "baca": "FLAU-er",
+      "tema": "alam",
+      "level": "b1"
+    },
+    {
+      "id": "sampah",
+      "asing": "trash",
+      "baca": "trésy",
+      "tema": "alam",
+      "level": "b1"
+    },
+    {
+      "id": "polusi",
+      "asing": "pollution",
+      "baca": "pe-LUU-syen",
+      "tema": "alam",
+      "level": "b1"
+    },
+    {
+      "id": "mendaur ulang",
+      "asing": "to recycle",
+      "baca": "tu rii-SAI-kel",
+      "tema": "alam",
+      "level": "b1"
+    },
+    {
+      "id": "ramah",
+      "asing": "friendly",
+      "baca": "FRÉND-li",
+      "tema": "hubungan",
+      "level": "b1"
+    },
+    {
+      "id": "jujur",
+      "asing": "honest",
+      "baca": "O-nest",
+      "tema": "hubungan",
+      "level": "b1"
+    },
+    {
+      "id": "sabar",
+      "asing": "patient",
+      "baca": "PÉI-syent",
+      "tema": "hubungan",
+      "level": "b1"
+    },
+    {
+      "id": "malas",
+      "asing": "lazy",
+      "baca": "LÉI-zi",
+      "tema": "hubungan",
+      "level": "b1"
+    },
+    {
+      "id": "rajin",
+      "asing": "hard-working",
+      "baca": "hard WER-king",
+      "tema": "hubungan",
+      "level": "b1"
+    },
+    {
+      "id": "pemalu",
+      "asing": "shy",
+      "baca": "syai",
+      "tema": "hubungan",
+      "level": "b1"
+    },
+    {
+      "id": "menikah",
+      "asing": "to get married",
+      "baca": "tu gét MÉ-rid",
+      "tema": "hubungan",
+      "level": "b1"
+    },
+    {
+      "id": "tetangga",
+      "asing": "neighbor",
+      "baca": "NÉI-ber",
+      "tema": "hubungan",
+      "level": "b1"
+    },
+    {
+      "id": "memercayai",
+      "asing": "to trust",
+      "baca": "tu trast",
+      "tema": "hubungan",
+      "level": "b1"
+    },
+    {
+      "id": "bertengkar",
+      "asing": "to argue",
+      "baca": "tu AR-gyu",
+      "tema": "hubungan",
+      "level": "b1"
+    },
+    {
+      "id": "menurut saya",
+      "asing": "in my opinion",
+      "baca": "in mai e-PI-nyen",
+      "tema": "opini",
+      "level": "b2"
+    },
+    {
+      "id": "saya setuju",
+      "asing": "I agree",
+      "baca": "ai e-GRII",
+      "tema": "opini",
+      "level": "b2"
+    },
+    {
+      "id": "saya kurang setuju",
+      "asing": "I disagree",
+      "baca": "ai DIS-e-GRII",
+      "tema": "opini",
+      "level": "b2"
+    },
+    {
+      "id": "di satu sisi",
+      "asing": "on the one hand",
+      "baca": "on dhe wan hénd",
+      "tema": "opini",
+      "level": "b2"
+    },
+    {
+      "id": "di sisi lain",
+      "asing": "on the other hand",
+      "baca": "on dhe A-dher hénd",
+      "tema": "opini",
+      "level": "b2"
+    },
+    {
+      "id": "selain itu",
+      "asing": "furthermore",
+      "baca": "FER-dher-mor",
+      "tema": "opini",
+      "level": "b2"
+    },
+    {
+      "id": "namun",
+      "asing": "however",
+      "baca": "hau-É-ver",
+      "tema": "opini",
+      "level": "b2"
+    },
+    {
+      "id": "oleh karena itu",
+      "asing": "therefore",
+      "baca": "DHÉR-for",
+      "tema": "opini",
+      "level": "b2"
+    },
+    {
+      "id": "sebagai contoh",
+      "asing": "for instance",
+      "baca": "for IN-stens",
+      "tema": "opini",
+      "level": "b2"
+    },
+    {
+      "id": "kesimpulannya",
+      "asing": "in conclusion",
+      "baca": "in ken-KLU-zyen",
+      "tema": "opini",
+      "level": "b2"
+    },
+    {
+      "id": "pemerintah",
+      "asing": "government",
+      "baca": "GA-vern-ment",
+      "tema": "masyarakat",
+      "level": "b2"
+    },
+    {
+      "id": "perubahan iklim",
+      "asing": "climate change",
+      "baca": "KLAI-met chéinj",
+      "tema": "masyarakat",
+      "level": "b2"
+    },
+    {
+      "id": "pengangguran",
+      "asing": "unemployment",
+      "baca": "AN-im-PLOI-ment",
+      "tema": "masyarakat",
+      "level": "b2"
+    },
+    {
+      "id": "pendidikan",
+      "asing": "education",
+      "baca": "É-ju-KÉI-syen",
+      "tema": "masyarakat",
+      "level": "b2"
+    },
+    {
+      "id": "kesehatan masyarakat",
+      "asing": "public health",
+      "baca": "PAB-lik hélth",
+      "tema": "masyarakat",
+      "level": "b2"
+    },
+    {
+      "id": "pemilihan umum",
+      "asing": "election",
+      "baca": "i-LÉK-syen",
+      "tema": "masyarakat",
+      "level": "b2"
+    },
+    {
+      "id": "kesenjangan",
+      "asing": "inequality",
+      "baca": "IN-i-KWO-le-ti",
+      "tema": "masyarakat",
+      "level": "b2"
+    },
+    {
+      "id": "teknologi",
+      "asing": "technology",
+      "baca": "ték-NO-le-ji",
+      "tema": "masyarakat",
+      "level": "b2"
+    },
+    {
+      "id": "lingkungan",
+      "asing": "environment",
+      "baca": "in-VAI-ren-ment",
+      "tema": "masyarakat",
+      "level": "b2"
+    },
+    {
+      "id": "kebijakan",
+      "asing": "policy",
+      "baca": "PO-le-si",
+      "tema": "masyarakat",
+      "level": "b2"
+    },
+    {
+      "id": "uang",
+      "asing": "money",
+      "baca": "MA-ni",
+      "tema": "keuangan",
+      "level": "b2"
+    },
+    {
+      "id": "tabungan",
+      "asing": "savings",
+      "baca": "SÉI-vingz",
+      "tema": "keuangan",
+      "level": "b2"
+    },
+    {
+      "id": "pinjaman",
+      "asing": "loan",
+      "baca": "loun",
+      "tema": "keuangan",
+      "level": "b2"
+    },
+    {
+      "id": "bunga (bank)",
+      "asing": "interest",
+      "baca": "IN-trest",
+      "tema": "keuangan",
+      "level": "b2"
+    },
+    {
+      "id": "pajak",
+      "asing": "tax",
+      "baca": "téks",
+      "tema": "keuangan",
+      "level": "b2"
+    },
+    {
+      "id": "anggaran",
+      "asing": "budget",
+      "baca": "BA-jet",
+      "tema": "keuangan",
+      "level": "b2"
+    },
+    {
+      "id": "investasi",
+      "asing": "investment",
+      "baca": "in-VÉST-ment",
+      "tema": "keuangan",
+      "level": "b2"
+    },
+    {
+      "id": "utang",
+      "asing": "debt",
+      "baca": "dét",
+      "tema": "keuangan",
+      "level": "b2"
+    },
+    {
+      "id": "asuransi",
+      "asing": "insurance",
+      "baca": "in-SYU-rens",
+      "tema": "keuangan",
+      "level": "b2"
+    },
+    {
+      "id": "keuntungan",
+      "asing": "profit",
+      "baca": "PRO-fit",
+      "tema": "keuangan",
+      "level": "b2"
+    },
+    {
+      "id": "percobaan",
+      "asing": "experiment",
+      "baca": "ik-SPÉ-ri-ment",
+      "tema": "sains",
+      "level": "b2"
+    },
+    {
+      "id": "teori",
+      "asing": "theory",
+      "baca": "THI-e-ri",
+      "tema": "sains",
+      "level": "b2"
+    },
+    {
+      "id": "bukti",
+      "asing": "evidence",
+      "baca": "É-vi-dens",
+      "tema": "sains",
+      "level": "b2"
+    },
+    {
+      "id": "ilmuwan",
+      "asing": "scientist",
+      "baca": "SAI-en-tist",
+      "tema": "sains",
+      "level": "b2"
+    },
+    {
+      "id": "penemuan",
+      "asing": "discovery",
+      "baca": "dis-KA-ve-ri",
+      "tema": "sains",
+      "level": "b2"
+    },
+    {
+      "id": "data",
+      "asing": "data",
+      "baca": "DÉI-te",
+      "tema": "sains",
+      "level": "b2"
+    },
+    {
+      "id": "laboratorium",
+      "asing": "laboratory",
+      "baca": "le-BO-re-tri",
+      "tema": "sains",
+      "level": "b2"
+    },
+    {
+      "id": "mengukur",
+      "asing": "to measure",
+      "baca": "tu MÉ-zyer",
+      "tema": "sains",
+      "level": "b2"
+    },
+    {
+      "id": "mengamati",
+      "asing": "to observe",
+      "baca": "tu eb-ZERV",
+      "tema": "sains",
+      "level": "b2"
+    },
+    {
+      "id": "hipotesis",
+      "asing": "hypothesis",
+      "baca": "hai-PO-the-sis",
+      "tema": "sains",
+      "level": "b2"
+    },
+    {
+      "id": "sangat mudah",
+      "asing": "a piece of cake",
+      "baca": "e piis ov kéik",
+      "tema": "idiom",
+      "level": "c1"
+    },
+    {
+      "id": "mengungkap rahasia",
+      "asing": "spill the beans",
+      "baca": "spil dhe biinz",
+      "tema": "idiom",
+      "level": "c1"
+    },
+    {
+      "id": "mencairkan suasana",
+      "asing": "break the ice",
+      "baca": "bréik dhe ais",
+      "tema": "idiom",
+      "level": "c1"
+    },
+    {
+      "id": "memulai lagi dari awal",
+      "asing": "back to square one",
+      "baca": "bék tu skwér wan",
+      "tema": "idiom",
+      "level": "c1"
+    },
+    {
+      "id": "sedang tidak enak badan",
+      "asing": "under the weather",
+      "baca": "AN-der dhe WÉ-dher",
+      "tema": "idiom",
+      "level": "c1"
+    },
+    {
+      "id": "tepat sasaran",
+      "asing": "hit the nail on the head",
+      "baca": "hit dhe néil on dhe héd",
+      "tema": "idiom",
+      "level": "c1"
+    },
+    {
+      "id": "menunda",
+      "asing": "put off",
+      "baca": "put of",
+      "tema": "idiom",
+      "level": "c1"
+    },
+    {
+      "id": "sekali dayung dua pulau terlampaui",
+      "asing": "kill two birds with one stone",
+      "baca": "kil tuu berdz widh wan stoun",
+      "tema": "idiom",
+      "level": "c1"
+    },
+    {
+      "id": "sangat jarang",
+      "asing": "once in a blue moon",
+      "baca": "wans in e bluu muun",
+      "tema": "idiom",
+      "level": "c1"
+    },
+    {
+      "id": "berhemat",
+      "asing": "tighten one's belt",
+      "baca": "TAI-ten wanz bélt",
+      "tema": "idiom",
+      "level": "c1"
+    },
+    {
+      "id": "menganalisis",
+      "asing": "analyse",
+      "baca": "É-ne-lais",
+      "tema": "formal",
+      "level": "c1"
+    },
+    {
+      "id": "mengevaluasi",
+      "asing": "evaluate",
+      "baca": "i-VÉ-lyu-éit",
+      "tema": "formal",
+      "level": "c1"
+    },
+    {
+      "id": "secara signifikan",
+      "asing": "significantly",
+      "baca": "sig-NI-fi-kent-li",
+      "tema": "formal",
+      "level": "c1"
+    },
+    {
+      "id": "akibatnya",
+      "asing": "consequently",
+      "baca": "KON-si-kwent-li",
+      "tema": "formal",
+      "level": "c1"
+    },
+    {
+      "id": "meskipun demikian",
+      "asing": "nevertheless",
+      "baca": "NÉ-ver-dhe-LÉS",
+      "tema": "formal",
+      "level": "c1"
+    },
+    {
+      "id": "sehubungan dengan",
+      "asing": "with regard to",
+      "baca": "widh ri-GARD tu",
+      "tema": "formal",
+      "level": "c1"
+    },
+    {
+      "id": "dengan hormat (pembuka surat)",
+      "asing": "dear Sir or Madam",
+      "baca": "dir ser or MÉ-dem",
+      "tema": "formal",
+      "level": "c1"
+    },
+    {
+      "id": "hormat saya (penutup surat)",
+      "asing": "yours faithfully",
+      "baca": "yorz FÉITH-fe-li",
+      "tema": "formal",
+      "level": "c1"
+    },
+    {
+      "id": "hipotesis",
+      "asing": "hypothesis",
+      "baca": "hai-PO-the-sis",
+      "tema": "formal",
+      "level": "c1"
+    },
+    {
+      "id": "bukti",
+      "asing": "evidence",
+      "baca": "É-vi-dens",
+      "tema": "formal",
+      "level": "c1"
+    },
+    {
+      "id": "mempertimbangkan",
+      "asing": "to consider",
+      "baca": "tu ken-SI-der",
+      "tema": "kerja-lanjut",
+      "level": "c1"
+    },
+    {
+      "id": "menekankan",
+      "asing": "to emphasize",
+      "baca": "tu ÉM-fe-saiz",
+      "tema": "kerja-lanjut",
+      "level": "c1"
+    },
+    {
+      "id": "mengusulkan",
+      "asing": "to propose",
+      "baca": "tu pre-POUZ",
+      "tema": "kerja-lanjut",
+      "level": "c1"
+    },
+    {
+      "id": "mencapai",
+      "asing": "to achieve",
+      "baca": "tu e-CHIIV",
+      "tema": "kerja-lanjut",
+      "level": "c1"
+    },
+    {
+      "id": "mengatasi",
+      "asing": "to overcome",
+      "baca": "tu OU-ver-KAM",
+      "tema": "kerja-lanjut",
+      "level": "c1"
+    },
+    {
+      "id": "mendukung",
+      "asing": "to support",
+      "baca": "tu se-PORT",
+      "tema": "kerja-lanjut",
+      "level": "c1"
+    },
+    {
+      "id": "menolak",
+      "asing": "to reject",
+      "baca": "tu ri-JÉKT",
+      "tema": "kerja-lanjut",
+      "level": "c1"
+    },
+    {
+      "id": "membandingkan",
+      "asing": "to compare",
+      "baca": "tu kem-PÉR",
+      "tema": "kerja-lanjut",
+      "level": "c1"
+    },
+    {
+      "id": "mengembangkan",
+      "asing": "to develop",
+      "baca": "tu di-VÉ-lep",
+      "tema": "kerja-lanjut",
+      "level": "c1"
+    },
+    {
+      "id": "memengaruhi",
+      "asing": "to influence",
+      "baca": "tu IN-flu-ens",
+      "tema": "kerja-lanjut",
+      "level": "c1"
+    },
+    {
+      "id": "kebebasan",
+      "asing": "freedom",
+      "baca": "FRII-dem",
+      "tema": "abstrak",
+      "level": "c1"
+    },
+    {
+      "id": "keadilan",
+      "asing": "justice",
+      "baca": "JAS-tis",
+      "tema": "abstrak",
+      "level": "c1"
+    },
+    {
+      "id": "tanggung jawab",
+      "asing": "responsibility",
+      "baca": "ri-SPON-se-BI-le-ti",
+      "tema": "abstrak",
+      "level": "c1"
+    },
+    {
+      "id": "kesempatan",
+      "asing": "opportunity",
+      "baca": "O-per-TYU-ne-ti",
+      "tema": "abstrak",
+      "level": "c1"
+    },
+    {
+      "id": "tantangan",
+      "asing": "challenge",
+      "baca": "CHÉ-lenj",
+      "tema": "abstrak",
+      "level": "c1"
+    },
+    {
+      "id": "kemajuan",
+      "asing": "progress",
+      "baca": "PROU-grés",
+      "tema": "abstrak",
+      "level": "c1"
+    },
+    {
+      "id": "keberlanjutan",
+      "asing": "sustainability",
+      "baca": "se-STÉI-ne-BI-le-ti",
+      "tema": "abstrak",
+      "level": "c1"
+    },
+    {
+      "id": "kesetaraan",
+      "asing": "equality",
+      "baca": "i-KWO-le-ti",
+      "tema": "abstrak",
+      "level": "c1"
+    },
+    {
+      "id": "kepercayaan",
+      "asing": "trust",
+      "baca": "trast",
+      "tema": "abstrak",
+      "level": "c1"
+    },
+    {
+      "id": "kebijaksanaan",
+      "asing": "wisdom",
+      "baca": "WIZ-dem",
+      "tema": "abstrak",
+      "level": "c1"
+    },
+    {
+      "id": "buah jatuh tak jauh dari pohonnya",
+      "asing": "the apple doesn't fall far from the tree",
+      "baca": "dhe É-pel DA-zent fool far from dhe trii",
+      "tema": "peribahasa",
+      "level": "c2"
+    },
+    {
+      "id": "tong kosong nyaring bunyinya",
+      "asing": "empty vessels make the most noise",
+      "baca": "ÉMP-ti VÉ-selz méik dhe moust noiz",
+      "tema": "peribahasa",
+      "level": "c2"
+    },
+    {
+      "id": "nasi sudah menjadi bubur",
+      "asing": "no use crying over spilt milk",
+      "baca": "nou yuuz KRAI-ing OU-ver spilt milk",
+      "tema": "peribahasa",
+      "level": "c2"
+    },
+    {
+      "id": "ada udang di balik batu",
+      "asing": "to have an ulterior motive",
+      "baca": "tu hév én al-TI-ri-er MOU-tiv",
+      "tema": "peribahasa",
+      "level": "c2"
+    },
+    {
+      "id": "air tenang menghanyutkan",
+      "asing": "still waters run deep",
+      "baca": "stil WO-terz ran diip",
+      "tema": "peribahasa",
+      "level": "c2"
+    },
+    {
+      "id": "bersatu kita teguh",
+      "asing": "united we stand",
+      "baca": "yu-NAI-tid wii sténd",
+      "tema": "peribahasa",
+      "level": "c2"
+    },
+    {
+      "id": "di mana ada kemauan di situ ada jalan",
+      "asing": "where there's a will there's a way",
+      "baca": "wér dhérz e wil dhérz e wéi",
+      "tema": "peribahasa",
+      "level": "c2"
+    },
+    {
+      "id": "jangan menilai buku dari sampulnya",
+      "asing": "don't judge a book by its cover",
+      "baca": "dount jaj e buk bai its KA-ver",
+      "tema": "peribahasa",
+      "level": "c2"
+    },
+    {
+      "id": "pernyataan yang dikecilkan",
+      "asing": "understatement",
+      "baca": "AN-der-STÉIT-ment",
+      "tema": "nuansa",
+      "level": "c2"
+    },
+    {
+      "id": "ironi",
+      "asing": "irony",
+      "baca": "AI-re-ni",
+      "tema": "nuansa",
+      "level": "c2"
+    },
+    {
+      "id": "kiasan",
+      "asing": "figure of speech",
+      "baca": "FI-ger ov spiich",
+      "tema": "nuansa",
+      "level": "c2"
+    },
+    {
+      "id": "sindiran halus",
+      "asing": "innuendo",
+      "baca": "IN-yu-ÉN-dou",
+      "tema": "nuansa",
+      "level": "c2"
+    },
+    {
+      "id": "berbelit-belit",
+      "asing": "long-winded",
+      "baca": "long WIN-did",
+      "tema": "nuansa",
+      "level": "c2"
+    },
+    {
+      "id": "ringkas dan padat",
+      "asing": "succinct",
+      "baca": "sek-SINGKT",
+      "tema": "nuansa",
+      "level": "c2"
+    },
+    {
+      "id": "bermakna ganda",
+      "asing": "ambiguous",
+      "baca": "ém-BI-gyu-es",
+      "tema": "nuansa",
+      "level": "c2"
+    },
+    {
+      "id": "sangat teliti",
+      "asing": "meticulous",
+      "baca": "me-TI-kyu-les",
+      "tema": "nuansa",
+      "level": "c2"
+    },
+    {
+      "id": "nada sinis",
+      "asing": "sardonic tone",
+      "baca": "sar-DO-nik toun",
+      "tema": "nuansa",
+      "level": "c2"
+    },
+    {
+      "id": "fasih",
+      "asing": "eloquent",
+      "baca": "É-le-kwent",
+      "tema": "nuansa",
+      "level": "c2"
+    },
+    {
+      "id": "nostalgia",
+      "asing": "nostalgia",
+      "baca": "nos-TÉL-je",
+      "tema": "perasaan-halus",
+      "level": "c2"
+    },
+    {
+      "id": "keraguan",
+      "asing": "doubt",
+      "baca": "daut",
+      "tema": "perasaan-halus",
+      "level": "c2"
+    },
+    {
+      "id": "kekaguman",
+      "asing": "admiration",
+      "baca": "éd-mi-RÉI-syen",
+      "tema": "perasaan-halus",
+      "level": "c2"
+    },
+    {
+      "id": "penyesalan",
+      "asing": "regret",
+      "baca": "ri-GRÉT",
+      "tema": "perasaan-halus",
+      "level": "c2"
+    },
+    {
+      "id": "rasa syukur",
+      "asing": "gratitude",
+      "baca": "GRÉ-ti-tyuud",
+      "tema": "perasaan-halus",
+      "level": "c2"
+    },
+    {
+      "id": "rasa malu",
+      "asing": "shame",
+      "baca": "syéim",
+      "tema": "perasaan-halus",
+      "level": "c2"
+    },
+    {
+      "id": "kecemburuan",
+      "asing": "jealousy",
+      "baca": "JÉ-le-si",
+      "tema": "perasaan-halus",
+      "level": "c2"
+    },
+    {
+      "id": "kelegaan",
+      "asing": "relief",
+      "baca": "ri-LIIF",
+      "tema": "perasaan-halus",
+      "level": "c2"
+    },
+    {
+      "id": "keputusasaan",
+      "asing": "despair",
+      "baca": "di-SPÉR",
+      "tema": "perasaan-halus",
+      "level": "c2"
+    },
+    {
+      "id": "kerendahan hati",
+      "asing": "humility",
+      "baca": "hyu-MI-le-ti",
+      "tema": "perasaan-halus",
+      "level": "c2"
+    },
+    {
+      "id": "perjanjian (antarnegara)",
+      "asing": "treaty",
+      "baca": "TRII-ti",
+      "tema": "hukum",
+      "level": "c2"
+    },
+    {
+      "id": "undang-undang",
+      "asing": "law",
+      "baca": "loo",
+      "tema": "hukum",
+      "level": "c2"
+    },
+    {
+      "id": "hak asasi manusia",
+      "asing": "human rights",
+      "baca": "HYU-men raits",
+      "tema": "hukum",
+      "level": "c2"
+    },
+    {
+      "id": "kedaulatan",
+      "asing": "sovereignty",
+      "baca": "SOV-ren-ti",
+      "tema": "hukum",
+      "level": "c2"
+    },
+    {
+      "id": "warga negara",
+      "asing": "citizen",
+      "baca": "SI-ti-zen",
+      "tema": "hukum",
+      "level": "c2"
+    },
+    {
+      "id": "pengadilan",
+      "asing": "court",
+      "baca": "kort",
+      "tema": "hukum",
+      "level": "c2"
+    },
+    {
+      "id": "saksi",
+      "asing": "witness",
+      "baca": "WIT-nes",
+      "tema": "hukum",
+      "level": "c2"
+    },
+    {
+      "id": "konstitusi",
+      "asing": "constitution",
+      "baca": "KON-sti-TYU-syen",
+      "tema": "hukum",
+      "level": "c2"
+    },
+    {
+      "id": "pemungutan suara",
+      "asing": "vote",
+      "baca": "vout",
+      "tema": "hukum",
+      "level": "c2"
+    },
+    {
+      "id": "hakim",
+      "asing": "judge",
+      "baca": "jaj",
+      "tema": "hukum",
+      "level": "c2"
+    }
+  ],
+  "fakta": [
+    {
+      "kelompok": "a1",
+      "tanya": "She ___ my sister.",
+      "jawab": "is",
+      "salah": [
+        "am",
+        "are",
+        "be"
+      ],
+      "penjelasan": "To be: am, is, are: \"I\" memakai am, \"he/she/it\" memakai is, \"you/we/they\" memakai are.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a1",
+      "tanya": "Kata ganti untuk \"mereka\" adalah…",
+      "jawab": "they",
+      "salah": [
+        "we",
+        "he",
+        "it"
+      ],
+      "penjelasan": "Kata ganti orang: I (saya), you (kamu), he (dia laki-laki), she (dia perempuan), it (benda/hewan), we (kami/kita), they (mereka).",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a1",
+      "tanya": "She is ___ engineer.",
+      "jawab": "an",
+      "salah": [
+        "a",
+        "the",
+        "(tanpa artikel)"
+      ],
+      "penjelasan": "Artikel a, an, the: a dipakai sebelum bunyi konsonan, an sebelum bunyi vokal, the untuk benda yang sudah jelas/disebut sebelumnya.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a1",
+      "tanya": "I saw a bird. ___ bird was blue.",
+      "jawab": "The",
+      "salah": [
+        "A",
+        "An",
+        "Some"
+      ],
+      "penjelasan": "Artikel a, an, the: a dipakai sebelum bunyi konsonan, an sebelum bunyi vokal, the untuk benda yang sudah jelas/disebut sebelumnya.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a1",
+      "tanya": "He has ___ umbrella.",
+      "jawab": "an",
+      "salah": [
+        "a",
+        "two",
+        "many"
+      ],
+      "penjelasan": "Artikel a, an, the: a dipakai sebelum bunyi konsonan, an sebelum bunyi vokal, the untuk benda yang sudah jelas/disebut sebelumnya.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a1",
+      "tanya": "Bentuk jamak \"child\" adalah…",
+      "jawab": "children",
+      "salah": [
+        "childs",
+        "childes",
+        "childrens"
+      ],
+      "penjelasan": "Kata benda jamak (plural): Umumnya tambah -s. Akhiran s/sh/ch/x/o tambah -es. Konsonan + y → -ies. Ada bentuk tak beraturan.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a1",
+      "tanya": "Bentuk jamak \"city\" adalah…",
+      "jawab": "cities",
+      "salah": [
+        "citys",
+        "cityes",
+        "city"
+      ],
+      "penjelasan": "Kata benda jamak (plural): Umumnya tambah -s. Akhiran s/sh/ch/x/o tambah -es. Konsonan + y → -ies. Ada bentuk tak beraturan.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a1",
+      "tanya": "Bentuk jamak \"box\" adalah…",
+      "jawab": "boxes",
+      "salah": [
+        "boxs",
+        "boxies",
+        "boxen"
+      ],
+      "penjelasan": "Kata benda jamak (plural): Umumnya tambah -s. Akhiran s/sh/ch/x/o tambah -es. Konsonan + y → -ies. Ada bentuk tak beraturan.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a1",
+      "tanya": "Rina loves ___ cat. (Rina perempuan)",
+      "jawab": "her",
+      "salah": [
+        "his",
+        "their",
+        "its"
+      ],
+      "penjelasan": "Kata ganti milik: my, your, his, her: my (milikku), your (milikmu), his (miliknya-lk), her (miliknya-pr), its, our, their. Diletakkan sebelum kata benda.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a1",
+      "tanya": "We clean ___ classroom every day.",
+      "jawab": "our",
+      "salah": [
+        "we",
+        "us",
+        "ours"
+      ],
+      "penjelasan": "Kata ganti milik: my, your, his, her: my (milikku), your (milikmu), his (miliknya-lk), her (miliknya-pr), its, our, their. Diletakkan sebelum kata benda.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a1",
+      "tanya": "Budi and Ani visit ___ grandmother.",
+      "jawab": "their",
+      "salah": [
+        "his",
+        "her",
+        "them"
+      ],
+      "penjelasan": "Kata ganti milik: my, your, his, her: my (milikku), your (milikmu), his (miliknya-lk), her (miliknya-pr), its, our, their. Diletakkan sebelum kata benda.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a1",
+      "tanya": "___ two apples in the box.",
+      "jawab": "There are",
+      "salah": [
+        "There is",
+        "It is",
+        "They are"
+      ],
+      "penjelasan": "There is / There are: There is untuk satu benda (tunggal), there are untuk banyak benda (jamak). Artinya \"ada\".",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a1",
+      "tanya": "___ a bank near my house.",
+      "jawab": "There is",
+      "salah": [
+        "There are",
+        "They are",
+        "Have"
+      ],
+      "penjelasan": "There is / There are: There is untuk satu benda (tunggal), there are untuk banyak benda (jamak). Artinya \"ada\".",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a1",
+      "tanya": "___ is your birthday? — In May.",
+      "jawab": "When",
+      "salah": [
+        "Where",
+        "Who",
+        "What color"
+      ],
+      "penjelasan": "Kata tanya: what, where, who, when, why, how: what (apa), where (di mana), who (siapa), when (kapan), why (mengapa), how (bagaimana).",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a1",
+      "tanya": "___ is that man? — He is my uncle.",
+      "jawab": "Who",
+      "salah": [
+        "What",
+        "Where",
+        "How"
+      ],
+      "penjelasan": "Kata tanya: what, where, who, when, why, how: what (apa), where (di mana), who (siapa), when (kapan), why (mengapa), how (bagaimana).",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a1",
+      "tanya": "___ do you live? — In Bandung.",
+      "jawab": "Where",
+      "salah": [
+        "When",
+        "Why",
+        "Who"
+      ],
+      "penjelasan": "Kata tanya: what, where, who, when, why, how: what (apa), where (di mana), who (siapa), when (kapan), why (mengapa), how (bagaimana).",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a1",
+      "tanya": "She ___ speak three languages.",
+      "jawab": "can",
+      "salah": [
+        "cans",
+        "can to",
+        "is can"
+      ],
+      "penjelasan": "Can (bisa): can + kata kerja dasar untuk kemampuan atau izin. Negatif: cannot / can't. Tidak ada -s untuk he/she.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a1",
+      "tanya": "Kalimat yang benar adalah…",
+      "jawab": "He can play guitar.",
+      "salah": [
+        "He cans play guitar.",
+        "He can plays guitar.",
+        "He can to play guitar."
+      ],
+      "penjelasan": "Can (bisa): can + kata kerja dasar untuk kemampuan atau izin. Negatif: cannot / can't. Tidak ada -s untuk he/she.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a1",
+      "tanya": "Look! The baby ___.",
+      "jawab": "is sleeping",
+      "salah": [
+        "sleeps",
+        "sleeping",
+        "are sleeping"
+      ],
+      "penjelasan": "Present Continuous (sedang): am/is/are + kata kerja-ing untuk kegiatan yang sedang terjadi sekarang.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a1",
+      "tanya": "We ___ dinner right now.",
+      "jawab": "are having",
+      "salah": [
+        "have",
+        "is having",
+        "having"
+      ],
+      "penjelasan": "Present Continuous (sedang): am/is/are + kata kerja-ing untuk kegiatan yang sedang terjadi sekarang.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a2",
+      "tanya": "He ___ coffee every morning.",
+      "jawab": "drinks",
+      "salah": [
+        "drink",
+        "drinking",
+        "drank"
+      ],
+      "penjelasan": "Simple Present: Untuk kebiasaan. Subjek he/she/it: kata kerja + s/es.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a2",
+      "tanya": "Yesterday I ___ to the market.",
+      "jawab": "went",
+      "salah": [
+        "go",
+        "goes",
+        "going"
+      ],
+      "penjelasan": "Simple Past: Untuk kejadian lampau. Kata kerja beraturan + ed, tak beraturan berubah bentuk (go → went).",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a2",
+      "tanya": "Every Sunday, my father ___ the car.",
+      "jawab": "washes",
+      "salah": [
+        "is washing",
+        "wash",
+        "washing"
+      ],
+      "penjelasan": "Present Continuous vs Simple Present: Simple present untuk kebiasaan/fakta; present continuous untuk yang sedang terjadi sekarang.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a2",
+      "tanya": "Shh! The teacher ___.",
+      "jawab": "is talking",
+      "salah": [
+        "talks",
+        "talk",
+        "talked"
+      ],
+      "penjelasan": "Present Continuous vs Simple Present: Simple present untuk kebiasaan/fakta; present continuous untuk yang sedang terjadi sekarang.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a2",
+      "tanya": "The phone is ringing. — I ___ answer it!",
+      "jawab": "'ll",
+      "salah": [
+        "'m going to",
+        "am",
+        "was"
+      ],
+      "penjelasan": "Masa depan: will dan be going to: will untuk keputusan spontan, janji, atau prediksi. be going to untuk rencana yang sudah dibuat atau tanda yang terlihat.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a2",
+      "tanya": "We bought tickets. We ___ watch the concert on Friday.",
+      "jawab": "are going to",
+      "salah": [
+        "will be",
+        "are",
+        "went"
+      ],
+      "penjelasan": "Masa depan: will dan be going to: will untuk keputusan spontan, janji, atau prediksi. be going to untuk rencana yang sudah dibuat atau tanda yang terlihat.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a2",
+      "tanya": "Look at the sky! It ___ rain.",
+      "jawab": "is going to",
+      "salah": [
+        "will to",
+        "goes",
+        "is raining to"
+      ],
+      "penjelasan": "Masa depan: will dan be going to: will untuk keputusan spontan, janji, atau prediksi. be going to untuk rencana yang sudah dibuat atau tanda yang terlihat.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a2",
+      "tanya": "My bag is ___ than yours.",
+      "jawab": "heavier",
+      "salah": [
+        "more heavy",
+        "heavyer",
+        "heaviest"
+      ],
+      "penjelasan": "Perbandingan: -er/more & -est/most: Kata sifat pendek: -er (lebih), -est (paling). Kata sifat panjang: more/most. Tak beraturan: good-better-best, bad-worse-worst.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a2",
+      "tanya": "This is the ___ film I have ever seen.",
+      "jawab": "worst",
+      "salah": [
+        "baddest",
+        "worse",
+        "most bad"
+      ],
+      "penjelasan": "Perbandingan: -er/more & -est/most: Kata sifat pendek: -er (lebih), -est (paling). Kata sifat panjang: more/most. Tak beraturan: good-better-best, bad-worse-worst.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a2",
+      "tanya": "Math is ___ than art for me.",
+      "jawab": "more difficult",
+      "salah": [
+        "difficulter",
+        "most difficult",
+        "difficult"
+      ],
+      "penjelasan": "Perbandingan: -er/more & -est/most: Kata sifat pendek: -er (lebih), -est (paling). Kata sifat panjang: more/most. Tak beraturan: good-better-best, bad-worse-worst.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a2",
+      "tanya": "How ___ water do you drink every day?",
+      "jawab": "much",
+      "salah": [
+        "many",
+        "a few",
+        "lot"
+      ],
+      "penjelasan": "Countable & uncountable: much, many, some, any: many untuk benda bisa dihitung, much untuk tidak bisa dihitung (water, money). some di kalimat positif, any di kalimat negatif/tanya.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a2",
+      "tanya": "There aren't ___ chairs in the room.",
+      "jawab": "any",
+      "salah": [
+        "some",
+        "much",
+        "a"
+      ],
+      "penjelasan": "Countable & uncountable: much, many, some, any: many untuk benda bisa dihitung, much untuk tidak bisa dihitung (water, money). some di kalimat positif, any di kalimat negatif/tanya.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a2",
+      "tanya": "How ___ students are in your class?",
+      "jawab": "many",
+      "salah": [
+        "much",
+        "any",
+        "lot of"
+      ],
+      "penjelasan": "Countable & uncountable: much, many, some, any: many untuk benda bisa dihitung, much untuk tidak bisa dihitung (water, money). some di kalimat positif, any di kalimat negatif/tanya.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a2",
+      "tanya": "The class starts ___ 8 o'clock.",
+      "jawab": "at",
+      "salah": [
+        "in",
+        "on",
+        "by"
+      ],
+      "penjelasan": "Preposisi waktu: in, on, at: in untuk bulan/tahun/musim/bagian hari; on untuk hari & tanggal; at untuk jam & waktu tertentu.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a2",
+      "tanya": "My birthday is ___ March.",
+      "jawab": "in",
+      "salah": [
+        "on",
+        "at",
+        "to"
+      ],
+      "penjelasan": "Preposisi waktu: in, on, at: in untuk bulan/tahun/musim/bagian hari; on untuk hari & tanggal; at untuk jam & waktu tertentu.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a2",
+      "tanya": "We have a test ___ Friday.",
+      "jawab": "on",
+      "salah": [
+        "in",
+        "at",
+        "for"
+      ],
+      "penjelasan": "Preposisi waktu: in, on, at: in untuk bulan/tahun/musim/bagian hari; on untuk hari & tanggal; at untuk jam & waktu tertentu.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a2",
+      "tanya": "Susunan yang benar adalah…",
+      "jawab": "He is always happy.",
+      "salah": [
+        "He always is happy.",
+        "Always he is happy.",
+        "He is happy always is."
+      ],
+      "penjelasan": "Kata keterangan frekuensi: always (selalu), usually (biasanya), often (sering), sometimes (kadang), rarely (jarang), never (tidak pernah). Letak: sebelum kata kerja utama, tetapi sesudah \"be\".",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "a2",
+      "tanya": "Susunan yang benar adalah…",
+      "jawab": "We sometimes eat out.",
+      "salah": [
+        "We eat sometimes out.",
+        "Sometimes we out eat.",
+        "We eat out sometimes we."
+      ],
+      "penjelasan": "Kata keterangan frekuensi: always (selalu), usually (biasanya), often (sering), sometimes (kadang), rarely (jarang), never (tidak pernah). Letak: sebelum kata kerja utama, tetapi sesudah \"be\".",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b1",
+      "tanya": "I ___ never ___ snow.",
+      "jawab": "have … seen",
+      "salah": [
+        "has … seen",
+        "have … saw",
+        "am … seeing"
+      ],
+      "penjelasan": "Present Perfect: have/has + verb 3. Untuk pengalaman atau hal yang masih berhubungan dengan sekarang.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b1",
+      "tanya": "If you study hard, you ___ pass the exam.",
+      "jawab": "will",
+      "salah": [
+        "would",
+        "are",
+        "did"
+      ],
+      "penjelasan": "Kalimat pengandaian tipe 1: If + present, will + verb. Untuk kemungkinan nyata di masa depan.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b1",
+      "tanya": "I ___ a shower when you called.",
+      "jawab": "was taking",
+      "salah": [
+        "took",
+        "am taking",
+        "were taking"
+      ],
+      "penjelasan": "Past Continuous: was/were + -ing untuk kegiatan yang sedang berlangsung di masa lalu, sering terpotong kejadian lain (simple past).",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b1",
+      "tanya": "While they ___, it started to rain.",
+      "jawab": "were walking",
+      "salah": [
+        "walked",
+        "was walking",
+        "walk"
+      ],
+      "penjelasan": "Past Continuous: was/were + -ing untuk kegiatan yang sedang berlangsung di masa lalu, sering terpotong kejadian lain (simple past).",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b1",
+      "tanya": "I ___ him yesterday.",
+      "jawab": "saw",
+      "salah": [
+        "have seen",
+        "have saw",
+        "see"
+      ],
+      "penjelasan": "Present Perfect vs Simple Past: Simple past untuk waktu lampau yang jelas (yesterday, in 2020). Present perfect untuk pengalaman tanpa waktu jelas, atau dengan for/since/already/yet.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b1",
+      "tanya": "She ___ here for ten years.",
+      "jawab": "has worked",
+      "salah": [
+        "worked",
+        "works",
+        "is working"
+      ],
+      "penjelasan": "Present Perfect vs Simple Past: Simple past untuk waktu lampau yang jelas (yesterday, in 2020). Present perfect untuk pengalaman tanpa waktu jelas, atau dengan for/since/already/yet.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b1",
+      "tanya": "Have you finished your homework ___?",
+      "jawab": "yet",
+      "salah": [
+        "ago",
+        "since",
+        "last"
+      ],
+      "penjelasan": "Present Perfect vs Simple Past: Simple past untuk waktu lampau yang jelas (yesterday, in 2020). Present perfect untuk pengalaman tanpa waktu jelas, atau dengan for/since/already/yet.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b1",
+      "tanya": "You ___ smoke here. It's forbidden.",
+      "jawab": "mustn't",
+      "salah": [
+        "don't have to",
+        "shouldn't to",
+        "haven't"
+      ],
+      "penjelasan": "Modal kewajiban: must, have to, should: must = wajib (dari diri sendiri/aturan tegas), have to = harus (karena aturan luar), should = sebaiknya (saran). mustn't = dilarang; don't have to = tidak perlu.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b1",
+      "tanya": "Tomorrow is a holiday, so we ___ go to school.",
+      "jawab": "don't have to",
+      "salah": [
+        "mustn't",
+        "must",
+        "should"
+      ],
+      "penjelasan": "Modal kewajiban: must, have to, should: must = wajib (dari diri sendiri/aturan tegas), have to = harus (karena aturan luar), should = sebaiknya (saran). mustn't = dilarang; don't have to = tidak perlu.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b1",
+      "tanya": "You look tired. You ___ get some rest.",
+      "jawab": "should",
+      "salah": [
+        "mustn't",
+        "have",
+        "can't"
+      ],
+      "penjelasan": "Modal kewajiban: must, have to, should: must = wajib (dari diri sendiri/aturan tegas), have to = harus (karena aturan luar), should = sebaiknya (saran). mustn't = dilarang; don't have to = tidak perlu.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b1",
+      "tanya": "I enjoy ___ to music.",
+      "jawab": "listening",
+      "salah": [
+        "to listen",
+        "listen",
+        "listened"
+      ],
+      "penjelasan": "Gerund (-ing) vs to + infinitive: Sebagian kata kerja diikuti -ing (enjoy, finish, avoid, mind), sebagian diikuti to + verb (want, decide, hope, plan).",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b1",
+      "tanya": "We decided ___ a new car.",
+      "jawab": "to buy",
+      "salah": [
+        "buying",
+        "buy",
+        "bought"
+      ],
+      "penjelasan": "Gerund (-ing) vs to + infinitive: Sebagian kata kerja diikuti -ing (enjoy, finish, avoid, mind), sebagian diikuti to + verb (want, decide, hope, plan).",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b1",
+      "tanya": "Would you mind ___ the door?",
+      "jawab": "opening",
+      "salah": [
+        "to open",
+        "open",
+        "opened"
+      ],
+      "penjelasan": "Gerund (-ing) vs to + infinitive: Sebagian kata kerja diikuti -ing (enjoy, finish, avoid, mind), sebagian diikuti to + verb (want, decide, hope, plan).",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b1",
+      "tanya": "The girl ___ won the prize is my sister.",
+      "jawab": "who",
+      "salah": [
+        "which",
+        "where",
+        "what"
+      ],
+      "penjelasan": "Kalimat relatif: who, which, that, where: who untuk orang, which untuk benda/hewan, that untuk keduanya (kalimat penentu), where untuk tempat.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b1",
+      "tanya": "That's the restaurant ___ we had dinner.",
+      "jawab": "where",
+      "salah": [
+        "which",
+        "who",
+        "when"
+      ],
+      "penjelasan": "Kalimat relatif: who, which, that, where: who untuk orang, which untuk benda/hewan, that untuk keduanya (kalimat penentu), where untuk tempat.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b1",
+      "tanya": "I lost the pen ___ you gave me.",
+      "jawab": "that",
+      "salah": [
+        "who",
+        "where",
+        "what"
+      ],
+      "penjelasan": "Kalimat relatif: who, which, that, where: who untuk orang, which untuk benda/hewan, that untuk keduanya (kalimat penentu), where untuk tempat.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b1",
+      "tanya": "When I was a child, I ___ climb trees.",
+      "jawab": "used to",
+      "salah": [
+        "use to",
+        "was used",
+        "am used to"
+      ],
+      "penjelasan": "Used to (dulu sering): used to + kata kerja dasar untuk kebiasaan/keadaan di masa lalu yang sekarang tidak lagi.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b1",
+      "tanya": "Kalimat tanya yang benar adalah…",
+      "jawab": "Did you use to live here?",
+      "salah": [
+        "Did you used to live here?",
+        "Used you to live here?",
+        "Do you used to live here?"
+      ],
+      "penjelasan": "Used to (dulu sering): used to + kata kerja dasar untuk kebiasaan/keadaan di masa lalu yang sekarang tidak lagi.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b2",
+      "tanya": "The letter ___ yesterday.",
+      "jawab": "was sent",
+      "salah": [
+        "sent",
+        "is send",
+        "was sending"
+      ],
+      "penjelasan": "Kalimat pasif: be + verb 3. Fokus pada hasil/objek, bukan pelaku.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b2",
+      "tanya": "If I ___ rich, I would travel the world.",
+      "jawab": "were",
+      "salah": [
+        "am",
+        "will be",
+        "have been"
+      ],
+      "penjelasan": "Pengandaian tipe 2: If + past, would + verb. Untuk hal yang tidak nyata saat ini.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b2",
+      "tanya": "If we ___ earlier, we would have caught the bus.",
+      "jawab": "had left",
+      "salah": [
+        "left",
+        "have left",
+        "would leave"
+      ],
+      "penjelasan": "Pengandaian tipe 3: If + had + verb 3, would have + verb 3. Untuk masa lalu yang tidak terjadi (penyesalan/khayalan).",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b2",
+      "tanya": "If you had told me, I ___ you.",
+      "jawab": "would have helped",
+      "salah": [
+        "would help",
+        "had helped",
+        "will help"
+      ],
+      "penjelasan": "Pengandaian tipe 3: If + had + verb 3, would have + verb 3. Untuk masa lalu yang tidak terjadi (penyesalan/khayalan).",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b2",
+      "tanya": "\"I like coffee,\" Tom said. → Tom said he ___ coffee.",
+      "jawab": "liked",
+      "salah": [
+        "likes",
+        "like",
+        "has liked"
+      ],
+      "penjelasan": "Kalimat tidak langsung (reported speech): Saat melaporkan ucapan, waktu biasanya mundur satu langkah: present → past, will → would, can → could. Kata ganti & keterangan waktu ikut berubah.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b2",
+      "tanya": "\"We can help,\" they said. → They said they ___ help.",
+      "jawab": "could",
+      "salah": [
+        "can",
+        "will",
+        "are able"
+      ],
+      "penjelasan": "Kalimat tidak langsung (reported speech): Saat melaporkan ucapan, waktu biasanya mundur satu langkah: present → past, will → would, can → could. Kata ganti & keterangan waktu ikut berubah.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b2",
+      "tanya": "\"Where do you live?\" she asked. → She asked me where ___.",
+      "jawab": "I lived",
+      "salah": [
+        "did I live",
+        "do I live",
+        "I live?"
+      ],
+      "penjelasan": "Kalimat tidak langsung (reported speech): Saat melaporkan ucapan, waktu biasanya mundur satu langkah: present → past, will → would, can → could. Kata ganti & keterangan waktu ikut berubah.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b2",
+      "tanya": "By the time we got there, the party ___.",
+      "jawab": "had finished",
+      "salah": [
+        "finished",
+        "has finished",
+        "was finish"
+      ],
+      "penjelasan": "Past Perfect: had + verb 3 untuk kejadian yang terjadi lebih dulu sebelum kejadian lampau lain.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b2",
+      "tanya": "He was hungry because he ___ breakfast.",
+      "jawab": "hadn't eaten",
+      "salah": [
+        "didn't eaten",
+        "hasn't eat",
+        "not ate"
+      ],
+      "penjelasan": "Past Perfect: had + verb 3 untuk kejadian yang terjadi lebih dulu sebelum kejadian lampau lain.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b2",
+      "tanya": "The ground is wet. It ___ have rained.",
+      "jawab": "must",
+      "salah": [
+        "can't",
+        "should",
+        "mustn't"
+      ],
+      "penjelasan": "Modal dugaan: must, might, can't (have): must = pasti (yakin), might/may/could = mungkin, can't = tidak mungkin. Untuk masa lalu: must have / might have / can't have + verb 3.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b2",
+      "tanya": "She's not answering. She ___ be asleep.",
+      "jawab": "might",
+      "salah": [
+        "must to",
+        "can't to",
+        "should have"
+      ],
+      "penjelasan": "Modal dugaan: must, might, can't (have): must = pasti (yakin), might/may/could = mungkin, can't = tidak mungkin. Untuk masa lalu: must have / might have / can't have + verb 3.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b2",
+      "tanya": "He ___ be the thief. He was in Jakarta that day.",
+      "jawab": "can't",
+      "salah": [
+        "must",
+        "might to",
+        "has to"
+      ],
+      "penjelasan": "Modal dugaan: must, might, can't (have): must = pasti (yakin), might/may/could = mungkin, can't = tidak mungkin. Untuk masa lalu: must have / might have / can't have + verb 3.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b2",
+      "tanya": "I wish I ___ speak French. (sekarang tidak bisa)",
+      "jawab": "could",
+      "salah": [
+        "can",
+        "will",
+        "have"
+      ],
+      "penjelasan": "Wish & If only: wish + past simple untuk keinginan tentang sekarang; wish + past perfect untuk penyesalan masa lalu.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b2",
+      "tanya": "She wishes she ___ harder last year.",
+      "jawab": "had studied",
+      "salah": [
+        "studied",
+        "has studied",
+        "would study"
+      ],
+      "penjelasan": "Wish & If only: wish + past simple untuk keinginan tentang sekarang; wish + past perfect untuk penyesalan masa lalu.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b2",
+      "tanya": "By next June, they ___ the bridge.",
+      "jawab": "will have built",
+      "salah": [
+        "will be building",
+        "will build",
+        "have built"
+      ],
+      "penjelasan": "Future Continuous & Future Perfect: will be + -ing = sedang berlangsung pada waktu tertentu di masa depan. will have + verb 3 = sudah selesai sebelum waktu tertentu.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "b2",
+      "tanya": "At 9 pm tonight, I ___ my favourite show.",
+      "jawab": "will be watching",
+      "salah": [
+        "will have watched",
+        "watch",
+        "am watched"
+      ],
+      "penjelasan": "Future Continuous & Future Perfect: will be + -ing = sedang berlangsung pada waktu tertentu di masa depan. will have + verb 3 = sudah selesai sebelum waktu tertentu.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c1",
+      "tanya": "Not only ___ late, but he also forgot the tickets.",
+      "jawab": "was he",
+      "salah": [
+        "he was",
+        "he is",
+        "is he being"
+      ],
+      "penjelasan": "Inversi untuk penekanan: Kata keterangan negatif di awal kalimat membuat susunan seperti pertanyaan.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c1",
+      "tanya": "If she ___ the train, she would be here now.",
+      "jawab": "had caught",
+      "salah": [
+        "caught",
+        "has caught",
+        "catches"
+      ],
+      "penjelasan": "Pengandaian campuran: Menggabungkan masa lalu dan sekarang: If + past perfect, would + verb.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c1",
+      "tanya": "___ the news, he called his mother.",
+      "jawab": "Having heard",
+      "salah": [
+        "Heard",
+        "Have heard",
+        "To hearing"
+      ],
+      "penjelasan": "Klausa partisip: Mempersingkat kalimat dengan -ing (aktif) atau verb 3 (pasif) sebagai pengganti klausa lengkap.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c1",
+      "tanya": "___ in simple English, the book is easy to read.",
+      "jawab": "Written",
+      "salah": [
+        "Writing",
+        "Wrote",
+        "Having writing"
+      ],
+      "penjelasan": "Klausa partisip: Mempersingkat kalimat dengan -ing (aktif) atau verb 3 (pasif) sebagai pengganti klausa lengkap.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c1",
+      "tanya": "The painting ___ to be worth millions.",
+      "jawab": "is thought",
+      "salah": [
+        "thinks",
+        "is thinking",
+        "thought"
+      ],
+      "penjelasan": "Pasif impersonal: It is said that…: Bahasa formal/berita memakai It is said/believed/thought that… atau Subjek + is said to + verb untuk menyampaikan pendapat umum.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c1",
+      "tanya": "___ that the economy will improve.",
+      "jawab": "It is expected",
+      "salah": [
+        "It expects",
+        "There is expected",
+        "Is expected"
+      ],
+      "penjelasan": "Pasif impersonal: It is said that…: Bahasa formal/berita memakai It is said/believed/thought that… atau Subjek + is said to + verb untuk menyampaikan pendapat umum.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c1",
+      "tanya": "\"You don't care.\" — \"I ___ care!\"",
+      "jawab": "do",
+      "salah": [
+        "am",
+        "does",
+        "did cared"
+      ],
+      "penjelasan": "Penekanan dengan do/does/did: Menambahkan do/does/did sebelum kata kerja dasar untuk menegaskan atau membantah.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c1",
+      "tanya": "He ___ finish the report, I promise.",
+      "jawab": "did",
+      "salah": [
+        "does finished",
+        "was",
+        "done"
+      ],
+      "penjelasan": "Penekanan dengan do/does/did: Menambahkan do/does/did sebelum kata kerja dasar untuk menegaskan atau membantah.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c1",
+      "tanya": "Kalimat akademik yang paling hati-hati adalah…",
+      "jawab": "The data suggest that sleep may improve memory.",
+      "salah": [
+        "Sleep improves memory 100%.",
+        "Everyone knows sleep improves memory.",
+        "Sleep definitely always improves memory."
+      ],
+      "penjelasan": "Bahasa hati-hati (hedging): Tulisan akademik menghindari klaim mutlak dengan kata seperti may, might, tend to, appear to, it seems that, arguably.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c1",
+      "tanya": "Kata yang dipakai untuk melunakkan klaim adalah…",
+      "jawab": "arguably",
+      "salah": [
+        "obviously",
+        "undoubtedly",
+        "certainly"
+      ],
+      "penjelasan": "Bahasa hati-hati (hedging): Tulisan akademik menghindari klaim mutlak dengan kata seperti may, might, tend to, appear to, it seems that, arguably.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c1",
+      "tanya": "I'll lend you the money ___ you pay me back next week.",
+      "jawab": "provided that",
+      "salah": [
+        "whereas",
+        "despite",
+        "unless that"
+      ],
+      "penjelasan": "Kata hubung tingkat lanjut: whereas (sedangkan), notwithstanding (meskipun), provided that (asalkan), in so far as (sejauh), lest (agar tidak).",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c1",
+      "tanya": "My brother loves sport, ___ I prefer reading.",
+      "jawab": "whereas",
+      "salah": [
+        "provided",
+        "so that",
+        "in case"
+      ],
+      "penjelasan": "Kata hubung tingkat lanjut: whereas (sedangkan), notwithstanding (meskipun), provided that (asalkan), in so far as (sejauh), lest (agar tidak).",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c2",
+      "tanya": "The doctor insisted that he ___ more rest.",
+      "jawab": "get",
+      "salah": [
+        "gets",
+        "got",
+        "getting"
+      ],
+      "penjelasan": "Subjunctive: Setelah suggest, insist, recommend, demand: verb bentuk dasar tanpa -s.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c2",
+      "tanya": "___ I really want is some peace and quiet.",
+      "jawab": "What",
+      "salah": [
+        "That",
+        "Which",
+        "It"
+      ],
+      "penjelasan": "Kalimat cleft: It is/was … that … atau What … is … untuk menonjolkan bagian kalimat.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c2",
+      "tanya": "___ was the noise that nobody could sleep.",
+      "jawab": "Such",
+      "salah": [
+        "So",
+        "Very",
+        "Too"
+      ],
+      "penjelasan": "Fronting (memajukan bagian kalimat): Untuk efek gaya, bagian kalimat dipindah ke depan, kadang dengan inversi.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c2",
+      "tanya": "Try ___ he might, he couldn't open the door.",
+      "jawab": "as",
+      "salah": [
+        "so",
+        "though",
+        "like"
+      ],
+      "penjelasan": "Fronting (memajukan bagian kalimat): Untuk efek gaya, bagian kalimat dipindah ke depan, kadang dengan inversi.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c2",
+      "tanya": "\"Is he coming?\" — \"I think ___.\"",
+      "jawab": "so",
+      "salah": [
+        "it",
+        "yes",
+        "that"
+      ],
+      "penjelasan": "Elipsis & substitusi: Penutur asli menghilangkan atau mengganti bagian yang sudah jelas agar tidak berulang: so, not, do so, one(s).",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c2",
+      "tanya": "These shoes are old. I need new ___.",
+      "jawab": "ones",
+      "salah": [
+        "one",
+        "them",
+        "it"
+      ],
+      "penjelasan": "Elipsis & substitusi: Penutur asli menghilangkan atau mengganti bagian yang sudah jelas agar tidak berulang: so, not, do so, one(s).",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c2",
+      "tanya": "Padanan formal untuk \"get\" dalam surat resmi adalah…",
+      "jawab": "obtain",
+      "salah": [
+        "grab",
+        "pick up",
+        "nab"
+      ],
+      "penjelasan": "Register: formal vs informal: Penutur mahir memilih kata sesuai situasi: formal (commence, request, assist) vs informal (start, ask, help).",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c2",
+      "tanya": "Kalimat yang cocok untuk email resmi adalah…",
+      "jawab": "I would be grateful if you could reply at your earliest convenience.",
+      "salah": [
+        "Get back to me ASAP, yeah?",
+        "Reply quick pls.",
+        "Gimme an answer soon."
+      ],
+      "penjelasan": "Register: formal vs informal: Penutur mahir memilih kata sesuai situasi: formal (commence, request, assist) vs informal (start, ask, help).",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c2",
+      "tanya": "Kolokasi yang benar adalah…",
+      "jawab": "make a decision",
+      "salah": [
+        "do a decision",
+        "take a decision making",
+        "have decide"
+      ],
+      "penjelasan": "Kolokasi alami: Pasangan kata yang lazim dipakai penutur asli: make a decision, do homework, heavy rain, strong coffee, take a photo.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c2",
+      "tanya": "Kolokasi yang benar adalah…",
+      "jawab": "heavy rain",
+      "salah": [
+        "strong rain",
+        "big rain",
+        "thick rain"
+      ],
+      "penjelasan": "Kolokasi alami: Pasangan kata yang lazim dipakai penutur asli: make a decision, do homework, heavy rain, strong coffee, take a photo.",
+      "tanpaSuara": true
+    },
+    {
+      "kelompok": "c2",
+      "tanya": "Kolokasi yang benar adalah…",
+      "jawab": "do the homework",
+      "salah": [
+        "make the homework",
+        "take the homework",
+        "play the homework"
+      ],
+      "penjelasan": "Kolokasi alami: Pasangan kata yang lazim dipakai penutur asli: make a decision, do homework, heavy rain, strong coffee, take a photo.",
+      "tanpaSuara": true
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "judul": "Pasif ～られる",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "Golongan 2: ～られる; golongan 1: ubah ke bunyi -a + れる (よむ → よまれる).",
+  "tujuan": [
+    "Memahami: Pasif ～られる",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Golongan 2: ～られる; golongan 1: ubah ke bunyi -a + れる (よむ → よまれる)."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "この本は 多くの人に よまれています。= Buku ini dibaca banyak orang."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Bentuk pasif たべる adalah…",
+      "pilihan": [
+        "たべられる",
+        "たべさせる",
+        "たべない",
+        "たべよう"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Golongan 2: ～られる; golongan 1: ubah ke bunyi -a + れる (よむ → よまれる).",
+      "tanpaSuara": true
+    }
+  ]
+}

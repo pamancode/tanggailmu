@@ -1,0 +1,42 @@
+{
+  "judul": "Partikel modal",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "doch, mal, ja, eben memberi nuansa (melunakkan, menegaskan).",
+  "tujuan": [
+    "Memahami: Partikel modal",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "doch, mal, ja, eben memberi nuansa (melunakkan, menegaskan)."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "Komm doch mal vorbei! = Mampirlah (ajakan ramah)."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Partikel yang melunakkan ajakan \"Komm ___ mal vorbei!\" adalah…",
+      "pilihan": [
+        "doch",
+        "nicht",
+        "kein",
+        "sehr"
+      ],
+      "jawaban": 0,
+      "penjelasan": "doch, mal, ja, eben memberi nuansa (melunakkan, menegaskan).",
+      "tanpaSuara": true
+    }
+  ]
+}

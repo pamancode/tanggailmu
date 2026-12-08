@@ -1,0 +1,77 @@
+{
+  "menit": 4,
+  "latihan": [
+    {
+      "jenis": "pilih-gambar",
+      "tanya": "Mana gajah?",
+      "pilihan": [
+        {
+          "gambar": "🐘"
+        },
+        {
+          "gambar": "🐒"
+        },
+        {
+          "gambar": "🦓"
+        }
+      ],
+      "jawaban": 0
+    }
+  ],
+  "jumlahSoal": 5,
+  "judul": "Hewan di Hutan",
+  "ikon": "🦁",
+  "ringkasan": "Gajah, harimau, monyet, dan zebra.",
+  "langkah": [
+    {
+      "jenis": "teks",
+      "isi": "Di hutan ada banyak hewan besar!"
+    },
+    {
+      "jenis": "kata",
+      "kata": "gajah",
+      "suku": [
+        "ga",
+        "jah"
+      ],
+      "gambar": "🐘"
+    },
+    {
+      "jenis": "kata",
+      "kata": "harimau",
+      "suku": [
+        "ha",
+        "ri",
+        "mau"
+      ],
+      "gambar": "🐯"
+    },
+    {
+      "jenis": "kata",
+      "kata": "monyet",
+      "suku": [
+        "mo",
+        "nyet"
+      ],
+      "gambar": "🐒"
+    },
+    {
+      "jenis": "kata",
+      "kata": "zebra",
+      "suku": [
+        "ze",
+        "bra"
+      ],
+      "gambar": "🦓"
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "dengar-gambar"
+    }
+  ],
+  "tujuan": [
+    "Menyebut nama hewan di hutan",
+    "Membedakan hewan besar dan kecil"
+  ]
+}

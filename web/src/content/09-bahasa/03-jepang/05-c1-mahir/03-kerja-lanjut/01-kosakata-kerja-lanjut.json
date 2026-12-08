@@ -1,0 +1,103 @@
+{
+  "judul": "Kata Kerja Tingkat Lanjut",
+  "ikon": "🧠",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨検討する⁩, ⁨強調する⁩, ⁨提案する⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"kata kerja tingkat lanjut\" dalam bahasa Jepang",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jepang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🧠 Kata Kerja Tingkat Lanjut",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "検討する",
+      "baca": "kentō suru",
+      "arti": "mempertimbangkan",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "強調する",
+      "baca": "kyōchō suru",
+      "arti": "menekankan",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "提案する",
+      "baca": "teian suru",
+      "arti": "mengusulkan",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "達成する",
+      "baca": "tassei suru",
+      "arti": "mencapai",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "克服する",
+      "baca": "kokufuku suru",
+      "arti": "mengatasi",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "支持する",
+      "baca": "shiji suru",
+      "arti": "mendukung",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "拒否する",
+      "baca": "kyohi suru",
+      "arti": "menolak",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "比較する",
+      "baca": "hikaku suru",
+      "arti": "membandingkan",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "開発する",
+      "baca": "kaihatsu suru",
+      "arti": "mengembangkan",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "影響する",
+      "baca": "eikyō suru",
+      "arti": "memengaruhi",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Kuasai hiragana dulu (46 huruf), lalu katakana, baru kanji."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "c1",
+      "tema": "kerja-lanjut",
+      "nama": "Jepang",
+      "lang": "ja-JP"
+    }
+  ],
+  "jumlahSoal": 8
+}

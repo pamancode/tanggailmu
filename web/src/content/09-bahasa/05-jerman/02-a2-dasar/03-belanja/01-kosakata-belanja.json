@@ -1,0 +1,107 @@
+{
+  "judul": "Belanja & Arah",
+  "ikon": "🛒",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨Wie viel kostet das?⁩, ⁨teuer⁩, ⁨billig⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"belanja & arah\" dalam bahasa Jerman",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jerman"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🛒 Belanja & Arah",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": é dibaca seperti \"enak\", e seperti \"emas\". kh = h kasar dari tenggorokan (seperti \"akhir\"). sy = \"sy\" seperti \"syarat\". ü = bibir dibulatkan seperti mau bilang \"u\" tetapi lidah bilang \"i\"; ö = bibir bulat sambil bilang \"e\". Huruf ganda (aa, ii, éé) dibaca panjang. r di akhir kata hampir tidak terdengar."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "Wie viel kostet das?",
+      "baca": "vii fiil kostet das?",
+      "arti": "berapa harganya?",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "teuer",
+      "baca": "toia",
+      "arti": "mahal",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "billig",
+      "baca": "bilikh",
+      "arti": "murah",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "Ich möchte ... kaufen",
+      "baca": "ikh mökhte ... kaufen",
+      "arti": "saya mau beli ...",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "das Geschäft",
+      "baca": "das gesyéft",
+      "arti": "toko",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "der Bahnhof",
+      "baca": "dér baanhof",
+      "arti": "stasiun",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "links",
+      "baca": "lingks",
+      "arti": "kiri",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "rechts",
+      "baca": "rekhts",
+      "arti": "kanan",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "geradeaus",
+      "baca": "geradeaus",
+      "arti": "lurus",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "Wo ist ...?",
+      "baca": "vo ist ...?",
+      "arti": "di mana ...?",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Setiap kata benda punya artikel: der (maskulin), die (feminin), das (netral). Hafalkan bersama katanya."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a2",
+      "tema": "belanja",
+      "nama": "Jerman",
+      "lang": "de-DE"
+    }
+  ],
+  "jumlahSoal": 8
+}

@@ -1,0 +1,26 @@
+{
+  "menit": 7,
+  "latihan": [],
+  "jumlahSoal": 8,
+  "judul": "Titik Impas",
+  "ikon": "📈",
+  "ringkasan": "Analisis biaya-volume-laba.",
+  "langkah": [
+    {
+      "jenis": "contoh",
+      "judul": "Rumus",
+      "isi": "BEP = Biaya tetap : (Harga − Biaya variabel)"
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "bep"
+    },
+    {
+      "jenis": "persen"
+    }
+  ],
+  "tujuan": [
+    "Menghitung titik impas usaha"
+  ]
+}

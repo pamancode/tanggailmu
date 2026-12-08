@@ -1,0 +1,130 @@
+{
+  "judul": "Benua dan Samudra",
+  "ikon": "🌏",
+  "menit": 6,
+  "ringkasan": "Permukaan Bumi terdiri atas benua (daratan luas) dan samudra (lautan luas).",
+  "tujuan": [
+    "Menyebutkan benua dan samudra di dunia",
+    "Menentukan letak Indonesia"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Benua",
+      "butir": [
+        "Asia (terluas)",
+        "Afrika",
+        "Amerika Utara",
+        "Amerika Selatan",
+        "Antartika",
+        "Eropa",
+        "Australia"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Samudra",
+      "butir": [
+        "Samudra Pasifik (terluas)",
+        "Samudra Atlantik",
+        "Samudra Hindia",
+        "Samudra Arktik",
+        "Samudra Selatan"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "Indonesia terletak di antara Benua Asia dan Australia, serta di antara Samudra Hindia dan Samudra Pasifik."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Benua terluas di dunia adalah…",
+      "pilihan": [
+        "Asia",
+        "Afrika",
+        "Eropa",
+        "Australia"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Permukaan Bumi terdiri atas benua (daratan luas) dan samudra (lautan luas)."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Jepang",
+          "Asia"
+        ],
+        [
+          "India",
+          "Asia"
+        ],
+        [
+          "Mesir",
+          "Afrika"
+        ],
+        [
+          "Nigeria",
+          "Afrika"
+        ],
+        [
+          "Brasil",
+          "Amerika Selatan"
+        ],
+        [
+          "Argentina",
+          "Amerika Selatan"
+        ],
+        [
+          "Kanada",
+          "Amerika Utara"
+        ],
+        [
+          "Meksiko",
+          "Amerika Utara"
+        ],
+        [
+          "Prancis",
+          "Eropa"
+        ],
+        [
+          "Jerman",
+          "Eropa"
+        ],
+        [
+          "Selandia Baru",
+          "Australia dan Oseania"
+        ]
+      ],
+      "tanyaB": [
+        "Negara {a} terletak di benua…"
+      ],
+      "tanyaA": [
+        "Contoh negara di benua {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "benua dan samudra",
+      "benar": [
+        "Asia adalah benua terluas.",
+        "Samudra Pasifik adalah samudra terluas.",
+        "Antartika adalah benua yang tertutup es.",
+        "Indonesia terletak di Benua Asia bagian tenggara.",
+        "Samudra Hindia berbatasan dengan bagian selatan dan barat Indonesia."
+      ],
+      "salah": [
+        "Eropa adalah benua terluas.",
+        "Samudra Atlantik berbatasan langsung dengan Pulau Jawa.",
+        "Antartika adalah benua terpanas.",
+        "Indonesia terletak di Benua Afrika.",
+        "Samudra Hindia adalah samudra terluas."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

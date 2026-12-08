@@ -1,0 +1,11 @@
+{
+  "jenis": "mapel",
+  "nama": "Pendidikan Pancasila",
+  "ikon": "🦅",
+  "warna": "#dc2626",
+  "keterangan": "Sejarah perumusan Pancasila, wilayah NKRI, dan hak-kewajiban warga",
+  "lencana": {
+    "nama": "Lulus Pendidikan Pancasila Kelas 5",
+    "ikon": "🦅"
+  }
+}

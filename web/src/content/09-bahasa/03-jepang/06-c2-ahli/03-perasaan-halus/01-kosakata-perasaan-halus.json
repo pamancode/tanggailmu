@@ -1,0 +1,103 @@
+{
+  "judul": "Perasaan yang Halus",
+  "ikon": "🎐",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨懐かしさ⁩, ⁨疑い⁩, ⁨感嘆⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"perasaan yang halus\" dalam bahasa Jepang",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jepang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🎐 Perasaan yang Halus",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "懐かしさ",
+      "baca": "natsukashisa",
+      "arti": "nostalgia",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "疑い",
+      "baca": "utagai",
+      "arti": "keraguan",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "感嘆",
+      "baca": "kantan",
+      "arti": "kekaguman",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "後悔",
+      "baca": "kōkai",
+      "arti": "penyesalan",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "感謝",
+      "baca": "kansha",
+      "arti": "rasa syukur",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "恥",
+      "baca": "haji",
+      "arti": "rasa malu",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "嫉妬",
+      "baca": "shitto",
+      "arti": "kecemburuan",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "安堵",
+      "baca": "ando",
+      "arti": "kelegaan",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "絶望",
+      "baca": "zetsubō",
+      "arti": "keputusasaan",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "謙虚さ",
+      "baca": "kenkyosa",
+      "arti": "kerendahan hati",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Kuasai hiragana dulu (46 huruf), lalu katakana, baru kanji."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "c2",
+      "tema": "perasaan-halus",
+      "nama": "Jepang",
+      "lang": "ja-JP"
+    }
+  ],
+  "jumlahSoal": 8
+}

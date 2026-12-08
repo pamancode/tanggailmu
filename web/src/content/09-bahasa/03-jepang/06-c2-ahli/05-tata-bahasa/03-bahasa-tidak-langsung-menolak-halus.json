@@ -1,0 +1,55 @@
+{
+  "judul": "Bahasa tidak langsung & menolak halus",
+  "ikon": "🧩",
+  "menit": 8,
+  "ringkasan": "Orang Jepang jarang berkata \"tidak\" secara langsung. Ungkapan seperti 検討します (…",
+  "tujuan": [
+    "Memahami: Bahasa tidak langsung & menolak halus",
+    "Menjawab 2 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Orang Jepang jarang berkata \"tidak\" secara langsung. Ungkapan seperti 検討します (akan kami pertimbangkan), ちょっと難しいですね (agak sulit ya) sering berarti penolakan."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "A: この案は いかがでしょうか。\nB: そうですね…前向きに 検討させていただきます。(= kemungkinan besar ditolak)"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Jawaban \"それはちょっと…\" biasanya berarti…",
+      "pilihan": [
+        "penolakan halus",
+        "setuju sepenuhnya",
+        "minta diulang",
+        "sangat senang"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Orang Jepang jarang berkata \"tidak\" secara langsung. Ungkapan seperti 検討します (akan kami pertimbangkan), ちょっと難しいですね (agak sulit ya) sering berarti penolakan.",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Cara menolak yang paling alami dalam rapat Jepang adalah…",
+      "pilihan": [
+        "少し難しいかもしれません。",
+        "いやです！",
+        "だめ！",
+        "絶対しない。"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Orang Jepang jarang berkata \"tidak\" secara langsung. Ungkapan seperti 検討します (akan kami pertimbangkan), ちょっと難しいですね (agak sulit ya) sering berarti penolakan.",
+      "tanpaSuara": true
+    }
+  ]
+}

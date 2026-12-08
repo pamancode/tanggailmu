@@ -1,0 +1,46 @@
+{
+  "judul": "Penjumlahan dan Pengurangan Ratusan",
+  "ikon": "🔢",
+  "menit": 5,
+  "ringkasan": "Menjumlahkan dan mengurangkan bilangan sampai 1.000.",
+  "tujuan": [
+    "Menjumlahkan dan mengurangkan bilangan tiga angka"
+  ],
+  "langkah": [
+    {
+      "jenis": "contoh",
+      "judul": "Bersusun",
+      "isi": "  245\n+ 132\n-----\n  377"
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Ratusan bulat",
+      "isi": "300 + 400 = 700\n900 − 500 = 400"
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "600 + 300 = …",
+      "pilihan": [
+        "900",
+        "630",
+        "9.000",
+        "800"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Menjumlahkan dan mengurangkan bilangan sampai 1.000."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tambah",
+      "maks": 1000
+    },
+    {
+      "jenis": "kurang",
+      "maks": 1000
+    }
+  ],
+  "jumlahSoal": 6
+}

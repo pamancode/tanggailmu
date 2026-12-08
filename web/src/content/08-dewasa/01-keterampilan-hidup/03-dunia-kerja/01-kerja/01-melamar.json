@@ -1,0 +1,106 @@
+{
+  "menit": 7,
+  "latihan": [],
+  "jumlahSoal": 10,
+  "judul": "CV & Wawancara",
+  "ikon": "📄",
+  "ringkasan": "Tips melamar kerja.",
+  "langkah": [
+    {
+      "jenis": "tips",
+      "isi": "Sesuaikan CV dengan lowongan: tonjolkan pengalaman yang paling relevan."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "kerja"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "CV (curriculum vitae)",
+          "ringkasan data diri, pendidikan, pengalaman, dan keterampilan"
+        ],
+        [
+          "surat lamaran",
+          "surat yang menyatakan minat melamar posisi tertentu"
+        ],
+        [
+          "portofolio",
+          "kumpulan contoh hasil karya"
+        ],
+        [
+          "surat referensi",
+          "surat rekomendasi dari atasan atau dosen"
+        ],
+        [
+          "wawancara kerja",
+          "tanya jawab untuk menilai kecocokan pelamar"
+        ],
+        [
+          "psikotes",
+          "tes untuk mengukur kemampuan berpikir dan kepribadian"
+        ]
+      ],
+      "tanyaB": [
+        "{a} adalah…"
+      ],
+      "tanyaA": [
+        "Dokumen/tahap yang berupa {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Situation",
+          "situasi atau latar belakang masalah"
+        ],
+        [
+          "Task",
+          "tugas atau tanggung jawabmu"
+        ],
+        [
+          "Action",
+          "tindakan yang kamu lakukan"
+        ],
+        [
+          "Result",
+          "hasil dari tindakanmu"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam metode STAR, \"{a}\" berarti…"
+      ],
+      "tanyaA": [
+        "Dalam metode STAR, {b} disebut…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "melamar kerja",
+      "benar": [
+        "Sesuaikan CV dengan lowongan yang dilamar.",
+        "Datang wawancara 10–15 menit lebih awal.",
+        "Pelajari profil perusahaan sebelum wawancara.",
+        "Jawab pertanyaan wawancara dengan jujur dan disertai contoh.",
+        "Lowongan yang meminta biaya pendaftaran patut dicurigai sebagai penipuan.",
+        "Kirim ucapan terima kasih setelah wawancara."
+      ],
+      "salah": [
+        "Melebih-lebihkan pengalaman di CV dengan data palsu itu wajar.",
+        "Datang terlambat ke wawancara tidak masalah.",
+        "Lowongan resmi biasanya meminta transfer uang pendaftaran.",
+        "Menjelekkan atasan lama saat wawancara memberi kesan baik.",
+        "Satu CV yang sama tanpa diubah pasti cocok untuk semua lowongan.",
+        "Tidak perlu tahu apa pun tentang perusahaan sebelum wawancara."
+      ]
+    }
+  ],
+  "tujuan": [
+    "Menyusun CV yang baik",
+    "Menjawab wawancara dengan metode STAR"
+  ]
+}

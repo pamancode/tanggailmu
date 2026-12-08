@@ -1,0 +1,100 @@
+{
+  "judul": "Hobi & Waktu Luang",
+  "ikon": "⚽",
+  "menit": 8,
+  "ringkasan": "9 kata & frasa: ⁨music⁩, ⁨sport⁩, ⁨to sing⁩, …",
+  "tujuan": [
+    "Mengenal 9 kata & frasa bertema \"hobi & waktu luang\" dalam bahasa Inggris",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Inggris"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "⚽ Hobi & Waktu Luang",
+      "isi": "Di pelajaran ini ada 9 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": suku kata dipisah tanda \"-\", dan yang ditulis HURUF BESAR diucapkan lebih keras/panjang. é dibaca seperti \"enak\", e seperti \"emas\". th = ujung lidah di antara gigi. Huruf ganda (ii, uu) dibaca panjang."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "music",
+      "baca": "MYU-zik",
+      "arti": "musik",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "sport",
+      "baca": "sport",
+      "arti": "olahraga",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "to sing",
+      "baca": "tu sing",
+      "arti": "menyanyi",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "to dance",
+      "baca": "tu déns",
+      "arti": "menari",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "to swim",
+      "baca": "tu swim",
+      "arti": "berenang",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "movie",
+      "baca": "MUU-vi",
+      "arti": "film",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "to draw",
+      "baca": "tu droo",
+      "arti": "menggambar",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "football",
+      "baca": "FUT-bool",
+      "arti": "sepak bola",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "to play",
+      "baca": "tu pléi",
+      "arti": "bermain",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Pakai kata baru dalam kalimatmu sendiri hari ini juga."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a2",
+      "tema": "hobi",
+      "nama": "Inggris",
+      "lang": "en-US"
+    }
+  ],
+  "jumlahSoal": 8
+}

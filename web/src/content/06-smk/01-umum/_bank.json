@@ -1,0 +1,292 @@
+{
+  "kosakata": [
+    {
+      "id": "rapat",
+      "en": "meeting"
+    },
+    {
+      "id": "jadwal",
+      "en": "schedule"
+    },
+    {
+      "id": "tenggat waktu",
+      "en": "deadline"
+    },
+    {
+      "id": "laporan",
+      "en": "report"
+    },
+    {
+      "id": "gaji",
+      "en": "salary"
+    },
+    {
+      "id": "wawancara",
+      "en": "interview"
+    },
+    {
+      "id": "lamaran kerja",
+      "en": "job application"
+    },
+    {
+      "id": "riwayat hidup",
+      "en": "curriculum vitae (CV)"
+    },
+    {
+      "id": "pelanggan",
+      "en": "customer"
+    },
+    {
+      "id": "pemasok",
+      "en": "supplier"
+    },
+    {
+      "id": "karyawan",
+      "en": "employee"
+    },
+    {
+      "id": "atasan",
+      "en": "supervisor"
+    },
+    {
+      "id": "rekan kerja",
+      "en": "colleague"
+    },
+    {
+      "id": "tugas",
+      "en": "task"
+    },
+    {
+      "id": "proyek",
+      "en": "project"
+    },
+    {
+      "id": "anggaran",
+      "en": "budget"
+    },
+    {
+      "id": "faktur",
+      "en": "invoice"
+    },
+    {
+      "id": "tanda terima",
+      "en": "receipt"
+    },
+    {
+      "id": "keuntungan",
+      "en": "profit"
+    },
+    {
+      "id": "kerugian",
+      "en": "loss"
+    },
+    {
+      "id": "penjualan",
+      "en": "sales"
+    },
+    {
+      "id": "harga",
+      "en": "price"
+    },
+    {
+      "id": "diskon",
+      "en": "discount"
+    },
+    {
+      "id": "pajak",
+      "en": "tax"
+    },
+    {
+      "id": "kontrak",
+      "en": "contract"
+    },
+    {
+      "id": "persetujuan",
+      "en": "approval"
+    },
+    {
+      "id": "keluhan",
+      "en": "complaint"
+    },
+    {
+      "id": "pengiriman",
+      "en": "delivery"
+    },
+    {
+      "id": "gudang",
+      "en": "warehouse"
+    },
+    {
+      "id": "pesanan",
+      "en": "order"
+    },
+    {
+      "id": "stok",
+      "en": "stock"
+    },
+    {
+      "id": "pelatihan",
+      "en": "training"
+    },
+    {
+      "id": "keterampilan",
+      "en": "skill"
+    },
+    {
+      "id": "pengalaman",
+      "en": "experience"
+    },
+    {
+      "id": "tanggung jawab",
+      "en": "responsibility"
+    },
+    {
+      "id": "tujuan",
+      "en": "goal"
+    },
+    {
+      "id": "kemajuan",
+      "en": "progress"
+    },
+    {
+      "id": "masalah",
+      "en": "issue"
+    },
+    {
+      "id": "solusi",
+      "en": "solution"
+    },
+    {
+      "id": "saran",
+      "en": "suggestion"
+    },
+    {
+      "id": "izin cuti",
+      "en": "leave permit"
+    },
+    {
+      "id": "lembur",
+      "en": "overtime"
+    },
+    {
+      "id": "shift malam",
+      "en": "night shift"
+    },
+    {
+      "id": "kantor",
+      "en": "office"
+    },
+    {
+      "id": "pabrik",
+      "en": "factory"
+    },
+    {
+      "id": "bengkel",
+      "en": "workshop"
+    },
+    {
+      "id": "peralatan",
+      "en": "equipment"
+    },
+    {
+      "id": "keselamatan kerja",
+      "en": "work safety"
+    },
+    {
+      "id": "surel",
+      "en": "email"
+    },
+    {
+      "id": "lampiran",
+      "en": "attachment"
+    },
+    {
+      "id": "kata sandi",
+      "en": "password"
+    },
+    {
+      "id": "akun",
+      "en": "account"
+    },
+    {
+      "id": "jaringan",
+      "en": "network"
+    },
+    {
+      "id": "perangkat lunak",
+      "en": "software"
+    },
+    {
+      "id": "perangkat keras",
+      "en": "hardware"
+    },
+    {
+      "id": "pembaruan",
+      "en": "update"
+    },
+    {
+      "id": "membeli",
+      "en": "buy"
+    },
+    {
+      "id": "menjual",
+      "en": "sell"
+    },
+    {
+      "id": "membayar",
+      "en": "pay"
+    },
+    {
+      "id": "meminjam",
+      "en": "borrow"
+    },
+    {
+      "id": "menyimpan",
+      "en": "save"
+    },
+    {
+      "id": "mengirim",
+      "en": "send"
+    },
+    {
+      "id": "menerima",
+      "en": "receive"
+    },
+    {
+      "id": "memeriksa",
+      "en": "check"
+    },
+    {
+      "id": "memperbaiki",
+      "en": "repair"
+    },
+    {
+      "id": "mengganti",
+      "en": "replace"
+    },
+    {
+      "id": "memasang",
+      "en": "install"
+    },
+    {
+      "id": "membersihkan",
+      "en": "clean"
+    },
+    {
+      "id": "mengukur",
+      "en": "measure"
+    },
+    {
+      "id": "menghitung",
+      "en": "calculate"
+    },
+    {
+      "id": "mencatat",
+      "en": "record"
+    },
+    {
+      "id": "menjelaskan",
+      "en": "explain"
+    }
+  ]
+}

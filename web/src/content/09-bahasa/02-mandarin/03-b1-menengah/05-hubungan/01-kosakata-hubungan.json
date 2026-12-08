@@ -1,0 +1,103 @@
+{
+  "judul": "Hubungan & Kepribadian",
+  "ikon": "🤝",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨友好⁩, ⁨诚实⁩, ⁨耐心⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"hubungan & kepribadian\" dalam bahasa Mandarin",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Mandarin"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🤝 Hubungan & Kepribadian",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "友好",
+      "baca": "yǒuhǎo",
+      "arti": "ramah",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "诚实",
+      "baca": "chéngshí",
+      "arti": "jujur",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "耐心",
+      "baca": "nàixīn",
+      "arti": "sabar",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "懒",
+      "baca": "lǎn",
+      "arti": "malas",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "勤奋",
+      "baca": "qínfèn",
+      "arti": "rajin",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "害羞",
+      "baca": "hàixiū",
+      "arti": "pemalu",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "结婚",
+      "baca": "jiéhūn",
+      "arti": "menikah",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "邻居",
+      "baca": "línjū",
+      "arti": "tetangga",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "信任",
+      "baca": "xìnrèn",
+      "arti": "memercayai",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "吵架",
+      "baca": "chǎojià",
+      "arti": "bertengkar",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Mandarin punya 4 nada. Nada mengubah arti: mā (ibu), mǎ (kuda)."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "b1",
+      "tema": "hubungan",
+      "nama": "Mandarin",
+      "lang": "zh-CN"
+    }
+  ],
+  "jumlahSoal": 8
+}

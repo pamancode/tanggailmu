@@ -1,0 +1,103 @@
+{
+  "judul": "Angka",
+  "ikon": "🔢",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨一⁩, ⁨二⁩, ⁨三⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"angka\" dalam bahasa Mandarin",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Mandarin"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🔢 Angka",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "一",
+      "baca": "yī",
+      "arti": "satu",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "二",
+      "baca": "èr",
+      "arti": "dua",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "三",
+      "baca": "sān",
+      "arti": "tiga",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "四",
+      "baca": "sì",
+      "arti": "empat",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "五",
+      "baca": "wǔ",
+      "arti": "lima",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "六",
+      "baca": "liù",
+      "arti": "enam",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "七",
+      "baca": "qī",
+      "arti": "tujuh",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "八",
+      "baca": "bā",
+      "arti": "delapan",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "九",
+      "baca": "jiǔ",
+      "arti": "sembilan",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "十",
+      "baca": "shí",
+      "arti": "sepuluh",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Hafalkan pinyin dan nadanya bersama hanzi-nya."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "angka",
+      "nama": "Mandarin",
+      "lang": "zh-CN"
+    }
+  ],
+  "jumlahSoal": 8
+}

@@ -1,0 +1,158 @@
+{
+  "judul": "My Family",
+  "ikon": "👨‍👩‍👧",
+  "menit": 14,
+  "ringkasan": "Anggota keluarga dalam bahasa Inggris.",
+  "tujuan": [
+    "Menyebutkan anggota keluarga dalam bahasa Inggris"
+  ],
+  "langkah": [
+    {
+      "jenis": "frasa",
+      "asing": "father",
+      "baca": "FA-dher",
+      "arti": "ayah",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "mother",
+      "baca": "MA-dher",
+      "arti": "ibu",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "brother",
+      "baca": "BRA-dher",
+      "arti": "saudara laki-laki",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "sister",
+      "baca": "SIS-ter",
+      "arti": "saudara perempuan",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "grandfather",
+      "baca": "GRÉND-fa-dher",
+      "arti": "kakek",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "grandmother",
+      "baca": "GRÉND-ma-dher",
+      "arti": "nenek",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "uncle",
+      "baca": "ANG-kel",
+      "arti": "paman",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "aunt",
+      "baca": "aant",
+      "arti": "bibi",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "baby",
+      "baca": "BÉI-bi",
+      "arti": "bayi",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "family",
+      "baca": "FÉ-me-li",
+      "arti": "keluarga",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "This is my mother.",
+      "baca": "dhis iz mai MA-dher",
+      "arti": "Ini ibu saya.",
+      "lang": "en-US"
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Grandmother\" artinya…",
+      "pilihan": [
+        "nenek",
+        "kakek",
+        "ibu",
+        "bibi"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Anggota keluarga dalam bahasa Inggris."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "father",
+          "ayah"
+        ],
+        [
+          "mother",
+          "ibu"
+        ],
+        [
+          "brother",
+          "saudara laki-laki"
+        ],
+        [
+          "sister",
+          "saudara perempuan"
+        ],
+        [
+          "grandfather",
+          "kakek"
+        ],
+        [
+          "grandmother",
+          "nenek"
+        ],
+        [
+          "uncle",
+          "paman"
+        ],
+        [
+          "aunt",
+          "bibi"
+        ],
+        [
+          "baby",
+          "bayi"
+        ],
+        [
+          "family",
+          "keluarga"
+        ]
+      ],
+      "tanyaB": [
+        "Arti kata \"{a}\" adalah…",
+        "\"{a}\" dalam bahasa Indonesia adalah…"
+      ],
+      "tanyaA": [
+        "Bahasa Inggris dari \"{b}\" adalah…"
+      ],
+      "tanpaSuara": true
+    }
+  ],
+  "jumlahSoal": 6
+}

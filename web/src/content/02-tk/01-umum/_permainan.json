@@ -1,0 +1,229 @@
+{
+  "permainan": [
+    {
+      "id": "cocokkan-huruf",
+      "jenis": "cocokkan",
+      "judul": "Cocokkan Huruf",
+      "ikon": "🃏",
+      "keterangan": "Pasangkan huruf dengan gambarnya",
+      "pasangan": [
+        [
+          "A",
+          "🐔"
+        ],
+        [
+          "B",
+          "⚽"
+        ],
+        [
+          "K",
+          "🐱"
+        ],
+        [
+          "S",
+          "🐄"
+        ],
+        [
+          "M",
+          "🚗"
+        ],
+        [
+          "I",
+          "🐟"
+        ]
+      ]
+    },
+    {
+      "id": "cocokkan-angka",
+      "jenis": "cocokkan",
+      "judul": "Cocokkan Angka",
+      "ikon": "🎴",
+      "keterangan": "Pasangkan angka dengan jumlah benda",
+      "pasangan": [
+        [
+          "1",
+          "🐱"
+        ],
+        [
+          "2",
+          "🎈🎈"
+        ],
+        [
+          "3",
+          "🍎🍎🍎"
+        ],
+        [
+          "4",
+          "🚗🚗🚗🚗"
+        ],
+        [
+          "5",
+          "⭐⭐⭐⭐⭐"
+        ],
+        [
+          "6",
+          "🌸🌸🌸🌸🌸🌸"
+        ]
+      ]
+    },
+    {
+      "id": "balon-huruf",
+      "jenis": "balon",
+      "judul": "Balon Huruf",
+      "ikon": "🎈",
+      "keterangan": "Dengarkan, lalu pecahkan balon yang benar",
+      "ronde": [
+        {
+          "suara": "Mana huruf A?",
+          "benar": "A",
+          "salah": [
+            "I",
+            "U"
+          ]
+        },
+        {
+          "suara": "Mana huruf M?",
+          "benar": "M",
+          "salah": [
+            "N",
+            "W"
+          ]
+        },
+        {
+          "suara": "Mana huruf S?",
+          "benar": "S",
+          "salah": [
+            "Z",
+            "C"
+          ]
+        },
+        {
+          "suara": "Mana suku kata bu?",
+          "benar": "bu",
+          "salah": [
+            "ba",
+            "bo"
+          ]
+        },
+        {
+          "suara": "Mana suku kata ki?",
+          "benar": "ki",
+          "salah": [
+            "ka",
+            "ku"
+          ]
+        },
+        {
+          "suara": "Mana kata bola?",
+          "benar": "bola",
+          "salah": [
+            "bolu",
+            "bila"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "balon-angka",
+      "jenis": "balon",
+      "judul": "Balon Angka",
+      "ikon": "🎯",
+      "keterangan": "Pecahkan balon dengan angka yang tepat",
+      "ronde": [
+        {
+          "suara": "Mana angka tujuh?",
+          "benar": "7",
+          "salah": [
+            "1",
+            "9"
+          ]
+        },
+        {
+          "suara": "Mana angka dua belas?",
+          "benar": "12",
+          "salah": [
+            "21",
+            "2"
+          ]
+        },
+        {
+          "suara": "Mana angka lima puluh?",
+          "benar": "50",
+          "salah": [
+            "15",
+            "55"
+          ]
+        },
+        {
+          "suara": "Berapa tiga tambah empat?",
+          "benar": "7",
+          "salah": [
+            "6",
+            "8"
+          ]
+        },
+        {
+          "suara": "Berapa sepuluh kurang tiga?",
+          "benar": "7",
+          "salah": [
+            "13",
+            "6"
+          ]
+        },
+        {
+          "suara": "Berapa lima tambah lima?",
+          "benar": "10",
+          "salah": [
+            "55",
+            "9"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "susun-kata",
+      "jenis": "susun-kata",
+      "judul": "Susun Kata",
+      "ikon": "🧩",
+      "keterangan": "Susun suku kata sesuai gambar",
+      "kata": [
+        {
+          "gambar": "⚽",
+          "suku": [
+            "bo",
+            "la"
+          ]
+        },
+        {
+          "gambar": "🐄",
+          "suku": [
+            "sa",
+            "pi"
+          ]
+        },
+        {
+          "gambar": "🎩",
+          "suku": [
+            "to",
+            "pi"
+          ]
+        },
+        {
+          "gambar": "🐴",
+          "suku": [
+            "ku",
+            "da"
+          ]
+        },
+        {
+          "gambar": "👟",
+          "suku": [
+            "se",
+            "pa",
+            "tu"
+          ]
+        }
+      ]
+    }
+  ]
+}

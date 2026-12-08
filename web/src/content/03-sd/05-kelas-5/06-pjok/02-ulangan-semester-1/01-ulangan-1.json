@@ -1,0 +1,169 @@
+{
+  "judul": "Penilaian Akhir Semester 1",
+  "ikon": "📝",
+  "menit": 5,
+  "ringkasan": "Soal campuran dari semua bab PJOK semester 1. Kerjakan dengan tenang ya!",
+  "tujuan": [
+    "Mengerjakan soal campuran PJOK semester 1",
+    "Mengetahui bab mana yang perlu diulang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Siap ulangan?",
+      "isi": "Ulangan ini berisi soal dari semua bab PJOK semester 1: Permainan Bola."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Baca soal pelan-pelan. Kalau ragu, buka lagi bab yang berhubungan, lalu coba ulangi ulangan ini."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "pjok-s1"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "chest pass",
+          "operan setinggi dada"
+        ],
+        [
+          "bounce pass",
+          "operan dengan memantulkan bola ke lantai"
+        ],
+        [
+          "overhead pass",
+          "operan dari atas kepala"
+        ],
+        [
+          "dribble",
+          "memantul-mantulkan bola sambil bergerak"
+        ],
+        [
+          "lay-up",
+          "menembak sambil melangkah lalu melompat"
+        ],
+        [
+          "traveling",
+          "pelanggaran membawa bola lebih dari dua langkah tanpa dribble"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam bola basket, {a} adalah…"
+      ],
+      "tanyaA": [
+        "Dalam bola basket, {b} disebut…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "bola basket",
+      "benar": [
+        "Bola basket dimainkan dengan tangan.",
+        "Satu regu basket di lapangan terdiri atas 5 pemain.",
+        "Tujuan permainan basket adalah memasukkan bola ke ring lawan.",
+        "Saat dribble, pandangan sebaiknya tidak terus ke bola.",
+        "Traveling adalah pelanggaran."
+      ],
+      "salah": [
+        "Bola basket dimainkan dengan kaki.",
+        "Satu regu basket di lapangan terdiri atas 11 pemain.",
+        "Membawa bola sambil berlari tanpa dribble diperbolehkan.",
+        "Bola basket dimasukkan ke gawang.",
+        "Chest pass dilakukan dari bawah lutut."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "lob",
+          "pukulan tinggi ke belakang lapangan lawan"
+        ],
+        [
+          "dropshot",
+          "pukulan pelan agar kok jatuh dekat net"
+        ],
+        [
+          "smes",
+          "pukulan keras menukik"
+        ],
+        [
+          "servis",
+          "pukulan pertama untuk memulai permainan"
+        ],
+        [
+          "netting",
+          "pukulan halus di dekat net"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam bulu tangkis, {a} adalah…"
+      ],
+      "tanyaA": [
+        "Dalam bulu tangkis, {b} disebut…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "bulu tangkis",
+      "benar": [
+        "Bola bulu tangkis disebut kok.",
+        "Bulu tangkis dimainkan dengan raket.",
+        "Bulu tangkis dapat dimainkan tunggal atau ganda.",
+        "Kok harus melewati net.",
+        "Lob diarahkan ke belakang lapangan lawan."
+      ],
+      "salah": [
+        "Bulu tangkis dimainkan dengan bet tenis meja.",
+        "Kok boleh ditangkap dengan tangan.",
+        "Bulu tangkis hanya bisa dimainkan berenam.",
+        "Smes adalah pukulan pelan di dekat net.",
+        "Bola bulu tangkis disebut bola pingpong."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "pegangan forehand",
+          "seperti berjabat tangan dengan gagang raket"
+        ],
+        [
+          "servis pendek",
+          "kok jatuh dekat garis servis depan lawan"
+        ],
+        [
+          "servis panjang",
+          "kok melambung jauh ke belakang lapangan lawan"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam bulu tangkis, {a}…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "aturan bulu tangkis",
+      "benar": [
+        "Servis dilakukan secara diagonal ke petak servis lawan.",
+        "Satu pertandingan bulu tangkis memakai sistem poin 21.",
+        "Permainan ganda dimainkan dua lawan dua.",
+        "Kok yang jatuh di dalam garis lapangan lawan menghasilkan poin.",
+        "Pukulan lob dipakai untuk mendorong lawan ke belakang."
+      ],
+      "salah": [
+        "Servis dilakukan lurus ke depan sambil melompat.",
+        "Satu pertandingan bulu tangkis memakai sistem poin 100.",
+        "Permainan ganda dimainkan lima lawan lima.",
+        "Kok boleh dipukul dua kali berturut-turut oleh pemain yang sama.",
+        "Kok boleh dilempar dengan tangan ke lapangan lawan."
+      ]
+    }
+  ],
+  "jumlahSoal": 15
+}

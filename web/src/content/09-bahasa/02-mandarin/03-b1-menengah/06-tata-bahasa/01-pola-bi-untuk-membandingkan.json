@@ -1,0 +1,42 @@
+{
+  "judul": "Pola 比 (bǐ) untuk membandingkan",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "A 比 B + sifat = A lebih ... daripada B.",
+  "tujuan": [
+    "Memahami: Pola 比 (bǐ) untuk membandingkan",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "A 比 B + sifat = A lebih ... daripada B."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "今天比昨天热。= Hari ini lebih panas daripada kemarin."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Kakak lebih tinggi dari saya\" = 哥哥___我高。",
+      "pilihan": [
+        "比",
+        "跟",
+        "和",
+        "在"
+      ],
+      "jawaban": 0,
+      "penjelasan": "A 比 B + sifat = A lebih ... daripada B.",
+      "tanpaSuara": true
+    }
+  ]
+}

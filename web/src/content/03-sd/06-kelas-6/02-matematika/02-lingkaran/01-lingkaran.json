@@ -1,0 +1,99 @@
+{
+  "judul": "Keliling dan Luas Lingkaran",
+  "ikon": "⭕",
+  "menit": 6,
+  "ringkasan": "Keliling = 2πr; luas = πr², dengan π = 22/7 atau 3,14.",
+  "tujuan": [
+    "Menyebutkan unsur lingkaran",
+    "Menghitung keliling dan luas lingkaran"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Unsur lingkaran",
+      "butir": [
+        "Titik pusat: titik tengah lingkaran",
+        "Jari-jari (r): jarak titik pusat ke tepi",
+        "Diameter (d): garis tengah, d = 2r",
+        "Busur: garis lengkung bagian keliling",
+        "Tali busur: garis lurus penghubung dua titik pada lingkaran",
+        "Juring: daerah antara dua jari-jari dan busur",
+        "Tembereng: daerah antara tali busur dan busur"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Rumus",
+      "butir": [
+        "Keliling = 2 × π × r = π × d",
+        "Luas = π × r × r"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "Pakai π = 22/7 jika jari-jari kelipatan 7; pakai 3,14 jika tidak."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Diameter lingkaran yang jari-jarinya 14 cm adalah…",
+      "pilihan": [
+        "28 cm",
+        "7 cm",
+        "14 cm",
+        "44 cm"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Keliling = 2πr; luas = πr², dengan π = 22/7 atau 3,14."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "terapan",
+      "mode": [
+        "lingkaran"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "titik pusat",
+          "titik tengah lingkaran"
+        ],
+        [
+          "jari-jari",
+          "jarak titik pusat ke tepi lingkaran"
+        ],
+        [
+          "diameter",
+          "garis tengah yang melalui titik pusat"
+        ],
+        [
+          "busur",
+          "garis lengkung bagian dari keliling lingkaran"
+        ],
+        [
+          "tali busur",
+          "garis lurus penghubung dua titik pada lingkaran"
+        ],
+        [
+          "juring",
+          "daerah yang dibatasi dua jari-jari dan busur"
+        ],
+        [
+          "tembereng",
+          "daerah yang dibatasi tali busur dan busur"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam lingkaran, {a} adalah…"
+      ],
+      "tanyaA": [
+        "Unsur lingkaran berupa {b} disebut…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

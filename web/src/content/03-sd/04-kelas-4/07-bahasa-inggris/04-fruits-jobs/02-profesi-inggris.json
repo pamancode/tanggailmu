@@ -1,0 +1,194 @@
+{
+  "judul": "Jobs",
+  "ikon": "👩‍⚕️",
+  "menit": 14,
+  "ringkasan": "Nama-nama pekerjaan dalam bahasa Inggris.",
+  "tujuan": [
+    "Menyebutkan nama pekerjaan dalam bahasa Inggris"
+  ],
+  "langkah": [
+    {
+      "jenis": "frasa",
+      "asing": "doctor",
+      "baca": "DOK-ter",
+      "arti": "dokter",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "nurse",
+      "baca": "ners",
+      "arti": "perawat",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "farmer",
+      "baca": "FAR-mer",
+      "arti": "petani",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "pilot",
+      "baca": "PAI-let",
+      "arti": "pilot",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "driver",
+      "baca": "DRAI-ver",
+      "arti": "sopir",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "chef",
+      "baca": "syéf",
+      "arti": "koki",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "police officer",
+      "baca": "pe-LIIS O-fi-ser",
+      "arti": "polisi",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "fisherman",
+      "baca": "FI-syer-men",
+      "arti": "nelayan",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "singer",
+      "baca": "SING-er",
+      "arti": "penyanyi",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "firefighter",
+      "baca": "FAI-er-fai-ter",
+      "arti": "pemadam kebakaran",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "My father is a farmer.",
+      "baca": "mai FA-dher iz e FAR-mer",
+      "arti": "Ayah saya seorang petani.",
+      "lang": "en-US"
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Nurse\" artinya…",
+      "pilihan": [
+        "perawat",
+        "dokter",
+        "koki",
+        "sopir"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Nama-nama pekerjaan dalam bahasa Inggris."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "doctor",
+          "dokter"
+        ],
+        [
+          "nurse",
+          "perawat"
+        ],
+        [
+          "farmer",
+          "petani"
+        ],
+        [
+          "pilot",
+          "pilot"
+        ],
+        [
+          "driver",
+          "sopir"
+        ],
+        [
+          "chef",
+          "koki"
+        ],
+        [
+          "police officer",
+          "polisi"
+        ],
+        [
+          "fisherman",
+          "nelayan"
+        ],
+        [
+          "singer",
+          "penyanyi"
+        ],
+        [
+          "firefighter",
+          "pemadam kebakaran"
+        ]
+      ],
+      "tanyaB": [
+        "Arti kata \"{a}\" adalah…",
+        "\"{a}\" dalam bahasa Indonesia adalah…"
+      ],
+      "tanyaA": [
+        "Bahasa Inggris dari \"{b}\" adalah…"
+      ],
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "doctor",
+          "in a hospital"
+        ],
+        [
+          "teacher",
+          "at school"
+        ],
+        [
+          "farmer",
+          "in the rice field"
+        ],
+        [
+          "pilot",
+          "on an airplane"
+        ],
+        [
+          "chef",
+          "in the kitchen"
+        ],
+        [
+          "fisherman",
+          "at sea"
+        ]
+      ],
+      "tanyaB": [
+        "Where does a {a} usually work?"
+      ],
+      "tanyaA": [
+        "Who usually works {b}?"
+      ],
+      "tanpaSuara": true
+    }
+  ],
+  "jumlahSoal": 6
+}

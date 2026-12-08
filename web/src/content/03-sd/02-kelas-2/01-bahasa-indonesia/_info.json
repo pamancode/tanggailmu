@@ -1,0 +1,11 @@
+{
+  "jenis": "mapel",
+  "nama": "Bahasa Indonesia",
+  "ikon": "📖",
+  "warna": "#ef4444",
+  "keterangan": "Membaca lancar, kosakata, kalimat, puisi, dan cerita",
+  "lencana": {
+    "nama": "Lulus Bahasa Indonesia Kelas 2",
+    "ikon": "📖"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "judul": "Sisipan hormat -(으)시-",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "Ditambahkan pada kata kerja untuk menghormati subjek.",
+  "tujuan": [
+    "Memahami: Sisipan hormat -(으)시-",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Ditambahkan pada kata kerja untuk menghormati subjek."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "선생님이 오세요. (오다 + 시 + 어요)"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Bentuk hormat 가다 (sopan) adalah…",
+      "pilihan": [
+        "가세요",
+        "가요",
+        "갔어요",
+        "가자"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Ditambahkan pada kata kerja untuk menghormati subjek.",
+      "tanpaSuara": true
+    }
+  ]
+}

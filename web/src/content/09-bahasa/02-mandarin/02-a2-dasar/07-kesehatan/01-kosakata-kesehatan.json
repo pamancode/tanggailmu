@@ -1,0 +1,103 @@
+{
+  "judul": "Kesehatan",
+  "ikon": "🩺",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨生病⁩, ⁨医生⁩, ⁨药⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"kesehatan\" dalam bahasa Mandarin",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Mandarin"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🩺 Kesehatan",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "生病",
+      "baca": "shēngbìng",
+      "arti": "sakit",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "医生",
+      "baca": "yīshēng",
+      "arti": "dokter",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "药",
+      "baca": "yào",
+      "arti": "obat",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "发烧",
+      "baca": "fāshāo",
+      "arti": "demam",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "头疼",
+      "baca": "tóuténg",
+      "arti": "sakit kepala",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "咳嗽",
+      "baca": "késou",
+      "arti": "batuk",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "休息",
+      "baca": "xiūxi",
+      "arti": "beristirahat",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "健康",
+      "baca": "jiànkāng",
+      "arti": "sehat",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "药店",
+      "baca": "yàodiàn",
+      "arti": "apotek",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "伤口",
+      "baca": "shāngkǒu",
+      "arti": "luka",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Mandarin punya 4 nada. Nada mengubah arti: mā (ibu), mǎ (kuda)."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a2",
+      "tema": "kesehatan",
+      "nama": "Mandarin",
+      "lang": "zh-CN"
+    }
+  ],
+  "jumlahSoal": 8
+}

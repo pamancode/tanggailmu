@@ -1,0 +1,69 @@
+{
+  "judul": "Luas Permukaan Kubus dan Balok",
+  "ikon": "🎁",
+  "menit": 6,
+  "ringkasan": "Luas permukaan adalah jumlah luas semua sisi bangun ruang.",
+  "tujuan": [
+    "Menghitung luas permukaan kubus dan balok"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Rumus",
+      "butir": [
+        "Kubus: 6 × s × s",
+        "Balok: 2 × (p×l + p×t + l×t)"
+      ]
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "Kubus rusuk 5 cm → 6 × 25 = 150 cm²"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Luas permukaan dipakai misalnya untuk menghitung kertas kado yang dibutuhkan."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Luas permukaan kubus dengan rusuk 2 cm adalah…",
+      "pilihan": [
+        "24 cm²",
+        "8 cm²",
+        "16 cm²",
+        "12 cm²"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Luas permukaan adalah jumlah luas semua sisi bangun ruang."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "terapan",
+      "mode": [
+        "luas-permukaan"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "luas permukaan",
+      "benar": [
+        "Luas permukaan kubus = 6 × s × s.",
+        "Kubus memiliki 6 sisi berbentuk persegi.",
+        "Balok memiliki 3 pasang sisi yang sama besar.",
+        "Satuan luas permukaan adalah satuan persegi, misalnya cm².",
+        "Luas permukaan adalah jumlah luas semua sisi."
+      ],
+      "salah": [
+        "Luas permukaan kubus = s × s × s.",
+        "Satuan luas permukaan adalah cm³.",
+        "Kubus memiliki 8 sisi.",
+        "Balok memiliki 12 sisi.",
+        "Luas permukaan sama dengan volume."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

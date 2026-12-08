@@ -1,0 +1,151 @@
+{
+  "judul": "Penilaian Akhir Semester 1",
+  "ikon": "📝",
+  "menit": 5,
+  "ringkasan": "Soal campuran dari semua bab Seni Rupa semester 1. Kerjakan dengan tenang ya!",
+  "tujuan": [
+    "Mengerjakan soal campuran Seni Rupa semester 1",
+    "Mengetahui bab mana yang perlu diulang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Siap ulangan?",
+      "isi": "Ulangan ini berisi soal dari semua bab Seni Rupa semester 1: Seni Lukis."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Baca soal pelan-pelan. Kalau ragu, buka lagi bab yang berhubungan, lalu coba ulangi ulangan ini."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "seni-rupa-s1"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "realisme",
+          "melukis kenyataan apa adanya"
+        ],
+        [
+          "naturalisme",
+          "melukis alam semirip mungkin dengan aslinya"
+        ],
+        [
+          "ekspresionisme",
+          "mengungkapkan perasaan dengan sapuan bebas"
+        ],
+        [
+          "kubisme",
+          "menyusun objek dari bentuk-bentuk geometris"
+        ],
+        [
+          "surealisme",
+          "melukis suasana seperti mimpi"
+        ]
+      ],
+      "tanyaB": [
+        "Aliran {a} adalah aliran yang…"
+      ],
+      "tanyaA": [
+        "Aliran lukis yang {b} disebut…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Raden Saleh",
+          "pelukis \"Penangkapan Pangeran Diponegoro\""
+        ],
+        [
+          "Affandi",
+          "maestro ekspresionisme yang melukis langsung dari tube cat"
+        ],
+        [
+          "Basuki Abdullah",
+          "pelukis potret dan pemandangan bergaya naturalis"
+        ],
+        [
+          "S. Sudjojono",
+          "Bapak Seni Rupa Modern Indonesia"
+        ]
+      ],
+      "tanyaB": [
+        "{a} dikenal sebagai…"
+      ],
+      "tanyaA": [
+        "Tokoh yang dikenal sebagai {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "seni lukis",
+      "benar": [
+        "Affandi adalah pelukis aliran ekspresionisme.",
+        "Raden Saleh melukis \"Penangkapan Pangeran Diponegoro\".",
+        "Kubisme memakai bentuk-bentuk geometris.",
+        "Naturalisme melukis alam semirip mungkin.",
+        "S. Sudjojono dijuluki Bapak Seni Rupa Modern Indonesia."
+      ],
+      "salah": [
+        "Kubisme melukis alam semirip foto tanpa bentuk geometris.",
+        "Raden Saleh adalah pemain sepak bola.",
+        "Affandi terkenal dengan aliran kubisme murni.",
+        "Surealisme melukis kenyataan apa adanya.",
+        "Naturalisme melukis perasaan dengan sapuan bebas."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "lukisan pemandangan sawah yang sangat mirip aslinya",
+          "naturalisme"
+        ],
+        [
+          "lukisan dengan sapuan kasar penuh perasaan",
+          "ekspresionisme"
+        ],
+        [
+          "lukisan wajah tersusun dari kotak dan segitiga",
+          "kubisme"
+        ],
+        [
+          "lukisan jam yang meleleh seperti dalam mimpi",
+          "surealisme"
+        ],
+        [
+          "lukisan kehidupan petani apa adanya",
+          "realisme"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" termasuk aliran…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "alat dan bahan melukis",
+      "benar": [
+        "Kanvas adalah kain tebal untuk melukis.",
+        "Palet dipakai untuk mencampur cat.",
+        "Cat minyak lambat kering.",
+        "Cat air memakai air sebagai pengencer.",
+        "Kuas tersedia dalam berbagai ukuran."
+      ],
+      "salah": [
+        "Palet dipakai untuk membingkai lukisan.",
+        "Cat air diencerkan dengan minyak tanah.",
+        "Kanvas adalah alat untuk mencampur warna.",
+        "Kuas hanya tersedia dalam satu ukuran.",
+        "Cat minyak kering dalam satu detik."
+      ]
+    }
+  ],
+  "jumlahSoal": 15
+}

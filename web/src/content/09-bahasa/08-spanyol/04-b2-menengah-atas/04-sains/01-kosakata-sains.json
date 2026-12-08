@@ -1,0 +1,107 @@
+{
+  "judul": "Sains & Penelitian",
+  "ikon": "🔬",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨el experimento⁩, ⁨la teoría⁩, ⁨la prueba⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"sains & penelitian\" dalam bahasa Spanyol",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Spanyol"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🔬 Sains & Penelitian",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": hampir semua huruf dibaca seperti bahasa Indonesia. é dibaca seperti \"enak\". th = ujung lidah di antara gigi (logat Spanyol). kh = h kasar dari tenggorokan (seperti \"akhir\"). c dibaca seperti \"cari\". r di awal kata dan rr digetarkan kuat."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "el experimento",
+      "baca": "él ékspériménto",
+      "arti": "percobaan",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la teoría",
+      "baca": "la téoria",
+      "arti": "teori",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la prueba",
+      "baca": "la pruéba",
+      "arti": "bukti",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "el científico",
+      "baca": "él thiéntifiko",
+      "arti": "ilmuwan",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "el descubrimiento",
+      "baca": "él déskubrimiénto",
+      "arti": "penemuan",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "los datos",
+      "baca": "los datos",
+      "arti": "data",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "el laboratorio",
+      "baca": "él laboratorio",
+      "arti": "laboratorium",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "medir",
+      "baca": "médir",
+      "arti": "mengukur",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "observar",
+      "baca": "obsérbar",
+      "arti": "mengamati",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la hipótesis",
+      "baca": "la ipotésis",
+      "arti": "hipotesis",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Tanda tanya dan seru dibuka terbalik: ¿…? ¡…!"
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "b2",
+      "tema": "sains",
+      "nama": "Spanyol",
+      "lang": "es-ES"
+    }
+  ],
+  "jumlahSoal": 8
+}

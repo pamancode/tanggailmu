@@ -1,0 +1,27 @@
+{
+  "menit": 7,
+  "latihan": [],
+  "jumlahSoal": 8,
+  "judul": "Persamaan Dasar Akuntansi",
+  "ikon": "⚖️",
+  "ringkasan": "Aset = Kewajiban + Modal.",
+  "langkah": [
+    {
+      "jenis": "teks",
+      "isi": "Semua harta (aset) perusahaan berasal dari utang (kewajiban) atau dari pemilik (modal)."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "Aset Rp50.000.000, Kewajiban Rp20.000.000\nModal = 50 − 20 = Rp30.000.000"
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "akuntansi"
+    }
+  ],
+  "tujuan": [
+    "Menerapkan persamaan Aset = Kewajiban + Modal"
+  ]
+}

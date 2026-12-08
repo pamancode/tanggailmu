@@ -1,0 +1,162 @@
+{
+  "judul": "Penilaian Akhir Semester 1",
+  "ikon": "📝",
+  "menit": 5,
+  "ringkasan": "Soal campuran dari semua bab Pendidikan Pancasila semester 1. Kerjakan dengan tenang ya!",
+  "tujuan": [
+    "Mengerjakan soal campuran Pendidikan Pancasila semester 1",
+    "Mengetahui bab mana yang perlu diulang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Siap ulangan?",
+      "isi": "Ulangan ini berisi soal dari semua bab Pendidikan Pancasila semester 1: Sejarah Perumusan Pancasila, Wilayah NKRI."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Baca soal pelan-pelan. Kalau ragu, buka lagi bab yang berhubungan, lalu coba ulangi ulangan ini."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "pendidikan-pancasila-s1"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Mohammad Yamin menyampaikan usulan dasar negara",
+          "29 Mei 1945"
+        ],
+        [
+          "Soepomo menyampaikan usulan dasar negara",
+          "31 Mei 1945"
+        ],
+        [
+          "Soekarno menyampaikan usulan dasar negara",
+          "1 Juni 1945"
+        ],
+        [
+          "Panitia Sembilan menghasilkan Piagam Jakarta",
+          "22 Juni 1945"
+        ],
+        [
+          "PPKI mengesahkan Pancasila sebagai dasar negara",
+          "18 Agustus 1945"
+        ]
+      ],
+      "tanyaB": [
+        "Peristiwa \"{a}\" terjadi pada…"
+      ],
+      "tanyaA": [
+        "Peristiwa pada {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "BPUPKI",
+          "Badan Penyelidik Usaha-usaha Persiapan Kemerdekaan Indonesia"
+        ],
+        [
+          "PPKI",
+          "Panitia Persiapan Kemerdekaan Indonesia"
+        ],
+        [
+          "Panitia Sembilan",
+          "panitia kecil yang merumuskan Piagam Jakarta"
+        ]
+      ],
+      "tanyaB": [
+        "{a} adalah…"
+      ],
+      "tanyaA": [
+        "{b} disebut…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "perumusan Pancasila",
+      "benar": [
+        "Ketua BPUPKI adalah dr. Radjiman Wedyodiningrat.",
+        "Ketua PPKI adalah Soekarno.",
+        "Istilah \"Pancasila\" diusulkan oleh Soekarno.",
+        "Pancasila disahkan sehari setelah proklamasi.",
+        "Piagam Jakarta dihasilkan oleh Panitia Sembilan."
+      ],
+      "salah": [
+        "Pancasila disahkan pada 1 Juni 1945.",
+        "Piagam Jakarta dihasilkan oleh PPKI pada 18 Agustus 1945.",
+        "BPUPKI dibentuk setelah Indonesia merdeka.",
+        "Istilah \"Pancasila\" diusulkan oleh Soepomo.",
+        "Panitia Sembilan beranggotakan lima orang."
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "dasar negara",
+      "benar": [
+        "Pancasila adalah dasar negara Indonesia.",
+        "Pancasila tercantum dalam Pembukaan UUD 1945 alinea keempat.",
+        "Soekarno menyampaikan pidato dasar negara pada 1 Juni 1945.",
+        "PPKI dibentuk setelah BPUPKI menyelesaikan tugasnya.",
+        "Pancasila terdiri atas lima sila."
+      ],
+      "salah": [
+        "Pancasila terdiri atas tujuh sila.",
+        "Pancasila tercantum dalam Pembukaan UUD 1945 alinea pertama.",
+        "Pancasila disahkan oleh BPUPKI pada 1 Juni 1945.",
+        "Hari Lahir Pancasila diperingati setiap 17 Agustus.",
+        "Soepomo menyampaikan usulan pada 1 Juni 1945."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Malaysia",
+          "Pulau Kalimantan"
+        ],
+        [
+          "Papua Nugini",
+          "Pulau Papua"
+        ],
+        [
+          "Timor Leste",
+          "Pulau Timor"
+        ]
+      ],
+      "tanyaB": [
+        "Indonesia berbatasan darat dengan {a} di…"
+      ],
+      "tanyaA": [
+        "Di {b}, Indonesia berbatasan darat dengan…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "wilayah Indonesia",
+      "benar": [
+        "Indonesia terletak di antara Benua Asia dan Benua Australia.",
+        "Indonesia terletak di antara Samudra Hindia dan Samudra Pasifik.",
+        "Indonesia dilalui garis khatulistiwa.",
+        "Indonesia beriklim tropis.",
+        "Indonesia adalah negara kepulauan.",
+        "Indonesia memiliki dua musim: kemarau dan hujan."
+      ],
+      "salah": [
+        "Indonesia terletak di antara Benua Eropa dan Benua Afrika.",
+        "Indonesia memiliki empat musim.",
+        "Indonesia tidak dilalui garis khatulistiwa.",
+        "Indonesia hanya terdiri atas satu pulau.",
+        "Indonesia terletak di antara Samudra Atlantik dan Samudra Arktik.",
+        "Indonesia tidak berbatasan darat dengan negara mana pun."
+      ]
+    }
+  ],
+  "jumlahSoal": 15
+}

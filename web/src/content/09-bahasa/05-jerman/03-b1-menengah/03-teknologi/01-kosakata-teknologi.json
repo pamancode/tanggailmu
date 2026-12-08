@@ -1,0 +1,107 @@
+{
+  "judul": "Teknologi Sehari-hari",
+  "ikon": "💻",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨der Computer⁩, ⁨das Handy⁩, ⁨das Passwort⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"teknologi sehari-hari\" dalam bahasa Jerman",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jerman"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "💻 Teknologi Sehari-hari",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": é dibaca seperti \"enak\", e seperti \"emas\". kh = h kasar dari tenggorokan (seperti \"akhir\"). sy = \"sy\" seperti \"syarat\". ü = bibir dibulatkan seperti mau bilang \"u\" tetapi lidah bilang \"i\"; ö = bibir bulat sambil bilang \"e\". Huruf ganda (aa, ii, éé) dibaca panjang. r di akhir kata hampir tidak terdengar."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "der Computer",
+      "baca": "dér kompyuta",
+      "arti": "komputer",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "das Handy",
+      "baca": "das héndi",
+      "arti": "ponsel",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "das Passwort",
+      "baca": "das paswort",
+      "arti": "kata sandi",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "herunterladen",
+      "baca": "herunterladen",
+      "arti": "mengunduh",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "der Bildschirm",
+      "baca": "dér bildsyirm",
+      "arti": "layar",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "die Nachricht",
+      "baca": "dii nakhrikht",
+      "arti": "pesan",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "die App",
+      "baca": "dii ép",
+      "arti": "aplikasi",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "senden",
+      "baca": "zenden",
+      "arti": "mengirim",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "speichern",
+      "baca": "sypaikhern",
+      "arti": "menyimpan",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "das Internet",
+      "baca": "das intanét",
+      "arti": "internet",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Setiap kata benda punya artikel: der (maskulin), die (feminin), das (netral). Hafalkan bersama katanya."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "b1",
+      "tema": "teknologi",
+      "nama": "Jerman",
+      "lang": "de-DE"
+    }
+  ],
+  "jumlahSoal": 8
+}

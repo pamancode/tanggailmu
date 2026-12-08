@@ -1,0 +1,68 @@
+{
+  "judul": "Preposisi waktu: in, on, at",
+  "ikon": "🧩",
+  "menit": 9,
+  "ringkasan": "in untuk bulan/tahun/musim/bagian hari; on untuk hari & tanggal; at untuk jam…",
+  "tujuan": [
+    "Memahami: Preposisi waktu: in, on, at",
+    "Menjawab 3 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "in untuk bulan/tahun/musim/bagian hari; on untuk hari & tanggal; at untuk jam & waktu tertentu."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "in July, in 2025, in the morning\non Monday, on 17 August\nat 7 o'clock, at night, at the weekend (Inggris UK)"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "The class starts ___ 8 o'clock.",
+      "pilihan": [
+        "at",
+        "in",
+        "on",
+        "by"
+      ],
+      "jawaban": 0,
+      "penjelasan": "in untuk bulan/tahun/musim/bagian hari; on untuk hari & tanggal; at untuk jam & waktu tertentu.",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "My birthday is ___ March.",
+      "pilihan": [
+        "in",
+        "on",
+        "at",
+        "to"
+      ],
+      "jawaban": 0,
+      "penjelasan": "in untuk bulan/tahun/musim/bagian hari; on untuk hari & tanggal; at untuk jam & waktu tertentu.",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "We have a test ___ Friday.",
+      "pilihan": [
+        "on",
+        "in",
+        "at",
+        "for"
+      ],
+      "jawaban": 0,
+      "penjelasan": "in untuk bulan/tahun/musim/bagian hari; on untuk hari & tanggal; at untuk jam & waktu tertentu.",
+      "tanpaSuara": true
+    }
+  ]
+}

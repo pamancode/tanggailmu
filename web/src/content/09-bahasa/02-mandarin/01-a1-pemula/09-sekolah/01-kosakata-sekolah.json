@@ -1,0 +1,103 @@
+{
+  "judul": "Sekolah & Alat Tulis",
+  "ikon": "🎒",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨书⁩, ⁨笔⁩, ⁨铅笔⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"sekolah & alat tulis\" dalam bahasa Mandarin",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Mandarin"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🎒 Sekolah & Alat Tulis",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "书",
+      "baca": "shū",
+      "arti": "buku",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "笔",
+      "baca": "bǐ",
+      "arti": "pena",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "铅笔",
+      "baca": "qiānbǐ",
+      "arti": "pensil",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "书包",
+      "baca": "shūbāo",
+      "arti": "tas",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "学校",
+      "baca": "xuéxiào",
+      "arti": "sekolah",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "教室",
+      "baca": "jiàoshì",
+      "arti": "ruang kelas",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "橡皮",
+      "baca": "xiàngpí",
+      "arti": "penghapus",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "课",
+      "baca": "kè",
+      "arti": "pelajaran",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "作业",
+      "baca": "zuòyè",
+      "arti": "pekerjaan rumah (PR)",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "纸",
+      "baca": "zhǐ",
+      "arti": "kertas",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Mandarin punya 4 nada. Nada mengubah arti: mā (ibu), mǎ (kuda)."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "sekolah",
+      "nama": "Mandarin",
+      "lang": "zh-CN"
+    }
+  ],
+  "jumlahSoal": 8
+}

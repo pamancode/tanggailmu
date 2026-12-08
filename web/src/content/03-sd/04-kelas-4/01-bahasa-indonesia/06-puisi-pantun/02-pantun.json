@@ -1,0 +1,180 @@
+{
+  "judul": "Pantun",
+  "ikon": "🎐",
+  "menit": 7,
+  "ringkasan": "Pantun terdiri atas 4 baris berima a-b-a-b: 2 baris sampiran dan 2 baris isi.",
+  "tujuan": [
+    "Membedakan sampiran dan isi pantun",
+    "Menyebutkan ciri pantun"
+  ],
+  "langkah": [
+    {
+      "jenis": "contoh",
+      "judul": "Contoh pantun nasihat",
+      "isi": "Pergi ke pasar membeli tomat (a)\nTomat dibawa dalam keranjang (b)\nMari belajar dengan semangat (a)\nAgar menjadi anak cemerlang (b)\n\nBaris 1–2 = sampiran, baris 3–4 = isi."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh lain",
+      "isi": "Burung camar terbang tinggi (a)\nHinggap sebentar di atas dahan (b)\nRajin belajar setiap hari (a)\nSupaya pintar di masa depan (b)"
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Ciri pantun",
+      "butir": [
+        "Satu bait terdiri atas 4 baris",
+        "Baris 1–2 sampiran, baris 3–4 isi",
+        "Rima akhir a-b-a-b",
+        "Setiap baris terdiri atas 8–12 suku kata"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "Isi pantun berada di baris ketiga dan keempat."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Isi pantun terdapat pada baris…",
+      "pilihan": [
+        "ketiga dan keempat",
+        "pertama dan kedua",
+        "pertama dan ketiga",
+        "kedua dan keempat"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Pantun terdiri atas 4 baris berima a-b-a-b: 2 baris sampiran dan 2 baris isi."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "baris pertama",
+          "sampiran"
+        ],
+        [
+          "baris kedua",
+          "sampiran"
+        ],
+        [
+          "baris ketiga",
+          "isi"
+        ],
+        [
+          "baris keempat",
+          "isi"
+        ]
+      ],
+      "tanyaB": [
+        "Pada pantun, {a} termasuk bagian…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "ciri pantun",
+      "benar": [
+        "Pantun terdiri atas empat baris setiap bait.",
+        "Sampiran pantun ada di baris pertama dan kedua.",
+        "Isi pantun ada di baris ketiga dan keempat.",
+        "Rima pantun adalah a-b-a-b.",
+        "Setiap baris pantun terdiri atas 8–12 suku kata."
+      ],
+      "salah": [
+        "Pantun terdiri atas dua baris setiap bait.",
+        "Isi pantun ada di baris pertama dan kedua.",
+        "Rima pantun adalah a-a-b-b.",
+        "Pantun tidak memiliki sampiran.",
+        "Setiap baris pantun harus terdiri atas 2 suku kata."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Pergi ke pasar membeli tomat",
+          "sampiran"
+        ],
+        [
+          "Tomat dibawa dalam keranjang",
+          "sampiran"
+        ],
+        [
+          "Mari belajar dengan semangat",
+          "isi"
+        ],
+        [
+          "Agar menjadi anak cemerlang",
+          "isi"
+        ],
+        [
+          "Burung camar terbang tinggi",
+          "sampiran"
+        ],
+        [
+          "Hinggap sebentar di atas dahan",
+          "sampiran"
+        ],
+        [
+          "Rajin belajar setiap hari",
+          "isi"
+        ],
+        [
+          "Supaya pintar di masa depan",
+          "isi"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam pantun, baris \"{a}\" termasuk…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "pantun nasihat",
+          "berisi pesan atau petuah"
+        ],
+        [
+          "pantun jenaka",
+          "berisi hal lucu untuk menghibur"
+        ],
+        [
+          "pantun teka-teki",
+          "berisi tebakan"
+        ],
+        [
+          "pantun anak",
+          "berisi perasaan anak-anak, misalnya gembira atau sedih"
+        ]
+      ],
+      "tanyaB": [
+        "{a} adalah pantun yang…"
+      ],
+      "tanyaA": [
+        "Pantun yang {b} disebut…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "pantun nasihat",
+      "benar": [
+        "Pantun adalah puisi lama Melayu.",
+        "Sampiran pantun biasanya menggambarkan alam atau kegiatan sehari-hari.",
+        "Pesan pantun ada pada bagian isi.",
+        "Akhir baris pertama berima dengan akhir baris ketiga.",
+        "Akhir baris kedua berima dengan akhir baris keempat."
+      ],
+      "salah": [
+        "Pesan pantun ada pada bagian sampiran.",
+        "Akhir baris pertama berima dengan akhir baris kedua.",
+        "Pantun adalah puisi modern tanpa aturan.",
+        "Pantun selalu terdiri atas enam baris.",
+        "Isi pantun berada di baris pertama."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

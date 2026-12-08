@@ -1,0 +1,164 @@
+{
+  "judul": "Sisi dan Sudut Bangun Datar",
+  "ikon": "🔷",
+  "menit": 5,
+  "ringkasan": "Menghitung sisi dan sudut segitiga, persegi, persegi panjang, dan segi lima.",
+  "tujuan": [
+    "Menyebutkan banyak sisi dan sudut bangun datar"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Sisi dan sudut",
+      "butir": [
+        "Segitiga: 3 sisi, 3 sudut",
+        "Persegi: 4 sisi sama panjang, 4 sudut siku-siku",
+        "Persegi panjang: 4 sisi (2 pasang sama panjang), 4 sudut siku-siku",
+        "Segi lima: 5 sisi, 5 sudut",
+        "Segi enam: 6 sisi, 6 sudut",
+        "Lingkaran: tidak punya sudut"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Segi enam memiliki … sisi",
+      "pilihan": [
+        "6",
+        "5",
+        "4",
+        "8"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Menghitung sisi dan sudut segitiga, persegi, persegi panjang, dan segi lima."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "segitiga",
+          "3 sisi"
+        ],
+        [
+          "persegi",
+          "4 sisi sama panjang"
+        ],
+        [
+          "segi lima",
+          "5 sisi"
+        ],
+        [
+          "segi enam",
+          "6 sisi"
+        ],
+        [
+          "segi delapan",
+          "8 sisi"
+        ]
+      ],
+      "tanyaB": [
+        "Bangun {a} memiliki…"
+      ],
+      "tanyaA": [
+        "Bangun yang memiliki {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "bangun datar",
+      "benar": [
+        "Persegi memiliki 4 sudut siku-siku.",
+        "Lingkaran tidak memiliki sudut.",
+        "Segitiga memiliki 3 sudut.",
+        "Persegi panjang memiliki 2 pasang sisi sama panjang.",
+        "Banyak sisi segi lima sama dengan banyak sudutnya."
+      ],
+      "salah": [
+        "Lingkaran memiliki 4 sudut.",
+        "Segitiga memiliki 4 sisi.",
+        "Persegi memiliki 5 sudut.",
+        "Segi enam memiliki 5 sisi.",
+        "Persegi panjang semua sisinya sama panjang."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "segitiga",
+          "3 sudut"
+        ],
+        [
+          "persegi",
+          "4 sudut"
+        ],
+        [
+          "segi lima",
+          "5 sudut"
+        ],
+        [
+          "segi enam",
+          "6 sudut"
+        ],
+        [
+          "segi delapan",
+          "8 sudut"
+        ],
+        [
+          "lingkaran",
+          "tidak bersudut"
+        ]
+      ],
+      "tanyaB": [
+        "Bangun {a} memiliki…"
+      ],
+      "tanyaA": [
+        "Bangun yang memiliki {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "papan tulis",
+          "persegi panjang"
+        ],
+        [
+          "ubin lantai",
+          "persegi"
+        ],
+        [
+          "penggaris segitiga",
+          "segitiga"
+        ],
+        [
+          "jam dinding",
+          "lingkaran"
+        ],
+        [
+          "sarang lebah",
+          "segi enam"
+        ],
+        [
+          "rambu berhenti (STOP)",
+          "segi delapan"
+        ],
+        [
+          "pintu",
+          "persegi panjang"
+        ],
+        [
+          "koin",
+          "lingkaran"
+        ]
+      ],
+      "tanyaB": [
+        "Bentuk {a} adalah…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

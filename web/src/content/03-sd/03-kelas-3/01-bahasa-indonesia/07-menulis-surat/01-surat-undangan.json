@@ -1,0 +1,132 @@
+{
+  "judul": "Surat Pribadi dan Undangan",
+  "ikon": "✉️",
+  "menit": 6,
+  "ringkasan": "Bagian surat: tempat & tanggal, salam pembuka, isi, salam penutup, nama pengirim.",
+  "tujuan": [
+    "Menyebutkan bagian surat",
+    "Menulis undangan sederhana"
+  ],
+  "langkah": [
+    {
+      "jenis": "contoh",
+      "judul": "Contoh undangan",
+      "isi": "Jakarta, 5 Maret 2027\n\nHalo Rina,\nAku mengundangmu ke acara ulang tahunku pada hari Sabtu, 8 Maret 2027, pukul 15.00, di rumahku Jalan Mawar No. 3.\nDatang ya!\n\nSalam,\nDina"
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Bagian surat",
+      "butir": [
+        "Tempat dan tanggal surat",
+        "Salam pembuka",
+        "Isi surat",
+        "Salam penutup",
+        "Nama pengirim"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "Undangan harus memuat: acara apa, hari dan tanggal, jam, serta tempat."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Pada contoh undangan, acara diadakan pukul…",
+      "pilihan": [
+        "15.00",
+        "08.00",
+        "13.00",
+        "19.00"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Bagian surat: tempat & tanggal, salam pembuka, isi, salam penutup, nama pengirim."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Jakarta, 5 Maret 2027",
+          "tempat dan tanggal surat"
+        ],
+        [
+          "Halo Rina,",
+          "salam pembuka"
+        ],
+        [
+          "Aku mengundangmu ke acara ulang tahunku…",
+          "isi surat"
+        ],
+        [
+          "Salam,",
+          "salam penutup"
+        ],
+        [
+          "Dina",
+          "nama pengirim"
+        ]
+      ],
+      "tanyaB": [
+        "Pada surat, \"{a}\" adalah bagian…"
+      ],
+      "tanyaA": [
+        "Pada contoh undangan, {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Siapa pengirim undangan?",
+          "Dina"
+        ],
+        [
+          "Siapa yang diundang?",
+          "Rina"
+        ],
+        [
+          "Acara apa yang diadakan?",
+          "ulang tahun"
+        ],
+        [
+          "Hari apa acaranya?",
+          "Sabtu"
+        ],
+        [
+          "Di mana acaranya?",
+          "Jalan Mawar No. 3"
+        ],
+        [
+          "Kapan surat ditulis?",
+          "5 Maret 2027"
+        ]
+      ],
+      "tanyaB": [
+        "Contoh undangan: {a}"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "surat undangan",
+      "benar": [
+        "Undangan memuat nama acara.",
+        "Undangan memuat hari dan tanggal acara.",
+        "Undangan memuat waktu acara.",
+        "Undangan memuat tempat acara.",
+        "Surat diawali dengan salam pembuka.",
+        "Nama pengirim ditulis di akhir surat."
+      ],
+      "salah": [
+        "Undangan tidak perlu mencantumkan tempat acara.",
+        "Salam penutup ditulis di awal surat.",
+        "Nama pengirim ditulis di tengah isi surat.",
+        "Undangan tidak perlu menyebut waktu acara.",
+        "Tanggal surat ditulis paling akhir setelah nama.",
+        "Surat tidak memerlukan isi."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

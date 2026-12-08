@@ -1,0 +1,51 @@
+{
+  "judul": "Menjumlah dan Mengurang Pecahan Beda Penyebut",
+  "ikon": "➕",
+  "menit": 6,
+  "ringkasan": "Samakan penyebut dengan KPK, lalu jumlahkan atau kurangkan pembilangnya.",
+  "tujuan": [
+    "Menjumlahkan dan mengurangkan pecahan berbeda penyebut",
+    "Mengubah pecahan biasa menjadi pecahan campuran"
+  ],
+  "langkah": [
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "1/2 + 1/3\nKPK 2 dan 3 = 6\n= 3/6 + 2/6 = 5/6"
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Pecahan campuran",
+      "isi": "7/3 = 2 1/3 (7 : 3 = 2 sisa 1)\n2 1/3 = (2 × 3 + 1)/3 = 7/3"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Jangan menjumlahkan penyebut! 1/2 + 1/3 BUKAN 2/5."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "1/2 + 1/4 = …",
+      "pilihan": [
+        "3/4",
+        "2/6",
+        "2/4",
+        "1/6"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Samakan penyebut dengan KPK, lalu jumlahkan atau kurangkan pembilangnya."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "pecahan",
+      "mode": [
+        "tambah-beda",
+        "kurang-beda",
+        "campuran"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

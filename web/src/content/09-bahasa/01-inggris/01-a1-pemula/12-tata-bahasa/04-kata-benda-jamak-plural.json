@@ -1,0 +1,68 @@
+{
+  "judul": "Kata benda jamak (plural)",
+  "ikon": "🧩",
+  "menit": 9,
+  "ringkasan": "Umumnya tambah -s. Akhiran s/sh/ch/x/o tambah -es. Konsonan + y → -ies. Ada b…",
+  "tujuan": [
+    "Memahami: Kata benda jamak (plural)",
+    "Menjawab 3 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Umumnya tambah -s. Akhiran s/sh/ch/x/o tambah -es. Konsonan + y → -ies. Ada bentuk tak beraturan."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "book → books, box → boxes, baby → babies\nman → men, child → children, foot → feet"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Bentuk jamak \"child\" adalah…",
+      "pilihan": [
+        "children",
+        "childs",
+        "childes",
+        "childrens"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Umumnya tambah -s. Akhiran s/sh/ch/x/o tambah -es. Konsonan + y → -ies. Ada bentuk tak beraturan.",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Bentuk jamak \"city\" adalah…",
+      "pilihan": [
+        "cities",
+        "citys",
+        "cityes",
+        "city"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Umumnya tambah -s. Akhiran s/sh/ch/x/o tambah -es. Konsonan + y → -ies. Ada bentuk tak beraturan.",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Bentuk jamak \"box\" adalah…",
+      "pilihan": [
+        "boxes",
+        "boxs",
+        "boxies",
+        "boxen"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Umumnya tambah -s. Akhiran s/sh/ch/x/o tambah -es. Konsonan + y → -ies. Ada bentuk tak beraturan.",
+      "tanpaSuara": true
+    }
+  ]
+}

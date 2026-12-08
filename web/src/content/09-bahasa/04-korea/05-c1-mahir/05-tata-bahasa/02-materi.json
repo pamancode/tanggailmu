@@ -1,0 +1,42 @@
+{
+  "judul": "-(으)ㄴ/는데도",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "Meskipun … (berlawanan dengan harapan).",
+  "tujuan": [
+    "Memahami: -(으)ㄴ/는데도",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Meskipun … (berlawanan dengan harapan)."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "열심히 공부했는데도 시험에 떨어졌어요."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Arti -는데도 adalah…",
+      "pilihan": [
+        "meskipun",
+        "karena",
+        "supaya",
+        "setelah"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Meskipun … (berlawanan dengan harapan).",
+      "tanpaSuara": true
+    }
+  ]
+}

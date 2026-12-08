@@ -1,0 +1,11 @@
+{
+  "jenis": "mapel",
+  "nama": "Bahasa Indonesia",
+  "ikon": "📖",
+  "warna": "#ef4444",
+  "keterangan": "Huruf, suku kata, kata, kalimat, dan cerita",
+  "lencana": {
+    "nama": "Lulus Bahasa Indonesia Kelas 1",
+    "ikon": "📖"
+  }
+}

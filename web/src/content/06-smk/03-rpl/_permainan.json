@@ -1,0 +1,370 @@
+{
+  "permainan": [
+    {
+      "id": "auto-hujan",
+      "jenis": "hujan",
+      "judul": "Hujan Jawaban",
+      "ikon": "🌧️",
+      "keterangan": "Tangkap jawaban yang benar sebelum jatuh!",
+      "resep": [
+        {
+          "jenis": "fakta",
+          "kelompok": "pemrograman"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "variabel",
+              "tempat menyimpan data yang nilainya bisa berubah"
+            ],
+            [
+              "konstanta",
+              "nilai yang tidak berubah selama program berjalan"
+            ],
+            [
+              "percabangan (if)",
+              "memilih perintah berdasarkan kondisi"
+            ],
+            [
+              "perulangan (loop)",
+              "menjalankan perintah berulang kali"
+            ],
+            [
+              "fungsi",
+              "kumpulan perintah bernama yang bisa dipanggil ulang"
+            ],
+            [
+              "array",
+              "kumpulan data sejenis dalam satu nama dengan indeks"
+            ],
+            [
+              "algoritma",
+              "langkah-langkah logis untuk menyelesaikan masalah"
+            ]
+          ],
+          "tanyaB": [
+            "{a} adalah…"
+          ],
+          "tanyaA": [
+            "Istilah untuk {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "5",
+              "integer"
+            ],
+            [
+              "3.14",
+              "float"
+            ],
+            [
+              "\"halo\"",
+              "string"
+            ],
+            [
+              "true",
+              "boolean"
+            ],
+            [
+              "-20",
+              "integer"
+            ],
+            [
+              "0.5",
+              "float"
+            ],
+            [
+              "\"123\"",
+              "string"
+            ],
+            [
+              "false",
+              "boolean"
+            ]
+          ],
+          "tanyaB": [
+            "Nilai {a} bertipe data…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "true AND false",
+              "false"
+            ],
+            [
+              "true OR false",
+              "true"
+            ],
+            [
+              "NOT true",
+              "false"
+            ],
+            [
+              "false OR false",
+              "false"
+            ],
+            [
+              "true AND true",
+              "true"
+            ],
+            [
+              "NOT false",
+              "true"
+            ],
+            [
+              "5 > 3",
+              "true"
+            ],
+            [
+              "2 == 3",
+              "false"
+            ],
+            [
+              "4 != 4",
+              "false"
+            ],
+            [
+              "7 >= 7",
+              "true"
+            ]
+          ],
+          "tanyaB": [
+            "Hasil ekspresi logika {a} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "10 % 3 (sisa bagi)",
+              "1"
+            ],
+            [
+              "17 % 5 (sisa bagi)",
+              "2"
+            ],
+            [
+              "20 % 4 (sisa bagi)",
+              "0"
+            ],
+            [
+              "7 // 2 (bagi bulat)",
+              "3"
+            ],
+            [
+              "9 // 4 (bagi bulat)",
+              "2"
+            ],
+            [
+              "2 + 3 * 4",
+              "14"
+            ],
+            [
+              "(2 + 3) * 4",
+              "20"
+            ],
+            [
+              "10 - 2 * 3",
+              "4"
+            ]
+          ],
+          "tanyaB": [
+            "Hasil operasi {a} adalah…"
+          ]
+        },
+        {
+          "jenis": "biner"
+        }
+      ]
+    },
+    {
+      "id": "auto-kilat-logika-pemrograman",
+      "jenis": "kilat",
+      "judul": "Kuis Kilat Logika Pemrograman",
+      "ikon": "⚡",
+      "keterangan": "60 detik · combo · rekor",
+      "resep": [
+        {
+          "jenis": "fakta",
+          "kelompok": "pemrograman"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "variabel",
+              "tempat menyimpan data yang nilainya bisa berubah"
+            ],
+            [
+              "konstanta",
+              "nilai yang tidak berubah selama program berjalan"
+            ],
+            [
+              "percabangan (if)",
+              "memilih perintah berdasarkan kondisi"
+            ],
+            [
+              "perulangan (loop)",
+              "menjalankan perintah berulang kali"
+            ],
+            [
+              "fungsi",
+              "kumpulan perintah bernama yang bisa dipanggil ulang"
+            ],
+            [
+              "array",
+              "kumpulan data sejenis dalam satu nama dengan indeks"
+            ],
+            [
+              "algoritma",
+              "langkah-langkah logis untuk menyelesaikan masalah"
+            ]
+          ],
+          "tanyaB": [
+            "{a} adalah…"
+          ],
+          "tanyaA": [
+            "Istilah untuk {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "5",
+              "integer"
+            ],
+            [
+              "3.14",
+              "float"
+            ],
+            [
+              "\"halo\"",
+              "string"
+            ],
+            [
+              "true",
+              "boolean"
+            ],
+            [
+              "-20",
+              "integer"
+            ],
+            [
+              "0.5",
+              "float"
+            ],
+            [
+              "\"123\"",
+              "string"
+            ],
+            [
+              "false",
+              "boolean"
+            ]
+          ],
+          "tanyaB": [
+            "Nilai {a} bertipe data…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "true AND false",
+              "false"
+            ],
+            [
+              "true OR false",
+              "true"
+            ],
+            [
+              "NOT true",
+              "false"
+            ],
+            [
+              "false OR false",
+              "false"
+            ],
+            [
+              "true AND true",
+              "true"
+            ],
+            [
+              "NOT false",
+              "true"
+            ],
+            [
+              "5 > 3",
+              "true"
+            ],
+            [
+              "2 == 3",
+              "false"
+            ],
+            [
+              "4 != 4",
+              "false"
+            ],
+            [
+              "7 >= 7",
+              "true"
+            ]
+          ],
+          "tanyaB": [
+            "Hasil ekspresi logika {a} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "10 % 3 (sisa bagi)",
+              "1"
+            ],
+            [
+              "17 % 5 (sisa bagi)",
+              "2"
+            ],
+            [
+              "20 % 4 (sisa bagi)",
+              "0"
+            ],
+            [
+              "7 // 2 (bagi bulat)",
+              "3"
+            ],
+            [
+              "9 // 4 (bagi bulat)",
+              "2"
+            ],
+            [
+              "2 + 3 * 4",
+              "14"
+            ],
+            [
+              "(2 + 3) * 4",
+              "20"
+            ],
+            [
+              "10 - 2 * 3",
+              "4"
+            ]
+          ],
+          "tanyaB": [
+            "Hasil operasi {a} adalah…"
+          ]
+        },
+        {
+          "jenis": "biner"
+        }
+      ]
+    }
+  ]
+}

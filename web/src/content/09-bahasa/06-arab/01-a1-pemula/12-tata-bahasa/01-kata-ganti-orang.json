@@ -1,0 +1,42 @@
+{
+  "judul": "Kata ganti orang",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "أنا (ana) saya, أنتَ (anta) kamu (lk), أنتِ (anti) kamu (pr), هو (huwa) dia (…",
+  "tujuan": [
+    "Memahami: Kata ganti orang",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "أنا (ana) saya, أنتَ (anta) kamu (lk), أنتِ (anti) kamu (pr), هو (huwa) dia (lk), هي (hiya) dia (pr)."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "أنا طالب (ana ṭālib) = Saya murid (lk)"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Kata ganti \"dia (perempuan)\" adalah…",
+      "pilihan": [
+        "هي (hiya)",
+        "هو (huwa)",
+        "أنا (ana)",
+        "نحن (naḥnu)"
+      ],
+      "jawaban": 0,
+      "penjelasan": "أنا (ana) saya, أنتَ (anta) kamu (lk), أنتِ (anti) kamu (pr), هو (huwa) dia (lk), هي (hiya) dia (pr).",
+      "tanpaSuara": true
+    }
+  ]
+}

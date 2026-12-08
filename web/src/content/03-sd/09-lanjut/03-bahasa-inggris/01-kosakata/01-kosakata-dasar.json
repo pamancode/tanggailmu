@@ -1,0 +1,34 @@
+{
+  "menit": 7,
+  "latihan": [],
+  "jumlahSoal": 8,
+  "judul": "Kosakata Sehari-hari",
+  "ikon": "💬",
+  "ringkasan": "Benda, hewan, warna, angka, kegiatan.",
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Contoh",
+      "butir": [
+        "book = buku",
+        "cat = kucing",
+        "red = merah",
+        "eat = makan",
+        "happy = senang"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "Tempel kertas bertuliskan nama bahasa Inggris di benda-benda di rumahmu."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "kosakata"
+    }
+  ],
+  "tujuan": [
+    "Mengenal 150 kata bahasa Inggris sehari-hari",
+    "Menerjemahkan kata sederhana"
+  ]
+}

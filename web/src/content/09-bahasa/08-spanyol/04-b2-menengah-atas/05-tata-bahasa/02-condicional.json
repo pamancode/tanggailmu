@@ -1,0 +1,42 @@
+{
+  "judul": "Condicional",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "Pengandaian & permintaan sopan: hablaría, comería.",
+  "tujuan": [
+    "Memahami: Condicional",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Pengandaian & permintaan sopan: hablaría, comería."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "¿Podría ayudarme?\nSi tuviera dinero, viajaría."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Si fuera rico, ___ una casa grande.",
+      "pilihan": [
+        "compraría",
+        "compro",
+        "compraré",
+        "compré"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Pengandaian & permintaan sopan: hablaría, comería.",
+      "tanpaSuara": true
+    }
+  ]
+}

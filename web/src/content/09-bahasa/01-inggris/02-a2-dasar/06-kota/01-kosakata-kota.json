@@ -1,0 +1,107 @@
+{
+  "judul": "Kota & Transportasi",
+  "ikon": "🚌",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨bus⁩, ⁨train⁩, ⁨car⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"kota & transportasi\" dalam bahasa Inggris",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Inggris"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🚌 Kota & Transportasi",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": suku kata dipisah tanda \"-\", dan yang ditulis HURUF BESAR diucapkan lebih keras/panjang. é dibaca seperti \"enak\", e seperti \"emas\". th = ujung lidah di antara gigi. Huruf ganda (ii, uu) dibaca panjang."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "bus",
+      "baca": "bas",
+      "arti": "bus",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "train",
+      "baca": "tréin",
+      "arti": "kereta",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "car",
+      "baca": "kar",
+      "arti": "mobil",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "bicycle",
+      "baca": "BAI-si-kel",
+      "arti": "sepeda",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "hospital",
+      "baca": "HOS-pi-tel",
+      "arti": "rumah sakit",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "bank",
+      "baca": "béngk",
+      "arti": "bank",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "restaurant",
+      "baca": "RÉS-te-ront",
+      "arti": "restoran",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "park",
+      "baca": "park",
+      "arti": "taman",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "street",
+      "baca": "striit",
+      "arti": "jalan raya",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "bridge",
+      "baca": "brij",
+      "arti": "jembatan",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Pakai kata baru dalam kalimatmu sendiri hari ini juga."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a2",
+      "tema": "kota",
+      "nama": "Inggris",
+      "lang": "en-US"
+    }
+  ],
+  "jumlahSoal": 8
+}

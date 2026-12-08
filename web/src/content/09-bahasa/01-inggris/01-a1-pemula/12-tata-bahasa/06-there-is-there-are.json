@@ -1,0 +1,55 @@
+{
+  "judul": "There is / There are",
+  "ikon": "🧩",
+  "menit": 8,
+  "ringkasan": "There is untuk satu benda (tunggal), there are untuk banyak benda (jamak). Ar…",
+  "tujuan": [
+    "Memahami: There is / There are",
+    "Menjawab 2 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "There is untuk satu benda (tunggal), there are untuk banyak benda (jamak). Artinya \"ada\"."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "There is a book on the table.\nThere are three cats in the garden."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Bahasa Indonesia \"ada\" ≠ \"have\". \"Di kamar ada TV\" = \"There is a TV in the room\", bukan \"The room have TV\"."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "___ two apples in the box.",
+      "pilihan": [
+        "There are",
+        "There is",
+        "It is",
+        "They are"
+      ],
+      "jawaban": 0,
+      "penjelasan": "There is untuk satu benda (tunggal), there are untuk banyak benda (jamak). Artinya \"ada\".",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "___ a bank near my house.",
+      "pilihan": [
+        "There is",
+        "There are",
+        "They are",
+        "Have"
+      ],
+      "jawaban": 0,
+      "penjelasan": "There is untuk satu benda (tunggal), there are untuk banyak benda (jamak). Artinya \"ada\".",
+      "tanpaSuara": true
+    }
+  ]
+}

@@ -1,0 +1,705 @@
+{
+  "permainan": [
+    {
+      "id": "auto-hujan",
+      "jenis": "hujan",
+      "judul": "Hujan Jawaban",
+      "ikon": "🌧️",
+      "keterangan": "Tangkap jawaban yang benar sebelum jatuh!",
+      "resep": [
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "salam",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "angka",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "keluarga",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "warna",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "hari",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "tubuh",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "hewan",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "rumah",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "sekolah",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "kerja-dasar",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "sifat",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "a1"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a2",
+          "tema": "makanan",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a2",
+          "tema": "kegiatan",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a2",
+          "tema": "belanja",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a2",
+          "tema": "pakaian",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a2",
+          "tema": "cuaca",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a2",
+          "tema": "kota",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a2",
+          "tema": "kesehatan",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a2",
+          "tema": "hobi",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a2",
+          "tema": "perasaan",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a2",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "a2"
+        },
+        {
+          "jenis": "kamus",
+          "level": "b1",
+          "tema": "perjalanan",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "b1",
+          "tema": "kerja",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "b1",
+          "tema": "teknologi",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "b1",
+          "tema": "alam",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "b1",
+          "tema": "hubungan",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "b1",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "b1"
+        },
+        {
+          "jenis": "kamus",
+          "level": "b2",
+          "tema": "opini",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "b2",
+          "tema": "masyarakat",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "b2",
+          "tema": "keuangan",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "b2",
+          "tema": "sains",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "b2",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "b2"
+        },
+        {
+          "jenis": "kamus",
+          "level": "c1",
+          "tema": "modismos",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "c1",
+          "tema": "formal",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "c1",
+          "tema": "kerja-lanjut",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "c1",
+          "tema": "abstrak",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "c1",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "c1"
+        },
+        {
+          "jenis": "kamus",
+          "level": "c2",
+          "tema": "refranes",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "c2",
+          "tema": "nuansa",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "c2",
+          "tema": "perasaan-halus",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "c2",
+          "tema": "hukum",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "c2",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "c2"
+        }
+      ]
+    },
+    {
+      "id": "auto-kilat-a1-pemula",
+      "jenis": "kilat",
+      "judul": "Kuis Kilat A1 · Pemula",
+      "ikon": "⚡",
+      "keterangan": "60 detik · combo · rekor",
+      "resep": [
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "salam",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "angka",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "keluarga",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "warna",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "hari",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "tubuh",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "hewan",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "rumah",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "sekolah",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "kerja-dasar",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "tema": "sifat",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a1",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "a1"
+        }
+      ]
+    },
+    {
+      "id": "auto-kilat-a2-dasar",
+      "jenis": "kilat",
+      "judul": "Kuis Kilat A2 · Dasar",
+      "ikon": "⚡",
+      "keterangan": "60 detik · combo · rekor",
+      "resep": [
+        {
+          "jenis": "kamus",
+          "level": "a2",
+          "tema": "makanan",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a2",
+          "tema": "kegiatan",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a2",
+          "tema": "belanja",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a2",
+          "tema": "pakaian",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a2",
+          "tema": "cuaca",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a2",
+          "tema": "kota",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a2",
+          "tema": "kesehatan",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a2",
+          "tema": "hobi",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a2",
+          "tema": "perasaan",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "a2",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "a2"
+        }
+      ]
+    },
+    {
+      "id": "auto-kilat-b1-menengah",
+      "jenis": "kilat",
+      "judul": "Kuis Kilat B1 · Menengah",
+      "ikon": "⚡",
+      "keterangan": "60 detik · combo · rekor",
+      "resep": [
+        {
+          "jenis": "kamus",
+          "level": "b1",
+          "tema": "perjalanan",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "b1",
+          "tema": "kerja",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "b1",
+          "tema": "teknologi",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "b1",
+          "tema": "alam",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "b1",
+          "tema": "hubungan",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "b1",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "b1"
+        }
+      ]
+    },
+    {
+      "id": "auto-kilat-b2-menengah-atas",
+      "jenis": "kilat",
+      "judul": "Kuis Kilat B2 · Menengah Atas",
+      "ikon": "⚡",
+      "keterangan": "60 detik · combo · rekor",
+      "resep": [
+        {
+          "jenis": "kamus",
+          "level": "b2",
+          "tema": "opini",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "b2",
+          "tema": "masyarakat",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "b2",
+          "tema": "keuangan",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "b2",
+          "tema": "sains",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "b2",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "b2"
+        }
+      ]
+    },
+    {
+      "id": "auto-kilat-c1-mahir",
+      "jenis": "kilat",
+      "judul": "Kuis Kilat C1 · Mahir",
+      "ikon": "⚡",
+      "keterangan": "60 detik · combo · rekor",
+      "resep": [
+        {
+          "jenis": "kamus",
+          "level": "c1",
+          "tema": "modismos",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "c1",
+          "tema": "formal",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "c1",
+          "tema": "kerja-lanjut",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "c1",
+          "tema": "abstrak",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "c1",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "c1"
+        }
+      ]
+    },
+    {
+      "id": "auto-kilat-c2-ahli",
+      "jenis": "kilat",
+      "judul": "Kuis Kilat C2 · Ahli (setara penutur asli)",
+      "ikon": "⚡",
+      "keterangan": "60 detik · combo · rekor",
+      "resep": [
+        {
+          "jenis": "kamus",
+          "level": "c2",
+          "tema": "refranes",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "c2",
+          "tema": "nuansa",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "c2",
+          "tema": "perasaan-halus",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "c2",
+          "tema": "hukum",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "kamus",
+          "level": "c2",
+          "nama": "Spanyol",
+          "lang": "es-ES"
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "c2"
+        }
+      ]
+    }
+  ]
+}

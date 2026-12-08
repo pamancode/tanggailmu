@@ -1,0 +1,55 @@
+{
+  "judul": "Past Continuous",
+  "ikon": "🧩",
+  "menit": 8,
+  "ringkasan": "was/were + -ing untuk kegiatan yang sedang berlangsung di masa lalu, sering t…",
+  "tujuan": [
+    "Memahami: Past Continuous",
+    "Menjawab 2 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "was/were + -ing untuk kegiatan yang sedang berlangsung di masa lalu, sering terpotong kejadian lain (simple past)."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "I was watching TV when the lights went out.\nWhile she was cooking, the phone rang."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "I ___ a shower when you called.",
+      "pilihan": [
+        "was taking",
+        "took",
+        "am taking",
+        "were taking"
+      ],
+      "jawaban": 0,
+      "penjelasan": "was/were + -ing untuk kegiatan yang sedang berlangsung di masa lalu, sering terpotong kejadian lain (simple past).",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "While they ___, it started to rain.",
+      "pilihan": [
+        "were walking",
+        "walked",
+        "was walking",
+        "walk"
+      ],
+      "jawaban": 0,
+      "penjelasan": "was/were + -ing untuk kegiatan yang sedang berlangsung di masa lalu, sering terpotong kejadian lain (simple past).",
+      "tanpaSuara": true
+    }
+  ]
+}

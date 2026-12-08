@@ -1,0 +1,96 @@
+{
+  "judul": "Membuat Poster",
+  "ikon": "📋",
+  "menit": 5,
+  "ringkasan": "Poster adalah gambar dan tulisan singkat berisi ajakan atau informasi.",
+  "tujuan": [
+    "Menyebutkan ciri poster yang baik",
+    "Membuat poster ajakan"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Ciri poster",
+      "butir": [
+        "Tulisan singkat dan mudah dibaca dari jauh",
+        "Gambar menarik dan sesuai pesan",
+        "Warna mencolok",
+        "Pesan jelas dan mudah dipahami"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Langkah membuat poster",
+      "butir": [
+        "Menentukan tema dan pesan",
+        "Membuat sketsa tata letak",
+        "Menulis slogan",
+        "Menggambar dan mewarnai"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Tulisan pada poster sebaiknya…",
+      "pilihan": [
+        "singkat dan mudah dibaca",
+        "panjang dan kecil",
+        "tanpa makna",
+        "ditulis sangat tipis"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Poster adalah gambar dan tulisan singkat berisi ajakan atau informasi."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "pernyataan",
+      "topik": "poster",
+      "benar": [
+        "Poster memuat gambar dan tulisan singkat.",
+        "Tulisan poster harus mudah dibaca dari jauh.",
+        "Poster memakai warna yang menarik perhatian.",
+        "Slogan poster singkat dan jelas.",
+        "Poster dapat berisi ajakan menjaga lingkungan.",
+        "Tata letak poster dirancang dengan sketsa lebih dulu."
+      ],
+      "salah": [
+        "Poster harus berisi tulisan sepanjang satu halaman.",
+        "Huruf poster harus sangat kecil.",
+        "Poster tidak boleh memakai gambar.",
+        "Pesan poster dibuat membingungkan.",
+        "Warna poster harus pudar agar tidak terlihat.",
+        "Poster tidak memerlukan tema."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "menentukan tema dan pesan",
+          "langkah pertama"
+        ],
+        [
+          "membuat sketsa tata letak",
+          "langkah kedua"
+        ],
+        [
+          "menulis slogan",
+          "langkah ketiga"
+        ],
+        [
+          "menggambar dan mewarnai",
+          "langkah keempat"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam membuat poster, {a} adalah…"
+      ],
+      "tanyaA": [
+        "Dalam membuat poster, {b} adalah…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

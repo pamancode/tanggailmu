@@ -1,0 +1,42 @@
+{
+  "judul": "Simple Past",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "Untuk kejadian lampau. Kata kerja beraturan + ed, tak beraturan berubah bentu…",
+  "tujuan": [
+    "Memahami: Simple Past",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Untuk kejadian lampau. Kata kerja beraturan + ed, tak beraturan berubah bentuk (go → went)."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "I visited my grandmother yesterday.\nWe went to the beach."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Yesterday I ___ to the market.",
+      "pilihan": [
+        "went",
+        "go",
+        "goes",
+        "going"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Untuk kejadian lampau. Kata kerja beraturan + ed, tak beraturan berubah bentuk (go → went).",
+      "tanpaSuara": true
+    }
+  ]
+}

@@ -1,0 +1,321 @@
+{
+  "judul": "Penilaian Akhir Semester 1",
+  "ikon": "📝",
+  "menit": 5,
+  "ringkasan": "Soal campuran dari semua bab Bahasa Indonesia semester 1. Kerjakan dengan tenang ya!",
+  "tujuan": [
+    "Mengerjakan soal campuran Bahasa Indonesia semester 1",
+    "Mengetahui bab mana yang perlu diulang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Siap ulangan?",
+      "isi": "Ulangan ini berisi soal dari semua bab Bahasa Indonesia semester 1: Unsur Intrinsik Cerita, Wawancara."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Baca soal pelan-pelan. Kalau ragu, buka lagi bab yang berhubungan, lalu coba ulangi ulangan ini."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "bahasa-indonesia-s1"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "tema",
+          "gagasan pokok yang mendasari cerita"
+        ],
+        [
+          "tokoh",
+          "pelaku dalam cerita"
+        ],
+        [
+          "penokohan",
+          "watak atau sifat tokoh"
+        ],
+        [
+          "latar",
+          "tempat, waktu, dan suasana cerita"
+        ],
+        [
+          "alur",
+          "rangkaian peristiwa dalam cerita"
+        ],
+        [
+          "sudut pandang",
+          "posisi pengarang dalam bercerita"
+        ],
+        [
+          "amanat",
+          "pesan yang ingin disampaikan pengarang"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam cerita, {a} adalah…"
+      ],
+      "tanyaA": [
+        "Unsur cerita yang berupa {b} disebut…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Siapa tokoh yang sombong?",
+          "Kancil"
+        ],
+        [
+          "Siapa tokoh yang cerdik?",
+          "Siput"
+        ],
+        [
+          "Di mana latar tempatnya?",
+          "tepi sungai"
+        ],
+        [
+          "Kapan latar waktunya?",
+          "pagi hari"
+        ],
+        [
+          "Siapa yang kalah?",
+          "Kancil"
+        ],
+        [
+          "Apa amanatnya?",
+          "jangan sombong dan meremehkan orang lain"
+        ]
+      ],
+      "tanyaB": [
+        "Cerita \"Kancil dan Siput\": {a}"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "alur maju",
+          "peristiwa diceritakan urut dari awal sampai akhir"
+        ],
+        [
+          "alur mundur",
+          "cerita dimulai dari akhir lalu kembali ke masa lalu"
+        ],
+        [
+          "alur campuran",
+          "gabungan alur maju dan alur mundur"
+        ]
+      ],
+      "tanyaB": [
+        "{a} adalah…"
+      ],
+      "tanyaA": [
+        "Alur yang {b} disebut…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "sudut pandang orang pertama",
+          "memakai kata \"aku\" atau \"saya\""
+        ],
+        [
+          "sudut pandang orang ketiga",
+          "memakai kata \"dia\" atau nama tokoh"
+        ]
+      ],
+      "tanyaB": [
+        "{a}…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Indonesia merdeka pada 17 Agustus 1945.",
+          "fakta"
+        ],
+        [
+          "Air mendidih pada suhu 100 °C di permukaan laut.",
+          "fakta"
+        ],
+        [
+          "Bendera Indonesia berwarna merah dan putih.",
+          "fakta"
+        ],
+        [
+          "Satu minggu terdiri atas tujuh hari.",
+          "fakta"
+        ],
+        [
+          "Kelas kami terdiri atas 28 siswa.",
+          "fakta"
+        ],
+        [
+          "Matahari terbit di sebelah timur.",
+          "fakta"
+        ],
+        [
+          "Menurut saya, film itu sangat membosankan.",
+          "opini"
+        ],
+        [
+          "Sepertinya besok akan menjadi hari yang menyenangkan.",
+          "opini"
+        ],
+        [
+          "Rendang adalah makanan paling enak di dunia.",
+          "opini"
+        ],
+        [
+          "Sebaiknya kita berlibur ke pantai saja.",
+          "opini"
+        ],
+        [
+          "Lagu itu terdengar paling merdu di telingaku.",
+          "opini"
+        ],
+        [
+          "Mungkin Rina lebih cocok menjadi ketua kelas.",
+          "opini"
+        ]
+      ],
+      "tanyaB": [
+        "Kalimat \"{a}\" termasuk…"
+      ],
+      "tanyaA": [
+        "Contoh kalimat {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "menentukan narasumber",
+          "tahap persiapan"
+        ],
+        [
+          "menyusun daftar pertanyaan",
+          "tahap persiapan"
+        ],
+        [
+          "membuat janji dengan narasumber",
+          "tahap persiapan"
+        ],
+        [
+          "memberi salam dan memperkenalkan diri",
+          "tahap pelaksanaan"
+        ],
+        [
+          "mencatat jawaban narasumber",
+          "tahap pelaksanaan"
+        ],
+        [
+          "mengucapkan terima kasih",
+          "tahap penutup"
+        ],
+        [
+          "menulis laporan hasil wawancara",
+          "tahap penutup"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" termasuk…"
+      ],
+      "tanyaA": [
+        "Kegiatan pada {b} wawancara adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "sikap pewawancara",
+      "benar": [
+        "Memberi salam sebelum bertanya.",
+        "Memakai bahasa yang sopan.",
+        "Mendengarkan jawaban narasumber sampai selesai.",
+        "Mencatat jawaban dengan teliti.",
+        "Mengucapkan terima kasih di akhir wawancara."
+      ],
+      "salah": [
+        "Memotong jawaban narasumber.",
+        "Bertanya hal pribadi yang membuat narasumber tidak nyaman.",
+        "Datang terlambat tanpa kabar.",
+        "Bermain HP saat narasumber berbicara.",
+        "Memaksa narasumber menjawab."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Memberi salam sebelum bertanya.",
+          "sikap yang baik"
+        ],
+        [
+          "Memakai bahasa yang sopan.",
+          "sikap yang baik"
+        ],
+        [
+          "Mendengarkan jawaban narasumber sampai selesai.",
+          "sikap yang baik"
+        ],
+        [
+          "Mencatat jawaban dengan teliti.",
+          "sikap yang baik"
+        ],
+        [
+          "Mengucapkan terima kasih di akhir wawancara.",
+          "sikap yang baik"
+        ],
+        [
+          "Memotong jawaban narasumber.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Bertanya hal pribadi yang membuat narasumber tidak nyaman.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Datang terlambat tanpa kabar.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Bermain HP saat narasumber berbicara.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Memaksa narasumber menjawab.",
+          "sikap yang tidak baik"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" termasuk…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "wawancara",
+      "benar": [
+        "Wawancara adalah kegiatan tanya jawab untuk mendapatkan informasi.",
+        "Narasumber adalah orang yang memberi informasi.",
+        "Daftar pertanyaan disiapkan sebelum wawancara.",
+        "Hasil wawancara dapat ditulis menjadi laporan.",
+        "Pertanyaan wawancara dapat memakai kata tanya apa, siapa, kapan, di mana, mengapa, dan bagaimana."
+      ],
+      "salah": [
+        "Narasumber adalah orang yang bertanya.",
+        "Wawancara dilakukan tanpa pertanyaan.",
+        "Pewawancara boleh mengubah jawaban narasumber sesuka hati.",
+        "Daftar pertanyaan dibuat setelah wawancara selesai.",
+        "Wawancara tidak memerlukan salam pembuka."
+      ]
+    }
+  ],
+  "jumlahSoal": 15
+}

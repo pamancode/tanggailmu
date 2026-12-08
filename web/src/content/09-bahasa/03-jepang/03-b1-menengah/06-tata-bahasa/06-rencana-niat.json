@@ -1,0 +1,55 @@
+{
+  "judul": "Rencana & niat: ～つもり・～(よ)うと思う",
+  "ikon": "🧩",
+  "menit": 8,
+  "ringkasan": "Bentuk kamus + つもりです = berniat. Bentuk ajakan (いこう, たべよう) + と おもっています = berpi…",
+  "tujuan": [
+    "Memahami: Rencana & niat: ～つもり・～(よ)うと思う",
+    "Menjawab 2 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Bentuk kamus + つもりです = berniat. Bentuk ajakan (いこう, たべよう) + と おもっています = berpikir untuk…."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "らいねん にほんへ いく つもりです。= Tahun depan berniat ke Jepang.\nくるまを かおうと おもっています。= Saya berpikir untuk membeli mobil."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Bentuk ajakan dari \"いく\" adalah…",
+      "pilihan": [
+        "いこう (ikō)",
+        "いきよう (ikiyō)",
+        "いくよう (ikuyō)",
+        "いけ (ike)"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Bentuk kamus + つもりです = berniat. Bentuk ajakan (いこう, たべよう) + と おもっています = berpikir untuk….",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Berniat belajar\" = べんきょうする ___ です。",
+      "pilihan": [
+        "つもり (tsumori)",
+        "ところ (tokoro)",
+        "はず (hazu)",
+        "ため (tame)"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Bentuk kamus + つもりです = berniat. Bentuk ajakan (いこう, たべよう) + と おもっています = berpikir untuk….",
+      "tanpaSuara": true
+    }
+  ]
+}

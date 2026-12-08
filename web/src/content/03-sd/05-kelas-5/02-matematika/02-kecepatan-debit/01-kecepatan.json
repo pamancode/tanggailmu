@@ -1,0 +1,82 @@
+{
+  "judul": "Kecepatan, Jarak, dan Waktu",
+  "ikon": "🚗",
+  "menit": 5,
+  "ringkasan": "Jarak = kecepatan × waktu.",
+  "tujuan": [
+    "Menghitung jarak, waktu, atau kecepatan"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Rumus",
+      "butir": [
+        "Jarak = kecepatan × waktu",
+        "Kecepatan = jarak : waktu",
+        "Waktu = jarak : kecepatan"
+      ]
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "Motor melaju 40 km/jam selama 3 jam → jarak = 40 × 3 = 120 km"
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Jarak 150 km ditempuh dalam 3 jam. Kecepatannya…",
+      "pilihan": [
+        "50 km/jam",
+        "450 km/jam",
+        "153 km/jam",
+        "30 km/jam"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Jarak = kecepatan × waktu."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "terapan",
+      "mode": [
+        "kecepatan"
+      ]
+    },
+    {
+      "jenis": "konversi",
+      "satuan": [
+        [
+          "jam",
+          "menit",
+          60
+        ],
+        [
+          "km",
+          "m",
+          1000
+        ]
+      ],
+      "maks": 10
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "kecepatan",
+      "benar": [
+        "Satuan kecepatan dapat ditulis km/jam.",
+        "Jarak sama dengan kecepatan dikali waktu.",
+        "Kecepatan sama dengan jarak dibagi waktu.",
+        "Waktu sama dengan jarak dibagi kecepatan.",
+        "Makin besar kecepatan, makin singkat waktu untuk jarak yang sama."
+      ],
+      "salah": [
+        "Jarak sama dengan kecepatan ditambah waktu.",
+        "Kecepatan sama dengan jarak dikali waktu.",
+        "Satuan kecepatan adalah kilogram.",
+        "Makin besar kecepatan, makin lama waktu untuk jarak yang sama.",
+        "Waktu sama dengan kecepatan dikali jarak."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

@@ -1,0 +1,69 @@
+{
+  "judul": "Perkalian sampai 100",
+  "ikon": "✖️",
+  "menit": 6,
+  "ringkasan": "Menghafal perkalian 1–10 dan sifat pertukaran.",
+  "tujuan": [
+    "Menyelesaikan perkalian bilangan 1–10",
+    "Memakai sifat pertukaran (komutatif)"
+  ],
+  "langkah": [
+    {
+      "jenis": "contoh",
+      "judul": "Sifat pertukaran",
+      "isi": "4 × 7 = 7 × 4 = 28"
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Trik perkalian 9",
+      "isi": "9 × 6 = 54 → angkanya 5 dan 4, jumlahnya 9"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Perkalian dengan 10: tambahkan nol di belakang. 7 × 10 = 70."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "7 × 8 = …",
+      "pilihan": [
+        "56",
+        "54",
+        "64",
+        "48"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Menghafal perkalian 1–10 dan sifat pertukaran."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "kali",
+      "maks": 10
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "perkalian",
+      "benar": [
+        "6 × 7 = 42",
+        "8 × 8 = 64",
+        "9 × 4 = 36",
+        "7 × 5 = 35",
+        "3 × 9 = 27",
+        "10 × 6 = 60",
+        "4 × 8 = 32"
+      ],
+      "salah": [
+        "6 × 7 = 48",
+        "8 × 8 = 68",
+        "9 × 4 = 32",
+        "7 × 5 = 30",
+        "3 × 9 = 24",
+        "10 × 6 = 16",
+        "4 × 8 = 36"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

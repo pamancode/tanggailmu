@@ -1,0 +1,103 @@
+{
+  "judul": "Hobi & Waktu Luang",
+  "ikon": "⚽",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨موسيقى⁩, ⁨رياضة⁩, ⁨غنى⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"hobi & waktu luang\" dalam bahasa Arab",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Arab"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "⚽ Hobi & Waktu Luang",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "موسيقى",
+      "baca": "mūsīqā",
+      "arti": "musik",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "رياضة",
+      "baca": "riyāḍah",
+      "arti": "olahraga",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "غنى",
+      "baca": "ghannā",
+      "arti": "menyanyi",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "رقص",
+      "baca": "raqaṣa",
+      "arti": "menari",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "سبح",
+      "baca": "sabaḥa",
+      "arti": "berenang",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "طبخ",
+      "baca": "ṭabakha",
+      "arti": "memasak",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "فيلم",
+      "baca": "fīlm",
+      "arti": "film",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "رسم",
+      "baca": "rasama",
+      "arti": "menggambar",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "كرة القدم",
+      "baca": "kurat al-qadam",
+      "arti": "sepak bola",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "لعب",
+      "baca": "laʿiba",
+      "arti": "bermain",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Banyak kata Indonesia berasal dari bahasa Arab (kitab, ilmu, waktu) — manfaatkan itu!"
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a2",
+      "tema": "hobi",
+      "nama": "Arab",
+      "lang": "ar-SA"
+    }
+  ],
+  "jumlahSoal": 8
+}

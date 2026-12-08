@@ -1,0 +1,155 @@
+{
+  "judul": "Sifat Magnet",
+  "ikon": "🧲",
+  "menit": 5,
+  "ringkasan": "Magnet menarik benda dari besi; kutub sejenis tolak-menolak, kutub berbeda tarik-menarik.",
+  "tujuan": [
+    "Menggolongkan benda magnetis dan nonmagnetis",
+    "Menjelaskan sifat kutub magnet"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Sifat magnet",
+      "butir": [
+        "Memiliki dua kutub: utara (U) dan selatan (S)",
+        "Kutub sejenis tolak-menolak (U–U, S–S)",
+        "Kutub tidak sejenis tarik-menarik (U–S)",
+        "Gaya magnet paling kuat di kutubnya",
+        "Gaya magnet dapat menembus kertas tipis"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Penggolongan benda",
+      "butir": [
+        "Magnetis (ditarik magnet): paku besi, peniti, jarum, klip besi",
+        "Nonmagnetis (tidak ditarik): kayu, plastik, kertas, karet, kaca"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Dua kutub utara magnet didekatkan akan…",
+      "pilihan": [
+        "tolak-menolak",
+        "tarik-menarik",
+        "diam saja",
+        "meleleh"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Magnet menarik benda dari besi; kutub sejenis tolak-menolak, kutub berbeda tarik-menarik."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "paku besi",
+          "benda magnetis"
+        ],
+        [
+          "peniti",
+          "benda magnetis"
+        ],
+        [
+          "jarum jahit",
+          "benda magnetis"
+        ],
+        [
+          "klip besi",
+          "benda magnetis"
+        ],
+        [
+          "mur besi",
+          "benda magnetis"
+        ],
+        [
+          "penghapus karet",
+          "benda nonmagnetis"
+        ],
+        [
+          "pensil kayu",
+          "benda nonmagnetis"
+        ],
+        [
+          "kertas",
+          "benda nonmagnetis"
+        ],
+        [
+          "gelas kaca",
+          "benda nonmagnetis"
+        ],
+        [
+          "sedotan plastik",
+          "benda nonmagnetis"
+        ],
+        [
+          "kain",
+          "benda nonmagnetis"
+        ]
+      ],
+      "tanyaB": [
+        "{a} termasuk…"
+      ],
+      "tanyaA": [
+        "Contoh {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "utara dan utara",
+          "tolak-menolak"
+        ],
+        [
+          "selatan dan selatan",
+          "tolak-menolak"
+        ],
+        [
+          "utara dan selatan",
+          "tarik-menarik"
+        ],
+        [
+          "selatan dan utara",
+          "tarik-menarik"
+        ]
+      ],
+      "tanyaB": [
+        "Kutub {a} jika didekatkan akan…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "kompas",
+          "jarum magnet"
+        ],
+        [
+          "pintu kulkas",
+          "karet bermagnet"
+        ],
+        [
+          "bel listrik",
+          "elektromagnet"
+        ],
+        [
+          "pengeras suara (speaker)",
+          "magnet permanen"
+        ],
+        [
+          "derek di tempat barang bekas",
+          "elektromagnet"
+        ]
+      ],
+      "tanyaB": [
+        "Pada {a}, magnet dipakai dalam bentuk…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

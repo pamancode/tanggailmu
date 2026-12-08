@@ -1,0 +1,233 @@
+{
+  "judul": "Months of the Year",
+  "ikon": "🗓️",
+  "menit": 15,
+  "ringkasan": "Nama-nama bulan dalam bahasa Inggris.",
+  "tujuan": [
+    "Menyebutkan nama bulan dalam bahasa Inggris"
+  ],
+  "langkah": [
+    {
+      "jenis": "frasa",
+      "asing": "January",
+      "baca": "JÉ-nyu-é-ri",
+      "arti": "Januari",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "February",
+      "baca": "FÉB-ru-é-ri",
+      "arti": "Februari",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "March",
+      "baca": "marc",
+      "arti": "Maret",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "April",
+      "baca": "ÉI-pril",
+      "arti": "April",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "May",
+      "baca": "méi",
+      "arti": "Mei",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "June",
+      "baca": "juun",
+      "arti": "Juni",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "July",
+      "baca": "ju-LAI",
+      "arti": "Juli",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "August",
+      "baca": "O-gest",
+      "arti": "Agustus",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "September",
+      "baca": "sép-TÉM-ber",
+      "arti": "September",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "October",
+      "baca": "ok-TOU-ber",
+      "arti": "Oktober",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "November",
+      "baca": "nou-VÉM-ber",
+      "arti": "November",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "December",
+      "baca": "di-SÉM-ber",
+      "arti": "Desember",
+      "lang": "en-US"
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"August\" artinya…",
+      "pilihan": [
+        "Agustus",
+        "April",
+        "Oktober",
+        "Juni"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Nama-nama bulan dalam bahasa Inggris."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "January",
+          "Januari"
+        ],
+        [
+          "February",
+          "Februari"
+        ],
+        [
+          "March",
+          "Maret"
+        ],
+        [
+          "April",
+          "April"
+        ],
+        [
+          "May",
+          "Mei"
+        ],
+        [
+          "June",
+          "Juni"
+        ],
+        [
+          "July",
+          "Juli"
+        ],
+        [
+          "August",
+          "Agustus"
+        ],
+        [
+          "September",
+          "September"
+        ],
+        [
+          "October",
+          "Oktober"
+        ],
+        [
+          "November",
+          "November"
+        ],
+        [
+          "December",
+          "Desember"
+        ]
+      ],
+      "tanyaB": [
+        "Arti kata \"{a}\" adalah…",
+        "\"{a}\" dalam bahasa Indonesia adalah…"
+      ],
+      "tanyaA": [
+        "Bahasa Inggris dari \"{b}\" adalah…"
+      ],
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "January",
+          "first"
+        ],
+        [
+          "February",
+          "second"
+        ],
+        [
+          "March",
+          "third"
+        ],
+        [
+          "April",
+          "fourth"
+        ],
+        [
+          "May",
+          "fifth"
+        ],
+        [
+          "June",
+          "sixth"
+        ],
+        [
+          "July",
+          "seventh"
+        ],
+        [
+          "August",
+          "eighth"
+        ],
+        [
+          "September",
+          "ninth"
+        ],
+        [
+          "October",
+          "tenth"
+        ],
+        [
+          "November",
+          "eleventh"
+        ],
+        [
+          "December",
+          "twelfth"
+        ]
+      ],
+      "tanyaB": [
+        "{a} is the … month of the year."
+      ],
+      "tanyaA": [
+        "The {b} month of the year is…"
+      ],
+      "tanpaSuara": true
+    }
+  ],
+  "jumlahSoal": 6
+}

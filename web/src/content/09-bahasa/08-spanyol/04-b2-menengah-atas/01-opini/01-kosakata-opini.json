@@ -1,0 +1,107 @@
+{
+  "judul": "Berpendapat",
+  "ikon": "🗣️",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨en mi opinión⁩, ⁨estoy de acuerdo⁩, ⁨no estoy de acuerdo⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"berpendapat\" dalam bahasa Spanyol",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Spanyol"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🗣️ Berpendapat",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": hampir semua huruf dibaca seperti bahasa Indonesia. é dibaca seperti \"enak\". th = ujung lidah di antara gigi (logat Spanyol). kh = h kasar dari tenggorokan (seperti \"akhir\"). c dibaca seperti \"cari\". r di awal kata dan rr digetarkan kuat."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "en mi opinión",
+      "baca": "én mi opinion",
+      "arti": "menurut saya",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "estoy de acuerdo",
+      "baca": "éstoi dé akuérdo",
+      "arti": "saya setuju",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "no estoy de acuerdo",
+      "baca": "no éstoi dé akuérdo",
+      "arti": "saya tidak setuju",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "en primer lugar",
+      "baca": "én primér lugar",
+      "arti": "pertama",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "además",
+      "baca": "adémas",
+      "arti": "selain itu",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "sin embargo",
+      "baca": "sin émbargo",
+      "arti": "namun",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "por lo tanto",
+      "baca": "por lo tanto",
+      "arti": "oleh karena itu",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "por ejemplo",
+      "baca": "por ékhémplo",
+      "arti": "misalnya",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "en conclusión",
+      "baca": "én konklusion",
+      "arti": "kesimpulannya",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "por un lado … por otro lado",
+      "baca": "por un lado … por otro lado",
+      "arti": "di satu sisi … di sisi lain",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Bahasa Spanyol dibaca hampir persis seperti tulisannya — mirip bahasa Indonesia!"
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "b2",
+      "tema": "opini",
+      "nama": "Spanyol",
+      "lang": "es-ES"
+    }
+  ],
+  "jumlahSoal": 8
+}

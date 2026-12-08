@@ -1,0 +1,42 @@
+{
+  "judul": "Kata kerja lampau (fiʿl māḍī)",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "Bentuk dasar huruf 3: كتب (kataba) = ia (lk) telah menulis; كتبتُ (katabtu) =…",
+  "tujuan": [
+    "Memahami: Kata kerja lampau (fiʿl māḍī)",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Bentuk dasar huruf 3: كتب (kataba) = ia (lk) telah menulis; كتبتُ (katabtu) = saya telah menulis."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "ذهبتُ إلى المدرسة = Saya telah pergi ke sekolah."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Saya telah membaca\" = …",
+      "pilihan": [
+        "قرأتُ (qaraʾtu)",
+        "قرأ (qaraʾa)",
+        "يقرأ (yaqraʾu)",
+        "اقرأ (iqraʾ)"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Bentuk dasar huruf 3: كتب (kataba) = ia (lk) telah menulis; كتبتُ (katabtu) = saya telah menulis.",
+      "tanpaSuara": true
+    }
+  ]
+}

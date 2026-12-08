@@ -1,0 +1,144 @@
+{
+  "judul": "Berkarya dari Bahan Bekas",
+  "ikon": "♻️",
+  "menit": 5,
+  "ringkasan": "Barang bekas dapat diolah menjadi karya seni yang bermanfaat (3R).",
+  "tujuan": [
+    "Menjelaskan prinsip 3R",
+    "Membuat karya dari bahan bekas"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Prinsip 3R",
+      "butir": [
+        "Reduce: mengurangi pemakaian barang sekali pakai",
+        "Reuse: memakai ulang barang",
+        "Recycle: mendaur ulang menjadi barang baru"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Contoh karya",
+      "butir": [
+        "Botol plastik → pot tanaman",
+        "Kardus → rumah-rumahan atau rak",
+        "Kain perca → keset atau tas",
+        "Tutup botol → hiasan dinding mozaik"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Memakai ulang botol bekas sebagai tempat pensil termasuk…",
+      "pilihan": [
+        "reuse",
+        "reduce",
+        "recycle",
+        "reject"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Barang bekas dapat diolah menjadi karya seni yang bermanfaat (3R)."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "membawa tas belanja sendiri",
+          "reduce"
+        ],
+        [
+          "mengurangi pemakaian sedotan plastik",
+          "reduce"
+        ],
+        [
+          "memakai botol minum isi ulang",
+          "reduce"
+        ],
+        [
+          "memakai kaleng bekas sebagai tempat pensil",
+          "reuse"
+        ],
+        [
+          "memakai kardus bekas untuk menyimpan mainan",
+          "reuse"
+        ],
+        [
+          "memberikan baju layak pakai kepada orang lain",
+          "reuse"
+        ],
+        [
+          "mengolah kertas bekas menjadi kertas daur ulang",
+          "recycle"
+        ],
+        [
+          "melelehkan plastik bekas menjadi bijih plastik baru",
+          "recycle"
+        ],
+        [
+          "mengolah sampah organik menjadi kompos",
+          "recycle"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" termasuk prinsip…"
+      ],
+      "tanyaA": [
+        "Contoh prinsip {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "botol plastik",
+          "pot tanaman"
+        ],
+        [
+          "kain perca",
+          "keset"
+        ],
+        [
+          "tutup botol",
+          "hiasan dinding mozaik"
+        ],
+        [
+          "koran bekas",
+          "anyaman keranjang"
+        ],
+        [
+          "ban bekas",
+          "kursi taman"
+        ]
+      ],
+      "tanyaB": [
+        "Bahan bekas {a} dapat dibuat menjadi…"
+      ],
+      "tanyaA": [
+        "Karya {b} dapat dibuat dari…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "3R",
+      "benar": [
+        "Reduce berarti mengurangi.",
+        "Reuse berarti memakai ulang.",
+        "Recycle berarti mendaur ulang.",
+        "Prinsip 3R membantu mengurangi sampah.",
+        "Botol bekas dapat dijadikan pot tanaman."
+      ],
+      "salah": [
+        "Reduce berarti mendaur ulang.",
+        "Reuse berarti membuang barang.",
+        "Recycle berarti membakar sampah.",
+        "Prinsip 3R menambah sampah.",
+        "Barang bekas tidak bisa dijadikan karya seni."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

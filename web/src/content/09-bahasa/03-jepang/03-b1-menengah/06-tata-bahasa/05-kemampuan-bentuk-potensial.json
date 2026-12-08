@@ -1,0 +1,55 @@
+{
+  "judul": "Kemampuan: bentuk potensial ～られる/～える",
+  "ikon": "🧩",
+  "menit": 8,
+  "ringkasan": "Golongan 1: u → e + る (かく→かける). Golongan 2: る → られる (たべる→たべられる). する→できる, くる→こ…",
+  "tujuan": [
+    "Memahami: Kemampuan: bentuk potensial ～られる/～える",
+    "Menjawab 2 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Golongan 1: u → e + る (かく→かける). Golongan 2: る → られる (たべる→たべられる). する→できる, くる→こられる."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "にほんごが はなせます。= Bisa berbicara bahasa Jepang.\nさしみが たべられません。= Tidak bisa makan sashimi."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Bentuk \"bisa berenang\" dari およぐ (oyogu) adalah…",
+      "pilihan": [
+        "およげる (oyogeru)",
+        "およがれる (oyogareru)",
+        "およぎられる (oyogirareru)",
+        "およぐできる (oyogu dekiru)"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Golongan 1: u → e + る (かく→かける). Golongan 2: る → られる (たべる→たべられる). する→できる, くる→こられる.",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Bentuk \"bisa\" dari する adalah…",
+      "pilihan": [
+        "できる (dekiru)",
+        "しられる (shirareru)",
+        "すれる (sureru)",
+        "させる (saseru)"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Golongan 1: u → e + る (かく→かける). Golongan 2: る → られる (たべる→たべられる). する→できる, くる→こられる.",
+      "tanpaSuara": true
+    }
+  ]
+}

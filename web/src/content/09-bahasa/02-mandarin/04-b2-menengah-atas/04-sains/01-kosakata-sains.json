@@ -1,0 +1,103 @@
+{
+  "judul": "Sains & Penelitian",
+  "ikon": "🔬",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨实验⁩, ⁨理论⁩, ⁨证据⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"sains & penelitian\" dalam bahasa Mandarin",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Mandarin"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🔬 Sains & Penelitian",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "实验",
+      "baca": "shíyàn",
+      "arti": "percobaan",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "理论",
+      "baca": "lǐlùn",
+      "arti": "teori",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "证据",
+      "baca": "zhèngjù",
+      "arti": "bukti",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "科学家",
+      "baca": "kēxuéjiā",
+      "arti": "ilmuwan",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "发现",
+      "baca": "fāxiàn",
+      "arti": "penemuan",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "数据",
+      "baca": "shùjù",
+      "arti": "data",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "实验室",
+      "baca": "shíyànshì",
+      "arti": "laboratorium",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "测量",
+      "baca": "cèliáng",
+      "arti": "mengukur",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "观察",
+      "baca": "guānchá",
+      "arti": "mengamati",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "假设",
+      "baca": "jiǎshè",
+      "arti": "hipotesis",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Hafalkan pinyin dan nadanya bersama hanzi-nya."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "b2",
+      "tema": "sains",
+      "nama": "Mandarin",
+      "lang": "zh-CN"
+    }
+  ],
+  "jumlahSoal": 8
+}

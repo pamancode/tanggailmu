@@ -1,0 +1,115 @@
+{
+  "menit": 7,
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Orang yang memakai barang disebut…",
+      "pilihan": [
+        "Konsumen",
+        "Produsen",
+        "Distributor"
+      ],
+      "jawaban": 0
+    }
+  ],
+  "jumlahSoal": 10,
+  "judul": "Kegiatan Ekonomi",
+  "ikon": "🏪",
+  "ringkasan": "Produksi, distribusi, konsumsi.",
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Tiga kegiatan ekonomi",
+      "butir": [
+        "Produksi: membuat barang/jasa (produsen)",
+        "Distribusi: menyalurkan barang (distributor)",
+        "Konsumsi: memakai barang (konsumen)"
+      ]
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "ekonomi"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "pangan, sandang, papan",
+          "kebutuhan primer"
+        ],
+        [
+          "televisi dan kulkas",
+          "kebutuhan sekunder"
+        ],
+        [
+          "mobil mewah dan perhiasan",
+          "kebutuhan tersier"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" termasuk…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "produsen",
+          "orang yang membuat barang atau jasa"
+        ],
+        [
+          "konsumen",
+          "orang yang memakai barang atau jasa"
+        ],
+        [
+          "distributor",
+          "orang yang menyalurkan barang dari produsen ke konsumen"
+        ],
+        [
+          "koperasi",
+          "badan usaha berasas kekeluargaan"
+        ],
+        [
+          "pasar",
+          "tempat bertemunya penjual dan pembeli"
+        ],
+        [
+          "barter",
+          "tukar-menukar barang dengan barang"
+        ]
+      ],
+      "tanyaB": [
+        "{a} adalah…"
+      ],
+      "tanyaA": [
+        "Istilah untuk {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "kegiatan ekonomi",
+      "benar": [
+        "Menabung adalah menyisihkan uang untuk masa depan.",
+        "Petani termasuk produsen.",
+        "Uang adalah alat tukar yang sah.",
+        "Kebutuhan primer harus dipenuhi lebih dulu.",
+        "Bank Indonesia adalah bank sentral Indonesia.",
+        "Pembeli di pasar adalah konsumen."
+      ],
+      "salah": [
+        "Mobil mewah termasuk kebutuhan primer.",
+        "Barter adalah jual beli memakai uang.",
+        "Konsumen adalah orang yang membuat barang.",
+        "Menabung berarti menghabiskan uang.",
+        "Kebutuhan tersier harus dipenuhi paling dulu.",
+        "Distributor adalah pemakai akhir barang."
+      ]
+    }
+  ],
+  "tujuan": [
+    "Membedakan produsen, distributor, dan konsumen",
+    "Memberi contoh kegiatan ekonomi"
+  ]
+}

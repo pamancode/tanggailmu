@@ -1,0 +1,230 @@
+{
+  "judul": "Penilaian Akhir Tahun",
+  "ikon": "📝",
+  "menit": 5,
+  "ringkasan": "Soal campuran dari semua bab PJOK semester 2. Kerjakan dengan tenang ya!",
+  "tujuan": [
+    "Mengerjakan soal campuran PJOK semester 2",
+    "Mengetahui bab mana yang perlu diulang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Siap ulangan?",
+      "isi": "Ulangan ini berisi soal dari semua bab PJOK semester 2: Senam dan Hidup Sehat."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Baca soal pelan-pelan. Kalau ragu, buka lagi bab yang berhubungan, lalu coba ulangi ulangan ini."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "pjok-s2"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "jongkok dengan tangan di matras",
+          "guling depan langkah 1"
+        ],
+        [
+          "memasukkan dagu ke dada",
+          "guling depan langkah 2"
+        ],
+        [
+          "mendorong dengan kaki lalu berguling",
+          "guling depan langkah 3"
+        ],
+        [
+          "kembali ke posisi jongkok",
+          "guling depan langkah 4"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" adalah…"
+      ],
+      "tanyaA": [
+        "Gerakan untuk {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "senam lantai",
+      "benar": [
+        "Senam lantai dilakukan di atas matras.",
+        "Saat guling depan, dagu dimasukkan ke dada.",
+        "Pada sikap lilin, pinggang ditopang dengan tangan.",
+        "Senam lantai melatih kelenturan tubuh.",
+        "Pemanasan dilakukan sebelum senam."
+      ],
+      "salah": [
+        "Senam lantai dilakukan di atas aspal.",
+        "Saat guling depan, kepala bagian atas yang menumpu.",
+        "Sikap lilin dilakukan sambil berdiri.",
+        "Senam lantai tidak memerlukan pemanasan.",
+        "Guling depan dilakukan dengan dagu diangkat."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "guling depan",
+          "berguling ke depan dengan dagu masuk ke dada"
+        ],
+        [
+          "guling belakang",
+          "berguling ke belakang dengan tangan menumpu di samping telinga"
+        ],
+        [
+          "sikap lilin",
+          "berbaring lalu mengangkat kaki lurus ke atas dengan pinggang ditopang"
+        ],
+        [
+          "kayang",
+          "melengkungkan badan ke belakang dengan tangan dan kaki menumpu"
+        ],
+        [
+          "berdiri dengan kepala",
+          "kepala dan tangan menumpu, kaki lurus ke atas"
+        ]
+      ],
+      "tanyaB": [
+        "Gerakan {a} adalah…"
+      ],
+      "tanyaA": [
+        "Gerakan \"{b}\" disebut…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "keselamatan senam lantai",
+      "benar": [
+        "Senam lantai dilakukan di atas matras.",
+        "Pemanasan dilakukan sebelum senam lantai.",
+        "Guru atau teman membantu menjaga saat latihan.",
+        "Pakaian olahraga membuat gerakan lebih leluasa.",
+        "Benda tajam di saku dikeluarkan sebelum senam."
+      ],
+      "salah": [
+        "Senam lantai dilakukan di atas lantai keramik tanpa alas.",
+        "Pemanasan tidak diperlukan sebelum senam.",
+        "Berguling sambil membawa pensil di saku itu aman.",
+        "Senam lantai sebaiknya dilakukan sendirian tanpa pengawasan.",
+        "Memakai rok panjang membuat senam lebih aman."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "flu",
+          "percikan bersin dan batuk"
+        ],
+        [
+          "diare",
+          "makanan dan minuman yang kotor"
+        ],
+        [
+          "demam berdarah",
+          "gigitan nyamuk Aedes aegypti"
+        ],
+        [
+          "cacingan",
+          "tangan dan kaki yang kotor"
+        ],
+        [
+          "malaria",
+          "gigitan nyamuk Anopheles"
+        ]
+      ],
+      "tanyaB": [
+        "Penyakit {a} menular melalui…"
+      ],
+      "tanyaA": [
+        "Penyakit yang menular melalui {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "mencegah penyakit",
+      "benar": [
+        "Menutup mulut dengan lengan saat batuk.",
+        "Mencuci tangan dengan sabun.",
+        "Menguras bak mandi seminggu sekali.",
+        "Memakai alas kaki saat bermain di tanah.",
+        "Minum air yang sudah dimasak.",
+        "Memotong kuku secara rutin."
+      ],
+      "salah": [
+        "Batuk tanpa menutup mulut.",
+        "Jajan makanan yang dihinggapi lalat.",
+        "Membiarkan genangan air di kaleng bekas.",
+        "Bermain di tanah tanpa alas kaki lalu makan tanpa cuci tangan.",
+        "Minum air mentah dari sungai.",
+        "Membiarkan kuku panjang dan kotor."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Menutup mulut dengan lengan saat batuk.",
+          "sikap yang baik"
+        ],
+        [
+          "Mencuci tangan dengan sabun.",
+          "sikap yang baik"
+        ],
+        [
+          "Menguras bak mandi seminggu sekali.",
+          "sikap yang baik"
+        ],
+        [
+          "Memakai alas kaki saat bermain di tanah.",
+          "sikap yang baik"
+        ],
+        [
+          "Minum air yang sudah dimasak.",
+          "sikap yang baik"
+        ],
+        [
+          "Memotong kuku secara rutin.",
+          "sikap yang baik"
+        ],
+        [
+          "Batuk tanpa menutup mulut.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Jajan makanan yang dihinggapi lalat.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Membiarkan genangan air di kaleng bekas.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Bermain di tanah tanpa alas kaki lalu makan tanpa cuci tangan.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Minum air mentah dari sungai.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Membiarkan kuku panjang dan kotor.",
+          "sikap yang tidak baik"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" termasuk…"
+      ]
+    }
+  ],
+  "jumlahSoal": 15
+}

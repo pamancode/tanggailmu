@@ -1,0 +1,42 @@
+{
+  "judul": "Ingin: ～たい",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "Kata kerja (bentuk ます tanpa ます) + たい = ingin.",
+  "tujuan": [
+    "Memahami: Ingin: ～たい",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Kata kerja (bentuk ます tanpa ます) + たい = ingin."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "にほんに いきたいです。= Saya ingin pergi ke Jepang."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Ingin makan\" = …",
+      "pilihan": [
+        "たべたい",
+        "たべます",
+        "たべて",
+        "たべました"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Kata kerja (bentuk ます tanpa ます) + たい = ingin.",
+      "tanpaSuara": true
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "judul": "Perbandingan: -er/more & -est/most",
+  "ikon": "🧩",
+  "menit": 9,
+  "ringkasan": "Kata sifat pendek: -er (lebih), -est (paling). Kata sifat panjang: more/most.…",
+  "tujuan": [
+    "Memahami: Perbandingan: -er/more & -est/most",
+    "Menjawab 3 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Kata sifat pendek: -er (lebih), -est (paling). Kata sifat panjang: more/most. Tak beraturan: good-better-best, bad-worse-worst."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "Budi is taller than Andi.\nThis book is more interesting than that one.\nShe is the best student in class."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "My bag is ___ than yours.",
+      "pilihan": [
+        "heavier",
+        "more heavy",
+        "heavyer",
+        "heaviest"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Kata sifat pendek: -er (lebih), -est (paling). Kata sifat panjang: more/most. Tak beraturan: good-better-best, bad-worse-worst.",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "This is the ___ film I have ever seen.",
+      "pilihan": [
+        "worst",
+        "baddest",
+        "worse",
+        "most bad"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Kata sifat pendek: -er (lebih), -est (paling). Kata sifat panjang: more/most. Tak beraturan: good-better-best, bad-worse-worst.",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Math is ___ than art for me.",
+      "pilihan": [
+        "more difficult",
+        "difficulter",
+        "most difficult",
+        "difficult"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Kata sifat pendek: -er (lebih), -est (paling). Kata sifat panjang: more/most. Tak beraturan: good-better-best, bad-worse-worst.",
+      "tanpaSuara": true
+    }
+  ]
+}

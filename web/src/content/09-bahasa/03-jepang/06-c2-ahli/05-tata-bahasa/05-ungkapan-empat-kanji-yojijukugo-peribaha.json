@@ -1,0 +1,55 @@
+{
+  "judul": "Ungkapan empat kanji (yojijukugo) & peribahasa",
+  "ikon": "🧩",
+  "menit": 8,
+  "ringkasan": "Penutur mahir memakai 四字熟語 seperti 一石二鳥 (sekali dayung dua pulau terlampaui),…",
+  "tujuan": [
+    "Memahami: Ungkapan empat kanji (yojijukugo) & peribahasa",
+    "Menjawab 2 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Penutur mahir memakai 四字熟語 seperti 一石二鳥 (sekali dayung dua pulau terlampaui), 一期一会 (pertemuan sekali seumur hidup), 十人十色 (lain orang lain selera)."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "一石二鳥 (isseki nichō)\n十人十色 (jūnin toiro)\n猿も木から落ちる (saru mo ki kara ochiru) = sepandai-pandai tupai melompat…"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"十人十色\" (jūnin toiro) artinya…",
+      "pilihan": [
+        "tiap orang punya selera berbeda",
+        "sepuluh orang berbaju warna-warni",
+        "bersatu kita teguh",
+        "waktu adalah uang"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Penutur mahir memakai 四字熟語 seperti 一石二鳥 (sekali dayung dua pulau terlampaui), 一期一会 (pertemuan sekali seumur hidup), 十人十色 (lain orang lain selera).",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Padanan \"sekali dayung dua pulau terlampaui\" adalah…",
+      "pilihan": [
+        "一石二鳥 (isseki nichō)",
+        "一期一会 (ichigo ichie)",
+        "十人十色 (jūnin toiro)",
+        "七転八起 (shichiten hakki)"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Penutur mahir memakai 四字熟語 seperti 一石二鳥 (sekali dayung dua pulau terlampaui), 一期一会 (pertemuan sekali seumur hidup), 十人十色 (lain orang lain selera).",
+      "tanpaSuara": true
+    }
+  ]
+}

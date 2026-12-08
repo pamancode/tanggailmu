@@ -1,0 +1,11 @@
+{
+  "jenis": "mapel",
+  "nama": "Seni Rupa",
+  "ikon": "🎨",
+  "warna": "#a855f7",
+  "keterangan": "Warna, gambar ilustrasi, dan kerajinan kertas",
+  "lencana": {
+    "nama": "Lulus Seni Rupa Kelas 3",
+    "ikon": "🎨"
+  }
+}

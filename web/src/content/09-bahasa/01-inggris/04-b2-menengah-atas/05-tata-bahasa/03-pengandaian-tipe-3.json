@@ -1,0 +1,55 @@
+{
+  "judul": "Pengandaian tipe 3",
+  "ikon": "🧩",
+  "menit": 8,
+  "ringkasan": "If + had + verb 3, would have + verb 3. Untuk masa lalu yang tidak terjadi (p…",
+  "tujuan": [
+    "Memahami: Pengandaian tipe 3",
+    "Menjawab 2 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "If + had + verb 3, would have + verb 3. Untuk masa lalu yang tidak terjadi (penyesalan/khayalan)."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "If I had studied, I would have passed.\nIf she had left earlier, she wouldn't have missed the train."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "If we ___ earlier, we would have caught the bus.",
+      "pilihan": [
+        "had left",
+        "left",
+        "have left",
+        "would leave"
+      ],
+      "jawaban": 0,
+      "penjelasan": "If + had + verb 3, would have + verb 3. Untuk masa lalu yang tidak terjadi (penyesalan/khayalan).",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "If you had told me, I ___ you.",
+      "pilihan": [
+        "would have helped",
+        "would help",
+        "had helped",
+        "will help"
+      ],
+      "jawaban": 0,
+      "penjelasan": "If + had + verb 3, would have + verb 3. Untuk masa lalu yang tidak terjadi (penyesalan/khayalan).",
+      "tanpaSuara": true
+    }
+  ]
+}

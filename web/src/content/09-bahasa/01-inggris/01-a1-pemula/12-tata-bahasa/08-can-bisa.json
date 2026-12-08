@@ -1,0 +1,55 @@
+{
+  "judul": "Can (bisa)",
+  "ikon": "🧩",
+  "menit": 8,
+  "ringkasan": "can + kata kerja dasar untuk kemampuan atau izin. Negatif: cannot / can't. Ti…",
+  "tujuan": [
+    "Memahami: Can (bisa)",
+    "Menjawab 2 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "can + kata kerja dasar untuk kemampuan atau izin. Negatif: cannot / can't. Tidak ada -s untuk he/she."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "I can swim.\nShe can't drive.\nCan I go to the toilet?"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "She ___ speak three languages.",
+      "pilihan": [
+        "can",
+        "cans",
+        "can to",
+        "is can"
+      ],
+      "jawaban": 0,
+      "penjelasan": "can + kata kerja dasar untuk kemampuan atau izin. Negatif: cannot / can't. Tidak ada -s untuk he/she.",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Kalimat yang benar adalah…",
+      "pilihan": [
+        "He can play guitar.",
+        "He cans play guitar.",
+        "He can plays guitar.",
+        "He can to play guitar."
+      ],
+      "jawaban": 0,
+      "penjelasan": "can + kata kerja dasar untuk kemampuan atau izin. Negatif: cannot / can't. Tidak ada -s untuk he/she.",
+      "tanpaSuara": true
+    }
+  ]
+}

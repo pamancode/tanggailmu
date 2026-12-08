@@ -1,0 +1,112 @@
+{
+  "judul": "Produksi, Distribusi, Konsumsi, dan Koperasi",
+  "ikon": "🏪",
+  "menit": 5,
+  "ringkasan": "Tiga kegiatan ekonomi utama dan koperasi sebagai usaha bersama.",
+  "tujuan": [
+    "Membedakan produksi, distribusi, dan konsumsi",
+    "Menjelaskan koperasi"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Kegiatan ekonomi",
+      "butir": [
+        "Produksi: membuat atau menambah nilai barang/jasa (petani menanam padi)",
+        "Distribusi: menyalurkan barang dari produsen ke konsumen (sopir truk mengantar beras)",
+        "Konsumsi: memakai barang/jasa (keluarga makan nasi)"
+      ]
+    },
+    {
+      "jenis": "teks",
+      "judul": "Koperasi",
+      "isi": "Koperasi adalah badan usaha bersama berasaskan kekeluargaan. Bapak Koperasi Indonesia adalah Mohammad Hatta. Hari Koperasi diperingati setiap 12 Juli."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Pedagang mengantar sayur ke pasar termasuk kegiatan…",
+      "pilihan": [
+        "distribusi",
+        "produksi",
+        "konsumsi",
+        "koperasi"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Tiga kegiatan ekonomi utama dan koperasi sebagai usaha bersama."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "petani menanam padi",
+          "produksi"
+        ],
+        [
+          "penjahit membuat baju",
+          "produksi"
+        ],
+        [
+          "pabrik membuat sepatu",
+          "produksi"
+        ],
+        [
+          "ibu membuat kue untuk dijual",
+          "produksi"
+        ],
+        [
+          "sopir truk mengantar beras ke toko",
+          "distribusi"
+        ],
+        [
+          "pedagang menjual sayur di pasar",
+          "distribusi"
+        ],
+        [
+          "kurir mengantar paket",
+          "distribusi"
+        ],
+        [
+          "keluarga makan nasi",
+          "konsumsi"
+        ],
+        [
+          "siswa memakai seragam baru",
+          "konsumsi"
+        ],
+        [
+          "ayah membeli bensin untuk motornya",
+          "konsumsi"
+        ]
+      ],
+      "tanyaB": [
+        "Kegiatan \"{a}\" termasuk…"
+      ],
+      "tanyaA": [
+        "Contoh kegiatan {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "koperasi",
+      "benar": [
+        "Koperasi berasaskan kekeluargaan.",
+        "Bapak Koperasi Indonesia adalah Mohammad Hatta.",
+        "Hari Koperasi diperingati setiap 12 Juli.",
+        "Anggota koperasi membayar simpanan pokok saat mendaftar.",
+        "Keuntungan koperasi disebut sisa hasil usaha (SHU)."
+      ],
+      "salah": [
+        "Koperasi dimiliki oleh satu orang saja.",
+        "Bapak Koperasi Indonesia adalah Soekarno.",
+        "Hari Koperasi diperingati setiap 17 Agustus.",
+        "Koperasi bertujuan menguntungkan satu orang.",
+        "Anggota koperasi tidak boleh ikut rapat anggota."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

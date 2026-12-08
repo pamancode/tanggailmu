@@ -1,0 +1,47 @@
+{
+  "judul": "Soal Cerita Pengurangan",
+  "ikon": "📖",
+  "menit": 5,
+  "ringkasan": "Menyelesaikan cerita sehari-hari dengan pengurangan.",
+  "tujuan": [
+    "Mengubah cerita menjadi kalimat pengurangan",
+    "Menyelesaikan soal cerita sampai 10"
+  ],
+  "langkah": [
+    {
+      "jenis": "contoh",
+      "judul": "Cerita",
+      "isi": "Ada 8 burung di pohon. 3 burung terbang.\nBerapa burung yang tinggal?\n8 − 3 = 5 burung"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Kata \"terbang\", \"dimakan\", \"diberikan\", \"sisa\" biasanya berarti pengurangan."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Ada 9 apel, dimakan 4. Sisa apel…",
+      "pilihan": [
+        "5",
+        "13",
+        "4",
+        "6"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Menyelesaikan cerita sehari-hari dengan pengurangan."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "cerita",
+      "operasi": "-",
+      "maks": 10
+    },
+    {
+      "jenis": "kurang",
+      "maks": 10
+    }
+  ],
+  "jumlahSoal": 6
+}

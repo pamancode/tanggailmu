@@ -1,0 +1,68 @@
+{
+  "judul": "Modal kewajiban: must, have to, should",
+  "ikon": "🧩",
+  "menit": 9,
+  "ringkasan": "must = wajib (dari diri sendiri/aturan tegas), have to = harus (karena aturan…",
+  "tujuan": [
+    "Memahami: Modal kewajiban: must, have to, should",
+    "Menjawab 3 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "must = wajib (dari diri sendiri/aturan tegas), have to = harus (karena aturan luar), should = sebaiknya (saran). mustn't = dilarang; don't have to = tidak perlu."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "You must wear a helmet.\nI have to work on Saturday.\nYou should see a doctor."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "You ___ smoke here. It's forbidden.",
+      "pilihan": [
+        "mustn't",
+        "don't have to",
+        "shouldn't to",
+        "haven't"
+      ],
+      "jawaban": 0,
+      "penjelasan": "must = wajib (dari diri sendiri/aturan tegas), have to = harus (karena aturan luar), should = sebaiknya (saran). mustn't = dilarang; don't have to = tidak perlu.",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Tomorrow is a holiday, so we ___ go to school.",
+      "pilihan": [
+        "don't have to",
+        "mustn't",
+        "must",
+        "should"
+      ],
+      "jawaban": 0,
+      "penjelasan": "must = wajib (dari diri sendiri/aturan tegas), have to = harus (karena aturan luar), should = sebaiknya (saran). mustn't = dilarang; don't have to = tidak perlu.",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "You look tired. You ___ get some rest.",
+      "pilihan": [
+        "should",
+        "mustn't",
+        "have",
+        "can't"
+      ],
+      "jawaban": 0,
+      "penjelasan": "must = wajib (dari diri sendiri/aturan tegas), have to = harus (karena aturan luar), should = sebaiknya (saran). mustn't = dilarang; don't have to = tidak perlu.",
+      "tanpaSuara": true
+    }
+  ]
+}

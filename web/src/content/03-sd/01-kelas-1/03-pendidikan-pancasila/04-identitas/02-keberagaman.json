@@ -1,0 +1,132 @@
+{
+  "judul": "Keberagaman di Sekitarku",
+  "ikon": "🌈",
+  "menit": 5,
+  "ringkasan": "Indonesia punya banyak suku, bahasa, agama, dan budaya yang berbeda.",
+  "tujuan": [
+    "Memberi contoh keberagaman di Indonesia",
+    "Bermain bersama teman yang berbeda"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Indonesia beragam",
+      "isi": "Teman-teman kita bisa berbeda suku, agama, bahasa daerah, dan kebiasaan. Perbedaan itu membuat Indonesia indah, seperti pelangi."
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Contoh keberagaman",
+      "butir": [
+        "Suku: Jawa, Sunda, Batak, Bugis, Papua, …",
+        "Bahasa daerah",
+        "Agama dan cara beribadah",
+        "Makanan khas daerah"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Sikap yang benar terhadap teman yang berbeda agama adalah…",
+      "pilihan": [
+        "saling menghormati",
+        "mengejek",
+        "tidak mau berteman",
+        "memaksa ikut kita"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Indonesia punya banyak suku, bahasa, agama, dan budaya yang berbeda."
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Perbedaan di Indonesia diibaratkan seperti…",
+      "pilihan": [
+        "pelangi",
+        "hujan",
+        "batu",
+        "api"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Indonesia punya banyak suku, bahasa, agama, dan budaya yang berbeda."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "pernyataan",
+      "topik": "keberagaman",
+      "benar": [
+        "Berteman dengan semua anak.",
+        "Menghormati teman yang sedang beribadah.",
+        "Mau mencoba makanan khas daerah lain.",
+        "Mendengarkan teman yang berbahasa daerah lain.",
+        "Bermain bersama tanpa memilih-milih.",
+        "Menghargai pendapat teman."
+      ],
+      "salah": [
+        "Mengejek logat bahasa teman.",
+        "Hanya mau berteman dengan yang sama.",
+        "Mengganggu teman yang beribadah.",
+        "Menertawakan pakaian adat teman.",
+        "Memaksa teman mengikuti kebiasaan kita.",
+        "Menjauhi teman dari daerah lain."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Berteman dengan semua anak.",
+          "sikap yang baik"
+        ],
+        [
+          "Menghormati teman yang sedang beribadah.",
+          "sikap yang baik"
+        ],
+        [
+          "Mau mencoba makanan khas daerah lain.",
+          "sikap yang baik"
+        ],
+        [
+          "Mendengarkan teman yang berbahasa daerah lain.",
+          "sikap yang baik"
+        ],
+        [
+          "Bermain bersama tanpa memilih-milih.",
+          "sikap yang baik"
+        ],
+        [
+          "Menghargai pendapat teman.",
+          "sikap yang baik"
+        ],
+        [
+          "Mengejek logat bahasa teman.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Hanya mau berteman dengan yang sama.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Mengganggu teman yang beribadah.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Menertawakan pakaian adat teman.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Memaksa teman mengikuti kebiasaan kita.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Menjauhi teman dari daerah lain.",
+          "sikap yang tidak baik"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" termasuk…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

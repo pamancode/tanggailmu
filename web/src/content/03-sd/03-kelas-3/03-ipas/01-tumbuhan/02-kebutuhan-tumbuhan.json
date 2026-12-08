@@ -1,0 +1,101 @@
+{
+  "judul": "Kebutuhan dan Perkembangbiakan Tumbuhan",
+  "ikon": "🌤️",
+  "menit": 5,
+  "ringkasan": "Tumbuhan butuh air, cahaya, udara, dan tanah; berkembang biak dengan biji, umbi, stek, dan lainnya.",
+  "tujuan": [
+    "Menyebutkan kebutuhan tumbuhan",
+    "Menyebutkan cara tumbuhan berkembang biak"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Kebutuhan tumbuhan",
+      "butir": [
+        "Air",
+        "Cahaya matahari",
+        "Udara (karbon dioksida)",
+        "Tanah yang subur"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Perkembangbiakan",
+      "butir": [
+        "Biji: mangga, jagung",
+        "Umbi: kentang, bawang",
+        "Stek batang: singkong, mawar",
+        "Tunas: pisang, bambu",
+        "Spora: paku-pakuan, jamur"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Singkong biasa dikembangbiakkan dengan…",
+      "pilihan": [
+        "stek batang",
+        "spora",
+        "biji saja",
+        "telur"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Tumbuhan butuh air, cahaya, udara, dan tanah; berkembang biak dengan biji, umbi, stek, dan lainnya."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "mangga",
+          "biji"
+        ],
+        [
+          "jagung",
+          "biji"
+        ],
+        [
+          "kentang",
+          "umbi"
+        ],
+        [
+          "bawang merah",
+          "umbi"
+        ],
+        [
+          "singkong",
+          "stek batang"
+        ],
+        [
+          "mawar",
+          "stek batang"
+        ],
+        [
+          "pisang",
+          "tunas"
+        ],
+        [
+          "bambu",
+          "tunas"
+        ],
+        [
+          "tumbuhan paku",
+          "spora"
+        ],
+        [
+          "jamur",
+          "spora"
+        ]
+      ],
+      "tanyaB": [
+        "{a} biasa berkembang biak dengan…"
+      ],
+      "tanyaA": [
+        "Tumbuhan yang berkembang biak dengan {b} adalah…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

@@ -1,0 +1,199 @@
+{
+  "judul": "Gerak di Tempat (Non-Lokomotor)",
+  "ikon": "🙆",
+  "menit": 5,
+  "ringkasan": "Membungkuk, memutar badan, mengayun lengan dilakukan tanpa berpindah tempat.",
+  "tujuan": [
+    "Membedakan gerak lokomotor dan non-lokomotor"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Gerak non-lokomotor",
+      "butir": [
+        "🙇 Membungkuk",
+        "🔄 Memutar pinggang",
+        "💪 Mengayun lengan",
+        "🧘 Meliukkan badan"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Contoh gerak di tempat adalah…",
+      "pilihan": [
+        "memutar pinggang",
+        "berlari",
+        "melompat jauh",
+        "berjalan"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Membungkuk, memutar badan, mengayun lengan dilakukan tanpa berpindah tempat."
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Mengayun lengan termasuk gerak…",
+      "pilihan": [
+        "non-lokomotor",
+        "lokomotor",
+        "renang",
+        "manipulatif"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Membungkuk, memutar badan, mengayun lengan dilakukan tanpa berpindah tempat."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "berjalan",
+          "lokomotor (berpindah tempat)"
+        ],
+        [
+          "berlari",
+          "lokomotor (berpindah tempat)"
+        ],
+        [
+          "melompat",
+          "lokomotor (berpindah tempat)"
+        ],
+        [
+          "meloncat",
+          "lokomotor (berpindah tempat)"
+        ],
+        [
+          "merangkak",
+          "lokomotor (berpindah tempat)"
+        ],
+        [
+          "membungkuk",
+          "non-lokomotor (di tempat)"
+        ],
+        [
+          "memutar pinggang",
+          "non-lokomotor (di tempat)"
+        ],
+        [
+          "mengayun lengan",
+          "non-lokomotor (di tempat)"
+        ],
+        [
+          "menekuk lutut",
+          "non-lokomotor (di tempat)"
+        ],
+        [
+          "menoleh",
+          "non-lokomotor (di tempat)"
+        ],
+        [
+          "melempar bola",
+          "manipulatif (memakai alat)"
+        ],
+        [
+          "menangkap bola",
+          "manipulatif (memakai alat)"
+        ],
+        [
+          "menendang bola",
+          "manipulatif (memakai alat)"
+        ],
+        [
+          "memantulkan bola",
+          "manipulatif (memakai alat)"
+        ],
+        [
+          "berjingkat",
+          "lokomotor (berpindah tempat)"
+        ],
+        [
+          "berlari zig-zag",
+          "lokomotor (berpindah tempat)"
+        ],
+        [
+          "meregangkan tangan",
+          "non-lokomotor (di tempat)"
+        ],
+        [
+          "mengangguk",
+          "non-lokomotor (di tempat)"
+        ],
+        [
+          "memukul bola kasti",
+          "manipulatif (memakai alat)"
+        ],
+        [
+          "menggiring bola",
+          "manipulatif (memakai alat)"
+        ]
+      ],
+      "tanyaB": [
+        "Gerak {a} termasuk gerak…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "gerak tubuh",
+      "benar": [
+        "Berjalan termasuk gerak lokomotor.",
+        "Berlari termasuk gerak lokomotor.",
+        "Merangkak termasuk gerak lokomotor.",
+        "Membungkuk termasuk gerak non-lokomotor.",
+        "Memutar pinggang dilakukan di tempat.",
+        "Menoleh dilakukan di tempat.",
+        "Menendang bola termasuk gerak manipulatif.",
+        "Gerak manipulatif memakai alat seperti bola.",
+        "Meloncat memakai tumpuan dua kaki."
+      ],
+      "salah": [
+        "Berjalan termasuk gerak di tempat.",
+        "Membungkuk membuat kita berpindah tempat.",
+        "Menendang bola termasuk gerak non-lokomotor.",
+        "Merangkak dilakukan tanpa berpindah tempat.",
+        "Gerak manipulatif tidak memakai alat.",
+        "Menoleh termasuk gerak lokomotor.",
+        "Meloncat memakai tumpuan satu tangan.",
+        "Berlari termasuk gerak manipulatif.",
+        "Memutar pinggang membuat kita berpindah tempat."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "membungkuk",
+          "badan condong ke depan"
+        ],
+        [
+          "memutar pinggang",
+          "pinggang berputar ke kiri dan kanan"
+        ],
+        [
+          "mengayun lengan",
+          "lengan bergerak maju-mundur"
+        ],
+        [
+          "menekuk lutut",
+          "lutut dilipat lalu diluruskan"
+        ],
+        [
+          "menoleh",
+          "kepala bergerak ke kiri dan kanan"
+        ],
+        [
+          "meliukkan badan",
+          "badan melengkung ke samping"
+        ]
+      ],
+      "tanyaB": [
+        "Gerak \"{a}\" dilakukan dengan cara…"
+      ],
+      "tanyaA": [
+        "Gerakan \"{b}\" disebut…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

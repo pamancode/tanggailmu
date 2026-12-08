@@ -1,0 +1,107 @@
+{
+  "judul": "Anggota Tubuh",
+  "ikon": "🧍",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨head⁩, ⁨eye⁩, ⁨ear⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"anggota tubuh\" dalam bahasa Inggris",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Inggris"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🧍 Anggota Tubuh",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": suku kata dipisah tanda \"-\", dan yang ditulis HURUF BESAR diucapkan lebih keras/panjang. é dibaca seperti \"enak\", e seperti \"emas\". th = ujung lidah di antara gigi. Huruf ganda (ii, uu) dibaca panjang."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "head",
+      "baca": "héd",
+      "arti": "kepala",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "eye",
+      "baca": "ai",
+      "arti": "mata",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ear",
+      "baca": "ir",
+      "arti": "telinga",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "nose",
+      "baca": "nouz",
+      "arti": "hidung",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "mouth",
+      "baca": "mauth",
+      "arti": "mulut",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "hand",
+      "baca": "hénd",
+      "arti": "tangan",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "foot",
+      "baca": "fut",
+      "arti": "kaki",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "hair",
+      "baca": "hér",
+      "arti": "rambut",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "tooth",
+      "baca": "tuuth",
+      "arti": "gigi",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "stomach",
+      "baca": "STA-mek",
+      "arti": "perut",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Pakai kata baru dalam kalimatmu sendiri hari ini juga."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "tubuh",
+      "nama": "Inggris",
+      "lang": "en-US"
+    }
+  ],
+  "jumlahSoal": 8
+}

@@ -1,0 +1,130 @@
+{
+  "judul": "Bulu Tangkis",
+  "ikon": "🏸",
+  "menit": 5,
+  "ringkasan": "Pegangan raket, servis, lob, dan smes.",
+  "tujuan": [
+    "Menyebutkan teknik dasar bulu tangkis"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Teknik dasar",
+      "butir": [
+        "Pegangan raket: pegangan kampak (forehand) dan backhand",
+        "Servis pendek dan servis panjang",
+        "Lob: pukulan tinggi ke belakang lapangan lawan",
+        "Dropshot: pukulan pelan agar kok jatuh dekat net",
+        "Smes: pukulan keras menukik"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "Bola bulu tangkis disebut kok (shuttlecock)."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Pukulan keras menukik dalam bulu tangkis disebut…",
+      "pilihan": [
+        "smes",
+        "lob",
+        "dropshot",
+        "servis"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Pegangan raket, servis, lob, dan smes."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "lob",
+          "pukulan tinggi ke belakang lapangan lawan"
+        ],
+        [
+          "dropshot",
+          "pukulan pelan agar kok jatuh dekat net"
+        ],
+        [
+          "smes",
+          "pukulan keras menukik"
+        ],
+        [
+          "servis",
+          "pukulan pertama untuk memulai permainan"
+        ],
+        [
+          "netting",
+          "pukulan halus di dekat net"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam bulu tangkis, {a} adalah…"
+      ],
+      "tanyaA": [
+        "Dalam bulu tangkis, {b} disebut…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "bulu tangkis",
+      "benar": [
+        "Bola bulu tangkis disebut kok.",
+        "Bulu tangkis dimainkan dengan raket.",
+        "Bulu tangkis dapat dimainkan tunggal atau ganda.",
+        "Kok harus melewati net.",
+        "Lob diarahkan ke belakang lapangan lawan."
+      ],
+      "salah": [
+        "Bulu tangkis dimainkan dengan bet tenis meja.",
+        "Kok boleh ditangkap dengan tangan.",
+        "Bulu tangkis hanya bisa dimainkan berenam.",
+        "Smes adalah pukulan pelan di dekat net.",
+        "Bola bulu tangkis disebut bola pingpong."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "pegangan forehand",
+          "seperti berjabat tangan dengan gagang raket"
+        ],
+        [
+          "servis pendek",
+          "kok jatuh dekat garis servis depan lawan"
+        ],
+        [
+          "servis panjang",
+          "kok melambung jauh ke belakang lapangan lawan"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam bulu tangkis, {a}…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "aturan bulu tangkis",
+      "benar": [
+        "Servis dilakukan secara diagonal ke petak servis lawan.",
+        "Satu pertandingan bulu tangkis memakai sistem poin 21.",
+        "Permainan ganda dimainkan dua lawan dua.",
+        "Kok yang jatuh di dalam garis lapangan lawan menghasilkan poin.",
+        "Pukulan lob dipakai untuk mendorong lawan ke belakang."
+      ],
+      "salah": [
+        "Servis dilakukan lurus ke depan sambil melompat.",
+        "Satu pertandingan bulu tangkis memakai sistem poin 100.",
+        "Permainan ganda dimainkan lima lawan lima.",
+        "Kok boleh dipukul dua kali berturut-turut oleh pemain yang sama.",
+        "Kok boleh dilempar dengan tangan ke lapangan lawan."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

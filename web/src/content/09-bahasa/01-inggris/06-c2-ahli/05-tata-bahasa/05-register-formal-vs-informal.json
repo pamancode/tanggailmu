@@ -1,0 +1,55 @@
+{
+  "judul": "Register: formal vs informal",
+  "ikon": "🧩",
+  "menit": 8,
+  "ringkasan": "Penutur mahir memilih kata sesuai situasi: formal (commence, request, assist)…",
+  "tujuan": [
+    "Memahami: Register: formal vs informal",
+    "Menjawab 2 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Penutur mahir memilih kata sesuai situasi: formal (commence, request, assist) vs informal (start, ask, help)."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "Formal: We regret to inform you that…\nInformal: Sorry, but…"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Padanan formal untuk \"get\" dalam surat resmi adalah…",
+      "pilihan": [
+        "obtain",
+        "grab",
+        "pick up",
+        "nab"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Penutur mahir memilih kata sesuai situasi: formal (commence, request, assist) vs informal (start, ask, help).",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Kalimat yang cocok untuk email resmi adalah…",
+      "pilihan": [
+        "I would be grateful if you could reply at your earliest convenience.",
+        "Get back to me ASAP, yeah?",
+        "Reply quick pls.",
+        "Gimme an answer soon."
+      ],
+      "jawaban": 0,
+      "penjelasan": "Penutur mahir memilih kata sesuai situasi: formal (commence, request, assist) vs informal (start, ask, help).",
+      "tanpaSuara": true
+    }
+  ]
+}

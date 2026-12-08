@@ -1,0 +1,103 @@
+{
+  "judul": "Pekerjaan",
+  "ikon": "💼",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨회사⁩, ⁨회의⁩, ⁨동료⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"pekerjaan\" dalam bahasa Korea",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Korea"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "💼 Pekerjaan",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "회사",
+      "baca": "hoesa",
+      "arti": "perusahaan",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "회의",
+      "baca": "hoeui",
+      "arti": "rapat",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "동료",
+      "baca": "dongnyo",
+      "arti": "rekan kerja",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "상사",
+      "baca": "sangsa",
+      "arti": "atasan",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "월급",
+      "baca": "wolgeup",
+      "arti": "gaji",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "면접",
+      "baca": "myeonjeop",
+      "arti": "wawancara",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "야근",
+      "baca": "yageun",
+      "arti": "lembur",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "보고서",
+      "baca": "bogoseo",
+      "arti": "laporan",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "수고하셨습니다",
+      "baca": "sugohasyeotseumnida",
+      "arti": "terima kasih atas kerja kerasnya",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "고객",
+      "baca": "gogaek",
+      "arti": "pelanggan",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Akhiran -요 membuat kalimat sopan."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "b1",
+      "tema": "kerja",
+      "nama": "Korea",
+      "lang": "ko-KR"
+    }
+  ],
+  "jumlahSoal": 8
+}

@@ -1,0 +1,42 @@
+{
+  "judul": "Partikel objek 을/를",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "를 setelah vokal, 을 setelah konsonan.",
+  "tujuan": [
+    "Memahami: Partikel objek 을/를",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "를 setelah vokal, 을 setelah konsonan."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "커피를 마셔요. 밥을 먹어요."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Makan nasi\" = 밥___ 먹어요.",
+      "pilihan": [
+        "을",
+        "를",
+        "는",
+        "에"
+      ],
+      "jawaban": 0,
+      "penjelasan": "를 setelah vokal, 을 setelah konsonan.",
+      "tanpaSuara": true
+    }
+  ]
+}

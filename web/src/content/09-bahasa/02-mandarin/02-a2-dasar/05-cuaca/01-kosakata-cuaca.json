@@ -1,0 +1,103 @@
+{
+  "judul": "Cuaca",
+  "ikon": "🌦️",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨天气⁩, ⁨雨⁩, ⁨太阳⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"cuaca\" dalam bahasa Mandarin",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Mandarin"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🌦️ Cuaca",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "天气",
+      "baca": "tiānqì",
+      "arti": "cuaca",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "雨",
+      "baca": "yǔ",
+      "arti": "hujan",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "太阳",
+      "baca": "tàiyáng",
+      "arti": "matahari",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "云",
+      "baca": "yún",
+      "arti": "awan",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "风",
+      "baca": "fēng",
+      "arti": "angin",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "雪",
+      "baca": "xuě",
+      "arti": "salju",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "晴天",
+      "baca": "qíngtiān",
+      "arti": "cerah",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "多云",
+      "baca": "duōyún",
+      "arti": "berawan",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "暴风雨",
+      "baca": "bàofēngyǔ",
+      "arti": "badai",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "温度",
+      "baca": "wēndù",
+      "arti": "suhu",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Mandarin punya 4 nada. Nada mengubah arti: mā (ibu), mǎ (kuda)."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a2",
+      "tema": "cuaca",
+      "nama": "Mandarin",
+      "lang": "zh-CN"
+    }
+  ],
+  "jumlahSoal": 8
+}

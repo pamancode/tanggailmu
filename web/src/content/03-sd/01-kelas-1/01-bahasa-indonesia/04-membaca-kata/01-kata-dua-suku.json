@@ -1,0 +1,94 @@
+{
+  "judul": "Kata Dua Suku Kata",
+  "ikon": "2️⃣",
+  "menit": 9,
+  "ringkasan": "Membaca kata yang terdiri dari dua suku kata, seperti bo-la.",
+  "tujuan": [
+    "Membaca kata dua suku kata",
+    "Mencocokkan kata dengan gambar"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "isi": "Gabungkan dua suku kata menjadi satu kata."
+    },
+    {
+      "jenis": "kata",
+      "kata": "bola",
+      "suku": [
+        "bo",
+        "la"
+      ],
+      "gambar": "⚽"
+    },
+    {
+      "jenis": "kata",
+      "kata": "buku",
+      "suku": [
+        "bu",
+        "ku"
+      ],
+      "gambar": "📕"
+    },
+    {
+      "jenis": "kata",
+      "kata": "sapi",
+      "suku": [
+        "sa",
+        "pi"
+      ],
+      "gambar": "🐄"
+    },
+    {
+      "jenis": "kata",
+      "kata": "topi",
+      "suku": [
+        "to",
+        "pi"
+      ],
+      "gambar": "🎩"
+    },
+    {
+      "jenis": "kata",
+      "kata": "meja",
+      "suku": [
+        "me",
+        "ja"
+      ],
+      "gambar": "🪑"
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Kata \"bo-la\" dibaca…",
+      "pilihan": [
+        "bola",
+        "lobo",
+        "bala",
+        "bolu"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Membaca kata yang terdiri dari dua suku kata, seperti bo-la."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "baca-gambar",
+      "suku": 2
+    },
+    {
+      "jenis": "susun-kata",
+      "suku": 2
+    },
+    {
+      "jenis": "dengar-kata",
+      "suku": 2
+    },
+    {
+      "jenis": "suku-hilang",
+      "suku": 2
+    }
+  ],
+  "jumlahSoal": 6
+}

@@ -1,0 +1,227 @@
+{
+  "judul": "Parts of the Body",
+  "ikon": "👀",
+  "menit": 17,
+  "ringkasan": "Anggota tubuh dalam bahasa Inggris.",
+  "tujuan": [
+    "Menyebutkan anggota tubuh dalam bahasa Inggris"
+  ],
+  "langkah": [
+    {
+      "jenis": "frasa",
+      "asing": "head",
+      "baca": "héd",
+      "arti": "kepala",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "hair",
+      "baca": "hér",
+      "arti": "rambut",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "eye",
+      "baca": "ai",
+      "arti": "mata",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ear",
+      "baca": "ir",
+      "arti": "telinga",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "nose",
+      "baca": "nouz",
+      "arti": "hidung",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "mouth",
+      "baca": "mauth",
+      "arti": "mulut",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "teeth",
+      "baca": "tiith",
+      "arti": "gigi",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "hand",
+      "baca": "hénd",
+      "arti": "tangan",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "finger",
+      "baca": "FING-ger",
+      "arti": "jari",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "leg",
+      "baca": "lég",
+      "arti": "kaki (tungkai)",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "foot",
+      "baca": "fut",
+      "arti": "telapak kaki",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "shoulder",
+      "baca": "SYOUL-der",
+      "arti": "bahu",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "knee",
+      "baca": "nii",
+      "arti": "lutut",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "I have two eyes.",
+      "baca": "ai hév tuu aiz",
+      "arti": "Saya punya dua mata.",
+      "lang": "en-US"
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Nose\" artinya…",
+      "pilihan": [
+        "hidung",
+        "mulut",
+        "telinga",
+        "mata"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Anggota tubuh dalam bahasa Inggris."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "head",
+          "kepala"
+        ],
+        [
+          "hair",
+          "rambut"
+        ],
+        [
+          "eye",
+          "mata"
+        ],
+        [
+          "ear",
+          "telinga"
+        ],
+        [
+          "nose",
+          "hidung"
+        ],
+        [
+          "mouth",
+          "mulut"
+        ],
+        [
+          "teeth",
+          "gigi"
+        ],
+        [
+          "hand",
+          "tangan"
+        ],
+        [
+          "finger",
+          "jari"
+        ],
+        [
+          "leg",
+          "kaki (tungkai)"
+        ],
+        [
+          "foot",
+          "telapak kaki"
+        ],
+        [
+          "shoulder",
+          "bahu"
+        ],
+        [
+          "knee",
+          "lutut"
+        ]
+      ],
+      "tanyaB": [
+        "Arti kata \"{a}\" adalah…",
+        "\"{a}\" dalam bahasa Indonesia adalah…"
+      ],
+      "tanyaA": [
+        "Bahasa Inggris dari \"{b}\" adalah…"
+      ],
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "see",
+          "eyes"
+        ],
+        [
+          "hear",
+          "ears"
+        ],
+        [
+          "smell",
+          "nose"
+        ],
+        [
+          "eat",
+          "mouth"
+        ],
+        [
+          "walk",
+          "legs"
+        ],
+        [
+          "write",
+          "hands"
+        ]
+      ],
+      "tanyaB": [
+        "I {a} with my…"
+      ],
+      "tanyaA": [
+        "We use our {b} to…"
+      ],
+      "tanpaSuara": true
+    }
+  ],
+  "jumlahSoal": 6
+}

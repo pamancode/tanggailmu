@@ -1,0 +1,103 @@
+{
+  "judul": "Makanan & Minuman",
+  "ikon": "🍜",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨米饭⁩, ⁨面条⁩, ⁨水⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"makanan & minuman\" dalam bahasa Mandarin",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Mandarin"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🍜 Makanan & Minuman",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "米饭",
+      "baca": "mǐfàn",
+      "arti": "nasi",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "面条",
+      "baca": "miàntiáo",
+      "arti": "mi",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "水",
+      "baca": "shuǐ",
+      "arti": "air",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "茶",
+      "baca": "chá",
+      "arti": "teh",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "吃",
+      "baca": "chī",
+      "arti": "makan",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "喝",
+      "baca": "hē",
+      "arti": "minum",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "好吃",
+      "baca": "hǎochī",
+      "arti": "enak",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "饿",
+      "baca": "è",
+      "arti": "lapar",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "饭馆",
+      "baca": "fànguǎn",
+      "arti": "restoran",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "水果",
+      "baca": "shuǐguǒ",
+      "arti": "buah",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Mandarin punya 4 nada. Nada mengubah arti: mā (ibu), mǎ (kuda)."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a2",
+      "tema": "makanan",
+      "nama": "Mandarin",
+      "lang": "zh-CN"
+    }
+  ],
+  "jumlahSoal": 8
+}

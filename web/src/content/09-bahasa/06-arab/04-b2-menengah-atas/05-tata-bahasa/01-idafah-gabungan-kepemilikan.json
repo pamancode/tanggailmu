@@ -1,0 +1,42 @@
+{
+  "judul": "Iḍāfah (gabungan kepemilikan)",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "Benda pertama tanpa ال, benda kedua sebagai pemilik.",
+  "tujuan": [
+    "Memahami: Iḍāfah (gabungan kepemilikan)",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Benda pertama tanpa ال, benda kedua sebagai pemilik."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "كتاب الطالب (kitābu aṭ-ṭālib) = buku murid itu"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Pintu rumah itu\" = …",
+      "pilihan": [
+        "باب البيت",
+        "الباب البيت",
+        "باب بيت ال",
+        "البيت باب"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Benda pertama tanpa ال, benda kedua sebagai pemilik.",
+      "tanpaSuara": true
+    }
+  ]
+}

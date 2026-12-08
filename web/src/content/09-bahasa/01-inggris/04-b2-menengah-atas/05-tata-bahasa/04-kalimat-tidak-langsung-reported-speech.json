@@ -1,0 +1,68 @@
+{
+  "judul": "Kalimat tidak langsung (reported speech)",
+  "ikon": "🧩",
+  "menit": 9,
+  "ringkasan": "Saat melaporkan ucapan, waktu biasanya mundur satu langkah: present → past, w…",
+  "tujuan": [
+    "Memahami: Kalimat tidak langsung (reported speech)",
+    "Menjawab 3 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Saat melaporkan ucapan, waktu biasanya mundur satu langkah: present → past, will → would, can → could. Kata ganti & keterangan waktu ikut berubah."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "\"I am tired,\" she said. → She said (that) she was tired.\n\"I will call you,\" he said. → He said he would call me."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"I like coffee,\" Tom said. → Tom said he ___ coffee.",
+      "pilihan": [
+        "liked",
+        "likes",
+        "like",
+        "has liked"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Saat melaporkan ucapan, waktu biasanya mundur satu langkah: present → past, will → would, can → could. Kata ganti & keterangan waktu ikut berubah.",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"We can help,\" they said. → They said they ___ help.",
+      "pilihan": [
+        "could",
+        "can",
+        "will",
+        "are able"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Saat melaporkan ucapan, waktu biasanya mundur satu langkah: present → past, will → would, can → could. Kata ganti & keterangan waktu ikut berubah.",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Where do you live?\" she asked. → She asked me where ___.",
+      "pilihan": [
+        "I lived",
+        "did I live",
+        "do I live",
+        "I live?"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Saat melaporkan ucapan, waktu biasanya mundur satu langkah: present → past, will → would, can → could. Kata ganti & keterangan waktu ikut berubah.",
+      "tanpaSuara": true
+    }
+  ]
+}

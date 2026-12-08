@@ -1,0 +1,151 @@
+{
+  "judul": "Setengah dan Seperempat",
+  "ikon": "🍕",
+  "menit": 6,
+  "ringkasan": "Setengah (½) = 1 dari 2 bagian sama besar; seperempat (¼) = 1 dari 4 bagian sama besar.",
+  "tujuan": [
+    "Mengenal pecahan ½ dan ¼",
+    "Membagi benda menjadi bagian sama besar"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Apa itu pecahan?",
+      "isi": "Pecahan adalah bagian dari keseluruhan yang dibagi sama besar."
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Contoh",
+      "butir": [
+        "🍕 Pizza dibagi 2 sama besar, satu bagian = ½ (setengah)",
+        "🍰 Kue dibagi 4 sama besar, satu bagian = ¼ (seperempat)"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "Bagian harus SAMA BESAR. Jika tidak sama besar, bukan setengah."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Kue dibagi 4 bagian sama besar. Satu bagian disebut…",
+      "pilihan": [
+        "seperempat",
+        "setengah",
+        "sepertiga",
+        "satu"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Setengah (½) = 1 dari 2 bagian sama besar; seperempat (¼) = 1 dari 4 bagian sama besar."
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Setengah dari 10 permen adalah…",
+      "pilihan": [
+        "5",
+        "2",
+        "10",
+        "20"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Setengah (½) = 1 dari 2 bagian sama besar; seperempat (¼) = 1 dari 4 bagian sama besar."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "½",
+          "setengah"
+        ],
+        [
+          "¼",
+          "seperempat"
+        ],
+        [
+          "¾",
+          "tiga perempat"
+        ],
+        [
+          "⅓",
+          "sepertiga"
+        ]
+      ],
+      "tanyaB": [
+        "Pecahan {a} dibaca…"
+      ],
+      "tanyaA": [
+        "\"{b}\" ditulis…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "setengah dari 8",
+          "4"
+        ],
+        [
+          "setengah dari 6",
+          "3"
+        ],
+        [
+          "setengah dari 12",
+          "6"
+        ],
+        [
+          "setengah dari 20",
+          "10"
+        ],
+        [
+          "seperempat dari 8",
+          "2"
+        ],
+        [
+          "seperempat dari 12",
+          "3"
+        ],
+        [
+          "seperempat dari 4",
+          "1"
+        ],
+        [
+          "seperempat dari 20",
+          "5"
+        ],
+        [
+          "setengah dari 14",
+          "7"
+        ],
+        [
+          "seperempat dari 16",
+          "4"
+        ]
+      ],
+      "tanyaB": [
+        "Berapakah {a}?"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "pecahan",
+      "benar": [
+        "Setengah artinya 1 dari 2 bagian sama besar.",
+        "Seperempat artinya 1 dari 4 bagian sama besar.",
+        "Dua bagian seperempat sama dengan setengah.",
+        "Bagian pecahan harus sama besar.",
+        "Setengah lebih besar dari seperempat."
+      ],
+      "salah": [
+        "Setengah artinya 1 dari 4 bagian.",
+        "Seperempat lebih besar dari setengah.",
+        "Bagian pecahan boleh berbeda ukuran.",
+        "Seperempat artinya 4 dari 1 bagian.",
+        "Setengah dari 10 adalah 2."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

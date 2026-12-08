@@ -1,0 +1,107 @@
+{
+  "judul": "Can and Cannot",
+  "ikon": "💪",
+  "menit": 8,
+  "ringkasan": "Menyatakan bisa dan tidak bisa dengan \"can\" dan \"cannot\".",
+  "tujuan": [
+    "Menyatakan kemampuan dengan can dan cannot"
+  ],
+  "langkah": [
+    {
+      "jenis": "frasa",
+      "asing": "I can swim.",
+      "baca": "ai kén swim",
+      "arti": "Saya bisa berenang.",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "I cannot fly.",
+      "baca": "ai KÉ-not flai",
+      "arti": "Saya tidak bisa terbang.",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "Can you ride a bicycle?",
+      "baca": "kén yuu raid e BAI-si-kel?",
+      "arti": "Bisakah kamu naik sepeda?",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "Yes, I can.",
+      "baca": "yés, ai kén",
+      "arti": "Ya, saya bisa.",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "No, I cannot.",
+      "baca": "nou, ai KÉ-not",
+      "arti": "Tidak, saya tidak bisa.",
+      "lang": "en-US"
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"I cannot fly\" artinya…",
+      "pilihan": [
+        "Saya tidak bisa terbang",
+        "Saya bisa terbang",
+        "Saya suka terbang",
+        "Saya mau terbang"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Menyatakan bisa dan tidak bisa dengan \"can\" dan \"cannot\"."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "I can swim.",
+          "Saya bisa berenang."
+        ],
+        [
+          "I cannot fly.",
+          "Saya tidak bisa terbang."
+        ],
+        [
+          "She can sing.",
+          "Dia (perempuan) bisa bernyanyi."
+        ],
+        [
+          "He can draw.",
+          "Dia (laki-laki) bisa menggambar."
+        ],
+        [
+          "Birds can fly.",
+          "Burung bisa terbang."
+        ],
+        [
+          "Fish can swim.",
+          "Ikan bisa berenang."
+        ],
+        [
+          "A cat cannot fly.",
+          "Kucing tidak bisa terbang."
+        ],
+        [
+          "Can you cook?",
+          "Bisakah kamu memasak?"
+        ]
+      ],
+      "tanyaB": [
+        "Arti \"{a}\" adalah…"
+      ],
+      "tanyaA": [
+        "Bahasa Inggris dari \"{b}\" adalah…"
+      ],
+      "tanpaSuara": true
+    }
+  ],
+  "jumlahSoal": 6
+}

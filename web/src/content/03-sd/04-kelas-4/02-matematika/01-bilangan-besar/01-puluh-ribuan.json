@@ -1,0 +1,97 @@
+{
+  "judul": "Puluh Ribuan dan Nilai Tempat",
+  "ikon": "🧱",
+  "menit": 5,
+  "ringkasan": "Bilangan lima angka, misalnya 47.362.",
+  "tujuan": [
+    "Membaca dan menulis bilangan sampai 100.000",
+    "Menentukan nilai tempat dan membandingkan bilangan"
+  ],
+  "langkah": [
+    {
+      "jenis": "contoh",
+      "judul": "Uraian",
+      "isi": "47.362 = 40.000 + 7.000 + 300 + 60 + 2\nDibaca: empat puluh tujuh ribu tiga ratus enam puluh dua"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Bandingkan angka dari tempat paling kiri: 52.100 > 49.999 karena 5 puluh ribuan > 4 puluh ribuan."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Nilai angka 4 pada 47.362 adalah…",
+      "pilihan": [
+        "40.000",
+        "4.000",
+        "400",
+        "4"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Bilangan lima angka, misalnya 47.362."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "nilai-angka",
+      "maks": 99999
+    },
+    {
+      "jenis": "bandingkan",
+      "maks": 99999
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "12.500",
+          "dua belas ribu lima ratus"
+        ],
+        [
+          "20.020",
+          "dua puluh ribu dua puluh"
+        ],
+        [
+          "35.708",
+          "tiga puluh lima ribu tujuh ratus delapan"
+        ],
+        [
+          "48.000",
+          "empat puluh delapan ribu"
+        ],
+        [
+          "50.315",
+          "lima puluh ribu tiga ratus lima belas"
+        ],
+        [
+          "66.660",
+          "enam puluh enam ribu enam ratus enam puluh"
+        ],
+        [
+          "71.009",
+          "tujuh puluh satu ribu sembilan"
+        ],
+        [
+          "89.430",
+          "delapan puluh sembilan ribu empat ratus tiga puluh"
+        ],
+        [
+          "99.999",
+          "sembilan puluh sembilan ribu sembilan ratus sembilan puluh sembilan"
+        ],
+        [
+          "100.000",
+          "seratus ribu"
+        ]
+      ],
+      "tanyaB": [
+        "Bilangan {a} dibaca…"
+      ],
+      "tanyaA": [
+        "\"{b}\" ditulis…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

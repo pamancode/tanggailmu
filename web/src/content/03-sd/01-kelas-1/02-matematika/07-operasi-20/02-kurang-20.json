@@ -1,0 +1,66 @@
+{
+  "judul": "Pengurangan sampai 20",
+  "ikon": "➖",
+  "menit": 6,
+  "ringkasan": "Mengurangkan bilangan sampai 20.",
+  "tujuan": [
+    "Mengurangkan bilangan sampai 20",
+    "Memeriksa jawaban dengan penjumlahan"
+  ],
+  "langkah": [
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "15 − 4 = 11\nPeriksa: 11 + 4 = 15 ✅"
+    },
+    {
+      "jenis": "hitung-benda",
+      "benda": "🎈",
+      "kiri": 14,
+      "operasi": "-",
+      "kanan": 5
+    },
+    {
+      "jenis": "tips",
+      "isi": "Pengurangan bisa dicek dengan penjumlahan."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "17 − 5 = …",
+      "pilihan": [
+        "12",
+        "22",
+        "11",
+        "13"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Mengurangkan bilangan sampai 20."
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Jika 13 − 6 = 7, maka 7 + 6 = …",
+      "pilihan": [
+        "13",
+        "7",
+        "19",
+        "1"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Mengurangkan bilangan sampai 20."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "kurang",
+      "maks": 20
+    },
+    {
+      "jenis": "cerita",
+      "operasi": "-",
+      "maks": 20
+    }
+  ],
+  "jumlahSoal": 6
+}

@@ -1,0 +1,103 @@
+{
+  "judul": "Perjalanan",
+  "ikon": "✈️",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨공항⁩, ⁨표⁩, ⁨호텔⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"perjalanan\" dalam bahasa Korea",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Korea"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "✈️ Perjalanan",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "공항",
+      "baca": "gonghang",
+      "arti": "bandara",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "표",
+      "baca": "pyo",
+      "arti": "tiket",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "호텔",
+      "baca": "hotel",
+      "arti": "hotel",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "여권",
+      "baca": "yeogwon",
+      "arti": "paspor",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "예약",
+      "baca": "yeyak",
+      "arti": "reservasi",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "짐",
+      "baca": "jim",
+      "arti": "bagasi",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "여행",
+      "baca": "yeohaeng",
+      "arti": "perjalanan",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "지도",
+      "baca": "jido",
+      "arti": "peta",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "지하철",
+      "baca": "jihacheol",
+      "arti": "kereta bawah tanah",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "관광지",
+      "baca": "gwangwangji",
+      "arti": "tempat wisata",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Hangeul bisa dikuasai dalam beberapa hari: 14 konsonan dan 10 vokal dasar."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "b1",
+      "tema": "perjalanan",
+      "nama": "Korea",
+      "lang": "ko-KR"
+    }
+  ],
+  "jumlahSoal": 8
+}

@@ -1,0 +1,103 @@
+{
+  "judul": "Perasaan",
+  "ikon": "😊",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨سعيد⁩, ⁨حزين⁩, ⁨غاضب⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"perasaan\" dalam bahasa Arab",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Arab"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "😊 Perasaan",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "سعيد",
+      "baca": "saʿīd",
+      "arti": "senang",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "حزين",
+      "baca": "ḥazīn",
+      "arti": "sedih",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "غاضب",
+      "baca": "ghāḍib",
+      "arti": "marah",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "خائف",
+      "baca": "khāʾif",
+      "arti": "takut",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "متعب",
+      "baca": "mutʿab",
+      "arti": "lelah",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "مندهش",
+      "baca": "mundahish",
+      "arti": "terkejut",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "متوتر",
+      "baca": "mutawattir",
+      "arti": "gugup",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "فخور",
+      "baca": "fakhūr",
+      "arti": "bangga",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "حب",
+      "baca": "ḥubb",
+      "arti": "cinta",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "قلق",
+      "baca": "qaliq",
+      "arti": "khawatir",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Bahasa Arab ditulis dari kanan ke kiri."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a2",
+      "tema": "perasaan",
+      "nama": "Arab",
+      "lang": "ar-SA"
+    }
+  ],
+  "jumlahSoal": 8
+}

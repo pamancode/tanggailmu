@@ -1,0 +1,103 @@
+{
+  "judul": "Kata Kerja Tingkat Lanjut",
+  "ikon": "🧠",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨أخذ بعين الاعتبار⁩, ⁨أكد⁩, ⁨اقترح⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"kata kerja tingkat lanjut\" dalam bahasa Arab",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Arab"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🧠 Kata Kerja Tingkat Lanjut",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "أخذ بعين الاعتبار",
+      "baca": "akhadha bi-ʿayn al-iʿtibār",
+      "arti": "mempertimbangkan",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "أكد",
+      "baca": "akkada",
+      "arti": "menekankan",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "اقترح",
+      "baca": "iqtaraḥa",
+      "arti": "mengusulkan",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "حقق",
+      "baca": "ḥaqqaqa",
+      "arti": "mencapai",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "تغلب على",
+      "baca": "taghallaba ʿalā",
+      "arti": "mengatasi",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "دعم",
+      "baca": "daʿama",
+      "arti": "mendukung",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "رفض",
+      "baca": "rafaḍa",
+      "arti": "menolak",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "قارن",
+      "baca": "qārana",
+      "arti": "membandingkan",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "طور",
+      "baca": "ṭawwara",
+      "arti": "mengembangkan",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "أثر في",
+      "baca": "aththara fī",
+      "arti": "memengaruhi",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Bahasa Arab ditulis dari kanan ke kiri."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "c1",
+      "tema": "kerja-lanjut",
+      "nama": "Arab",
+      "lang": "ar-SA"
+    }
+  ],
+  "jumlahSoal": 8
+}

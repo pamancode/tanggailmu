@@ -1,0 +1,103 @@
+{
+  "judul": "Anggota Tubuh",
+  "ikon": "🧍",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨رأس⁩, ⁨عين⁩, ⁨أذن⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"anggota tubuh\" dalam bahasa Arab",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Arab"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🧍 Anggota Tubuh",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "رأس",
+      "baca": "raʾs",
+      "arti": "kepala",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "عين",
+      "baca": "ʿayn",
+      "arti": "mata",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "أذن",
+      "baca": "udhun",
+      "arti": "telinga",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "أنف",
+      "baca": "anf",
+      "arti": "hidung",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "فم",
+      "baca": "fam",
+      "arti": "mulut",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "يد",
+      "baca": "yad",
+      "arti": "tangan",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "قدم",
+      "baca": "qadam",
+      "arti": "kaki",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "شعر",
+      "baca": "shaʿr",
+      "arti": "rambut",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "سن",
+      "baca": "sinn",
+      "arti": "gigi",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "بطن",
+      "baca": "baṭn",
+      "arti": "perut",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Banyak kata Indonesia berasal dari bahasa Arab (kitab, ilmu, waktu) — manfaatkan itu!"
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "tubuh",
+      "nama": "Arab",
+      "lang": "ar-SA"
+    }
+  ],
+  "jumlahSoal": 8
+}

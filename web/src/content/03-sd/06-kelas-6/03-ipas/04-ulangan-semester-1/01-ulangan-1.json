@@ -1,0 +1,402 @@
+{
+  "judul": "Penilaian Akhir Semester 1",
+  "ikon": "📝",
+  "menit": 5,
+  "ringkasan": "Soal campuran dari semua bab IPAS semester 1. Kerjakan dengan tenang ya!",
+  "tujuan": [
+    "Mengerjakan soal campuran IPAS semester 1",
+    "Mengetahui bab mana yang perlu diulang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Siap ulangan?",
+      "isi": "Ulangan ini berisi soal dari semua bab IPAS semester 1: Energi Listrik, Tata Surya, Tumbuh dan Berkembang."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Baca soal pelan-pelan. Kalau ragu, buka lagi bab yang berhubungan, lalu coba ulangi ulangan ini."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "ipas-s1"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "tembaga",
+          "konduktor"
+        ],
+        [
+          "besi",
+          "konduktor"
+        ],
+        [
+          "aluminium",
+          "konduktor"
+        ],
+        [
+          "air",
+          "konduktor"
+        ],
+        [
+          "plastik",
+          "isolator"
+        ],
+        [
+          "karet",
+          "isolator"
+        ],
+        [
+          "kayu kering",
+          "isolator"
+        ],
+        [
+          "kaca",
+          "isolator"
+        ]
+      ],
+      "tanyaB": [
+        "{a} termasuk…"
+      ],
+      "tanyaA": [
+        "Contoh bahan {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "rangkaian seri",
+          "jika satu lampu putus, semua lampu padam"
+        ],
+        [
+          "rangkaian paralel",
+          "jika satu lampu putus, lampu lain tetap menyala"
+        ]
+      ],
+      "tanyaB": [
+        "Pada {a},…"
+      ],
+      "tanyaA": [
+        "Rangkaian yang {b} disebut…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "baterai",
+          "energi kimia"
+        ],
+        [
+          "aki",
+          "energi kimia"
+        ],
+        [
+          "panel surya",
+          "energi cahaya matahari"
+        ],
+        [
+          "PLTA",
+          "energi air"
+        ],
+        [
+          "PLTB (kincir angin)",
+          "energi angin"
+        ],
+        [
+          "dinamo sepeda",
+          "energi gerak"
+        ]
+      ],
+      "tanyaB": [
+        "Sumber listrik {a} mengubah… menjadi listrik"
+      ],
+      "tanyaA": [
+        "Sumber listrik dari {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "memakai listrik",
+      "benar": [
+        "Mematikan lampu saat tidak dipakai.",
+        "Mencabut colokan dengan memegang kepala stekernya.",
+        "Tidak menyentuh sakelar dengan tangan basah.",
+        "Tidak menumpuk banyak colokan di satu stopkontak.",
+        "Melapor kepada orang dewasa jika ada kabel terkelupas."
+      ],
+      "salah": [
+        "Mencabut colokan dengan menarik kabelnya.",
+        "Bermain layang-layang di dekat kabel listrik.",
+        "Menyentuh stopkontak dengan tangan basah.",
+        "Memasukkan benda logam ke lubang stopkontak.",
+        "Membiarkan AC dan lampu menyala saat pergi."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Mematikan lampu saat tidak dipakai.",
+          "sikap yang baik"
+        ],
+        [
+          "Mencabut colokan dengan memegang kepala stekernya.",
+          "sikap yang baik"
+        ],
+        [
+          "Tidak menyentuh sakelar dengan tangan basah.",
+          "sikap yang baik"
+        ],
+        [
+          "Tidak menumpuk banyak colokan di satu stopkontak.",
+          "sikap yang baik"
+        ],
+        [
+          "Melapor kepada orang dewasa jika ada kabel terkelupas.",
+          "sikap yang baik"
+        ],
+        [
+          "Mencabut colokan dengan menarik kabelnya.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Bermain layang-layang di dekat kabel listrik.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Menyentuh stopkontak dengan tangan basah.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Memasukkan benda logam ke lubang stopkontak.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Membiarkan AC dan lampu menyala saat pergi.",
+          "sikap yang tidak baik"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" termasuk…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Merkurius",
+          "urutan ke-1 dari Matahari"
+        ],
+        [
+          "Venus",
+          "urutan ke-2 dari Matahari"
+        ],
+        [
+          "Bumi",
+          "urutan ke-3 dari Matahari"
+        ],
+        [
+          "Mars",
+          "urutan ke-4 dari Matahari"
+        ],
+        [
+          "Jupiter",
+          "urutan ke-5 dari Matahari"
+        ],
+        [
+          "Saturnus",
+          "urutan ke-6 dari Matahari"
+        ],
+        [
+          "Uranus",
+          "urutan ke-7 dari Matahari"
+        ],
+        [
+          "Neptunus",
+          "urutan ke-8 dari Matahari"
+        ]
+      ],
+      "tanyaB": [
+        "Planet {a} berada pada…"
+      ],
+      "tanyaA": [
+        "Planet pada {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "planet terbesar",
+          "Jupiter"
+        ],
+        [
+          "planet terdekat dengan Matahari",
+          "Merkurius"
+        ],
+        [
+          "planet terpanas",
+          "Venus"
+        ],
+        [
+          "planet yang dijuluki planet merah",
+          "Mars"
+        ],
+        [
+          "planet dengan cincin paling terkenal",
+          "Saturnus"
+        ],
+        [
+          "planet terjauh dari Matahari",
+          "Neptunus"
+        ],
+        [
+          "satu-satunya planet yang diketahui dihuni makhluk hidup",
+          "Bumi"
+        ]
+      ],
+      "tanyaB": [
+        "{a} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "rotasi Bumi",
+          "terjadinya siang dan malam"
+        ],
+        [
+          "revolusi Bumi",
+          "pergantian tahun dan musim"
+        ],
+        [
+          "gerhana matahari",
+          "Bulan berada di antara Matahari dan Bumi"
+        ],
+        [
+          "gerhana bulan",
+          "Bumi berada di antara Matahari dan Bulan"
+        ]
+      ],
+      "tanyaB": [
+        "{a} menyebabkan atau terjadi karena…"
+      ],
+      "tanyaA": [
+        "Peristiwa yang berkaitan dengan \"{b}\" adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "tata surya",
+      "benar": [
+        "Matahari adalah pusat tata surya.",
+        "Tata surya memiliki delapan planet.",
+        "Bulan adalah satelit alami Bumi.",
+        "Bumi berotasi sekitar 24 jam sekali.",
+        "Bumi mengelilingi Matahari sekitar 365¼ hari."
+      ],
+      "salah": [
+        "Bumi adalah pusat tata surya.",
+        "Tata surya memiliki dua belas planet.",
+        "Bulan adalah sebuah bintang.",
+        "Bumi berotasi sekali dalam satu tahun.",
+        "Matahari mengelilingi Bumi setiap hari."
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "masa pubertas",
+      "benar": [
+        "Pubertas adalah masa peralihan dari anak-anak menuju dewasa.",
+        "Waktu pubertas setiap anak bisa berbeda.",
+        "Saat pubertas, tubuh bertambah tinggi dengan cepat.",
+        "Kulit dapat lebih berminyak saat pubertas.",
+        "Menjaga kebersihan diri penting saat pubertas.",
+        "Perubahan saat pubertas dipengaruhi hormon."
+      ],
+      "salah": [
+        "Pubertas hanya dialami orang lanjut usia.",
+        "Semua anak pasti mulai pubertas pada hari yang sama.",
+        "Saat pubertas, tubuh berhenti tumbuh.",
+        "Saat pubertas, tidak perlu mandi.",
+        "Pubertas adalah penyakit menular.",
+        "Merasa bingung saat pubertas tidak boleh diceritakan kepada siapa pun."
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "menjaga diri saat pubertas",
+      "benar": [
+        "Mandi teratur dua kali sehari.",
+        "Mengganti pakaian dalam setiap hari.",
+        "Makan makanan bergizi.",
+        "Tidur cukup.",
+        "Bercerita kepada orang tua jika ada yang membingungkan."
+      ],
+      "salah": [
+        "Jarang mandi.",
+        "Memakai pakaian dalam yang sama berhari-hari.",
+        "Mengejek perubahan tubuh teman.",
+        "Begadang setiap malam.",
+        "Mencari jawaban dari sumber yang tidak jelas tanpa bertanya orang tua."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Mandi teratur dua kali sehari.",
+          "sikap yang baik"
+        ],
+        [
+          "Mengganti pakaian dalam setiap hari.",
+          "sikap yang baik"
+        ],
+        [
+          "Makan makanan bergizi.",
+          "sikap yang baik"
+        ],
+        [
+          "Tidur cukup.",
+          "sikap yang baik"
+        ],
+        [
+          "Bercerita kepada orang tua jika ada yang membingungkan.",
+          "sikap yang baik"
+        ],
+        [
+          "Jarang mandi.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Memakai pakaian dalam yang sama berhari-hari.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Mengejek perubahan tubuh teman.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Begadang setiap malam.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Mencari jawaban dari sumber yang tidak jelas tanpa bertanya orang tua.",
+          "sikap yang tidak baik"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" termasuk…"
+      ]
+    }
+  ],
+  "jumlahSoal": 15
+}

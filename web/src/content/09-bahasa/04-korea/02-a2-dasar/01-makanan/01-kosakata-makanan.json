@@ -1,0 +1,103 @@
+{
+  "judul": "Makanan & Minuman",
+  "ikon": "🍜",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨밥⁩, ⁨물⁩, ⁨김치⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"makanan & minuman\" dalam bahasa Korea",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Korea"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🍜 Makanan & Minuman",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "밥",
+      "baca": "bap",
+      "arti": "nasi",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "물",
+      "baca": "mul",
+      "arti": "air",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "김치",
+      "baca": "gimchi",
+      "arti": "kimchi",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "고기",
+      "baca": "gogi",
+      "arti": "daging",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "커피",
+      "baca": "keopi",
+      "arti": "kopi",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "먹다",
+      "baca": "meokda",
+      "arti": "makan",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "마시다",
+      "baca": "masida",
+      "arti": "minum",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "맛있어요",
+      "baca": "masisseoyo",
+      "arti": "enak",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "매워요",
+      "baca": "maewoyo",
+      "arti": "pedas",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "식당",
+      "baca": "sikdang",
+      "arti": "restoran",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Hangeul bisa dikuasai dalam beberapa hari: 14 konsonan dan 10 vokal dasar."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a2",
+      "tema": "makanan",
+      "nama": "Korea",
+      "lang": "ko-KR"
+    }
+  ],
+  "jumlahSoal": 8
+}

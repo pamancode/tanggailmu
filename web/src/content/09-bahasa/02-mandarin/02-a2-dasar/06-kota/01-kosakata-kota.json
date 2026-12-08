@@ -1,0 +1,96 @@
+{
+  "judul": "Kota & Transportasi",
+  "ikon": "🚌",
+  "menit": 8,
+  "ringkasan": "9 kata & frasa: ⁨公共汽车⁩, ⁨火车⁩, ⁨汽车⁩, …",
+  "tujuan": [
+    "Mengenal 9 kata & frasa bertema \"kota & transportasi\" dalam bahasa Mandarin",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Mandarin"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🚌 Kota & Transportasi",
+      "isi": "Di pelajaran ini ada 9 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "公共汽车",
+      "baca": "gōnggòng qìchē",
+      "arti": "bus",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "火车",
+      "baca": "huǒchē",
+      "arti": "kereta",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "汽车",
+      "baca": "qìchē",
+      "arti": "mobil",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "自行车",
+      "baca": "zìxíngchē",
+      "arti": "sepeda",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "医院",
+      "baca": "yīyuàn",
+      "arti": "rumah sakit",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "银行",
+      "baca": "yínháng",
+      "arti": "bank",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "公园",
+      "baca": "gōngyuán",
+      "arti": "taman",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "街",
+      "baca": "jiē",
+      "arti": "jalan raya",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "桥",
+      "baca": "qiáo",
+      "arti": "jembatan",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Hafalkan pinyin dan nadanya bersama hanzi-nya."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a2",
+      "tema": "kota",
+      "nama": "Mandarin",
+      "lang": "zh-CN"
+    }
+  ],
+  "jumlahSoal": 8
+}

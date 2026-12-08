@@ -1,0 +1,103 @@
+{
+  "judul": "Makanan & Minuman",
+  "ikon": "🍱",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨ごはん⁩, ⁨みず⁩, ⁨おちゃ⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"makanan & minuman\" dalam bahasa Jepang",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jepang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🍱 Makanan & Minuman",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ごはん",
+      "baca": "gohan",
+      "arti": "nasi/makanan",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "みず",
+      "baca": "mizu",
+      "arti": "air",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "おちゃ",
+      "baca": "ocha",
+      "arti": "teh",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "さかな",
+      "baca": "sakana",
+      "arti": "ikan",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "にく",
+      "baca": "niku",
+      "arti": "daging",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "たべます",
+      "baca": "tabemasu",
+      "arti": "makan",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "のみます",
+      "baca": "nomimasu",
+      "arti": "minum",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "おいしい",
+      "baca": "oishii",
+      "arti": "enak",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "いただきます",
+      "baca": "itadakimasu",
+      "arti": "selamat makan",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ごちそうさまでした",
+      "baca": "gochisōsama deshita",
+      "arti": "terima kasih atas makanannya",
+      "lang": "ja-JP"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Kuasai hiragana dulu (46 huruf), lalu katakana, baru kanji."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a2",
+      "tema": "makanan",
+      "nama": "Jepang",
+      "lang": "ja-JP"
+    }
+  ],
+  "jumlahSoal": 8
+}

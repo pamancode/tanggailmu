@@ -1,0 +1,55 @@
+# Demo online di GitHub Pages: dibangun ulang setiap ada perubahan di branch main.
+# Versi demo tidak memakai server, jadi fitur akun disembunyikan dan progres tersimpan di perangkat.
+name: Demo GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: web
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - run: npm ci
+      # Termasuk pemeriksaan materi (cek-konten) dan TypeScript.
+      - run: npm run build
+        env:
+          VITE_BASE: /${{ github.event.repository.name }}/
+          VITE_TANPA_AKUN: 'true'
+      # GitHub Pages tidak mengenal rute aplikasi; 404.html membuat tautan langsung tetap terbuka.
+      - run: cp dist/index.html dist/404.html
+      - if: github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: web/dist
+
+  deploy:
+    if: github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,33 @@
+{
+  "menit": 7,
+  "latihan": [],
+  "jumlahSoal": 8,
+  "judul": "Subnetting",
+  "ikon": "🧩",
+  "ringkasan": "Prefix, subnet mask, host, network.",
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Rumus cepat",
+      "butir": [
+        "Ukuran blok = 2^(32 − prefix)",
+        "Host terpakai = ukuran blok − 2",
+        "Mask oktet terakhir = 256 − ukuran blok"
+      ]
+    },
+    {
+      "jenis": "contoh",
+      "judul": "/26",
+      "isi": "Blok = 2^6 = 64 · Host = 62 · Mask = 255.255.255.192"
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "subnet"
+    }
+  ],
+  "tujuan": [
+    "Menghitung jumlah host",
+    "Menentukan subnet mask dan alamat network"
+  ]
+}

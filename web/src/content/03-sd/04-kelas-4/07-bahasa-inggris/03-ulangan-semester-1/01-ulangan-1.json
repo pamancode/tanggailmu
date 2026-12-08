@@ -1,0 +1,332 @@
+{
+  "judul": "Penilaian Akhir Semester 1",
+  "ikon": "📝",
+  "menit": 5,
+  "ringkasan": "Soal campuran dari semua bab Bahasa Inggris semester 1. Kerjakan dengan tenang ya!",
+  "tujuan": [
+    "Mengerjakan soal campuran Bahasa Inggris semester 1",
+    "Mengetahui bab mana yang perlu diulang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Siap ulangan?",
+      "isi": "Ulangan ini berisi soal dari semua bab Bahasa Inggris semester 1: Days and Months, My Body."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Baca soal pelan-pelan. Kalau ragu, buka lagi bab yang berhubungan, lalu coba ulangi ulangan ini."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "bahasa-inggris-s1"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Monday",
+          "Senin"
+        ],
+        [
+          "Tuesday",
+          "Selasa"
+        ],
+        [
+          "Wednesday",
+          "Rabu"
+        ],
+        [
+          "Thursday",
+          "Kamis"
+        ],
+        [
+          "Friday",
+          "Jumat"
+        ],
+        [
+          "Saturday",
+          "Sabtu"
+        ],
+        [
+          "Sunday",
+          "Minggu"
+        ]
+      ],
+      "tanyaB": [
+        "Arti kata \"{a}\" adalah…",
+        "\"{a}\" dalam bahasa Indonesia adalah…"
+      ],
+      "tanyaA": [
+        "Bahasa Inggris dari \"{b}\" adalah…"
+      ],
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Monday",
+          "Tuesday"
+        ],
+        [
+          "Tuesday",
+          "Wednesday"
+        ],
+        [
+          "Wednesday",
+          "Thursday"
+        ],
+        [
+          "Thursday",
+          "Friday"
+        ],
+        [
+          "Friday",
+          "Saturday"
+        ],
+        [
+          "Saturday",
+          "Sunday"
+        ],
+        [
+          "Sunday",
+          "Monday"
+        ]
+      ],
+      "tanyaB": [
+        "The day after {a} is…"
+      ],
+      "tanyaA": [
+        "The day before {b} is…"
+      ],
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "January",
+          "Januari"
+        ],
+        [
+          "February",
+          "Februari"
+        ],
+        [
+          "March",
+          "Maret"
+        ],
+        [
+          "April",
+          "April"
+        ],
+        [
+          "May",
+          "Mei"
+        ],
+        [
+          "June",
+          "Juni"
+        ],
+        [
+          "July",
+          "Juli"
+        ],
+        [
+          "August",
+          "Agustus"
+        ],
+        [
+          "September",
+          "September"
+        ],
+        [
+          "October",
+          "Oktober"
+        ],
+        [
+          "November",
+          "November"
+        ],
+        [
+          "December",
+          "Desember"
+        ]
+      ],
+      "tanyaB": [
+        "Arti kata \"{a}\" adalah…",
+        "\"{a}\" dalam bahasa Indonesia adalah…"
+      ],
+      "tanyaA": [
+        "Bahasa Inggris dari \"{b}\" adalah…"
+      ],
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "January",
+          "first"
+        ],
+        [
+          "February",
+          "second"
+        ],
+        [
+          "March",
+          "third"
+        ],
+        [
+          "April",
+          "fourth"
+        ],
+        [
+          "May",
+          "fifth"
+        ],
+        [
+          "June",
+          "sixth"
+        ],
+        [
+          "July",
+          "seventh"
+        ],
+        [
+          "August",
+          "eighth"
+        ],
+        [
+          "September",
+          "ninth"
+        ],
+        [
+          "October",
+          "tenth"
+        ],
+        [
+          "November",
+          "eleventh"
+        ],
+        [
+          "December",
+          "twelfth"
+        ]
+      ],
+      "tanyaB": [
+        "{a} is the … month of the year."
+      ],
+      "tanyaA": [
+        "The {b} month of the year is…"
+      ],
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "head",
+          "kepala"
+        ],
+        [
+          "hair",
+          "rambut"
+        ],
+        [
+          "eye",
+          "mata"
+        ],
+        [
+          "ear",
+          "telinga"
+        ],
+        [
+          "nose",
+          "hidung"
+        ],
+        [
+          "mouth",
+          "mulut"
+        ],
+        [
+          "teeth",
+          "gigi"
+        ],
+        [
+          "hand",
+          "tangan"
+        ],
+        [
+          "finger",
+          "jari"
+        ],
+        [
+          "leg",
+          "kaki (tungkai)"
+        ],
+        [
+          "foot",
+          "telapak kaki"
+        ],
+        [
+          "shoulder",
+          "bahu"
+        ],
+        [
+          "knee",
+          "lutut"
+        ]
+      ],
+      "tanyaB": [
+        "Arti kata \"{a}\" adalah…",
+        "\"{a}\" dalam bahasa Indonesia adalah…"
+      ],
+      "tanyaA": [
+        "Bahasa Inggris dari \"{b}\" adalah…"
+      ],
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "see",
+          "eyes"
+        ],
+        [
+          "hear",
+          "ears"
+        ],
+        [
+          "smell",
+          "nose"
+        ],
+        [
+          "eat",
+          "mouth"
+        ],
+        [
+          "walk",
+          "legs"
+        ],
+        [
+          "write",
+          "hands"
+        ]
+      ],
+      "tanyaB": [
+        "I {a} with my…"
+      ],
+      "tanyaA": [
+        "We use our {b} to…"
+      ],
+      "tanpaSuara": true
+    }
+  ],
+  "jumlahSoal": 15
+}

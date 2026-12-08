@@ -1,0 +1,107 @@
+{
+  "judul": "Konsep Abstrak",
+  "ikon": "⚖️",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨freedom⁩, ⁨justice⁩, ⁨responsibility⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"konsep abstrak\" dalam bahasa Inggris",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Inggris"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "⚖️ Konsep Abstrak",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": suku kata dipisah tanda \"-\", dan yang ditulis HURUF BESAR diucapkan lebih keras/panjang. é dibaca seperti \"enak\", e seperti \"emas\". th = ujung lidah di antara gigi. Huruf ganda (ii, uu) dibaca panjang."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "freedom",
+      "baca": "FRII-dem",
+      "arti": "kebebasan",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "justice",
+      "baca": "JAS-tis",
+      "arti": "keadilan",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "responsibility",
+      "baca": "ri-SPON-se-BI-le-ti",
+      "arti": "tanggung jawab",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "opportunity",
+      "baca": "O-per-TYU-ne-ti",
+      "arti": "kesempatan",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "challenge",
+      "baca": "CHÉ-lenj",
+      "arti": "tantangan",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "progress",
+      "baca": "PROU-grés",
+      "arti": "kemajuan",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "sustainability",
+      "baca": "se-STÉI-ne-BI-le-ti",
+      "arti": "keberlanjutan",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "equality",
+      "baca": "i-KWO-le-ti",
+      "arti": "kesetaraan",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "trust",
+      "baca": "trast",
+      "arti": "kepercayaan",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "wisdom",
+      "baca": "WIZ-dem",
+      "arti": "kebijaksanaan",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Pakai kata baru dalam kalimatmu sendiri hari ini juga."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "c1",
+      "tema": "abstrak",
+      "nama": "Inggris",
+      "lang": "en-US"
+    }
+  ],
+  "jumlahSoal": 8
+}

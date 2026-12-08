@@ -1,0 +1,75 @@
+{
+  "judul": "Suku Kata la pa da",
+  "ikon": "🔡",
+  "menit": 7,
+  "ringkasan": "Suku kata dari huruf l, p, d, dan latihan campuran.",
+  "tujuan": [
+    "Membaca suku kata dari huruf l, p, d",
+    "Membaca suku kata campuran"
+  ],
+  "langkah": [
+    {
+      "jenis": "suku-kata",
+      "judul": "Suku kata l",
+      "suku": [
+        "la",
+        "li",
+        "lu",
+        "le",
+        "lo"
+      ]
+    },
+    {
+      "jenis": "suku-kata",
+      "judul": "Suku kata p",
+      "suku": [
+        "pa",
+        "pi",
+        "pu",
+        "pe",
+        "po"
+      ]
+    },
+    {
+      "jenis": "suku-kata",
+      "judul": "Suku kata d",
+      "suku": [
+        "da",
+        "di",
+        "du",
+        "de",
+        "do"
+      ]
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Gabungkan!",
+      "isi": "pa + di = padi\nla + ba = laba\ndu + ri = duri"
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "p + a + d + i dibaca…",
+      "pilihan": [
+        "padi",
+        "dapi",
+        "pida",
+        "pado"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Suku kata dari huruf l, p, d, dan latihan campuran."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "dengar-suku",
+      "konsonan": "lpd"
+    },
+    {
+      "jenis": "dengar-suku",
+      "konsonan": "bmkstlpdgnrj"
+    }
+  ],
+  "jumlahSoal": 6
+}

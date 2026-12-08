@@ -1,0 +1,110 @@
+{
+  "judul": "Kata Sifat",
+  "ikon": "✨",
+  "menit": 8,
+  "ringkasan": "11 kata & frasa: ⁨大⁩, ⁨小⁩, ⁨长⁩, …",
+  "tujuan": [
+    "Mengenal 11 kata & frasa bertema \"kata sifat\" dalam bahasa Mandarin",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Mandarin"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "✨ Kata Sifat",
+      "isi": "Di pelajaran ini ada 11 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "大",
+      "baca": "dà",
+      "arti": "besar",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "小",
+      "baca": "xiǎo",
+      "arti": "kecil",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "长",
+      "baca": "cháng",
+      "arti": "panjang",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "短",
+      "baca": "duǎn",
+      "arti": "pendek",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "热",
+      "baca": "rè",
+      "arti": "panas (cuaca)",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "冷",
+      "baca": "lěng",
+      "arti": "dingin (cuaca)",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "新",
+      "baca": "xīn",
+      "arti": "baru",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "旧",
+      "baca": "jiù",
+      "arti": "lama, tua (barang)",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "漂亮",
+      "baca": "piàoliang",
+      "arti": "cantik",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "容易",
+      "baca": "róngyì",
+      "arti": "mudah",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "难",
+      "baca": "nán",
+      "arti": "sulit",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Mandarin punya 4 nada. Nada mengubah arti: mā (ibu), mǎ (kuda)."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "sifat",
+      "nama": "Mandarin",
+      "lang": "zh-CN"
+    }
+  ],
+  "jumlahSoal": 8
+}

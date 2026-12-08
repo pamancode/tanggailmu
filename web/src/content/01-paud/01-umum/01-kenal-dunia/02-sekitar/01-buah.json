@@ -1,0 +1,77 @@
+{
+  "menit": 4,
+  "latihan": [
+    {
+      "jenis": "pilih-gambar",
+      "tanya": "Mana pisang?",
+      "pilihan": [
+        {
+          "gambar": "🍌"
+        },
+        {
+          "gambar": "🍎"
+        },
+        {
+          "gambar": "🍉"
+        }
+      ],
+      "jawaban": 0
+    }
+  ],
+  "jumlahSoal": 5,
+  "judul": "Buah Segar",
+  "ikon": "🍎",
+  "ringkasan": "Apel, pisang, jeruk, semangka.",
+  "langkah": [
+    {
+      "jenis": "teks",
+      "isi": "Buah itu enak dan menyehatkan!"
+    },
+    {
+      "jenis": "kata",
+      "kata": "apel",
+      "suku": [
+        "a",
+        "pel"
+      ],
+      "gambar": "🍎"
+    },
+    {
+      "jenis": "kata",
+      "kata": "pisang",
+      "suku": [
+        "pi",
+        "sang"
+      ],
+      "gambar": "🍌"
+    },
+    {
+      "jenis": "kata",
+      "kata": "jeruk",
+      "suku": [
+        "je",
+        "ruk"
+      ],
+      "gambar": "🍊"
+    },
+    {
+      "jenis": "kata",
+      "kata": "semangka",
+      "suku": [
+        "se",
+        "mang",
+        "ka"
+      ],
+      "gambar": "🍉"
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "dengar-gambar"
+    }
+  ],
+  "tujuan": [
+    "Mengenal nama-nama buah",
+    "Memilih gambar buah yang disebut"
+  ]
+}

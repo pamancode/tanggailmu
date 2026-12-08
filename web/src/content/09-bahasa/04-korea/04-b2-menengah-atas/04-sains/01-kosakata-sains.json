@@ -1,0 +1,103 @@
+{
+  "judul": "Sains & Penelitian",
+  "ikon": "🔬",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨실험⁩, ⁨이론⁩, ⁨증거⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"sains & penelitian\" dalam bahasa Korea",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Korea"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🔬 Sains & Penelitian",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "실험",
+      "baca": "silheom",
+      "arti": "percobaan",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "이론",
+      "baca": "iron",
+      "arti": "teori",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "증거",
+      "baca": "jeunggeo",
+      "arti": "bukti",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "과학자",
+      "baca": "gwahakja",
+      "arti": "ilmuwan",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "발견",
+      "baca": "balgyeon",
+      "arti": "penemuan",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "데이터",
+      "baca": "deiteo",
+      "arti": "data",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "실험실",
+      "baca": "silheomsil",
+      "arti": "laboratorium",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "측정하다",
+      "baca": "cheukjeonghada",
+      "arti": "mengukur",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "관찰하다",
+      "baca": "gwanchalhada",
+      "arti": "mengamati",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "가설",
+      "baca": "gaseol",
+      "arti": "hipotesis",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Akhiran -요 membuat kalimat sopan."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "b2",
+      "tema": "sains",
+      "nama": "Korea",
+      "lang": "ko-KR"
+    }
+  ],
+  "jumlahSoal": 8
+}

@@ -1,0 +1,55 @@
+{
+  "judul": "Ini, itu, itu (jauh): これ・それ・あれ",
+  "ikon": "🧩",
+  "menit": 8,
+  "ringkasan": "これ (kore) = ini (dekat pembicara), それ (sore) = itu (dekat lawan bicara), あれ (…",
+  "tujuan": [
+    "Memahami: Ini, itu, itu (jauh): これ・それ・あれ",
+    "Menjawab 2 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "これ (kore) = ini (dekat pembicara), それ (sore) = itu (dekat lawan bicara), あれ (are) = itu (jauh dari keduanya). どれ (dore) = yang mana?"
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "これは ほんです。(Kore wa hon desu.) = Ini buku.\nあれは がっこうです。(Are wa gakkō desu.) = Itu (yang jauh) sekolah."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Benda di tangan lawan bicara disebut…",
+      "pilihan": [
+        "それ (sore)",
+        "これ (kore)",
+        "あれ (are)",
+        "どれ (dore)"
+      ],
+      "jawaban": 0,
+      "penjelasan": "これ (kore) = ini (dekat pembicara), それ (sore) = itu (dekat lawan bicara), あれ (are) = itu (jauh dari keduanya). どれ (dore) = yang mana?",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Yang mana?\" dalam bahasa Jepang adalah…",
+      "pilihan": [
+        "どれ (dore)",
+        "これ (kore)",
+        "あれ (are)",
+        "なに (nani)"
+      ],
+      "jawaban": 0,
+      "penjelasan": "これ (kore) = ini (dekat pembicara), それ (sore) = itu (dekat lawan bicara), あれ (are) = itu (jauh dari keduanya). どれ (dore) = yang mana?",
+      "tanpaSuara": true
+    }
+  ]
+}

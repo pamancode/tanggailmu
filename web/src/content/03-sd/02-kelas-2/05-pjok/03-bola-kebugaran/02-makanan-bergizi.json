@@ -1,0 +1,132 @@
+{
+  "judul": "Makanan Bergizi Seimbang",
+  "ikon": "🥗",
+  "menit": 5,
+  "ringkasan": "Isi Piringku: makanan pokok, lauk-pauk, sayur, dan buah.",
+  "tujuan": [
+    "Mengelompokkan makanan menurut zat gizinya",
+    "Memilih menu sehat"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Isi Piringku",
+      "butir": [
+        "🍚 Makanan pokok (karbohidrat): sumber tenaga",
+        "🍗 Lauk-pauk (protein): membangun tubuh",
+        "🥦 Sayur dan 🍊 buah (vitamin dan mineral): menjaga kesehatan",
+        "💧 Minum air putih yang cukup"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "Kurangi gula, garam, dan minyak berlebihan."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Telur termasuk sumber…",
+      "pilihan": [
+        "protein",
+        "karbohidrat",
+        "lemak saja",
+        "air"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Isi Piringku: makanan pokok, lauk-pauk, sayur, dan buah."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "nasi",
+          "karbohidrat (sumber tenaga)"
+        ],
+        [
+          "roti",
+          "karbohidrat (sumber tenaga)"
+        ],
+        [
+          "singkong",
+          "karbohidrat (sumber tenaga)"
+        ],
+        [
+          "jagung",
+          "karbohidrat (sumber tenaga)"
+        ],
+        [
+          "ubi",
+          "karbohidrat (sumber tenaga)"
+        ],
+        [
+          "telur",
+          "protein (pembangun tubuh)"
+        ],
+        [
+          "ikan",
+          "protein (pembangun tubuh)"
+        ],
+        [
+          "tahu",
+          "protein (pembangun tubuh)"
+        ],
+        [
+          "tempe",
+          "protein (pembangun tubuh)"
+        ],
+        [
+          "daging ayam",
+          "protein (pembangun tubuh)"
+        ],
+        [
+          "bayam",
+          "vitamin dan mineral (pengatur tubuh)"
+        ],
+        [
+          "wortel",
+          "vitamin dan mineral (pengatur tubuh)"
+        ],
+        [
+          "jeruk",
+          "vitamin dan mineral (pengatur tubuh)"
+        ],
+        [
+          "pepaya",
+          "vitamin dan mineral (pengatur tubuh)"
+        ],
+        [
+          "brokoli",
+          "vitamin dan mineral (pengatur tubuh)"
+        ]
+      ],
+      "tanyaB": [
+        "{a} termasuk sumber…"
+      ],
+      "tanyaA": [
+        "Makanan sumber {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "makanan sehat",
+      "benar": [
+        "Sayur dan buah mengandung vitamin.",
+        "Nasi adalah sumber tenaga.",
+        "Air putih adalah minuman paling sehat.",
+        "Ikan dan telur membantu pertumbuhan.",
+        "Sarapan membuat kita bertenaga saat belajar."
+      ],
+      "salah": [
+        "Minuman bersoda lebih sehat dari air putih.",
+        "Permen adalah sumber protein.",
+        "Makan sayur tidak ada manfaatnya.",
+        "Lebih baik tidak sarapan sebelum sekolah.",
+        "Makan mi instan setiap hari itu sehat."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

@@ -1,0 +1,1400 @@
+{
+  "permainan": [
+    {
+      "id": "auto-lab-kimia",
+      "jenis": "lab-kimia",
+      "judul": "Lab Kimia",
+      "ikon": "🧪",
+      "keterangan": "Rakit molekul, uji pH, dan reaksi seru"
+    },
+    {
+      "id": "auto-hujan",
+      "jenis": "hujan",
+      "judul": "Hujan Jawaban",
+      "ikon": "🌧️",
+      "keterangan": "Tangkap jawaban yang benar sebelum jatuh!",
+      "resep": [
+        {
+          "jenis": "bilangan-bulat",
+          "maks": 20
+        },
+        {
+          "jenis": "akar-kuadrat",
+          "maks": 20
+        },
+        {
+          "jenis": "plsv",
+          "maks": 12
+        },
+        {
+          "jenis": "persen"
+        },
+        {
+          "jenis": "newton"
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "fisika"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "panjang",
+              "meter (m)"
+            ],
+            [
+              "massa",
+              "kilogram (kg)"
+            ],
+            [
+              "waktu",
+              "sekon (s)"
+            ],
+            [
+              "suhu",
+              "kelvin (K)"
+            ],
+            [
+              "kuat arus listrik",
+              "ampere (A)"
+            ],
+            [
+              "jumlah zat",
+              "mol (mol)"
+            ],
+            [
+              "intensitas cahaya",
+              "kandela (cd)"
+            ]
+          ],
+          "tanyaB": [
+            "Satuan SI untuk besaran {a} adalah…"
+          ],
+          "tanyaA": [
+            "{b} adalah satuan SI untuk besaran…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "gaya",
+              "newton (N)"
+            ],
+            [
+              "energi",
+              "joule (J)"
+            ],
+            [
+              "daya",
+              "watt (W)"
+            ],
+            [
+              "tekanan",
+              "pascal (Pa)"
+            ],
+            [
+              "kecepatan",
+              "meter per sekon (m/s)"
+            ],
+            [
+              "massa jenis",
+              "kilogram per meter kubik (kg/m³)"
+            ],
+            [
+              "frekuensi",
+              "hertz (Hz)"
+            ]
+          ],
+          "tanyaB": [
+            "Satuan SI untuk {a} adalah…"
+          ],
+          "tanyaA": [
+            "{b} adalah satuan untuk…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "konsep fisika SMP",
+          "benar": [
+            "Kecepatan = jarak : waktu.",
+            "Massa jenis = massa : volume.",
+            "Benda yang massa jenisnya lebih kecil dari air akan terapung.",
+            "Gaya gravitasi menarik benda ke pusat Bumi.",
+            "Bunyi tidak dapat merambat di ruang hampa.",
+            "Cahaya merambat lurus."
+          ],
+          "salah": [
+            "Kecepatan = jarak × waktu.",
+            "Bunyi dapat merambat di ruang hampa.",
+            "Satuan massa dalam SI adalah gram.",
+            "Benda dengan massa jenis lebih besar dari air selalu terapung.",
+            "Satuan gaya adalah joule.",
+            "Cahaya hanya merambat melalui air."
+          ]
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "biologi"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "membran sel",
+              "mengatur keluar-masuknya zat"
+            ],
+            [
+              "inti sel (nukleus)",
+              "mengatur seluruh kegiatan sel dan menyimpan DNA"
+            ],
+            [
+              "mitokondria",
+              "tempat respirasi sel penghasil energi"
+            ],
+            [
+              "ribosom",
+              "tempat sintesis protein"
+            ],
+            [
+              "kloroplas",
+              "tempat fotosintesis"
+            ],
+            [
+              "dinding sel",
+              "memberi bentuk tetap dan melindungi sel tumbuhan"
+            ],
+            [
+              "vakuola",
+              "menyimpan air dan zat makanan"
+            ]
+          ],
+          "tanyaB": [
+            "Fungsi {a} adalah…"
+          ],
+          "tanyaA": [
+            "Bagian sel yang berfungsi {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "sel",
+              "satuan terkecil makhluk hidup"
+            ],
+            [
+              "jaringan",
+              "kumpulan sel yang bentuk dan fungsinya sama"
+            ],
+            [
+              "organ",
+              "kumpulan jaringan yang bekerja sama"
+            ],
+            [
+              "sistem organ",
+              "kumpulan organ yang bekerja sama"
+            ],
+            [
+              "organisme",
+              "makhluk hidup utuh"
+            ]
+          ],
+          "tanyaB": [
+            "{a} adalah…"
+          ],
+          "tanyaA": [
+            "Tingkat organisasi kehidupan yang merupakan {b} disebut…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "sel",
+          "benar": [
+            "Sel tumbuhan memiliki dinding sel.",
+            "Sel hewan tidak memiliki kloroplas.",
+            "Sel tumbuhan memiliki kloroplas.",
+            "Mitokondria menghasilkan energi.",
+            "Semua makhluk hidup tersusun atas sel.",
+            "Sel dapat diamati dengan mikroskop."
+          ],
+          "salah": [
+            "Sel hewan memiliki dinding sel.",
+            "Sel tumbuhan tidak memiliki membran sel.",
+            "Ribosom adalah tempat fotosintesis.",
+            "Sel hewan memiliki kloroplas.",
+            "Benda mati tersusun atas sel hidup.",
+            "Organ adalah satuan terkecil makhluk hidup."
+          ]
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "kimia"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "H₂O",
+              "air"
+            ],
+            [
+              "NaCl",
+              "garam dapur (natrium klorida)"
+            ],
+            [
+              "CO₂",
+              "karbon dioksida"
+            ],
+            [
+              "O₂",
+              "gas oksigen"
+            ],
+            [
+              "C₆H₁₂O₆",
+              "glukosa"
+            ],
+            [
+              "NH₃",
+              "amonia"
+            ],
+            [
+              "HCl",
+              "asam klorida"
+            ]
+          ],
+          "tanyaB": [
+            "Rumus kimia {a} adalah lambang dari…"
+          ],
+          "tanyaA": [
+            "Rumus kimia {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "H",
+              "hidrogen"
+            ],
+            [
+              "O",
+              "oksigen"
+            ],
+            [
+              "C",
+              "karbon"
+            ],
+            [
+              "N",
+              "nitrogen"
+            ],
+            [
+              "Na",
+              "natrium"
+            ],
+            [
+              "Fe",
+              "besi"
+            ],
+            [
+              "Cu",
+              "tembaga"
+            ],
+            [
+              "Au",
+              "emas"
+            ],
+            [
+              "Ag",
+              "perak"
+            ],
+            [
+              "Ca",
+              "kalsium"
+            ]
+          ],
+          "tanyaB": [
+            "Unsur dengan lambang {a} adalah…"
+          ],
+          "tanyaA": [
+            "Lambang unsur {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "emas",
+              "unsur"
+            ],
+            [
+              "oksigen",
+              "unsur"
+            ],
+            [
+              "besi",
+              "unsur"
+            ],
+            [
+              "air",
+              "senyawa"
+            ],
+            [
+              "garam dapur",
+              "senyawa"
+            ],
+            [
+              "karbon dioksida",
+              "senyawa"
+            ],
+            [
+              "udara",
+              "campuran"
+            ],
+            [
+              "air laut",
+              "campuran"
+            ],
+            [
+              "sirup",
+              "campuran"
+            ]
+          ],
+          "tanyaB": [
+            "{a} termasuk…"
+          ]
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "bumi"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "troposfer",
+              "lapisan terbawah tempat terjadinya cuaca"
+            ],
+            [
+              "stratosfer",
+              "lapisan yang mengandung ozon"
+            ],
+            [
+              "mesosfer",
+              "lapisan tempat meteor terbakar"
+            ],
+            [
+              "termosfer",
+              "lapisan tempat terjadinya aurora"
+            ]
+          ],
+          "tanyaB": [
+            "{a} adalah…"
+          ],
+          "tanyaA": [
+            "Lapisan atmosfer yang merupakan {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "kerak bumi",
+              "lapisan terluar Bumi yang padat"
+            ],
+            [
+              "mantel bumi",
+              "lapisan tebal di bawah kerak yang sebagian meleleh (magma)"
+            ],
+            [
+              "inti luar",
+              "lapisan cair yang terbuat dari besi dan nikel"
+            ],
+            [
+              "inti dalam",
+              "lapisan terdalam yang padat dan sangat panas"
+            ]
+          ],
+          "tanyaB": [
+            "{a} adalah…"
+          ],
+          "tanyaA": [
+            "Lapisan Bumi berupa {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "Bumi",
+          "benar": [
+            "Rotasi Bumi menyebabkan siang dan malam.",
+            "Revolusi Bumi menyebabkan pergantian musim.",
+            "Gempa bumi tektonik disebabkan pergeseran lempeng.",
+            "Indonesia berada di pertemuan beberapa lempeng.",
+            "Gerhana Matahari terjadi saat Bulan berada di antara Bumi dan Matahari.",
+            "Lapisan ozon melindungi Bumi dari sinar ultraviolet."
+          ],
+          "salah": [
+            "Rotasi Bumi menyebabkan pergantian musim tahunan.",
+            "Gerhana Bulan terjadi saat Bulan berada di antara Bumi dan Matahari.",
+            "Indonesia jauh dari pertemuan lempeng.",
+            "Inti bumi adalah lapisan terluar.",
+            "Lapisan ozon ada di troposfer saja.",
+            "Gempa tektonik disebabkan angin kencang."
+          ]
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "sejarah"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Kutai",
+              "kerajaan Hindu tertua di Indonesia (Kalimantan Timur)"
+            ],
+            [
+              "Sriwijaya",
+              "kerajaan maritim Buddha di Sumatra"
+            ],
+            [
+              "Majapahit",
+              "kerajaan Hindu-Buddha dengan patih Gajah Mada"
+            ],
+            [
+              "Samudra Pasai",
+              "kerajaan Islam di pesisir utara Aceh dengan raja Sultan Malik as-Saleh"
+            ],
+            [
+              "Demak",
+              "kerajaan Islam pertama di Jawa"
+            ],
+            [
+              "Mataram Kuno",
+              "kerajaan yang membangun Candi Borobudur dan Prambanan"
+            ]
+          ],
+          "tanyaB": [
+            "Kerajaan {a} dikenal sebagai…"
+          ],
+          "tanyaA": [
+            "Kerajaan yang dikenal sebagai {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Budi Utomo berdiri",
+              "1908"
+            ],
+            [
+              "Sumpah Pemuda",
+              "1928"
+            ],
+            [
+              "Proklamasi Kemerdekaan",
+              "1945"
+            ],
+            [
+              "Pertempuran Surabaya",
+              "1945"
+            ],
+            [
+              "Konferensi Meja Bundar",
+              "1949"
+            ],
+            [
+              "Konferensi Asia Afrika di Bandung",
+              "1955"
+            ]
+          ],
+          "tanyaB": [
+            "Peristiwa \"{a}\" terjadi pada tahun…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "sejarah Indonesia",
+          "benar": [
+            "VOC adalah kongsi dagang Belanda.",
+            "Sumpah Pemuda berisi ikrar satu tanah air, satu bangsa, dan satu bahasa.",
+            "Teks proklamasi diketik oleh Sayuti Melik.",
+            "Jepang menduduki Indonesia pada 1942–1945.",
+            "BPUPKI merumuskan dasar negara.",
+            "Gajah Mada terkenal dengan Sumpah Palapa."
+          ],
+          "salah": [
+            "VOC adalah kongsi dagang Jepang.",
+            "Sumpah Pemuda terjadi tahun 1945.",
+            "Teks proklamasi diketik oleh Gajah Mada.",
+            "Jepang menjajah Indonesia selama 350 tahun.",
+            "Sumpah Palapa diucapkan oleh Soekarno.",
+            "Budi Utomo berdiri tahun 1945."
+          ]
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "geografi"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Sumatra",
+              "Danau Toba"
+            ],
+            [
+              "Jawa",
+              "Gunung Semeru"
+            ],
+            [
+              "Kalimantan",
+              "Sungai Kapuas"
+            ],
+            [
+              "Sulawesi",
+              "Danau Poso"
+            ],
+            [
+              "Papua",
+              "Puncak Jaya"
+            ]
+          ],
+          "tanyaB": [
+            "{b} terletak di pulau…"
+          ],
+          "tanyaA": [
+            "Di pulau {a} terdapat…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "garis lintang",
+              "garis khayal yang sejajar khatulistiwa"
+            ],
+            [
+              "garis bujur",
+              "garis khayal yang menghubungkan kutub utara dan selatan"
+            ],
+            [
+              "skala peta",
+              "perbandingan jarak di peta dengan jarak sebenarnya"
+            ],
+            [
+              "legenda peta",
+              "keterangan simbol-simbol pada peta"
+            ],
+            [
+              "mata angin",
+              "penunjuk arah pada peta"
+            ]
+          ],
+          "tanyaB": [
+            "{a} adalah…"
+          ],
+          "tanyaA": [
+            "Istilah untuk {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "geografi Indonesia",
+          "benar": [
+            "Indonesia dilalui garis khatulistiwa.",
+            "Indonesia memiliki iklim tropis.",
+            "Indonesia memiliki dua musim: hujan dan kemarau.",
+            "Indonesia terletak di antara Benua Asia dan Australia.",
+            "Indonesia terletak di antara Samudra Hindia dan Pasifik.",
+            "Indonesia adalah negara kepulauan."
+          ],
+          "salah": [
+            "Indonesia memiliki empat musim.",
+            "Indonesia terletak di Benua Eropa.",
+            "Indonesia beriklim kutub.",
+            "Indonesia diapit Samudra Atlantik dan Arktik.",
+            "Indonesia tidak dilalui khatulistiwa.",
+            "Indonesia hanya terdiri dari satu pulau."
+          ]
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "ekonomi"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "produksi",
+              "kegiatan menghasilkan atau menambah nilai guna barang"
+            ],
+            [
+              "distribusi",
+              "kegiatan menyalurkan barang dari produsen ke konsumen"
+            ],
+            [
+              "konsumsi",
+              "kegiatan menggunakan atau menghabiskan nilai guna barang"
+            ],
+            [
+              "permintaan",
+              "jumlah barang yang ingin dibeli pada berbagai harga"
+            ],
+            [
+              "penawaran",
+              "jumlah barang yang ingin dijual pada berbagai harga"
+            ],
+            [
+              "inflasi",
+              "kenaikan harga barang secara umum dan terus-menerus"
+            ]
+          ],
+          "tanyaB": [
+            "{a} adalah…"
+          ],
+          "tanyaA": [
+            "Istilah untuk {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "hukum permintaan dan penawaran",
+          "benar": [
+            "Jika harga naik, jumlah barang yang diminta cenderung turun.",
+            "Jika harga naik, jumlah barang yang ditawarkan cenderung naik.",
+            "Harga keseimbangan terjadi saat permintaan sama dengan penawaran.",
+            "Kelangkaan terjadi karena kebutuhan tidak terbatas sedangkan sumber daya terbatas.",
+            "Koperasi berasaskan kekeluargaan."
+          ],
+          "salah": [
+            "Jika harga naik, jumlah barang yang diminta selalu naik.",
+            "Jika harga naik, penjual mengurangi penawaran.",
+            "Kelangkaan terjadi karena sumber daya tidak terbatas.",
+            "Inflasi adalah turunnya harga secara umum.",
+            "Koperasi berasaskan persaingan bebas."
+          ]
+        },
+        {
+          "jenis": "kosakata",
+          "arah": "id-en"
+        },
+        {
+          "jenis": "kosakata",
+          "arah": "en-id"
+        }
+      ]
+    },
+    {
+      "id": "auto-kilat-matematika",
+      "jenis": "kilat",
+      "judul": "Kuis Kilat Matematika",
+      "ikon": "⚡",
+      "keterangan": "60 detik · combo · rekor",
+      "resep": [
+        {
+          "jenis": "bilangan-bulat",
+          "maks": 20
+        },
+        {
+          "jenis": "akar-kuadrat",
+          "maks": 20
+        },
+        {
+          "jenis": "plsv",
+          "maks": 12
+        },
+        {
+          "jenis": "persen"
+        }
+      ]
+    },
+    {
+      "id": "auto-kilat-ipa",
+      "jenis": "kilat",
+      "judul": "Kuis Kilat IPA",
+      "ikon": "⚡",
+      "keterangan": "60 detik · combo · rekor",
+      "resep": [
+        {
+          "jenis": "newton"
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "fisika"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "panjang",
+              "meter (m)"
+            ],
+            [
+              "massa",
+              "kilogram (kg)"
+            ],
+            [
+              "waktu",
+              "sekon (s)"
+            ],
+            [
+              "suhu",
+              "kelvin (K)"
+            ],
+            [
+              "kuat arus listrik",
+              "ampere (A)"
+            ],
+            [
+              "jumlah zat",
+              "mol (mol)"
+            ],
+            [
+              "intensitas cahaya",
+              "kandela (cd)"
+            ]
+          ],
+          "tanyaB": [
+            "Satuan SI untuk besaran {a} adalah…"
+          ],
+          "tanyaA": [
+            "{b} adalah satuan SI untuk besaran…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "gaya",
+              "newton (N)"
+            ],
+            [
+              "energi",
+              "joule (J)"
+            ],
+            [
+              "daya",
+              "watt (W)"
+            ],
+            [
+              "tekanan",
+              "pascal (Pa)"
+            ],
+            [
+              "kecepatan",
+              "meter per sekon (m/s)"
+            ],
+            [
+              "massa jenis",
+              "kilogram per meter kubik (kg/m³)"
+            ],
+            [
+              "frekuensi",
+              "hertz (Hz)"
+            ]
+          ],
+          "tanyaB": [
+            "Satuan SI untuk {a} adalah…"
+          ],
+          "tanyaA": [
+            "{b} adalah satuan untuk…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "konsep fisika SMP",
+          "benar": [
+            "Kecepatan = jarak : waktu.",
+            "Massa jenis = massa : volume.",
+            "Benda yang massa jenisnya lebih kecil dari air akan terapung.",
+            "Gaya gravitasi menarik benda ke pusat Bumi.",
+            "Bunyi tidak dapat merambat di ruang hampa.",
+            "Cahaya merambat lurus."
+          ],
+          "salah": [
+            "Kecepatan = jarak × waktu.",
+            "Bunyi dapat merambat di ruang hampa.",
+            "Satuan massa dalam SI adalah gram.",
+            "Benda dengan massa jenis lebih besar dari air selalu terapung.",
+            "Satuan gaya adalah joule.",
+            "Cahaya hanya merambat melalui air."
+          ]
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "biologi"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "membran sel",
+              "mengatur keluar-masuknya zat"
+            ],
+            [
+              "inti sel (nukleus)",
+              "mengatur seluruh kegiatan sel dan menyimpan DNA"
+            ],
+            [
+              "mitokondria",
+              "tempat respirasi sel penghasil energi"
+            ],
+            [
+              "ribosom",
+              "tempat sintesis protein"
+            ],
+            [
+              "kloroplas",
+              "tempat fotosintesis"
+            ],
+            [
+              "dinding sel",
+              "memberi bentuk tetap dan melindungi sel tumbuhan"
+            ],
+            [
+              "vakuola",
+              "menyimpan air dan zat makanan"
+            ]
+          ],
+          "tanyaB": [
+            "Fungsi {a} adalah…"
+          ],
+          "tanyaA": [
+            "Bagian sel yang berfungsi {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "sel",
+              "satuan terkecil makhluk hidup"
+            ],
+            [
+              "jaringan",
+              "kumpulan sel yang bentuk dan fungsinya sama"
+            ],
+            [
+              "organ",
+              "kumpulan jaringan yang bekerja sama"
+            ],
+            [
+              "sistem organ",
+              "kumpulan organ yang bekerja sama"
+            ],
+            [
+              "organisme",
+              "makhluk hidup utuh"
+            ]
+          ],
+          "tanyaB": [
+            "{a} adalah…"
+          ],
+          "tanyaA": [
+            "Tingkat organisasi kehidupan yang merupakan {b} disebut…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "sel",
+          "benar": [
+            "Sel tumbuhan memiliki dinding sel.",
+            "Sel hewan tidak memiliki kloroplas.",
+            "Sel tumbuhan memiliki kloroplas.",
+            "Mitokondria menghasilkan energi.",
+            "Semua makhluk hidup tersusun atas sel.",
+            "Sel dapat diamati dengan mikroskop."
+          ],
+          "salah": [
+            "Sel hewan memiliki dinding sel.",
+            "Sel tumbuhan tidak memiliki membran sel.",
+            "Ribosom adalah tempat fotosintesis.",
+            "Sel hewan memiliki kloroplas.",
+            "Benda mati tersusun atas sel hidup.",
+            "Organ adalah satuan terkecil makhluk hidup."
+          ]
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "kimia"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "H₂O",
+              "air"
+            ],
+            [
+              "NaCl",
+              "garam dapur (natrium klorida)"
+            ],
+            [
+              "CO₂",
+              "karbon dioksida"
+            ],
+            [
+              "O₂",
+              "gas oksigen"
+            ],
+            [
+              "C₆H₁₂O₆",
+              "glukosa"
+            ],
+            [
+              "NH₃",
+              "amonia"
+            ],
+            [
+              "HCl",
+              "asam klorida"
+            ]
+          ],
+          "tanyaB": [
+            "Rumus kimia {a} adalah lambang dari…"
+          ],
+          "tanyaA": [
+            "Rumus kimia {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "H",
+              "hidrogen"
+            ],
+            [
+              "O",
+              "oksigen"
+            ],
+            [
+              "C",
+              "karbon"
+            ],
+            [
+              "N",
+              "nitrogen"
+            ],
+            [
+              "Na",
+              "natrium"
+            ],
+            [
+              "Fe",
+              "besi"
+            ],
+            [
+              "Cu",
+              "tembaga"
+            ],
+            [
+              "Au",
+              "emas"
+            ],
+            [
+              "Ag",
+              "perak"
+            ],
+            [
+              "Ca",
+              "kalsium"
+            ]
+          ],
+          "tanyaB": [
+            "Unsur dengan lambang {a} adalah…"
+          ],
+          "tanyaA": [
+            "Lambang unsur {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "emas",
+              "unsur"
+            ],
+            [
+              "oksigen",
+              "unsur"
+            ],
+            [
+              "besi",
+              "unsur"
+            ],
+            [
+              "air",
+              "senyawa"
+            ],
+            [
+              "garam dapur",
+              "senyawa"
+            ],
+            [
+              "karbon dioksida",
+              "senyawa"
+            ],
+            [
+              "udara",
+              "campuran"
+            ],
+            [
+              "air laut",
+              "campuran"
+            ],
+            [
+              "sirup",
+              "campuran"
+            ]
+          ],
+          "tanyaB": [
+            "{a} termasuk…"
+          ]
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "bumi"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "troposfer",
+              "lapisan terbawah tempat terjadinya cuaca"
+            ],
+            [
+              "stratosfer",
+              "lapisan yang mengandung ozon"
+            ],
+            [
+              "mesosfer",
+              "lapisan tempat meteor terbakar"
+            ],
+            [
+              "termosfer",
+              "lapisan tempat terjadinya aurora"
+            ]
+          ],
+          "tanyaB": [
+            "{a} adalah…"
+          ],
+          "tanyaA": [
+            "Lapisan atmosfer yang merupakan {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "kerak bumi",
+              "lapisan terluar Bumi yang padat"
+            ],
+            [
+              "mantel bumi",
+              "lapisan tebal di bawah kerak yang sebagian meleleh (magma)"
+            ],
+            [
+              "inti luar",
+              "lapisan cair yang terbuat dari besi dan nikel"
+            ],
+            [
+              "inti dalam",
+              "lapisan terdalam yang padat dan sangat panas"
+            ]
+          ],
+          "tanyaB": [
+            "{a} adalah…"
+          ],
+          "tanyaA": [
+            "Lapisan Bumi berupa {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "Bumi",
+          "benar": [
+            "Rotasi Bumi menyebabkan siang dan malam.",
+            "Revolusi Bumi menyebabkan pergantian musim.",
+            "Gempa bumi tektonik disebabkan pergeseran lempeng.",
+            "Indonesia berada di pertemuan beberapa lempeng.",
+            "Gerhana Matahari terjadi saat Bulan berada di antara Bumi dan Matahari.",
+            "Lapisan ozon melindungi Bumi dari sinar ultraviolet."
+          ],
+          "salah": [
+            "Rotasi Bumi menyebabkan pergantian musim tahunan.",
+            "Gerhana Bulan terjadi saat Bulan berada di antara Bumi dan Matahari.",
+            "Indonesia jauh dari pertemuan lempeng.",
+            "Inti bumi adalah lapisan terluar.",
+            "Lapisan ozon ada di troposfer saja.",
+            "Gempa tektonik disebabkan angin kencang."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "auto-kilat-ips",
+      "jenis": "kilat",
+      "judul": "Kuis Kilat IPS",
+      "ikon": "⚡",
+      "keterangan": "60 detik · combo · rekor",
+      "resep": [
+        {
+          "jenis": "fakta",
+          "kelompok": "sejarah"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Kutai",
+              "kerajaan Hindu tertua di Indonesia (Kalimantan Timur)"
+            ],
+            [
+              "Sriwijaya",
+              "kerajaan maritim Buddha di Sumatra"
+            ],
+            [
+              "Majapahit",
+              "kerajaan Hindu-Buddha dengan patih Gajah Mada"
+            ],
+            [
+              "Samudra Pasai",
+              "kerajaan Islam di pesisir utara Aceh dengan raja Sultan Malik as-Saleh"
+            ],
+            [
+              "Demak",
+              "kerajaan Islam pertama di Jawa"
+            ],
+            [
+              "Mataram Kuno",
+              "kerajaan yang membangun Candi Borobudur dan Prambanan"
+            ]
+          ],
+          "tanyaB": [
+            "Kerajaan {a} dikenal sebagai…"
+          ],
+          "tanyaA": [
+            "Kerajaan yang dikenal sebagai {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Budi Utomo berdiri",
+              "1908"
+            ],
+            [
+              "Sumpah Pemuda",
+              "1928"
+            ],
+            [
+              "Proklamasi Kemerdekaan",
+              "1945"
+            ],
+            [
+              "Pertempuran Surabaya",
+              "1945"
+            ],
+            [
+              "Konferensi Meja Bundar",
+              "1949"
+            ],
+            [
+              "Konferensi Asia Afrika di Bandung",
+              "1955"
+            ]
+          ],
+          "tanyaB": [
+            "Peristiwa \"{a}\" terjadi pada tahun…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "sejarah Indonesia",
+          "benar": [
+            "VOC adalah kongsi dagang Belanda.",
+            "Sumpah Pemuda berisi ikrar satu tanah air, satu bangsa, dan satu bahasa.",
+            "Teks proklamasi diketik oleh Sayuti Melik.",
+            "Jepang menduduki Indonesia pada 1942–1945.",
+            "BPUPKI merumuskan dasar negara.",
+            "Gajah Mada terkenal dengan Sumpah Palapa."
+          ],
+          "salah": [
+            "VOC adalah kongsi dagang Jepang.",
+            "Sumpah Pemuda terjadi tahun 1945.",
+            "Teks proklamasi diketik oleh Gajah Mada.",
+            "Jepang menjajah Indonesia selama 350 tahun.",
+            "Sumpah Palapa diucapkan oleh Soekarno.",
+            "Budi Utomo berdiri tahun 1945."
+          ]
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "geografi"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "Sumatra",
+              "Danau Toba"
+            ],
+            [
+              "Jawa",
+              "Gunung Semeru"
+            ],
+            [
+              "Kalimantan",
+              "Sungai Kapuas"
+            ],
+            [
+              "Sulawesi",
+              "Danau Poso"
+            ],
+            [
+              "Papua",
+              "Puncak Jaya"
+            ]
+          ],
+          "tanyaB": [
+            "{b} terletak di pulau…"
+          ],
+          "tanyaA": [
+            "Di pulau {a} terdapat…"
+          ]
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "garis lintang",
+              "garis khayal yang sejajar khatulistiwa"
+            ],
+            [
+              "garis bujur",
+              "garis khayal yang menghubungkan kutub utara dan selatan"
+            ],
+            [
+              "skala peta",
+              "perbandingan jarak di peta dengan jarak sebenarnya"
+            ],
+            [
+              "legenda peta",
+              "keterangan simbol-simbol pada peta"
+            ],
+            [
+              "mata angin",
+              "penunjuk arah pada peta"
+            ]
+          ],
+          "tanyaB": [
+            "{a} adalah…"
+          ],
+          "tanyaA": [
+            "Istilah untuk {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "geografi Indonesia",
+          "benar": [
+            "Indonesia dilalui garis khatulistiwa.",
+            "Indonesia memiliki iklim tropis.",
+            "Indonesia memiliki dua musim: hujan dan kemarau.",
+            "Indonesia terletak di antara Benua Asia dan Australia.",
+            "Indonesia terletak di antara Samudra Hindia dan Pasifik.",
+            "Indonesia adalah negara kepulauan."
+          ],
+          "salah": [
+            "Indonesia memiliki empat musim.",
+            "Indonesia terletak di Benua Eropa.",
+            "Indonesia beriklim kutub.",
+            "Indonesia diapit Samudra Atlantik dan Arktik.",
+            "Indonesia tidak dilalui khatulistiwa.",
+            "Indonesia hanya terdiri dari satu pulau."
+          ]
+        },
+        {
+          "jenis": "fakta",
+          "kelompok": "ekonomi"
+        },
+        {
+          "jenis": "tabel",
+          "baris": [
+            [
+              "produksi",
+              "kegiatan menghasilkan atau menambah nilai guna barang"
+            ],
+            [
+              "distribusi",
+              "kegiatan menyalurkan barang dari produsen ke konsumen"
+            ],
+            [
+              "konsumsi",
+              "kegiatan menggunakan atau menghabiskan nilai guna barang"
+            ],
+            [
+              "permintaan",
+              "jumlah barang yang ingin dibeli pada berbagai harga"
+            ],
+            [
+              "penawaran",
+              "jumlah barang yang ingin dijual pada berbagai harga"
+            ],
+            [
+              "inflasi",
+              "kenaikan harga barang secara umum dan terus-menerus"
+            ]
+          ],
+          "tanyaB": [
+            "{a} adalah…"
+          ],
+          "tanyaA": [
+            "Istilah untuk {b} adalah…"
+          ]
+        },
+        {
+          "jenis": "pernyataan",
+          "topik": "hukum permintaan dan penawaran",
+          "benar": [
+            "Jika harga naik, jumlah barang yang diminta cenderung turun.",
+            "Jika harga naik, jumlah barang yang ditawarkan cenderung naik.",
+            "Harga keseimbangan terjadi saat permintaan sama dengan penawaran.",
+            "Kelangkaan terjadi karena kebutuhan tidak terbatas sedangkan sumber daya terbatas.",
+            "Koperasi berasaskan kekeluargaan."
+          ],
+          "salah": [
+            "Jika harga naik, jumlah barang yang diminta selalu naik.",
+            "Jika harga naik, penjual mengurangi penawaran.",
+            "Kelangkaan terjadi karena sumber daya tidak terbatas.",
+            "Inflasi adalah turunnya harga secara umum.",
+            "Koperasi berasaskan persaingan bebas."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "auto-kilat-bahasa-inggris",
+      "jenis": "kilat",
+      "judul": "Kuis Kilat Bahasa Inggris",
+      "ikon": "⚡",
+      "keterangan": "60 detik · combo · rekor",
+      "resep": [
+        {
+          "jenis": "kosakata",
+          "arah": "id-en"
+        },
+        {
+          "jenis": "kosakata",
+          "arah": "en-id"
+        }
+      ]
+    }
+  ]
+}

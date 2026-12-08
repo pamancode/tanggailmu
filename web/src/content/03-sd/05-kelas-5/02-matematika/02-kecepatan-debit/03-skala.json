@@ -1,0 +1,61 @@
+{
+  "judul": "Skala Peta",
+  "ikon": "🗺️",
+  "menit": 5,
+  "ringkasan": "Skala adalah perbandingan jarak pada peta dengan jarak sebenarnya.",
+  "tujuan": [
+    "Menghitung jarak sebenarnya dari skala"
+  ],
+  "langkah": [
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "Skala 1 : 100.000 artinya 1 cm di peta = 100.000 cm = 1 km sebenarnya.\nJarak di peta 5 cm → jarak sebenarnya 5 km."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Ingat: 1 km = 100.000 cm."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Skala 1 : 100.000, jarak di peta 3 cm. Jarak sebenarnya…",
+      "pilihan": [
+        "3 km",
+        "30 km",
+        "300 km",
+        "0,3 km"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Skala adalah perbandingan jarak pada peta dengan jarak sebenarnya."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "terapan",
+      "mode": [
+        "skala"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "skala",
+      "benar": [
+        "Skala 1 : 100.000 berarti 1 cm di peta mewakili 1 km sebenarnya.",
+        "1 km sama dengan 100.000 cm.",
+        "Peta dibuat dengan skala agar ukurannya mengecil.",
+        "Jarak sebenarnya = jarak pada peta × penyebut skala.",
+        "Skala 1 : 500.000 berarti 1 cm di peta mewakili 5 km."
+      ],
+      "salah": [
+        "1 km sama dengan 1.000 cm.",
+        "Skala 1 : 100.000 berarti 1 cm di peta mewakili 100 km.",
+        "Jarak sebenarnya = jarak pada peta : penyebut skala.",
+        "Peta selalu digambar sama besar dengan aslinya.",
+        "Skala 1 : 500.000 berarti 1 cm di peta mewakili 50 km."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

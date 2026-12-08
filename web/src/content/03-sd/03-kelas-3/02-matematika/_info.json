@@ -1,0 +1,11 @@
+{
+  "jenis": "mapel",
+  "nama": "Matematika",
+  "ikon": "🔢",
+  "warna": "#3b82f6",
+  "keterangan": "Bilangan sampai 10.000, perkalian & pembagian, pecahan, pengukuran, waktu, bangun datar, diagram",
+  "lencana": {
+    "nama": "Lulus Matematika Kelas 3",
+    "ikon": "🔢"
+  }
+}

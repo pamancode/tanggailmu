@@ -1,0 +1,55 @@
+{
+  "judul": "～てください & ～ています",
+  "ikon": "🧩",
+  "menit": 8,
+  "ringkasan": "～てください = tolong lakukan. ～ています = sedang melakukan, atau keadaan yang berlangs…",
+  "tujuan": [
+    "Memahami: ～てください & ～ています",
+    "Menjawab 2 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "～てください = tolong lakukan. ～ています = sedang melakukan, atau keadaan yang berlangsung (mis. menikah, tinggal)."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "すわってください。(Suwatte kudasai.) = Silakan duduk.\nいま ごはんを たべています。= Sekarang sedang makan.\nとうきょうに すんでいます。= Tinggal di Tokyo."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Tolong tulis di sini\" = ここに ___。",
+      "pilihan": [
+        "かいてください (kaite kudasai)",
+        "かきてください (kakite kudasai)",
+        "かくください (kaku kudasai)",
+        "かいています (kaite imasu)"
+      ],
+      "jawaban": 0,
+      "penjelasan": "～てください = tolong lakukan. ～ています = sedang melakukan, atau keadaan yang berlangsung (mis. menikah, tinggal).",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Sedang membaca buku\" = ほんを ___。",
+      "pilihan": [
+        "よんでいます (yonde imasu)",
+        "よみています (yomite imasu)",
+        "よむています (yomu te imasu)",
+        "よんでください (yonde kudasai)"
+      ],
+      "jawaban": 0,
+      "penjelasan": "～てください = tolong lakukan. ～ています = sedang melakukan, atau keadaan yang berlangsung (mis. menikah, tinggal).",
+      "tanpaSuara": true
+    }
+  ]
+}

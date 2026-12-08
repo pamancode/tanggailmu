@@ -1,0 +1,68 @@
+{
+  "judul": "Modal dugaan: must, might, can't (have)",
+  "ikon": "🧩",
+  "menit": 9,
+  "ringkasan": "must = pasti (yakin), might/may/could = mungkin, can't = tidak mungkin. Untuk…",
+  "tujuan": [
+    "Memahami: Modal dugaan: must, might, can't (have)",
+    "Menjawab 3 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "must = pasti (yakin), might/may/could = mungkin, can't = tidak mungkin. Untuk masa lalu: must have / might have / can't have + verb 3."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "She must be at home; the lights are on.\nHe can't have stolen it; he was with me."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "The ground is wet. It ___ have rained.",
+      "pilihan": [
+        "must",
+        "can't",
+        "should",
+        "mustn't"
+      ],
+      "jawaban": 0,
+      "penjelasan": "must = pasti (yakin), might/may/could = mungkin, can't = tidak mungkin. Untuk masa lalu: must have / might have / can't have + verb 3.",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "She's not answering. She ___ be asleep.",
+      "pilihan": [
+        "might",
+        "must to",
+        "can't to",
+        "should have"
+      ],
+      "jawaban": 0,
+      "penjelasan": "must = pasti (yakin), might/may/could = mungkin, can't = tidak mungkin. Untuk masa lalu: must have / might have / can't have + verb 3.",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "He ___ be the thief. He was in Jakarta that day.",
+      "pilihan": [
+        "can't",
+        "must",
+        "might to",
+        "has to"
+      ],
+      "jawaban": 0,
+      "penjelasan": "must = pasti (yakin), might/may/could = mungkin, can't = tidak mungkin. Untuk masa lalu: must have / might have / can't have + verb 3.",
+      "tanpaSuara": true
+    }
+  ]
+}

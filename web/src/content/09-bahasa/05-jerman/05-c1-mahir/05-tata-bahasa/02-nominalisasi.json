@@ -1,0 +1,42 @@
+{
+  "judul": "Nominalisasi",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "Bahasa resmi sering mengubah kata kerja menjadi kata benda.",
+  "tujuan": [
+    "Memahami: Nominalisasi",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Bahasa resmi sering mengubah kata kerja menjadi kata benda."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "entscheiden → die Entscheidung\nuntersuchen → die Untersuchung"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Kata benda dari \"entwickeln\" (mengembangkan) adalah…",
+      "pilihan": [
+        "die Entwicklung",
+        "das Entwickeln",
+        "der Entwickler",
+        "entwickelt"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Bahasa resmi sering mengubah kata kerja menjadi kata benda.",
+      "tanpaSuara": true
+    }
+  ]
+}

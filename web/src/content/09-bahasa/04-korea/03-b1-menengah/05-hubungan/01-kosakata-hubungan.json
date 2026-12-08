@@ -1,0 +1,103 @@
+{
+  "judul": "Hubungan & Kepribadian",
+  "ikon": "🤝",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨친절하다⁩, ⁨정직하다⁩, ⁨참을성 있다⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"hubungan & kepribadian\" dalam bahasa Korea",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Korea"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🤝 Hubungan & Kepribadian",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "친절하다",
+      "baca": "chinjeolhada",
+      "arti": "ramah",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "정직하다",
+      "baca": "jeongjikhada",
+      "arti": "jujur",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "참을성 있다",
+      "baca": "chameulseong itda",
+      "arti": "sabar",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "게으르다",
+      "baca": "geeureuda",
+      "arti": "malas",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "부지런하다",
+      "baca": "bujireonhada",
+      "arti": "rajin",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "수줍다",
+      "baca": "sujupda",
+      "arti": "pemalu",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "결혼하다",
+      "baca": "gyeolhonhada",
+      "arti": "menikah",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "이웃",
+      "baca": "iut",
+      "arti": "tetangga",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "믿다",
+      "baca": "mitda",
+      "arti": "memercayai",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "싸우다",
+      "baca": "ssauda",
+      "arti": "bertengkar",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Hangeul bisa dikuasai dalam beberapa hari: 14 konsonan dan 10 vokal dasar."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "b1",
+      "tema": "hubungan",
+      "nama": "Korea",
+      "lang": "ko-KR"
+    }
+  ],
+  "jumlahSoal": 8
+}

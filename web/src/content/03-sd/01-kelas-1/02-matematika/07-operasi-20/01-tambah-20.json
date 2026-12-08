@@ -1,0 +1,66 @@
+{
+  "judul": "Penjumlahan sampai 20",
+  "ikon": "➕",
+  "menit": 6,
+  "ringkasan": "Menjumlahkan bilangan yang hasilnya sampai 20.",
+  "tujuan": [
+    "Menjumlahkan bilangan sampai 20",
+    "Memakai cara \"membuat 10\""
+  ],
+  "langkah": [
+    {
+      "jenis": "contoh",
+      "judul": "Cara membuat 10",
+      "isi": "8 + 5 = ?\n8 + 2 = 10, sisa 3\n10 + 3 = 13"
+    },
+    {
+      "jenis": "hitung-benda",
+      "benda": "🍬",
+      "kiri": 9,
+      "operasi": "+",
+      "kanan": 4
+    },
+    {
+      "jenis": "tips",
+      "isi": "Hafalkan pasangan 10: 1+9, 2+8, 3+7, 4+6, 5+5."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "9 + 6 = …",
+      "pilihan": [
+        "15",
+        "14",
+        "16",
+        "13"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Menjumlahkan bilangan yang hasilnya sampai 20."
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Pasangan yang jumlahnya 10 adalah…",
+      "pilihan": [
+        "3 + 7",
+        "4 + 5",
+        "2 + 6",
+        "1 + 8"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Menjumlahkan bilangan yang hasilnya sampai 20."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tambah",
+      "maks": 20
+    },
+    {
+      "jenis": "cerita",
+      "operasi": "+",
+      "maks": 20
+    }
+  ],
+  "jumlahSoal": 6
+}

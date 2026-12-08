@@ -1,0 +1,162 @@
+{
+  "judul": "Hak dan Kewajiban sebagai Warga Negara",
+  "ikon": "⚖️",
+  "menit": 5,
+  "ringkasan": "Setiap warga negara memiliki hak dan kewajiban yang diatur dalam UUD 1945.",
+  "tujuan": [
+    "Membedakan hak dan kewajiban warga negara",
+    "Menjalankan kewajiban sebagai pelajar"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Hak warga negara",
+      "butir": [
+        "Mendapat pendidikan",
+        "Memeluk agama sesuai keyakinan",
+        "Mendapat perlindungan hukum",
+        "Mendapat pekerjaan yang layak"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Kewajiban warga negara",
+      "butir": [
+        "Menaati hukum",
+        "Membela negara",
+        "Membayar pajak",
+        "Menghormati hak orang lain"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Membayar pajak termasuk… warga negara",
+      "pilihan": [
+        "kewajiban",
+        "hak",
+        "larangan",
+        "hadiah"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Setiap warga negara memiliki hak dan kewajiban yang diatur dalam UUD 1945."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "mendapat pendidikan",
+          "hak warga negara"
+        ],
+        [
+          "memeluk agama sesuai keyakinan",
+          "hak warga negara"
+        ],
+        [
+          "mendapat perlindungan hukum",
+          "hak warga negara"
+        ],
+        [
+          "mendapat pekerjaan yang layak",
+          "hak warga negara"
+        ],
+        [
+          "menyampaikan pendapat",
+          "hak warga negara"
+        ],
+        [
+          "menaati hukum",
+          "kewajiban warga negara"
+        ],
+        [
+          "membayar pajak",
+          "kewajiban warga negara"
+        ],
+        [
+          "ikut serta membela negara",
+          "kewajiban warga negara"
+        ],
+        [
+          "menghormati hak orang lain",
+          "kewajiban warga negara"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" adalah…"
+      ],
+      "tanyaA": [
+        "Contoh {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "warga negara yang baik",
+      "benar": [
+        "Menaati rambu lalu lintas.",
+        "Menjaga fasilitas umum.",
+        "Menghormati perbedaan pendapat.",
+        "Ikut kerja bakti di lingkungan.",
+        "Memakai produk dalam negeri."
+      ],
+      "salah": [
+        "Mencoret-coret fasilitas umum.",
+        "Menerobos lampu merah.",
+        "Memaksakan pendapat dengan kekerasan.",
+        "Membuang sampah sembarangan.",
+        "Menyebarkan berita bohong (hoaks)."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Menaati rambu lalu lintas.",
+          "sikap yang baik"
+        ],
+        [
+          "Menjaga fasilitas umum.",
+          "sikap yang baik"
+        ],
+        [
+          "Menghormati perbedaan pendapat.",
+          "sikap yang baik"
+        ],
+        [
+          "Ikut kerja bakti di lingkungan.",
+          "sikap yang baik"
+        ],
+        [
+          "Memakai produk dalam negeri.",
+          "sikap yang baik"
+        ],
+        [
+          "Mencoret-coret fasilitas umum.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Menerobos lampu merah.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Memaksakan pendapat dengan kekerasan.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Membuang sampah sembarangan.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Menyebarkan berita bohong (hoaks).",
+          "sikap yang tidak baik"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" termasuk…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

@@ -1,0 +1,42 @@
+{
+  "judul": "Pertanyaan dengan 吗 (ma)",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "Tambahkan 吗 di akhir kalimat untuk membuat pertanyaan ya/tidak.",
+  "tujuan": [
+    "Memahami: Pertanyaan dengan 吗 (ma)",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Tambahkan 吗 di akhir kalimat untuk membuat pertanyaan ya/tidak."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "你好吗?(Nǐ hǎo ma?) = Apa kabar?"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Partikel tanya di akhir kalimat ya/tidak adalah…",
+      "pilihan": [
+        "吗 (ma)",
+        "的 (de)",
+        "了 (le)",
+        "是 (shì)"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Tambahkan 吗 di akhir kalimat untuk membuat pertanyaan ya/tidak.",
+      "tanpaSuara": true
+    }
+  ]
+}

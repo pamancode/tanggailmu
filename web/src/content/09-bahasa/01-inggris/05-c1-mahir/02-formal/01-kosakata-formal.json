@@ -1,0 +1,107 @@
+{
+  "judul": "Bahasa Formal & Akademik",
+  "ikon": "🎓",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨analyse⁩, ⁨evaluate⁩, ⁨significantly⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"bahasa formal & akademik\" dalam bahasa Inggris",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Inggris"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🎓 Bahasa Formal & Akademik",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": suku kata dipisah tanda \"-\", dan yang ditulis HURUF BESAR diucapkan lebih keras/panjang. é dibaca seperti \"enak\", e seperti \"emas\". th = ujung lidah di antara gigi. Huruf ganda (ii, uu) dibaca panjang."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "analyse",
+      "baca": "É-ne-lais",
+      "arti": "menganalisis",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "evaluate",
+      "baca": "i-VÉ-lyu-éit",
+      "arti": "mengevaluasi",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "significantly",
+      "baca": "sig-NI-fi-kent-li",
+      "arti": "secara signifikan",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "consequently",
+      "baca": "KON-si-kwent-li",
+      "arti": "akibatnya",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "nevertheless",
+      "baca": "NÉ-ver-dhe-LÉS",
+      "arti": "meskipun demikian",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "with regard to",
+      "baca": "widh ri-GARD tu",
+      "arti": "sehubungan dengan",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "dear Sir or Madam",
+      "baca": "dir ser or MÉ-dem",
+      "arti": "dengan hormat (pembuka surat)",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "yours faithfully",
+      "baca": "yorz FÉITH-fe-li",
+      "arti": "hormat saya (penutup surat)",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "hypothesis",
+      "baca": "hai-PO-the-sis",
+      "arti": "hipotesis",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "evidence",
+      "baca": "É-vi-dens",
+      "arti": "bukti",
+      "lang": "en-US"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Pakai kata baru dalam kalimatmu sendiri hari ini juga."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "c1",
+      "tema": "formal",
+      "nama": "Inggris",
+      "lang": "en-US"
+    }
+  ],
+  "jumlahSoal": 8
+}

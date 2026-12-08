@@ -1,0 +1,103 @@
+{
+  "judul": "Waktu & Kegiatan",
+  "ikon": "⏰",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨今天⁩, ⁨明天⁩, ⁨昨天⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"waktu & kegiatan\" dalam bahasa Mandarin",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Mandarin"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "⏰ Waktu & Kegiatan",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "今天",
+      "baca": "jīntiān",
+      "arti": "hari ini",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "明天",
+      "baca": "míngtiān",
+      "arti": "besok",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "昨天",
+      "baca": "zuótiān",
+      "arti": "kemarin",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "现在",
+      "baca": "xiànzài",
+      "arti": "sekarang",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "点",
+      "baca": "diǎn",
+      "arti": "pukul (jam berapa)",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "学习",
+      "baca": "xuéxí",
+      "arti": "belajar",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "工作",
+      "baca": "gōngzuò",
+      "arti": "bekerja",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "睡觉",
+      "baca": "shuìjiào",
+      "arti": "tidur",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "去",
+      "baca": "qù",
+      "arti": "pergi",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "回家",
+      "baca": "huí jiā",
+      "arti": "pulang ke rumah",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Hafalkan pinyin dan nadanya bersama hanzi-nya."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a2",
+      "tema": "waktu",
+      "nama": "Mandarin",
+      "lang": "zh-CN"
+    }
+  ],
+  "jumlahSoal": 8
+}

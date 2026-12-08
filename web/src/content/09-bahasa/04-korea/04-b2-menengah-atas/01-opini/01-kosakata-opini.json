@@ -1,0 +1,103 @@
+{
+  "judul": "Berpendapat",
+  "ikon": "🗣️",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨제 생각에는⁩, ⁨동의해요⁩, ⁨반대해요⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"berpendapat\" dalam bahasa Korea",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Korea"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🗣️ Berpendapat",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "제 생각에는",
+      "baca": "je saenggageneun",
+      "arti": "menurut saya",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "동의해요",
+      "baca": "donguihaeyo",
+      "arti": "setuju",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "반대해요",
+      "baca": "bandaehaeyo",
+      "arti": "tidak setuju",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "먼저",
+      "baca": "meonjeo",
+      "arti": "pertama",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "게다가",
+      "baca": "gedaga",
+      "arti": "selain itu",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "하지만",
+      "baca": "hajiman",
+      "arti": "namun",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "그래서",
+      "baca": "geuraeseo",
+      "arti": "oleh karena itu",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "예를 들면",
+      "baca": "yereul deulmyeon",
+      "arti": "misalnya",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "결론적으로",
+      "baca": "gyeollonjeogeuro",
+      "arti": "kesimpulannya",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "의견",
+      "baca": "uigyeon",
+      "arti": "pendapat",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Hangeul bisa dikuasai dalam beberapa hari: 14 konsonan dan 10 vokal dasar."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "b2",
+      "tema": "opini",
+      "nama": "Korea",
+      "lang": "ko-KR"
+    }
+  ],
+  "jumlahSoal": 8
+}

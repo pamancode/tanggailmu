@@ -1,0 +1,116 @@
+{
+  "judul": "Bilangan Bulat Positif dan Negatif",
+  "ikon": "🌡️",
+  "menit": 6,
+  "ringkasan": "Bilangan bulat terdiri atas bilangan negatif, nol, dan bilangan positif.",
+  "tujuan": [
+    "Membandingkan bilangan bulat",
+    "Menghitung penjumlahan, pengurangan, dan perkalian bilangan bulat"
+  ],
+  "langkah": [
+    {
+      "jenis": "contoh",
+      "judul": "Garis bilangan",
+      "isi": "… −3  −2  −1  0  1  2  3 …\nMakin ke kanan makin besar: −1 > −5"
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Aturan tanda",
+      "butir": [
+        "a − (−b) = a + b",
+        "positif × negatif = negatif",
+        "negatif × negatif = positif"
+      ]
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh suhu",
+      "isi": "Suhu −3 °C naik 5 °C menjadi 2 °C."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "(−4) + 7 = …",
+      "pilihan": [
+        "3",
+        "−3",
+        "11",
+        "−11"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Bilangan bulat terdiri atas bilangan negatif, nol, dan bilangan positif."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "bilangan-bulat",
+      "maks": 15
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "−3 atau −8",
+          "−3"
+        ],
+        [
+          "−1 atau −10",
+          "−1"
+        ],
+        [
+          "0 atau −2",
+          "0"
+        ],
+        [
+          "−5 atau 2",
+          "2"
+        ],
+        [
+          "−12 atau −7",
+          "−7"
+        ],
+        [
+          "4 atau −20",
+          "4"
+        ]
+      ],
+      "tanyaB": [
+        "Bilangan yang lebih besar: {a}?"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Suhu −3 °C naik 5 °C.",
+          "2 °C"
+        ],
+        [
+          "Suhu 4 °C turun 6 °C.",
+          "−2 °C"
+        ],
+        [
+          "Suhu −2 °C turun 3 °C.",
+          "−5 °C"
+        ],
+        [
+          "Suhu −10 °C naik 10 °C.",
+          "0 °C"
+        ],
+        [
+          "Suhu 1 °C turun 8 °C.",
+          "−7 °C"
+        ],
+        [
+          "Suhu −6 °C naik 9 °C.",
+          "3 °C"
+        ]
+      ],
+      "tanyaB": [
+        "{a} Suhu sekarang…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

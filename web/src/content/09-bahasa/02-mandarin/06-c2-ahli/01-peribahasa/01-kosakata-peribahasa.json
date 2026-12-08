@@ -1,0 +1,75 @@
+{
+  "judul": "Peribahasa & Ungkapan",
+  "ikon": "📜",
+  "menit": 8,
+  "ringkasan": "6 kata & frasa: ⁨千里之行,始于足下⁩, ⁨熟能生巧⁩, ⁨人不可貌相⁩, …",
+  "tujuan": [
+    "Mengenal 6 kata & frasa bertema \"peribahasa & ungkapan\" dalam bahasa Mandarin",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Mandarin"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "📜 Peribahasa & Ungkapan",
+      "isi": "Di pelajaran ini ada 6 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "千里之行,始于足下",
+      "baca": "qiān lǐ zhī xíng, shǐ yú zú xià",
+      "arti": "perjalanan seribu li dimulai dari satu langkah",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "熟能生巧",
+      "baca": "shú néng shēng qiǎo",
+      "arti": "latihan membuat sempurna",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "人不可貌相",
+      "baca": "rén bù kě mào xiàng",
+      "arti": "jangan menilai dari luarnya",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "一寸光阴一寸金",
+      "baca": "yí cùn guāngyīn yí cùn jīn",
+      "arti": "waktu adalah emas",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "团结就是力量",
+      "baca": "tuánjié jiù shì lìliang",
+      "arti": "bersatu kita teguh",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "活到老,学到老",
+      "baca": "huó dào lǎo, xué dào lǎo",
+      "arti": "belajar tidak mengenal usia",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Mandarin punya 4 nada. Nada mengubah arti: mā (ibu), mǎ (kuda)."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "c2",
+      "tema": "peribahasa",
+      "nama": "Mandarin",
+      "lang": "zh-CN"
+    }
+  ],
+  "jumlahSoal": 8
+}

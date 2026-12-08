@@ -1,0 +1,148 @@
+{
+  "judul": "Bangun Datar",
+  "ikon": "🟦",
+  "menit": 5,
+  "ringkasan": "Mengenal lingkaran, segitiga, persegi, dan persegi panjang.",
+  "tujuan": [
+    "Menyebutkan nama bangun datar",
+    "Menemukan bentuk di benda sekitar"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Bangun datar",
+      "butir": [
+        "⚪ Lingkaran: tidak punya sudut (contoh: jam dinding)",
+        "🔺 Segitiga: 3 sisi, 3 sudut (contoh: penggaris segitiga)",
+        "🟥 Persegi: 4 sisi sama panjang (contoh: ubin)",
+        "▭ Persegi panjang: 2 sisi panjang, 2 sisi pendek (contoh: papan tulis)"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cari benda berbentuk lingkaran di rumahmu!"
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Bangun yang tidak punya sudut adalah…",
+      "pilihan": [
+        "lingkaran",
+        "segitiga",
+        "persegi",
+        "persegi panjang"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Mengenal lingkaran, segitiga, persegi, dan persegi panjang."
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Segitiga punya berapa sisi?",
+      "pilihan": [
+        "3",
+        "4",
+        "5",
+        "0"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Mengenal lingkaran, segitiga, persegi, dan persegi panjang."
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Bentuk roda sepeda adalah…",
+      "pilihan": [
+        "lingkaran",
+        "segitiga",
+        "persegi",
+        "persegi panjang"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Mengenal lingkaran, segitiga, persegi, dan persegi panjang."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "jam dinding",
+          "lingkaran"
+        ],
+        [
+          "roda sepeda",
+          "lingkaran"
+        ],
+        [
+          "koin",
+          "lingkaran"
+        ],
+        [
+          "piring",
+          "lingkaran"
+        ],
+        [
+          "penggaris segitiga",
+          "segitiga"
+        ],
+        [
+          "segitiga pengaman mobil",
+          "segitiga"
+        ],
+        [
+          "ubin lantai",
+          "persegi"
+        ],
+        [
+          "papan catur",
+          "persegi"
+        ],
+        [
+          "sapu tangan",
+          "persegi"
+        ],
+        [
+          "papan tulis",
+          "persegi panjang"
+        ],
+        [
+          "pintu",
+          "persegi panjang"
+        ],
+        [
+          "buku tulis",
+          "persegi panjang"
+        ],
+        [
+          "layar TV",
+          "persegi panjang"
+        ]
+      ],
+      "tanyaB": [
+        "Bentuk permukaan {a} adalah…",
+        "{a} berbentuk…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "bangun datar",
+      "benar": [
+        "Lingkaran tidak punya sudut.",
+        "Segitiga punya 3 sisi.",
+        "Persegi punya 4 sisi sama panjang.",
+        "Persegi panjang punya 4 sudut.",
+        "Segitiga punya 3 sudut.",
+        "Persegi punya 4 sudut."
+      ],
+      "salah": [
+        "Lingkaran punya 4 sudut.",
+        "Segitiga punya 5 sisi.",
+        "Persegi punya 3 sisi.",
+        "Persegi panjang tidak punya sudut.",
+        "Segitiga punya 4 sudut.",
+        "Lingkaran punya 3 sisi lurus."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

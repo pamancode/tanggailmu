@@ -1,0 +1,103 @@
+{
+  "judul": "Anggota Tubuh",
+  "ikon": "🧍",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨머리⁩, ⁨눈⁩, ⁨귀⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"anggota tubuh\" dalam bahasa Korea",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Korea"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🧍 Anggota Tubuh",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "머리",
+      "baca": "meori",
+      "arti": "kepala",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "눈",
+      "baca": "nun",
+      "arti": "mata",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "귀",
+      "baca": "gwi",
+      "arti": "telinga",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "코",
+      "baca": "ko",
+      "arti": "hidung",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "입",
+      "baca": "ip",
+      "arti": "mulut",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "손",
+      "baca": "son",
+      "arti": "tangan",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "발",
+      "baca": "bal",
+      "arti": "kaki",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "머리카락",
+      "baca": "meorikarak",
+      "arti": "rambut",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "치아",
+      "baca": "chia",
+      "arti": "gigi",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "배",
+      "baca": "bae",
+      "arti": "perut",
+      "lang": "ko-KR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Akhiran -요 membuat kalimat sopan."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "tubuh",
+      "nama": "Korea",
+      "lang": "ko-KR"
+    }
+  ],
+  "jumlahSoal": 8
+}

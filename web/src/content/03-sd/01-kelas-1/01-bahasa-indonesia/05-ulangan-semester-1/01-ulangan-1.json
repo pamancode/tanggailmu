@@ -1,0 +1,482 @@
+{
+  "judul": "Penilaian Akhir Semester 1",
+  "ikon": "📝",
+  "menit": 5,
+  "ringkasan": "Soal campuran dari semua bab Bahasa Indonesia semester 1. Kerjakan dengan tenang ya!",
+  "tujuan": [
+    "Mengerjakan soal campuran Bahasa Indonesia semester 1",
+    "Mengetahui bab mana yang perlu diulang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Siap ulangan?",
+      "isi": "Ulangan ini berisi soal dari semua bab Bahasa Indonesia semester 1: Aku dan Teman Baru, Huruf Vokal dan Konsonan, Suku Kata, Membaca Kata."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Baca soal pelan-pelan. Kalau ragu, buka lagi bab yang berhubungan, lalu coba ulangi ulangan ini."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "bahasa-indonesia-s1"
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "berkenalan",
+      "benar": [
+        "Saat berkenalan, kita menyebutkan nama.",
+        "Kita tersenyum saat berkenalan.",
+        "Kita menatap mata teman saat berbicara.",
+        "Kita berkata \"terima kasih\" saat dibantu.",
+        "Kita berkata \"maaf\" saat berbuat salah.",
+        "Kita menyapa guru dengan sopan.",
+        "Kita boleh menyebutkan hobi saat berkenalan.",
+        "Kita mendengarkan teman yang sedang berbicara."
+      ],
+      "salah": [
+        "Saat berkenalan, kita berteriak keras.",
+        "Kita memalingkan muka saat diajak bicara.",
+        "Kita mengejek nama teman baru.",
+        "Kita diam saja saat ditanya nama.",
+        "Kita memotong pembicaraan teman.",
+        "Kita tidak perlu berterima kasih.",
+        "Kita menyapa guru sambil berlari pergi.",
+        "Kita marah saat diajak berkenalan."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Selamat pagi",
+          "bertemu orang di pagi hari"
+        ],
+        [
+          "Terima kasih",
+          "mendapat bantuan atau hadiah"
+        ],
+        [
+          "Maaf",
+          "berbuat salah"
+        ],
+        [
+          "Tolong",
+          "meminta bantuan"
+        ],
+        [
+          "Permisi",
+          "lewat di depan orang"
+        ],
+        [
+          "Selamat tidur",
+          "akan tidur malam"
+        ],
+        [
+          "Sampai jumpa",
+          "berpisah dengan teman"
+        ]
+      ],
+      "tanyaB": [
+        "Kata \"{a}\" diucapkan saat…",
+        "Kapan kita mengucapkan \"{a}\"?"
+      ],
+      "tanyaA": [
+        "Saat {b}, kita mengucapkan…",
+        "Kata yang tepat saat {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "baca-gambar",
+      "suku": 2
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "mata",
+          "melihat"
+        ],
+        [
+          "telinga",
+          "mendengar"
+        ],
+        [
+          "hidung",
+          "mencium bau"
+        ],
+        [
+          "lidah",
+          "mengecap rasa"
+        ],
+        [
+          "kulit",
+          "merasakan panas dan dingin"
+        ],
+        [
+          "tangan",
+          "memegang"
+        ],
+        [
+          "kaki",
+          "berjalan"
+        ],
+        [
+          "gigi",
+          "mengunyah makanan"
+        ]
+      ],
+      "tanyaB": [
+        "Kegunaan {a} adalah untuk…",
+        "{a} kita pakai untuk…"
+      ],
+      "tanyaA": [
+        "Kita {b} dengan…",
+        "Bagian tubuh untuk {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "merawat tubuh",
+      "benar": [
+        "Mandi dua kali sehari.",
+        "Gosok gigi sebelum tidur.",
+        "Cuci tangan sebelum makan.",
+        "Potong kuku setiap minggu.",
+        "Membaca di tempat yang terang.",
+        "Membersihkan telinga dengan hati-hati.",
+        "Memakai sandal saat keluar rumah."
+      ],
+      "salah": [
+        "Mengorek telinga dengan pensil.",
+        "Membaca di tempat yang gelap.",
+        "Jarang mandi.",
+        "Makan tanpa cuci tangan.",
+        "Tidak pernah gosok gigi.",
+        "Menggigit kuku.",
+        "Mengucek mata dengan tangan kotor."
+      ]
+    },
+    {
+      "jenis": "dengar-huruf",
+      "huruf": "AIUEO"
+    },
+    {
+      "jenis": "huruf-awal",
+      "huruf": "AIUEO"
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "huruf vokal",
+      "benar": [
+        "A adalah huruf vokal.",
+        "I adalah huruf vokal.",
+        "U adalah huruf vokal.",
+        "E adalah huruf vokal.",
+        "O adalah huruf vokal.",
+        "Ada lima huruf vokal.",
+        "Kata \"ikan\" diawali huruf vokal.",
+        "Kata \"ular\" diawali huruf vokal."
+      ],
+      "salah": [
+        "B adalah huruf vokal.",
+        "K adalah huruf vokal.",
+        "Ada sepuluh huruf vokal.",
+        "Kata \"bola\" diawali huruf vokal.",
+        "M adalah huruf vokal.",
+        "Kata \"sapi\" diawali huruf vokal.",
+        "S adalah huruf vokal.",
+        "Huruf vokal hanya ada dua."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "ayam",
+          "A"
+        ],
+        [
+          "ikan",
+          "I"
+        ],
+        [
+          "ular",
+          "U"
+        ],
+        [
+          "elang",
+          "E"
+        ],
+        [
+          "ombak",
+          "O"
+        ],
+        [
+          "apel",
+          "A"
+        ],
+        [
+          "itik",
+          "I"
+        ],
+        [
+          "udang",
+          "U"
+        ],
+        [
+          "ember",
+          "E"
+        ],
+        [
+          "obat",
+          "O"
+        ],
+        [
+          "anggur",
+          "A"
+        ],
+        [
+          "ulat",
+          "U"
+        ]
+      ],
+      "tanyaB": [
+        "Kata \"{a}\" diawali huruf…",
+        "Huruf pertama kata \"{a}\" adalah…"
+      ]
+    },
+    {
+      "jenis": "dengar-huruf",
+      "huruf": "BCDFGH"
+    },
+    {
+      "jenis": "huruf-awal",
+      "huruf": "BCDFGH"
+    },
+    {
+      "jenis": "dengar-huruf",
+      "huruf": "JKLMN"
+    },
+    {
+      "jenis": "huruf-awal",
+      "huruf": "JKLMN"
+    },
+    {
+      "jenis": "dengar-huruf",
+      "huruf": "PRSTWYZ"
+    },
+    {
+      "jenis": "huruf-awal",
+      "huruf": "PRSTWZ"
+    },
+    {
+      "jenis": "dengar-huruf",
+      "huruf": "ABCDEFGHIJKLMNOPRSTUWZ"
+    },
+    {
+      "jenis": "dengar-suku",
+      "konsonan": "bm"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "b + a",
+          "ba"
+        ],
+        [
+          "b + i",
+          "bi"
+        ],
+        [
+          "b + u",
+          "bu"
+        ],
+        [
+          "b + e",
+          "be"
+        ],
+        [
+          "b + o",
+          "bo"
+        ],
+        [
+          "m + a",
+          "ma"
+        ],
+        [
+          "m + i",
+          "mi"
+        ],
+        [
+          "m + u",
+          "mu"
+        ],
+        [
+          "m + e",
+          "me"
+        ],
+        [
+          "m + o",
+          "mo"
+        ]
+      ],
+      "tanyaB": [
+        "{a} dibaca…",
+        "Gabungan {a} menjadi…"
+      ],
+      "tanyaA": [
+        "Suku kata \"{b}\" berasal dari…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "ba + ju",
+          "baju"
+        ],
+        [
+          "bu + ku",
+          "buku"
+        ],
+        [
+          "ma + ta",
+          "mata"
+        ],
+        [
+          "bo + la",
+          "bola"
+        ],
+        [
+          "ma + du",
+          "madu"
+        ],
+        [
+          "mi + nu + man",
+          "minuman"
+        ],
+        [
+          "bu + mi",
+          "bumi"
+        ],
+        [
+          "ma + ma",
+          "mama"
+        ],
+        [
+          "bi + bi",
+          "bibi"
+        ],
+        [
+          "me + ja",
+          "meja"
+        ]
+      ],
+      "tanyaB": [
+        "{a} dibaca…",
+        "Jika digabung, {a} menjadi kata…"
+      ]
+    },
+    {
+      "jenis": "dengar-suku",
+      "konsonan": "kst"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "sa + pi",
+          "sapi"
+        ],
+        [
+          "ku + da",
+          "kuda"
+        ],
+        [
+          "to + pi",
+          "topi"
+        ],
+        [
+          "ka + ki",
+          "kaki"
+        ],
+        [
+          "su + su",
+          "susu"
+        ],
+        [
+          "ta + li",
+          "tali"
+        ],
+        [
+          "ki + ta",
+          "kita"
+        ],
+        [
+          "so + to",
+          "soto"
+        ],
+        [
+          "ka + tak",
+          "katak"
+        ],
+        [
+          "ti + kus",
+          "tikus"
+        ]
+      ],
+      "tanyaB": [
+        "{a} dibaca…",
+        "Jika digabung, {a} menjadi kata…"
+      ],
+      "tanyaA": [
+        "Kata \"{b}\" terdiri dari suku kata…"
+      ]
+    },
+    {
+      "jenis": "dengar-suku",
+      "konsonan": "lpd"
+    },
+    {
+      "jenis": "dengar-suku",
+      "konsonan": "bmkstlpdgnrj"
+    },
+    {
+      "jenis": "baca-gambar",
+      "suku": 2
+    },
+    {
+      "jenis": "susun-kata",
+      "suku": 2
+    },
+    {
+      "jenis": "dengar-kata",
+      "suku": 2
+    },
+    {
+      "jenis": "suku-hilang",
+      "suku": 2
+    },
+    {
+      "jenis": "baca-gambar",
+      "suku": 3
+    },
+    {
+      "jenis": "susun-kata",
+      "suku": 3
+    },
+    {
+      "jenis": "suku-hilang",
+      "suku": 3
+    },
+    {
+      "jenis": "jumlah-suku"
+    }
+  ],
+  "jumlahSoal": 15
+}

@@ -1,0 +1,42 @@
+{
+  "judul": "Bahasa tulis vs lisan",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "Bahasa tulis memakai kata lebih formal, mis. 之 (milik, formal) untuk 的.",
+  "tujuan": [
+    "Memahami: Bahasa tulis vs lisan",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Bahasa tulis memakai kata lebih formal, mis. 之 (milik, formal) untuk 的."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "人之常情 = hal yang wajar bagi manusia"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Padanan formal untuk 的 dalam bahasa tulis adalah…",
+      "pilihan": [
+        "之",
+        "了",
+        "吗",
+        "个"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Bahasa tulis memakai kata lebih formal, mis. 之 (milik, formal) untuk 的.",
+      "tanpaSuara": true
+    }
+  ]
+}

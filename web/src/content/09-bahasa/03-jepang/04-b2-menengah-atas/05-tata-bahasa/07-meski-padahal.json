@@ -1,0 +1,55 @@
+{
+  "judul": "Meski/padahal: ～のに・～ても",
+  "ikon": "🧩",
+  "menit": 8,
+  "ringkasan": "～ても = walaupun (umum). ～のに = padahal (ada rasa kecewa/heran).",
+  "tujuan": [
+    "Memahami: Meski/padahal: ～のに・～ても",
+    "Menjawab 2 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "～ても = walaupun (umum). ～のに = padahal (ada rasa kecewa/heran)."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "たくさん べんきょうしたのに、ごうかくしなかった。= Padahal sudah banyak belajar, tidak lulus.\nあめが ふっても、いきます。= Walaupun hujan, tetap pergi."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Padahal sudah janji, dia tidak datang\" = やくそくした ___、こなかった。",
+      "pilihan": [
+        "のに (noni)",
+        "ても (temo)",
+        "ので (node)",
+        "から (kara)"
+      ],
+      "jawaban": 0,
+      "penjelasan": "～ても = walaupun (umum). ～のに = padahal (ada rasa kecewa/heran).",
+      "tanpaSuara": true
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Walaupun mahal, saya beli\" = たかく ___、かいます。",
+      "pilihan": [
+        "ても (temo)",
+        "のに (noni)",
+        "ので (node)",
+        "たら (tara)"
+      ],
+      "jawaban": 0,
+      "penjelasan": "～ても = walaupun (umum). ～のに = padahal (ada rasa kecewa/heran).",
+      "tanpaSuara": true
+    }
+  ]
+}

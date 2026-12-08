@@ -1,0 +1,152 @@
+{
+  "menit": 7,
+  "latihan": [],
+  "jumlahSoal": 10,
+  "judul": "Tumbuhan dan Hewan",
+  "ikon": "🌱",
+  "ringkasan": "Fotosintesis dan jenis makanan hewan.",
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Fotosintesis",
+      "isi": "Tumbuhan membuat makanannya sendiri dari air, karbon dioksida, dan cahaya matahari. Prosesnya disebut fotosintesis, dan menghasilkan oksigen."
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Hewan menurut makanannya",
+      "butir": [
+        "Herbivora: pemakan tumbuhan (sapi, kambing)",
+        "Karnivora: pemakan daging (harimau, elang)",
+        "Omnivora: pemakan segala (ayam, manusia)"
+      ]
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "makhluk"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "sapi",
+          "herbivora"
+        ],
+        [
+          "kambing",
+          "herbivora"
+        ],
+        [
+          "kelinci",
+          "herbivora"
+        ],
+        [
+          "kuda",
+          "herbivora"
+        ],
+        [
+          "jerapah",
+          "herbivora"
+        ],
+        [
+          "harimau",
+          "karnivora"
+        ],
+        [
+          "singa",
+          "karnivora"
+        ],
+        [
+          "elang",
+          "karnivora"
+        ],
+        [
+          "buaya",
+          "karnivora"
+        ],
+        [
+          "serigala",
+          "karnivora"
+        ],
+        [
+          "ayam",
+          "omnivora"
+        ],
+        [
+          "beruang",
+          "omnivora"
+        ],
+        [
+          "tikus",
+          "omnivora"
+        ],
+        [
+          "manusia",
+          "omnivora"
+        ]
+      ],
+      "tanyaB": [
+        "Menurut jenis makanannya, {a} termasuk…"
+      ],
+      "tanyaA": [
+        "Hewan yang termasuk {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "akar",
+          "menyerap air dan zat hara dari tanah"
+        ],
+        [
+          "batang",
+          "mengangkut air dan makanan ke seluruh tumbuhan"
+        ],
+        [
+          "daun",
+          "tempat fotosintesis"
+        ],
+        [
+          "bunga",
+          "alat perkembangbiakan generatif"
+        ],
+        [
+          "stomata",
+          "tempat keluar-masuknya udara pada daun"
+        ]
+      ],
+      "tanyaB": [
+        "Fungsi {a} pada tumbuhan adalah…"
+      ],
+      "tanyaA": [
+        "Bagian tumbuhan yang berfungsi {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "fotosintesis",
+      "benar": [
+        "Fotosintesis membutuhkan cahaya matahari.",
+        "Fotosintesis menghasilkan oksigen.",
+        "Fotosintesis terjadi di daun.",
+        "Klorofil memberi warna hijau pada daun.",
+        "Tumbuhan membutuhkan karbon dioksida untuk fotosintesis.",
+        "Hasil fotosintesis berupa zat gula (glukosa)."
+      ],
+      "salah": [
+        "Fotosintesis menghasilkan karbon dioksida sebagai bahan utama.",
+        "Fotosintesis terjadi di akar.",
+        "Fotosintesis tidak memerlukan cahaya.",
+        "Hewan melakukan fotosintesis.",
+        "Fotosintesis menghasilkan garam.",
+        "Klorofil berwarna merah."
+      ]
+    }
+  ],
+  "tujuan": [
+    "Menjelaskan fotosintesis",
+    "Mengelompokkan hewan menurut makanannya"
+  ]
+}

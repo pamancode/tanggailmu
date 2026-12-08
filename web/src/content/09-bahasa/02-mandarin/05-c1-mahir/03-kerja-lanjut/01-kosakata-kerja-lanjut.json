@@ -1,0 +1,103 @@
+{
+  "judul": "Kata Kerja Tingkat Lanjut",
+  "ikon": "🧠",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨考虑⁩, ⁨强调⁩, ⁨提议⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"kata kerja tingkat lanjut\" dalam bahasa Mandarin",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Mandarin"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🧠 Kata Kerja Tingkat Lanjut",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "考虑",
+      "baca": "kǎolǜ",
+      "arti": "mempertimbangkan",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "强调",
+      "baca": "qiángdiào",
+      "arti": "menekankan",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "提议",
+      "baca": "tíyì",
+      "arti": "mengusulkan",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "实现",
+      "baca": "shíxiàn",
+      "arti": "mencapai",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "克服",
+      "baca": "kèfú",
+      "arti": "mengatasi",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "支持",
+      "baca": "zhīchí",
+      "arti": "mendukung",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "拒绝",
+      "baca": "jùjué",
+      "arti": "menolak",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "比较",
+      "baca": "bǐjiào",
+      "arti": "membandingkan",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "发展",
+      "baca": "fāzhǎn",
+      "arti": "mengembangkan",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "影响",
+      "baca": "yǐngxiǎng",
+      "arti": "memengaruhi",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Mandarin punya 4 nada. Nada mengubah arti: mā (ibu), mǎ (kuda)."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "c1",
+      "tema": "kerja-lanjut",
+      "nama": "Mandarin",
+      "lang": "zh-CN"
+    }
+  ],
+  "jumlahSoal": 8
+}

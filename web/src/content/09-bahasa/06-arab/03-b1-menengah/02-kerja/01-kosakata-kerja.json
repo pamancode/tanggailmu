@@ -1,0 +1,103 @@
+{
+  "judul": "Pekerjaan",
+  "ikon": "💼",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨عمل⁩, ⁨شركة⁩, ⁨مكتب⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"pekerjaan\" dalam bahasa Arab",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Arab"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "💼 Pekerjaan",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "عمل",
+      "baca": "ʿamal",
+      "arti": "pekerjaan",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "شركة",
+      "baca": "sharikah",
+      "arti": "perusahaan",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "مكتب",
+      "baca": "maktab",
+      "arti": "kantor",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "راتب",
+      "baca": "rātib",
+      "arti": "gaji",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "اجتماع",
+      "baca": "ijtimāʿ",
+      "arti": "rapat",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "زميل",
+      "baca": "zamīl",
+      "arti": "rekan kerja",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "طبيب",
+      "baca": "ṭabīb",
+      "arti": "dokter",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "مهندس",
+      "baca": "muhandis",
+      "arti": "insinyur",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "تاجر",
+      "baca": "tājir",
+      "arti": "pedagang",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "خبرة",
+      "baca": "khibrah",
+      "arti": "pengalaman",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Banyak kata Indonesia berasal dari bahasa Arab (kitab, ilmu, waktu) — manfaatkan itu!"
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "b1",
+      "tema": "kerja",
+      "nama": "Arab",
+      "lang": "ar-SA"
+    }
+  ],
+  "jumlahSoal": 8
+}

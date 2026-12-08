@@ -1,0 +1,93 @@
+{
+  "judul": "Nuansa & Gaya",
+  "ikon": "🎭",
+  "menit": 8,
+  "ringkasan": "8 kata & frasa: ⁨die Schadenfreude⁩, ⁨das Fernweh⁩, ⁨die Gemütlichkeit⁩, …",
+  "tujuan": [
+    "Mengenal 8 kata & frasa bertema \"nuansa & gaya\" dalam bahasa Jerman",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Jerman"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🎭 Nuansa & Gaya",
+      "isi": "Di pelajaran ini ada 8 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": é dibaca seperti \"enak\", e seperti \"emas\". kh = h kasar dari tenggorokan (seperti \"akhir\"). sy = \"sy\" seperti \"syarat\". ü = bibir dibulatkan seperti mau bilang \"u\" tetapi lidah bilang \"i\"; ö = bibir bulat sambil bilang \"e\". Huruf ganda (aa, ii, éé) dibaca panjang. r di akhir kata hampir tidak terdengar."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "die Schadenfreude",
+      "baca": "dii syadenfroide",
+      "arti": "kegembiraan atas kemalangan orang lain",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "das Fernweh",
+      "baca": "das fernvéé",
+      "arti": "kerinduan berkelana",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "die Gemütlichkeit",
+      "baca": "dii gemütlikhkait",
+      "arti": "suasana nyaman & hangat",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "der Zeitgeist",
+      "baca": "dér tsaitgaist",
+      "arti": "semangat zaman",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "der Weltschmerz",
+      "baca": "dér véltsymérts",
+      "arti": "kesedihan akan keadaan dunia",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "angenehm",
+      "baca": "angenéém",
+      "arti": "menyenangkan, nyaman",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "die Ironie",
+      "baca": "dii ironii",
+      "arti": "ironi",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "die Metapher",
+      "baca": "dii métafa",
+      "arti": "bahasa kiasan",
+      "lang": "de-DE"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Kata benda dalam bahasa Jerman selalu diawali huruf kapital."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "c2",
+      "tema": "nuansa",
+      "nama": "Jerman",
+      "lang": "de-DE"
+    }
+  ],
+  "jumlahSoal": 8
+}

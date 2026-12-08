@@ -1,0 +1,246 @@
+{
+  "judul": "Penilaian Akhir Tahun",
+  "ikon": "📝",
+  "menit": 5,
+  "ringkasan": "Soal campuran dari semua bab Pendidikan Pancasila semester 2. Kerjakan dengan tenang ya!",
+  "tujuan": [
+    "Mengerjakan soal campuran Pendidikan Pancasila semester 2",
+    "Mengetahui bab mana yang perlu diulang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Siap ulangan?",
+      "isi": "Ulangan ini berisi soal dari semua bab Pendidikan Pancasila semester 2: Indonesia yang Beragam, Hidup Rukun."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Baca soal pelan-pelan. Kalau ragu, buka lagi bab yang berhubungan, lalu coba ulangi ulangan ini."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "pendidikan-pancasila-s2"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Apuse",
+          "Papua"
+        ],
+        [
+          "Yamko Rambe Yamko",
+          "Papua"
+        ],
+        [
+          "Rasa Sayange",
+          "Maluku"
+        ],
+        [
+          "Ampar-Ampar Pisang",
+          "Kalimantan Selatan"
+        ],
+        [
+          "Manuk Dadali",
+          "Jawa Barat"
+        ],
+        [
+          "Gundul-Gundul Pacul",
+          "Jawa Tengah"
+        ],
+        [
+          "Bungong Jeumpa",
+          "Aceh"
+        ],
+        [
+          "Ayam Den Lapeh",
+          "Sumatra Barat"
+        ],
+        [
+          "Sinanggar Tulo",
+          "Sumatra Utara"
+        ],
+        [
+          "Kicir-Kicir",
+          "DKI Jakarta"
+        ],
+        [
+          "Si Patokaan",
+          "Sulawesi Utara"
+        ],
+        [
+          "Anging Mammiri",
+          "Sulawesi Selatan"
+        ],
+        [
+          "Bolelebo",
+          "Nusa Tenggara Timur"
+        ],
+        [
+          "Janger",
+          "Bali"
+        ]
+      ],
+      "tanyaB": [
+        "Lagu \"{a}\" berasal dari…"
+      ],
+      "tanyaA": [
+        "Lagu daerah dari {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Rumah Gadang",
+          "Sumatra Barat"
+        ],
+        [
+          "Joglo",
+          "Jawa Tengah"
+        ],
+        [
+          "Honai",
+          "Papua"
+        ],
+        [
+          "Tongkonan",
+          "Sulawesi Selatan"
+        ],
+        [
+          "Krong Bade",
+          "Aceh"
+        ],
+        [
+          "Bolon",
+          "Sumatra Utara"
+        ],
+        [
+          "Betang",
+          "Kalimantan Tengah"
+        ]
+      ],
+      "tanyaB": [
+        "Rumah adat {a} berasal dari…"
+      ],
+      "tanyaA": [
+        "Rumah adat dari {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Baju Bodo",
+          "Sulawesi Selatan"
+        ],
+        [
+          "Ulee Balang",
+          "Aceh"
+        ],
+        [
+          "Kain Ulos",
+          "Sumatra Utara"
+        ],
+        [
+          "Payas Agung",
+          "Bali"
+        ],
+        [
+          "Baju Kurung Basiba",
+          "Sumatra Barat"
+        ],
+        [
+          "King Baba dan King Bibinge",
+          "Kalimantan Barat"
+        ]
+      ],
+      "tanyaB": [
+        "Pakaian adat {a} berasal dari…"
+      ],
+      "tanyaA": [
+        "Pakaian adat dari {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "hidup rukun bertetangga",
+      "benar": [
+        "Saling menyapa saat bertemu.",
+        "Menjenguk tetangga yang sakit.",
+        "Ikut kerja bakti membersihkan selokan.",
+        "Menghormati tetangga yang berbeda agama.",
+        "Meminjamkan barang kepada tetangga yang membutuhkan.",
+        "Mengucapkan selamat saat tetangga merayakan hari raya."
+      ],
+      "salah": [
+        "Menyalakan musik keras tengah malam.",
+        "Membuang sampah ke halaman tetangga.",
+        "Mengejek tetangga yang berbeda suku.",
+        "Memetik buah tetangga tanpa izin.",
+        "Tidak mau ikut kerja bakti.",
+        "Bermain bola sampai memecahkan kaca lalu kabur."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Saling menyapa saat bertemu.",
+          "sikap yang baik"
+        ],
+        [
+          "Menjenguk tetangga yang sakit.",
+          "sikap yang baik"
+        ],
+        [
+          "Ikut kerja bakti membersihkan selokan.",
+          "sikap yang baik"
+        ],
+        [
+          "Menghormati tetangga yang berbeda agama.",
+          "sikap yang baik"
+        ],
+        [
+          "Meminjamkan barang kepada tetangga yang membutuhkan.",
+          "sikap yang baik"
+        ],
+        [
+          "Mengucapkan selamat saat tetangga merayakan hari raya.",
+          "sikap yang baik"
+        ],
+        [
+          "Menyalakan musik keras tengah malam.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Membuang sampah ke halaman tetangga.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Mengejek tetangga yang berbeda suku.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Memetik buah tetangga tanpa izin.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Tidak mau ikut kerja bakti.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Bermain bola sampai memecahkan kaca lalu kabur.",
+          "sikap yang tidak baik"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" termasuk…"
+      ]
+    }
+  ],
+  "jumlahSoal": 15
+}

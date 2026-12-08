@@ -1,0 +1,42 @@
+{
+  "judul": "Voseo",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "Di Argentina & Uruguay, \"vos\" dipakai sebagai ganti \"tú\": vos tenés (tú tienes).",
+  "tujuan": [
+    "Memahami: Voseo",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Di Argentina & Uruguay, \"vos\" dipakai sebagai ganti \"tú\": vos tenés (tú tienes)."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "¿Vos sabés dónde está? (Argentina)"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Vos tenés\" setara dengan…",
+      "pilihan": [
+        "tú tienes",
+        "usted tiene",
+        "nosotros tenemos",
+        "ellos tienen"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Di Argentina & Uruguay, \"vos\" dipakai sebagai ganti \"tú\": vos tenés (tú tienes).",
+      "tanpaSuara": true
+    }
+  ]
+}

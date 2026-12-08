@@ -1,0 +1,139 @@
+{
+  "judul": "Cerita: Hari Hujan",
+  "ikon": "🌧️",
+  "menit": 9,
+  "ringkasan": "Cerita tentang hari hujan dan sikap yang baik saat hujan.",
+  "tujuan": [
+    "Memahami isi cerita",
+    "Mengambil pesan baik dari cerita"
+  ],
+  "langkah": [
+    {
+      "jenis": "kalimat",
+      "kalimat": "Hari ini hujan turun deras.",
+      "gambar": "🌧️"
+    },
+    {
+      "jenis": "kalimat",
+      "kalimat": "Doni membawa payung ke sekolah.",
+      "gambar": "☂️"
+    },
+    {
+      "jenis": "kalimat",
+      "kalimat": "Teman Doni, Rara, lupa membawa payung.",
+      "gambar": "👧"
+    },
+    {
+      "jenis": "kalimat",
+      "kalimat": "Doni mengajak Rara berbagi payung.",
+      "gambar": "🤝"
+    },
+    {
+      "jenis": "kalimat",
+      "kalimat": "Rara berkata, \"Terima kasih, Doni!\"",
+      "gambar": "😊"
+    },
+    {
+      "jenis": "teks",
+      "judul": "Pesan",
+      "isi": "Pesan cerita: kita harus suka menolong teman."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Apa yang dibawa Doni?",
+      "pilihan": [
+        "payung",
+        "jas hujan",
+        "topi",
+        "tas plastik"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Cerita tentang hari hujan dan sikap yang baik saat hujan."
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Apa yang dilakukan Doni kepada Rara?",
+      "pilihan": [
+        "berbagi payung",
+        "meninggalkannya",
+        "menertawakannya",
+        "merebut tasnya"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Cerita tentang hari hujan dan sikap yang baik saat hujan."
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Pesan dari cerita ini adalah…",
+      "pilihan": [
+        "suka menolong teman",
+        "jangan sekolah saat hujan",
+        "payung itu mahal",
+        "hujan itu jelek"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Cerita tentang hari hujan dan sikap yang baik saat hujan."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Bagaimana cuaca hari itu?",
+          "hujan deras"
+        ],
+        [
+          "Apa yang dibawa Doni?",
+          "payung"
+        ],
+        [
+          "Siapa yang lupa membawa payung?",
+          "Rara"
+        ],
+        [
+          "Apa yang dilakukan Doni?",
+          "berbagi payung dengan Rara"
+        ],
+        [
+          "Apa yang diucapkan Rara?",
+          "terima kasih"
+        ],
+        [
+          "Ke mana Doni pergi?",
+          "ke sekolah"
+        ],
+        [
+          "Pesan cerita ini adalah…",
+          "suka menolong teman"
+        ]
+      ],
+      "tanyaB": [
+        "Cerita \"Hari Hujan\": {a}"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "cerita \"Hari Hujan\"",
+      "benar": [
+        "Hari itu hujan deras.",
+        "Doni membawa payung.",
+        "Rara lupa membawa payung.",
+        "Doni menolong Rara.",
+        "Rara berterima kasih.",
+        "Doni berangkat ke sekolah."
+      ],
+      "salah": [
+        "Hari itu sangat panas.",
+        "Rara membawa dua payung.",
+        "Doni meninggalkan Rara.",
+        "Rara marah kepada Doni.",
+        "Doni pergi ke pasar.",
+        "Doni lupa membawa payung."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

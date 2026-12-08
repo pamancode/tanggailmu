@@ -1,0 +1,93 @@
+{
+  "judul": "Bahasa Formal & Akademik",
+  "ikon": "🎓",
+  "menit": 8,
+  "ringkasan": "8 kata & frasa: ⁨analyser⁩, ⁨la recherche⁩, ⁨de manière significative⁩, …",
+  "tujuan": [
+    "Mengenal 8 kata & frasa bertema \"bahasa formal & akademik\" dalam bahasa Prancis",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Prancis"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🎓 Bahasa Formal & Akademik",
+      "isi": "Di pelajaran ini ada 8 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": ang/ong/eng = bunyi sengau lewat hidung (g hampir tidak terdengar). zh = seperti \"s\" pada kata Inggris \"measure\". ü = bibir dibulatkan sambil bilang \"i\"; ö = bibir bulat sambil bilang \"e\". r diucapkan di tenggorokan, seperti berkumur pelan. é seperti \"enak\", e seperti \"emas\". Huruf terakhir kata Prancis sering tidak dibaca."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "analyser",
+      "baca": "analizé",
+      "arti": "menganalisis",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la recherche",
+      "baca": "la resyérsy",
+      "arti": "penelitian",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "de manière significative",
+      "baca": "de manyér sinyifikativ",
+      "arti": "secara signifikan",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "par conséquent",
+      "baca": "par kongsékang",
+      "arti": "akibatnya",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "néanmoins",
+      "baca": "né-angmweng",
+      "arti": "meskipun demikian",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "en ce qui concerne",
+      "baca": "ang se ki kongsérn",
+      "arti": "sehubungan dengan",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "Madame, Monsieur",
+      "baca": "madam, mesyö",
+      "arti": "dengan hormat (pembuka surat)",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "Veuillez agréer mes salutations distinguées",
+      "baca": "vöyé agré-é mé salütasyong distengé",
+      "arti": "salam hormat (penutup)",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Kata benda punya jenis: le (maskulin), la (feminin)."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "c1",
+      "tema": "formal",
+      "nama": "Prancis",
+      "lang": "fr-FR"
+    }
+  ],
+  "jumlahSoal": 8
+}

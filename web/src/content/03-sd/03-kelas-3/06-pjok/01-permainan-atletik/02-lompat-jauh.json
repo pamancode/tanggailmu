@@ -1,0 +1,198 @@
+{
+  "judul": "Atletik: Lari dan Lompat Jauh",
+  "ikon": "🏅",
+  "menit": 6,
+  "ringkasan": "Lari cepat dan tahapan lompat jauh: awalan, tolakan, melayang, mendarat.",
+  "tujuan": [
+    "Menyebutkan tahapan lompat jauh",
+    "Melakukan lari cepat dengan sikap yang benar"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Tahapan lompat jauh",
+      "butir": [
+        "1. Awalan: berlari secepatnya",
+        "2. Tolakan: menolak dengan satu kaki di papan tolakan",
+        "3. Melayang di udara",
+        "4. Mendarat dengan dua kaki di bak pasir"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Lari cepat (sprint)",
+      "butir": [
+        "Aba-aba: bersedia – siap – ya!",
+        "Badan condong ke depan",
+        "Lengan diayun"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "Mendarat dengan dua kaki dan lutut sedikit ditekuk agar tidak cedera."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Tahap lompat jauh setelah tolakan adalah…",
+      "pilihan": [
+        "melayang",
+        "awalan",
+        "mendarat",
+        "pemanasan"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Lari cepat dan tahapan lompat jauh: awalan, tolakan, melayang, mendarat."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "awalan",
+          "tahap pertama"
+        ],
+        [
+          "tolakan",
+          "tahap kedua"
+        ],
+        [
+          "melayang",
+          "tahap ketiga"
+        ],
+        [
+          "mendarat",
+          "tahap keempat"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam lompat jauh, {a} adalah…"
+      ],
+      "tanyaA": [
+        "Dalam lompat jauh, {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "bersedia",
+          "aba-aba pertama"
+        ],
+        [
+          "siap",
+          "aba-aba kedua"
+        ],
+        [
+          "ya (atau bunyi peluit/pistol)",
+          "aba-aba ketiga (mulai berlari)"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam lari cepat, \"{a}\" adalah…"
+      ],
+      "tanyaA": [
+        "Dalam lari cepat, {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "atletik",
+      "benar": [
+        "Lompat jauh mendarat di bak pasir.",
+        "Tolakan lompat jauh memakai satu kaki.",
+        "Lari cepat disebut juga sprint.",
+        "Saat lari cepat, lengan diayun.",
+        "Mendarat dengan lutut sedikit ditekuk mengurangi cedera."
+      ],
+      "salah": [
+        "Lompat jauh mendarat di kolam renang.",
+        "Tolakan lompat jauh memakai dua tangan.",
+        "Lari cepat dilakukan sambil berjalan santai.",
+        "Saat lari cepat, tangan dimasukkan ke saku.",
+        "Mendarat dengan kaki lurus kaku lebih aman."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "lompat jauh",
+          "bak pasir"
+        ],
+        [
+          "lari cepat",
+          "lintasan lari"
+        ],
+        [
+          "lompat tinggi",
+          "matras busa tebal"
+        ],
+        [
+          "lempar lembing",
+          "lapangan rumput luas"
+        ],
+        [
+          "renang",
+          "kolam renang"
+        ]
+      ],
+      "tanyaB": [
+        "Cabang olahraga {a} dilakukan di…"
+      ],
+      "tanyaA": [
+        "Di {b} biasanya dilakukan…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "lari cepat",
+      "benar": [
+        "Lari cepat dimulai dengan aba-aba bersedia, siap, ya.",
+        "Pelari harus tetap di lintasannya.",
+        "Badan condong ke depan saat berlari cepat.",
+        "Pandangan lurus ke depan saat berlari."
+      ],
+      "salah": [
+        "Pelari boleh pindah ke lintasan lawan.",
+        "Lari cepat dimulai tanpa aba-aba kapan saja.",
+        "Saat lari cepat, pandangan ke belakang terus.",
+        "Lari cepat dilakukan sambil melompat-lompat."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "lari cepat",
+          "kecepatan"
+        ],
+        [
+          "lari jarak jauh",
+          "daya tahan"
+        ],
+        [
+          "lompat jauh",
+          "daya ledak otot kaki"
+        ],
+        [
+          "senam kelenturan",
+          "kelenturan"
+        ],
+        [
+          "push-up",
+          "kekuatan otot lengan"
+        ]
+      ],
+      "tanyaB": [
+        "Olahraga {a} terutama melatih…"
+      ],
+      "tanyaA": [
+        "Olahraga yang terutama melatih {b} adalah…"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

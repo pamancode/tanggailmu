@@ -1,0 +1,10 @@
+{
+  "jenis": "jenjang",
+  "nama": "Kuliah",
+  "ikon": "🏛️",
+  "keterangan": "Mata kuliah dasar lintas jurusan",
+  "status": "aktif",
+  "gaya": "dewasa",
+  "warna": "#0ea5e9",
+  "labelJalur": "Pilih bidang"
+}

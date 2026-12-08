@@ -1,0 +1,81 @@
+{
+  "id": "paud",
+  "name": "PAUD",
+  "tagline": "Bermain sambil belajar",
+  "description": "Untuk anak usia dini (3–6 tahun), sebaiknya didampingi orang tua. Tekan tombol \"Bacakan\" agar materi dibacakan dengan suara.",
+  "icon": "🧸",
+  "color": "#f59e0b",
+  "order": 1,
+  "subjects": [
+    {
+      "id": "paud-angka",
+      "name": "Mengenal Angka",
+      "icon": "🔢",
+      "lessons": [
+        {
+          "id": "paud-angka-1-5",
+          "title": "Angka 1 sampai 5",
+          "summary": "Menghitung benda di sekitar kita dari 1 sampai 5.",
+          "minutes": 5,
+          "blocks": [
+            { "type": "paragraph", "text": "Halo, teman kecil! Ayo kita belajar berhitung bersama." },
+            { "type": "list", "items": ["1 — 🍎 satu apel", "2 — 🐱🐱 dua kucing", "3 — ⭐⭐⭐ tiga bintang", "4 — 🚗🚗🚗🚗 empat mobil", "5 — 🎈🎈🎈🎈🎈 lima balon"] },
+            { "type": "tip", "text": "Untuk orang tua: ajak anak menghitung jarinya sendiri, sendok di meja, atau anak tangga di rumah." },
+            { "type": "example", "title": "Ayo coba!", "text": "Tangan kita punya berapa jari? Hitung pelan-pelan: 1, 2, 3, 4, 5. Ada lima jari!" }
+          ],
+          "quiz": [
+            { "question": "Ada berapa apel? 🍎🍎🍎", "options": ["2", "3", "4"], "answer": 1, "explanation": "Hitung satu per satu: 1, 2, 3. Ada tiga apel." },
+            { "question": "Satu tangan punya berapa jari?", "options": ["5", "4", "10"], "answer": 0, "explanation": "Satu tangan punya lima jari." },
+            { "question": "Ada berapa balon? 🎈🎈", "options": ["1", "2", "5"], "answer": 1, "explanation": "Ada dua balon." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paud-huruf",
+      "name": "Mengenal Huruf",
+      "icon": "🔤",
+      "lessons": [
+        {
+          "id": "paud-huruf-vokal",
+          "title": "Huruf Vokal A I U E O",
+          "summary": "Mengenal lima huruf vokal dan contoh katanya.",
+          "minutes": 5,
+          "blocks": [
+            { "type": "paragraph", "text": "Ada lima huruf istimewa yang namanya huruf vokal: A, I, U, E, O." },
+            { "type": "list", "items": ["A — 🐔 Ayam", "I — 🐟 Ikan", "U — 🐍 Ular", "E — 🦅 Elang", "O — 🍊 Oranye (jeruk)"] },
+            { "type": "tip", "text": "Untuk orang tua: ucapkan huruf dengan jelas lalu minta anak menirukan. Nyanyikan \"A, I, U, E, O\" bersama-sama." }
+          ],
+          "quiz": [
+            { "question": "\"Ayam\" diawali huruf apa?", "options": ["I", "A", "O"], "answer": 1 },
+            { "question": "\"Ikan\" diawali huruf apa?", "options": ["I", "U", "E"], "answer": 0 },
+            { "question": "Mana yang termasuk huruf vokal?", "options": ["B", "K", "U"], "answer": 2, "explanation": "Huruf vokal adalah A, I, U, E, O." }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paud-warna",
+      "name": "Warna & Bentuk",
+      "icon": "🎨",
+      "lessons": [
+        {
+          "id": "paud-warna-dasar",
+          "title": "Warna di Sekitar Kita",
+          "summary": "Mengenal warna merah, kuning, biru, dan hijau.",
+          "minutes": 5,
+          "blocks": [
+            { "type": "paragraph", "text": "Dunia ini penuh warna! Ayo kita kenali warnanya." },
+            { "type": "list", "items": ["🔴 Merah — seperti tomat dan stroberi", "🟡 Kuning — seperti pisang dan matahari", "🔵 Biru — seperti langit cerah dan laut", "🟢 Hijau — seperti daun dan rumput"] },
+            { "type": "example", "title": "Ayo cari!", "text": "Coba cari benda berwarna merah di rumahmu. Lalu cari yang berwarna biru!" }
+          ],
+          "quiz": [
+            { "question": "Daun biasanya berwarna apa?", "options": ["Hijau 🟢", "Merah 🔴", "Biru 🔵"], "answer": 0 },
+            { "question": "Pisang matang berwarna apa?", "options": ["Biru 🔵", "Kuning 🟡", "Hijau 🟢"], "answer": 1 },
+            { "question": "Langit cerah berwarna apa?", "options": ["Merah 🔴", "Kuning 🟡", "Biru 🔵"], "answer": 2 }
+          ]
+        }
+      ]
+    }
+  ]
+}

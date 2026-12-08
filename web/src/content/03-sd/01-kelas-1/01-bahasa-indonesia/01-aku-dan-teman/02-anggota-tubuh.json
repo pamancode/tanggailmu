@@ -1,0 +1,190 @@
+{
+  "judul": "Mengenal Anggota Tubuh",
+  "ikon": "🧍",
+  "menit": 11,
+  "ringkasan": "Nama anggota tubuh dan kegunaannya.",
+  "tujuan": [
+    "Menyebutkan nama anggota tubuh",
+    "Menjelaskan kegunaan mata, telinga, hidung, tangan, dan kaki"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Tubuhku",
+      "isi": "Tubuh kita punya banyak bagian. Setiap bagian punya tugas."
+    },
+    {
+      "jenis": "kata",
+      "kata": "mata",
+      "suku": [
+        "ma",
+        "ta"
+      ],
+      "gambar": "👀"
+    },
+    {
+      "jenis": "kata",
+      "kata": "telinga",
+      "suku": [
+        "te",
+        "li",
+        "nga"
+      ],
+      "gambar": "👂"
+    },
+    {
+      "jenis": "kata",
+      "kata": "hidung",
+      "suku": [
+        "hi",
+        "dung"
+      ],
+      "gambar": "👃"
+    },
+    {
+      "jenis": "kata",
+      "kata": "tangan",
+      "suku": [
+        "ta",
+        "ngan"
+      ],
+      "gambar": "✋"
+    },
+    {
+      "jenis": "kata",
+      "kata": "kaki",
+      "suku": [
+        "ka",
+        "ki"
+      ],
+      "gambar": "🦶"
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Kegunaannya",
+      "butir": [
+        "Mata untuk melihat",
+        "Telinga untuk mendengar",
+        "Hidung untuk mencium bau",
+        "Tangan untuk memegang",
+        "Kaki untuk berjalan"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "Rawat tubuhmu: mandi dua kali sehari dan cuci tangan sebelum makan."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Kita melihat dengan…",
+      "pilihan": [
+        "mata",
+        "telinga",
+        "kaki",
+        "hidung"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Nama anggota tubuh dan kegunaannya."
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Kita mendengar dengan…",
+      "pilihan": [
+        "telinga",
+        "mata",
+        "tangan",
+        "mulut"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Nama anggota tubuh dan kegunaannya."
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Kita mencium bau bunga dengan…",
+      "pilihan": [
+        "hidung",
+        "kaki",
+        "telinga",
+        "rambut"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Nama anggota tubuh dan kegunaannya."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "baca-gambar",
+      "suku": 2
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "mata",
+          "melihat"
+        ],
+        [
+          "telinga",
+          "mendengar"
+        ],
+        [
+          "hidung",
+          "mencium bau"
+        ],
+        [
+          "lidah",
+          "mengecap rasa"
+        ],
+        [
+          "kulit",
+          "merasakan panas dan dingin"
+        ],
+        [
+          "tangan",
+          "memegang"
+        ],
+        [
+          "kaki",
+          "berjalan"
+        ],
+        [
+          "gigi",
+          "mengunyah makanan"
+        ]
+      ],
+      "tanyaB": [
+        "Kegunaan {a} adalah untuk…",
+        "{a} kita pakai untuk…"
+      ],
+      "tanyaA": [
+        "Kita {b} dengan…",
+        "Bagian tubuh untuk {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "merawat tubuh",
+      "benar": [
+        "Mandi dua kali sehari.",
+        "Gosok gigi sebelum tidur.",
+        "Cuci tangan sebelum makan.",
+        "Potong kuku setiap minggu.",
+        "Membaca di tempat yang terang.",
+        "Membersihkan telinga dengan hati-hati.",
+        "Memakai sandal saat keluar rumah."
+      ],
+      "salah": [
+        "Mengorek telinga dengan pensil.",
+        "Membaca di tempat yang gelap.",
+        "Jarang mandi.",
+        "Makan tanpa cuci tangan.",
+        "Tidak pernah gosok gigi.",
+        "Menggigit kuku.",
+        "Mengucek mata dengan tangan kotor."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

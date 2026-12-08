@@ -1,0 +1,163 @@
+{
+  "judul": "Penilaian Akhir Semester 1",
+  "ikon": "📝",
+  "menit": 5,
+  "ringkasan": "Soal campuran dari semua bab Seni Rupa semester 1. Kerjakan dengan tenang ya!",
+  "tujuan": [
+    "Mengerjakan soal campuran Seni Rupa semester 1",
+    "Mengetahui bab mana yang perlu diulang"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Siap ulangan?",
+      "isi": "Ulangan ini berisi soal dari semua bab Seni Rupa semester 1: Perspektif dan Poster."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Baca soal pelan-pelan. Kalau ragu, buka lagi bab yang berhubungan, lalu coba ulangi ulangan ini."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "seni-rupa-s1"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "garis cakrawala",
+          "garis batas pandangan mata yang sejajar tinggi mata"
+        ],
+        [
+          "titik hilang",
+          "titik pertemuan garis-garis yang menjauh"
+        ],
+        [
+          "perspektif satu titik hilang",
+          "semua garis menjauh bertemu di satu titik"
+        ],
+        [
+          "perspektif dua titik hilang",
+          "garis menjauh bertemu di dua titik di kiri dan kanan"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam gambar perspektif, {a} adalah…"
+      ],
+      "tanyaA": [
+        "Dalam gambar perspektif, {b} disebut…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "gambar perspektif",
+      "benar": [
+        "Benda yang dekat digambar lebih besar.",
+        "Benda yang jauh digambar lebih kecil.",
+        "Rel kereta tampak bertemu di kejauhan.",
+        "Titik hilang terletak pada garis cakrawala.",
+        "Gambar perspektif membuat kesan ruang dan jarak."
+      ],
+      "salah": [
+        "Benda yang jauh digambar lebih besar.",
+        "Benda yang dekat digambar paling kecil.",
+        "Titik hilang selalu terletak di bawah kertas.",
+        "Gambar perspektif membuat gambar tampak datar.",
+        "Rel kereta tampak makin lebar di kejauhan."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "rel kereta api yang lurus",
+          "tampak menyempit dan bertemu di kejauhan"
+        ],
+        [
+          "tiang listrik berderet",
+          "tampak makin pendek di kejauhan"
+        ],
+        [
+          "pohon yang dekat",
+          "digambar lebih besar"
+        ],
+        [
+          "gunung yang jauh",
+          "digambar lebih kecil dan samar"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam gambar perspektif, {a}…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "arah pandang",
+      "benar": [
+        "Gambar perspektif meniru cara mata melihat benda.",
+        "Garis cakrawala sejajar dengan tinggi mata pengamat.",
+        "Garis-garis yang sejajar pada benda tampak menyatu di titik hilang.",
+        "Perspektif sering dipakai untuk menggambar jalan dan bangunan.",
+        "Benda di kejauhan tampak lebih samar."
+      ],
+      "salah": [
+        "Garis cakrawala selalu berada di atas kertas paling atas.",
+        "Garis sejajar pada benda harus digambar makin melebar ke kejauhan.",
+        "Gambar perspektif tidak dapat dipakai untuk menggambar bangunan.",
+        "Benda di kejauhan tampak lebih jelas dan besar.",
+        "Titik hilang selalu berada di luar garis cakrawala."
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "poster",
+      "benar": [
+        "Poster memuat gambar dan tulisan singkat.",
+        "Tulisan poster harus mudah dibaca dari jauh.",
+        "Poster memakai warna yang menarik perhatian.",
+        "Slogan poster singkat dan jelas.",
+        "Poster dapat berisi ajakan menjaga lingkungan.",
+        "Tata letak poster dirancang dengan sketsa lebih dulu."
+      ],
+      "salah": [
+        "Poster harus berisi tulisan sepanjang satu halaman.",
+        "Huruf poster harus sangat kecil.",
+        "Poster tidak boleh memakai gambar.",
+        "Pesan poster dibuat membingungkan.",
+        "Warna poster harus pudar agar tidak terlihat.",
+        "Poster tidak memerlukan tema."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "menentukan tema dan pesan",
+          "langkah pertama"
+        ],
+        [
+          "membuat sketsa tata letak",
+          "langkah kedua"
+        ],
+        [
+          "menulis slogan",
+          "langkah ketiga"
+        ],
+        [
+          "menggambar dan mewarnai",
+          "langkah keempat"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam membuat poster, {a} adalah…"
+      ],
+      "tanyaA": [
+        "Dalam membuat poster, {b} adalah…"
+      ]
+    }
+  ],
+  "jumlahSoal": 15
+}

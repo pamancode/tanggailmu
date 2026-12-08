@@ -1,0 +1,160 @@
+{
+  "judul": "Renang Gaya Bebas dan Gaya Dada",
+  "ikon": "🏊",
+  "menit": 5,
+  "ringkasan": "Gerakan kaki, lengan, dan pengambilan napas dalam renang.",
+  "tujuan": [
+    "Menyebutkan gaya renang",
+    "Menjaga keselamatan saat berenang"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Gaya renang",
+      "butir": [
+        "Gaya bebas (crawl): posisi telungkup, kaki naik turun bergantian",
+        "Gaya dada: gerakan kaki seperti katak",
+        "Gaya punggung: posisi telentang",
+        "Gaya kupu-kupu: kedua lengan diayun bersamaan"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Keselamatan",
+      "butir": [
+        "Lakukan pemanasan",
+        "Berenang di tempat yang diawasi",
+        "Jangan berenang setelah makan kenyang",
+        "Jangan berlari di tepi kolam"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Gaya renang dengan gerakan kaki seperti katak adalah…",
+      "pilihan": [
+        "gaya dada",
+        "gaya bebas",
+        "gaya punggung",
+        "gaya kupu-kupu"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Gerakan kaki, lengan, dan pengambilan napas dalam renang."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "gaya bebas",
+          "telungkup dengan kaki naik turun bergantian"
+        ],
+        [
+          "gaya dada",
+          "gerakan kaki seperti katak"
+        ],
+        [
+          "gaya punggung",
+          "posisi tubuh telentang"
+        ],
+        [
+          "gaya kupu-kupu",
+          "kedua lengan diayun bersamaan dan kaki seperti lumba-lumba"
+        ]
+      ],
+      "tanyaB": [
+        "Ciri renang {a} adalah…"
+      ],
+      "tanyaA": [
+        "Gaya renang dengan ciri \"{b}\" disebut…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "keselamatan berenang",
+      "benar": [
+        "Melakukan pemanasan sebelum berenang.",
+        "Berenang di tempat yang diawasi petugas.",
+        "Berjalan pelan di tepi kolam.",
+        "Berenang di kolam sesuai kedalaman kemampuan.",
+        "Keluar dari air jika kaki kram."
+      ],
+      "salah": [
+        "Berlari di tepi kolam.",
+        "Mendorong teman ke kolam.",
+        "Berenang di sungai deras sendirian.",
+        "Langsung berenang setelah makan sangat kenyang.",
+        "Melompat ke kolam dangkal dengan kepala lebih dulu."
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Melakukan pemanasan sebelum berenang.",
+          "sikap yang baik"
+        ],
+        [
+          "Berenang di tempat yang diawasi petugas.",
+          "sikap yang baik"
+        ],
+        [
+          "Berjalan pelan di tepi kolam.",
+          "sikap yang baik"
+        ],
+        [
+          "Berenang di kolam sesuai kedalaman kemampuan.",
+          "sikap yang baik"
+        ],
+        [
+          "Keluar dari air jika kaki kram.",
+          "sikap yang baik"
+        ],
+        [
+          "Berlari di tepi kolam.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Mendorong teman ke kolam.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Berenang di sungai deras sendirian.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Langsung berenang setelah makan sangat kenyang.",
+          "sikap yang tidak baik"
+        ],
+        [
+          "Melompat ke kolam dangkal dengan kepala lebih dulu.",
+          "sikap yang tidak baik"
+        ]
+      ],
+      "tanyaB": [
+        "\"{a}\" termasuk…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "renang",
+      "benar": [
+        "Gaya bebas dilakukan dengan posisi telungkup.",
+        "Gaya punggung dilakukan dengan posisi telentang.",
+        "Pemanasan dilakukan sebelum berenang.",
+        "Mengambil napas dilakukan saat wajah di atas air.",
+        "Berenang melatih hampir semua otot tubuh."
+      ],
+      "salah": [
+        "Gaya punggung dilakukan dengan posisi telungkup.",
+        "Mengambil napas dilakukan saat wajah di dalam air.",
+        "Pemanasan tidak perlu sebelum berenang.",
+        "Berlari di tepi kolam itu aman.",
+        "Gaya dada memakai gerakan kaki seperti lumba-lumba."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

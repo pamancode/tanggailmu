@@ -1,0 +1,113 @@
+{
+  "judul": "Membaca Nyaring dan Intonasi",
+  "ikon": "📢",
+  "menit": 7,
+  "ringkasan": "Membaca dengan suara jelas dan nada yang sesuai tanda baca.",
+  "tujuan": [
+    "Membaca kalimat dengan lafal yang jelas",
+    "Menyesuaikan nada dengan tanda titik, tanya, dan seru"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Membaca nyaring",
+      "isi": "Membaca nyaring artinya membaca dengan suara keras dan jelas agar didengar orang lain. Perhatikan tanda baca agar nadanya tepat."
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Nada mengikuti tanda baca",
+      "butir": [
+        "Tanda titik (.) → nada turun di akhir",
+        "Tanda tanya (?) → nada naik di akhir",
+        "Tanda seru (!) → nada tinggi dan tegas",
+        "Tanda koma (,) → berhenti sebentar"
+      ]
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Coba baca",
+      "isi": "Hari ini cerah.\nApakah kamu sudah sarapan?\nAyo berangkat sekarang!"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Baca dengan posisi duduk tegak, buku tidak terlalu dekat dengan mata."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Saat membaca kalimat tanya, nada di akhir kalimat…",
+      "pilihan": [
+        "naik",
+        "turun",
+        "datar dan pelan",
+        "berbisik"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Membaca dengan suara jelas dan nada yang sesuai tanda baca."
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Saat bertemu tanda koma, kita…",
+      "pilihan": [
+        "berhenti sebentar",
+        "berhenti lama sekali",
+        "berteriak",
+        "melompati kalimat"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Membaca dengan suara jelas dan nada yang sesuai tanda baca."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "baca-kalimat"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          ".",
+          "nada turun di akhir kalimat"
+        ],
+        [
+          "?",
+          "nada naik di akhir kalimat"
+        ],
+        [
+          "!",
+          "nada tinggi dan tegas"
+        ],
+        [
+          ",",
+          "berhenti sebentar lalu lanjut"
+        ]
+      ],
+      "tanyaB": [
+        "Saat membaca, tanda \"{a}\" berarti…"
+      ],
+      "tanyaA": [
+        "Tanda baca yang berarti {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "membaca nyaring",
+      "benar": [
+        "Membaca nyaring berarti membaca dengan suara keras dan jelas.",
+        "Kalimat tanya dibaca dengan nada naik.",
+        "Duduk tegak saat membaca itu baik.",
+        "Jarak mata dan buku sekitar 30 cm.",
+        "Lafal harus jelas agar pendengar paham."
+      ],
+      "salah": [
+        "Membaca nyaring dilakukan dengan berbisik.",
+        "Kalimat tanya dibaca dengan nada turun.",
+        "Membaca sambil berbaring di tempat gelap itu baik.",
+        "Tanda koma tidak perlu diperhatikan.",
+        "Buku sebaiknya ditempelkan ke mata."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

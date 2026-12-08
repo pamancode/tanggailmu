@@ -1,0 +1,11 @@
+{
+  "jenis": "mapel",
+  "nama": "PJOK",
+  "ikon": "⚽",
+  "warna": "#16a34a",
+  "keterangan": "Atletik lempar, pencak silat, dan pertolongan pertama",
+  "lencana": {
+    "nama": "Lulus PJOK Kelas 6",
+    "ikon": "⚽"
+  }
+}

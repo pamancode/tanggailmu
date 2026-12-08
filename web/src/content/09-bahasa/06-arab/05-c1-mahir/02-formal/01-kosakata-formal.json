@@ -1,0 +1,89 @@
+{
+  "judul": "Bahasa Formal (Fusha)",
+  "ikon": "🎓",
+  "menit": 8,
+  "ringkasan": "8 kata & frasa: ⁨بحث⁩, ⁨تحليل⁩, ⁨نتيجة⁩, …",
+  "tujuan": [
+    "Mengenal 8 kata & frasa bertema \"bahasa formal (fusha)\" dalam bahasa Arab",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Arab"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🎓 Bahasa Formal (Fusha)",
+      "isi": "Di pelajaran ini ada 8 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "بحث",
+      "baca": "baḥth",
+      "arti": "penelitian",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "تحليل",
+      "baca": "taḥlīl",
+      "arti": "analisis",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "نتيجة",
+      "baca": "natījah",
+      "arti": "hasil",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "هدف",
+      "baca": "hadaf",
+      "arti": "tujuan",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "جامعة",
+      "baca": "jāmiʿah",
+      "arti": "universitas",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "علم",
+      "baca": "ʿilm",
+      "arti": "ilmu pengetahuan",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ثقافة",
+      "baca": "thaqāfah",
+      "arti": "kebudayaan",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "حضارة",
+      "baca": "ḥaḍārah",
+      "arti": "peradaban",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Banyak kata Indonesia berasal dari bahasa Arab (kitab, ilmu, waktu) — manfaatkan itu!"
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "c1",
+      "tema": "formal",
+      "nama": "Arab",
+      "lang": "ar-SA"
+    }
+  ],
+  "jumlahSoal": 8
+}

@@ -1,0 +1,7 @@
+{
+  "appId": "id.tanggailmu.app",
+  "appName": "Tangga Ilmu",
+  "webDir": "dist",
+  "android": { "backgroundColor": "#ffffff" },
+  "plugins": { "CapacitorHttp": { "enabled": true } }
+}

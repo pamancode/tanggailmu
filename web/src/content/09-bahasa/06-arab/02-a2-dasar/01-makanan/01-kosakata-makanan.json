@@ -1,0 +1,103 @@
+{
+  "judul": "Makanan & Minuman",
+  "ikon": "🍽️",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨خبز⁩, ⁨ماء⁩, ⁨شاي⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"makanan & minuman\" dalam bahasa Arab",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Arab"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🍽️ Makanan & Minuman",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "خبز",
+      "baca": "khubz",
+      "arti": "roti",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "ماء",
+      "baca": "māʾ",
+      "arti": "air",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "شاي",
+      "baca": "shāy",
+      "arti": "teh",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "قهوة",
+      "baca": "qahwah",
+      "arti": "kopi",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "أرز",
+      "baca": "aruzz",
+      "arti": "nasi",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "لحم",
+      "baca": "laḥm",
+      "arti": "daging",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "أكل",
+      "baca": "akala",
+      "arti": "makan",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "شرب",
+      "baca": "shariba",
+      "arti": "minum",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "لذيذ",
+      "baca": "ladhīdh",
+      "arti": "enak",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "جائع",
+      "baca": "jāʾiʿ",
+      "arti": "lapar",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Bahasa Arab ditulis dari kanan ke kiri."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a2",
+      "tema": "makanan",
+      "nama": "Arab",
+      "lang": "ar-SA"
+    }
+  ],
+  "jumlahSoal": 8
+}

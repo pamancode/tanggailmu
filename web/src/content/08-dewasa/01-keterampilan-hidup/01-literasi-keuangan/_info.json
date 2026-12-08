@@ -1,0 +1,11 @@
+{
+  "jenis": "mapel",
+  "nama": "Literasi Keuangan",
+  "ikon": "💰",
+  "warna": "#16a34a",
+  "keterangan": "Anggaran, bunga, cicilan, diskon",
+  "lencana": {
+    "nama": "Bijak Finansial",
+    "ikon": "💰"
+  }
+}

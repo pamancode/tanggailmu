@@ -1,0 +1,140 @@
+{
+  "judul": "BPUPKI, Panitia Sembilan, dan PPKI",
+  "ikon": "📜",
+  "menit": 6,
+  "ringkasan": "Pancasila dirumuskan oleh para pendiri bangsa pada tahun 1945.",
+  "tujuan": [
+    "Menyebutkan tokoh yang mengusulkan dasar negara",
+    "Mengurutkan peristiwa perumusan Pancasila"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Sidang BPUPKI pertama (29 Mei – 1 Juni 1945)",
+      "butir": [
+        "29 Mei 1945: Mohammad Yamin",
+        "31 Mei 1945: Soepomo",
+        "1 Juni 1945: Soekarno (diperingati sebagai Hari Lahir Pancasila)"
+      ]
+    },
+    {
+      "jenis": "daftar",
+      "judul": "Peristiwa berikutnya",
+      "butir": [
+        "22 Juni 1945: Panitia Sembilan menghasilkan Piagam Jakarta",
+        "18 Agustus 1945: PPKI mengesahkan Pancasila dan UUD 1945"
+      ]
+    },
+    {
+      "jenis": "tips",
+      "isi": "Sila pertama dalam Piagam Jakarta diubah menjadi \"Ketuhanan Yang Maha Esa\" demi persatuan bangsa."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Hari Lahir Pancasila diperingati setiap tanggal…",
+      "pilihan": [
+        "1 Juni",
+        "17 Agustus",
+        "18 Agustus",
+        "22 Juni"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Pancasila dirumuskan oleh para pendiri bangsa pada tahun 1945."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Mohammad Yamin menyampaikan usulan dasar negara",
+          "29 Mei 1945"
+        ],
+        [
+          "Soepomo menyampaikan usulan dasar negara",
+          "31 Mei 1945"
+        ],
+        [
+          "Soekarno menyampaikan usulan dasar negara",
+          "1 Juni 1945"
+        ],
+        [
+          "Panitia Sembilan menghasilkan Piagam Jakarta",
+          "22 Juni 1945"
+        ],
+        [
+          "PPKI mengesahkan Pancasila sebagai dasar negara",
+          "18 Agustus 1945"
+        ]
+      ],
+      "tanyaB": [
+        "Peristiwa \"{a}\" terjadi pada…"
+      ],
+      "tanyaA": [
+        "Peristiwa pada {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "BPUPKI",
+          "Badan Penyelidik Usaha-usaha Persiapan Kemerdekaan Indonesia"
+        ],
+        [
+          "PPKI",
+          "Panitia Persiapan Kemerdekaan Indonesia"
+        ],
+        [
+          "Panitia Sembilan",
+          "panitia kecil yang merumuskan Piagam Jakarta"
+        ]
+      ],
+      "tanyaB": [
+        "{a} adalah…"
+      ],
+      "tanyaA": [
+        "{b} disebut…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "perumusan Pancasila",
+      "benar": [
+        "Ketua BPUPKI adalah dr. Radjiman Wedyodiningrat.",
+        "Ketua PPKI adalah Soekarno.",
+        "Istilah \"Pancasila\" diusulkan oleh Soekarno.",
+        "Pancasila disahkan sehari setelah proklamasi.",
+        "Piagam Jakarta dihasilkan oleh Panitia Sembilan."
+      ],
+      "salah": [
+        "Pancasila disahkan pada 1 Juni 1945.",
+        "Piagam Jakarta dihasilkan oleh PPKI pada 18 Agustus 1945.",
+        "BPUPKI dibentuk setelah Indonesia merdeka.",
+        "Istilah \"Pancasila\" diusulkan oleh Soepomo.",
+        "Panitia Sembilan beranggotakan lima orang."
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "dasar negara",
+      "benar": [
+        "Pancasila adalah dasar negara Indonesia.",
+        "Pancasila tercantum dalam Pembukaan UUD 1945 alinea keempat.",
+        "Soekarno menyampaikan pidato dasar negara pada 1 Juni 1945.",
+        "PPKI dibentuk setelah BPUPKI menyelesaikan tugasnya.",
+        "Pancasila terdiri atas lima sila."
+      ],
+      "salah": [
+        "Pancasila terdiri atas tujuh sila.",
+        "Pancasila tercantum dalam Pembukaan UUD 1945 alinea pertama.",
+        "Pancasila disahkan oleh BPUPKI pada 1 Juni 1945.",
+        "Hari Lahir Pancasila diperingati setiap 17 Agustus.",
+        "Soepomo menyampaikan usulan pada 1 Juni 1945."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

@@ -1,0 +1,103 @@
+{
+  "judul": "Kota & Transportasi",
+  "ikon": "🚌",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨حافلة⁩, ⁨قطار⁩, ⁨سيارة⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"kota & transportasi\" dalam bahasa Arab",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Arab"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🚌 Kota & Transportasi",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "حافلة",
+      "baca": "ḥāfilah",
+      "arti": "bus",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "قطار",
+      "baca": "qiṭār",
+      "arti": "kereta",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "سيارة",
+      "baca": "sayyārah",
+      "arti": "mobil",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "دراجة",
+      "baca": "darrājah",
+      "arti": "sepeda",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "مستشفى",
+      "baca": "mustashfā",
+      "arti": "rumah sakit",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "بنك",
+      "baca": "bank",
+      "arti": "bank",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "مطعم",
+      "baca": "maṭʿam",
+      "arti": "restoran",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "حديقة",
+      "baca": "ḥadīqah",
+      "arti": "taman",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "شارع",
+      "baca": "shāriʿ",
+      "arti": "jalan raya",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "جسر",
+      "baca": "jisr",
+      "arti": "jembatan",
+      "lang": "ar-SA"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Banyak kata Indonesia berasal dari bahasa Arab (kitab, ilmu, waktu) — manfaatkan itu!"
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a2",
+      "tema": "kota",
+      "nama": "Arab",
+      "lang": "ar-SA"
+    }
+  ],
+  "jumlahSoal": 8
+}

@@ -1,0 +1,187 @@
+{
+  "judul": "Siapa dan Melakukan Apa?",
+  "ikon": "🧑‍🍳",
+  "menit": 6,
+  "ringkasan": "Kalimat sederhana memiliki pelaku (subjek), kegiatan (predikat), dan sering juga objek.",
+  "tujuan": [
+    "Menemukan pelaku, kegiatan, dan benda dalam kalimat",
+    "Menyusun kalimat sederhana"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Bagian kalimat",
+      "isi": "Kalimat sederhana biasanya menjawab: siapa? melakukan apa? apa yang dikenai?"
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "Ibu (siapa) memasak (melakukan apa) sayur (apa)."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Kalimat yang lengkap minimal punya pelaku dan kegiatan, misalnya \"Adik tidur.\""
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Dalam kalimat \"Ayah mencuci mobil.\", siapa pelakunya?",
+      "pilihan": [
+        "Ayah",
+        "mencuci",
+        "mobil",
+        "Ibu"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Kalimat sederhana memiliki pelaku (subjek), kegiatan (predikat), dan sering juga objek."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Ibu memasak sayur.",
+          "Ibu"
+        ],
+        [
+          "Adik minum susu.",
+          "Adik"
+        ],
+        [
+          "Ayah membaca koran.",
+          "Ayah"
+        ],
+        [
+          "Rina menyiram bunga.",
+          "Rina"
+        ],
+        [
+          "Kakak menulis surat.",
+          "Kakak"
+        ],
+        [
+          "Pak tani menanam padi.",
+          "Pak tani"
+        ],
+        [
+          "Kucing mengejar tikus.",
+          "Kucing"
+        ],
+        [
+          "Budi menendang bola.",
+          "Budi"
+        ],
+        [
+          "Nenek menjahit baju.",
+          "Nenek"
+        ],
+        [
+          "Guru menulis soal.",
+          "Guru"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam kalimat \"{a}\", siapa pelakunya?"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Ibu memasak sayur.",
+          "memasak"
+        ],
+        [
+          "Adik minum susu.",
+          "minum"
+        ],
+        [
+          "Ayah membaca koran.",
+          "membaca"
+        ],
+        [
+          "Rina menyiram bunga.",
+          "menyiram"
+        ],
+        [
+          "Kakak menulis surat.",
+          "menulis"
+        ],
+        [
+          "Pak tani menanam padi.",
+          "menanam"
+        ],
+        [
+          "Kucing mengejar tikus.",
+          "mengejar"
+        ],
+        [
+          "Budi menendang bola.",
+          "menendang"
+        ],
+        [
+          "Nenek menjahit baju.",
+          "menjahit"
+        ],
+        [
+          "Guru menulis soal.",
+          "menulis"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam kalimat \"{a}\", apa kegiatannya?"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Ibu memasak sayur.",
+          "sayur"
+        ],
+        [
+          "Adik minum susu.",
+          "susu"
+        ],
+        [
+          "Ayah membaca koran.",
+          "koran"
+        ],
+        [
+          "Rina menyiram bunga.",
+          "bunga"
+        ],
+        [
+          "Kakak menulis surat.",
+          "surat"
+        ],
+        [
+          "Pak tani menanam padi.",
+          "padi"
+        ],
+        [
+          "Kucing mengejar tikus.",
+          "tikus"
+        ],
+        [
+          "Budi menendang bola.",
+          "bola"
+        ],
+        [
+          "Nenek menjahit baju.",
+          "baju"
+        ],
+        [
+          "Guru menulis soal.",
+          "soal"
+        ]
+      ],
+      "tanyaB": [
+        "Dalam kalimat \"{a}\", benda apa yang dikenai kegiatan?"
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

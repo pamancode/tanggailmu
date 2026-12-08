@@ -1,0 +1,121 @@
+{
+  "judul": "Arti Simbol Sila",
+  "ikon": "🛡️",
+  "menit": 5,
+  "ringkasan": "Makna bintang, rantai, pohon beringin, kepala banteng, padi dan kapas.",
+  "tujuan": [
+    "Menjelaskan arti simbol sila Pancasila"
+  ],
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Arti simbol",
+      "butir": [
+        "⭐ Bintang: cahaya kerohanian dari Tuhan",
+        "⛓️ Rantai: hubungan manusia yang saling membantu",
+        "🌳 Pohon beringin: tempat berteduh, lambang persatuan",
+        "🐂 Kepala banteng: hewan yang suka berkumpul, lambang musyawarah",
+        "🌾 Padi dan kapas: kebutuhan pangan dan sandang, lambang keadilan sosial"
+      ]
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Rantai melambangkan…",
+      "pilihan": [
+        "hubungan manusia yang saling membantu",
+        "persatuan bangsa",
+        "musyawarah",
+        "kebutuhan pangan"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Makna bintang, rantai, pohon beringin, kepala banteng, padi dan kapas."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "bintang",
+          "cahaya kerohanian dari Tuhan"
+        ],
+        [
+          "rantai",
+          "hubungan manusia yang saling membantu"
+        ],
+        [
+          "pohon beringin",
+          "tempat berteduh bagi semua, lambang persatuan"
+        ],
+        [
+          "kepala banteng",
+          "hewan yang suka berkumpul, lambang musyawarah"
+        ],
+        [
+          "padi dan kapas",
+          "pangan dan sandang, lambang keadilan sosial"
+        ]
+      ],
+      "tanyaB": [
+        "Simbol {a} bermakna…"
+      ],
+      "tanyaA": [
+        "Simbol yang bermakna \"{b}\" adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "bintang",
+          "sila pertama"
+        ],
+        [
+          "rantai",
+          "sila kedua"
+        ],
+        [
+          "pohon beringin",
+          "sila ketiga"
+        ],
+        [
+          "kepala banteng",
+          "sila keempat"
+        ],
+        [
+          "padi dan kapas",
+          "sila kelima"
+        ]
+      ],
+      "tanyaB": [
+        "Simbol {a} adalah lambang…"
+      ],
+      "tanyaA": [
+        "Simbol {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "simbol Pancasila",
+      "benar": [
+        "Bintang bermakna cahaya kerohanian.",
+        "Rantai melambangkan hubungan manusia yang saling membantu.",
+        "Pohon beringin melambangkan persatuan.",
+        "Kepala banteng melambangkan musyawarah.",
+        "Padi dan kapas melambangkan keadilan sosial.",
+        "Rantai terdiri atas mata rantai bulat dan persegi."
+      ],
+      "salah": [
+        "Bintang melambangkan musyawarah.",
+        "Pohon beringin melambangkan keadilan sosial.",
+        "Kepala banteng melambangkan kerohanian.",
+        "Padi dan kapas melambangkan persatuan.",
+        "Rantai melambangkan hewan yang suka berkumpul.",
+        "Bintang adalah simbol sila kelima."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

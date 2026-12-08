@@ -1,0 +1,114 @@
+{
+  "judul": "Kata Sifat",
+  "ikon": "✨",
+  "menit": 8,
+  "ringkasan": "11 kata & frasa: ⁨grand⁩, ⁨petit⁩, ⁨long⁩, …",
+  "tujuan": [
+    "Mengenal 11 kata & frasa bertema \"kata sifat\" dalam bahasa Prancis",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Prancis"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "✨ Kata Sifat",
+      "isi": "Di pelajaran ini ada 11 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": ang/ong/eng = bunyi sengau lewat hidung (g hampir tidak terdengar). zh = seperti \"s\" pada kata Inggris \"measure\". ü = bibir dibulatkan sambil bilang \"i\"; ö = bibir bulat sambil bilang \"e\". r diucapkan di tenggorokan, seperti berkumur pelan. é seperti \"enak\", e seperti \"emas\". Huruf terakhir kata Prancis sering tidak dibaca."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "grand",
+      "baca": "grang",
+      "arti": "besar",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "petit",
+      "baca": "peti",
+      "arti": "kecil",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "long",
+      "baca": "long",
+      "arti": "panjang",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "court",
+      "baca": "kur",
+      "arti": "pendek",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "chaud",
+      "baca": "syo",
+      "arti": "panas (cuaca)",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "froid",
+      "baca": "frwa",
+      "arti": "dingin (cuaca)",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "nouveau",
+      "baca": "nuvo",
+      "arti": "baru",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "vieux",
+      "baca": "vyö",
+      "arti": "lama, tua (barang)",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "beau",
+      "baca": "bo",
+      "arti": "cantik",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "facile",
+      "baca": "fasil",
+      "arti": "mudah",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "difficile",
+      "baca": "difisil",
+      "arti": "sulit",
+      "lang": "fr-FR"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Huruf terakhir kata Prancis sering tidak dibaca: \"petit\" dibaca \"peti\"."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "sifat",
+      "nama": "Prancis",
+      "lang": "fr-FR"
+    }
+  ],
+  "jumlahSoal": 8
+}

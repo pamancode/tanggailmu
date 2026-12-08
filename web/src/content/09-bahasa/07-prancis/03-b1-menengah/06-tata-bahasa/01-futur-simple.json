@@ -1,0 +1,42 @@
+{
+  "judul": "Futur simple",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "Infinitif + -ai, -as, -a, -ons, -ez, -ont.",
+  "tujuan": [
+    "Memahami: Futur simple",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "Infinitif + -ai, -as, -a, -ons, -ez, -ont."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "Demain, je partirai à Paris."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Bentuk futur \"je (parler)\" adalah…",
+      "pilihan": [
+        "je parlerai",
+        "je parlais",
+        "je parle",
+        "j'ai parlé"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Infinitif + -ai, -as, -a, -ons, -ez, -ont.",
+      "tanpaSuara": true
+    }
+  ]
+}

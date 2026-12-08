@@ -1,0 +1,103 @@
+{
+  "judul": "Warna",
+  "ikon": "🎨",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨红色⁩, ⁨蓝色⁩, ⁨黄色⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"warna\" dalam bahasa Mandarin",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Mandarin"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🎨 Warna",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "红色",
+      "baca": "hóngsè",
+      "arti": "merah",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "蓝色",
+      "baca": "lánsè",
+      "arti": "biru",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "黄色",
+      "baca": "huángsè",
+      "arti": "kuning",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "绿色",
+      "baca": "lǜsè",
+      "arti": "hijau",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "白色",
+      "baca": "báisè",
+      "arti": "putih",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "黑色",
+      "baca": "hēisè",
+      "arti": "hitam",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "橙色",
+      "baca": "chéngsè",
+      "arti": "oranye",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "紫色",
+      "baca": "zǐsè",
+      "arti": "ungu",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "棕色",
+      "baca": "zōngsè",
+      "arti": "cokelat",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "灰色",
+      "baca": "huīsè",
+      "arti": "abu-abu",
+      "lang": "zh-CN"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Hafalkan pinyin dan nadanya bersama hanzi-nya."
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "warna",
+      "nama": "Mandarin",
+      "lang": "zh-CN"
+    }
+  ],
+  "jumlahSoal": 8
+}

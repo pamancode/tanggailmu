@@ -1,0 +1,79 @@
+{
+  "judul": "Peribahasa (Refranes)",
+  "ikon": "📜",
+  "menit": 8,
+  "ringkasan": "6 kata & frasa: ⁨al que madruga, Dios lo ayuda⁩, ⁨más vale tarde que nunca⁩, ⁨no todo lo que brilla es oro⁩, …",
+  "tujuan": [
+    "Mengenal 6 kata & frasa bertema \"peribahasa (refranes)\" dalam bahasa Spanyol",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Spanyol"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "📜 Peribahasa (Refranes)",
+      "isi": "Di pelajaran ini ada 6 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": hampir semua huruf dibaca seperti bahasa Indonesia. é dibaca seperti \"enak\". th = ujung lidah di antara gigi (logat Spanyol). kh = h kasar dari tenggorokan (seperti \"akhir\"). c dibaca seperti \"cari\". r di awal kata dan rr digetarkan kuat."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "al que madruga, Dios lo ayuda",
+      "baca": "al ké madruga, dios lo ayuda",
+      "arti": "siapa bangun pagi, Tuhan menolongnya",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "más vale tarde que nunca",
+      "baca": "mas balé tardé ké nunka",
+      "arti": "lebih baik terlambat daripada tidak sama sekali",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "no todo lo que brilla es oro",
+      "baca": "no todo lo ké briya és oro",
+      "arti": "tidak semua yang berkilau itu emas",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "de tal palo, tal astilla",
+      "baca": "dé tal palo, tal astiya",
+      "arti": "seperti ayah seperti anak",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "más vale pájaro en mano que ciento volando",
+      "baca": "mas balé pakharo én mano ké thiénto bolando",
+      "arti": "burung di tangan lebih baik daripada seratus terbang",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "en boca cerrada no entran moscas",
+      "baca": "én boka thérrada no éntran moskas",
+      "arti": "diam itu emas (mulut tertutup tak dimasuki lalat)",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Bahasa Spanyol dibaca hampir persis seperti tulisannya — mirip bahasa Indonesia!"
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "c2",
+      "tema": "refranes",
+      "nama": "Spanyol",
+      "lang": "es-ES"
+    }
+  ],
+  "jumlahSoal": 8
+}

@@ -1,0 +1,42 @@
+{
+  "judul": "Partikel 了 (le)",
+  "ikon": "🧩",
+  "menit": 7,
+  "ringkasan": "了 setelah kata kerja menunjukkan tindakan sudah selesai.",
+  "tujuan": [
+    "Memahami: Partikel 了 (le)",
+    "Menjawab 1 soal latihan dengan benar",
+    "Memakainya dalam kalimat sendiri"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Penjelasan",
+      "isi": "了 setelah kata kerja menunjukkan tindakan sudah selesai."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "我吃了。(Wǒ chī le.) = Saya sudah makan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Buat 3 kalimat sendiri dengan pola ini, lalu ucapkan keras-keras."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "\"Saya sudah membeli\" = 我买___。",
+      "pilihan": [
+        "了",
+        "吗",
+        "的",
+        "很"
+      ],
+      "jawaban": 0,
+      "penjelasan": "了 setelah kata kerja menunjukkan tindakan sudah selesai.",
+      "tanpaSuara": true
+    }
+  ]
+}

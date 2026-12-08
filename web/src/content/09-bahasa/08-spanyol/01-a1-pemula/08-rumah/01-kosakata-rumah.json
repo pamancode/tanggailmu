@@ -1,0 +1,107 @@
+{
+  "judul": "Rumah & Perabot",
+  "ikon": "🏠",
+  "menit": 8,
+  "ringkasan": "10 kata & frasa: ⁨la casa⁩, ⁨la habitación⁩, ⁨la puerta⁩, …",
+  "tujuan": [
+    "Mengenal 10 kata & frasa bertema \"rumah & perabot\" dalam bahasa Spanyol",
+    "Mengucapkannya dengan benar (tekan 🔊)",
+    "Menerjemahkan bolak-balik Indonesia ⇄ Spanyol"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "🏠 Rumah & Perabot",
+      "isi": "Di pelajaran ini ada 10 kata & frasa. Baca tulisannya, perhatikan cara bacanya, lalu tekan 🔊 dan tirukan."
+    },
+    {
+      "jenis": "tips",
+      "isi": "Cara membaca \"cara baca\": hampir semua huruf dibaca seperti bahasa Indonesia. é dibaca seperti \"enak\". th = ujung lidah di antara gigi (logat Spanyol). kh = h kasar dari tenggorokan (seperti \"akhir\"). c dibaca seperti \"cari\". r di awal kata dan rr digetarkan kuat."
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la casa",
+      "baca": "la kasa",
+      "arti": "rumah",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la habitación",
+      "baca": "la abitathion",
+      "arti": "kamar",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la puerta",
+      "baca": "la puérta",
+      "arti": "pintu",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la ventana",
+      "baca": "la béntana",
+      "arti": "jendela",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la mesa",
+      "baca": "la mésa",
+      "arti": "meja",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la silla",
+      "baca": "la siya",
+      "arti": "kursi",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la cama",
+      "baca": "la kama",
+      "arti": "tempat tidur",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la cocina",
+      "baca": "la kothina",
+      "arti": "dapur",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "el baño",
+      "baca": "él banyo",
+      "arti": "kamar mandi",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "frasa",
+      "asing": "la lámpara",
+      "baca": "la lampara",
+      "arti": "lampu",
+      "lang": "es-ES"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Tanda tanya dan seru dibuka terbalik: ¿…? ¡…!"
+    }
+  ],
+  "latihan": [],
+  "bank": [
+    {
+      "jenis": "kamus",
+      "level": "a1",
+      "tema": "rumah",
+      "nama": "Spanyol",
+      "lang": "es-ES"
+    }
+  ],
+  "jumlahSoal": 8
+}

@@ -1,0 +1,43 @@
+{
+  "judul": "Diagram Gambar dan Batang",
+  "ikon": "📊",
+  "menit": 5,
+  "ringkasan": "Membaca data dari diagram gambar dan diagram batang.",
+  "tujuan": [
+    "Membaca diagram gambar",
+    "Menentukan nilai terbanyak, tersedikit, dan selisih"
+  ],
+  "langkah": [
+    {
+      "jenis": "teks",
+      "judul": "Diagram",
+      "isi": "Diagram batang memakai batang yang tingginya menunjukkan jumlah. Diagram gambar memakai gambar sebagai lambang."
+    },
+    {
+      "jenis": "contoh",
+      "judul": "Contoh",
+      "isi": "Hobi siswa kelas 3:\nMembaca: ▇▇▇▇ (4)\nOlahraga: ▇▇▇▇▇▇▇ (7)\nMenggambar: ▇▇▇ (3)\nHobi terbanyak: olahraga"
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Pada contoh, selisih siswa hobi olahraga dan membaca adalah…",
+      "pilihan": [
+        "3",
+        "4",
+        "7",
+        "11"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Membaca data dari diagram gambar dan diagram batang."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "data",
+      "maks": 10
+    }
+  ],
+  "jumlahSoal": 6
+}

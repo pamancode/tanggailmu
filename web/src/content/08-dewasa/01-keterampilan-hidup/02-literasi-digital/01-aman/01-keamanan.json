@@ -1,0 +1,120 @@
+{
+  "menit": 7,
+  "latihan": [],
+  "jumlahSoal": 10,
+  "judul": "Keamanan Akun & Anti Penipuan",
+  "ikon": "🔐",
+  "ringkasan": "OTP, phishing, kata sandi, hoaks.",
+  "langkah": [
+    {
+      "jenis": "daftar",
+      "judul": "Jangan pernah…",
+      "butir": [
+        "Membagikan kode OTP",
+        "Mengklik tautan dari nomor tak dikenal",
+        "Memakai kata sandi yang sama di semua akun"
+      ]
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "fakta",
+      "kelompok": "digital"
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "phishing",
+          "penipuan berupa pesan/situs palsu untuk mencuri data login"
+        ],
+        [
+          "malware",
+          "program jahat yang merusak atau mencuri data"
+        ],
+        [
+          "ransomware",
+          "program jahat yang mengunci data lalu meminta tebusan"
+        ],
+        [
+          "autentikasi dua faktor (2FA)",
+          "verifikasi tambahan selain kata sandi"
+        ],
+        [
+          "hoaks",
+          "informasi palsu yang sengaja disebarkan"
+        ],
+        [
+          "social engineering",
+          "manipulasi psikologis agar korban memberikan data rahasia"
+        ],
+        [
+          "jejak digital",
+          "rekam aktivitas kita di internet yang sulit dihapus"
+        ]
+      ],
+      "tanyaB": [
+        "{a} adalah…"
+      ],
+      "tanyaA": [
+        "Istilah untuk {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "Bu4h!Mangga#2024",
+          "kuat"
+        ],
+        [
+          "T3rbang_Ke-Bulan!",
+          "kuat"
+        ],
+        [
+          "123456",
+          "lemah"
+        ],
+        [
+          "password",
+          "lemah"
+        ],
+        [
+          "tanggallahir1990",
+          "lemah"
+        ],
+        [
+          "qwerty",
+          "lemah"
+        ]
+      ],
+      "tanyaB": [
+        "Kata sandi \"{a}\" termasuk…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "keamanan digital",
+      "benar": [
+        "Gunakan kata sandi berbeda untuk setiap akun penting.",
+        "Aktifkan autentikasi dua faktor.",
+        "Perbarui aplikasi dan sistem operasi secara berkala.",
+        "Periksa alamat situs sebelum memasukkan kata sandi.",
+        "Cek kebenaran berita dari beberapa sumber tepercaya sebelum membagikannya.",
+        "Jangan memasang aplikasi dari sumber yang tidak jelas."
+      ],
+      "salah": [
+        "Memakai satu kata sandi untuk semua akun itu aman.",
+        "Tautan hadiah dari nomor tak dikenal pasti aman diklik.",
+        "Kode OTP boleh dibagikan ke teman dekat.",
+        "Wi-Fi publik aman untuk membuka mobile banking tanpa perlindungan.",
+        "Berita viral pasti benar.",
+        "Pembaruan aplikasi sebaiknya selalu ditunda selamanya."
+      ]
+    }
+  ],
+  "tujuan": [
+    "Menjaga keamanan akun",
+    "Mengenali penipuan dan hoaks"
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "fakta": [
+    {
+      "kelompok": "akuntansi",
+      "tanya": "Akun kas bertambah dicatat di sisi…",
+      "jawab": "Debit",
+      "salah": [
+        "Kredit",
+        "Modal",
+        "Tidak dicatat"
+      ]
+    },
+    {
+      "kelompok": "akuntansi",
+      "tanya": "Utang bertambah dicatat di sisi…",
+      "jawab": "Kredit",
+      "salah": [
+        "Debit",
+        "Aset",
+        "Beban"
+      ]
+    },
+    {
+      "kelompok": "akuntansi",
+      "tanya": "Pendapatan bertambah dicatat di sisi…",
+      "jawab": "Kredit",
+      "salah": [
+        "Debit",
+        "Kas",
+        "Beban"
+      ]
+    },
+    {
+      "kelompok": "akuntansi",
+      "tanya": "Beban bertambah dicatat di sisi…",
+      "jawab": "Debit",
+      "salah": [
+        "Kredit",
+        "Modal",
+        "Utang"
+      ]
+    },
+    {
+      "kelompok": "akuntansi",
+      "tanya": "Contoh aset lancar adalah…",
+      "jawab": "Kas",
+      "salah": [
+        "Gedung",
+        "Tanah",
+        "Mesin"
+      ]
+    },
+    {
+      "kelompok": "akuntansi",
+      "tanya": "Contoh aset tetap adalah…",
+      "jawab": "Kendaraan",
+      "salah": [
+        "Piutang",
+        "Kas",
+        "Perlengkapan"
+      ]
+    },
+    {
+      "kelompok": "akuntansi",
+      "tanya": "Laporan yang menunjukkan laba/rugi adalah…",
+      "jawab": "Laporan laba rugi",
+      "salah": [
+        "Neraca",
+        "Jurnal umum",
+        "Buku besar"
+      ]
+    },
+    {
+      "kelompok": "akuntansi",
+      "tanya": "Laporan posisi keuangan disebut juga…",
+      "jawab": "Neraca",
+      "salah": [
+        "Laporan laba rugi",
+        "Arus kas",
+        "Jurnal"
+      ]
+    },
+    {
+      "kelompok": "akuntansi",
+      "tanya": "Pengambilan uang oleh pemilik untuk pribadi disebut…",
+      "jawab": "Prive",
+      "salah": [
+        "Beban",
+        "Utang",
+        "Pendapatan"
+      ]
+    },
+    {
+      "kelompok": "akuntansi",
+      "tanya": "Langkah pertama siklus akuntansi adalah…",
+      "jawab": "Bukti transaksi",
+      "salah": [
+        "Neraca saldo",
+        "Laporan keuangan",
+        "Jurnal penutup"
+      ]
+    },
+    {
+      "kelompok": "akuntansi",
+      "tanya": "Penurunan nilai aset tetap disebut…",
+      "jawab": "Penyusutan",
+      "salah": [
+        "Amortisasi pajak",
+        "Diskon",
+        "Retur"
+      ]
+    },
+    {
+      "kelompok": "akuntansi",
+      "tanya": "Faktur adalah bukti transaksi untuk…",
+      "jawab": "Pembelian/penjualan kredit",
+      "salah": [
+        "Setoran bank",
+        "Pengambilan prive",
+        "Gaji karyawan"
+      ]
+    }
+  ]
+}

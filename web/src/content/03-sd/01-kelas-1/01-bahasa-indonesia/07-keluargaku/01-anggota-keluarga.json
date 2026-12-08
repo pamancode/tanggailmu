@@ -1,0 +1,173 @@
+{
+  "judul": "Anggota Keluarga",
+  "ikon": "👨‍👩‍👧‍👦",
+  "menit": 11,
+  "ringkasan": "Nama-nama anggota keluarga: ayah, ibu, kakak, adik, kakek, nenek.",
+  "tujuan": [
+    "Menyebutkan anggota keluarga",
+    "Membuat kalimat tentang keluarga"
+  ],
+  "langkah": [
+    {
+      "jenis": "kata",
+      "kata": "ayah",
+      "suku": [
+        "a",
+        "yah"
+      ],
+      "gambar": "👨"
+    },
+    {
+      "jenis": "kata",
+      "kata": "ibu",
+      "suku": [
+        "i",
+        "bu"
+      ],
+      "gambar": "👩"
+    },
+    {
+      "jenis": "kata",
+      "kata": "kakak",
+      "suku": [
+        "ka",
+        "kak"
+      ],
+      "gambar": "🧑"
+    },
+    {
+      "jenis": "kata",
+      "kata": "adik",
+      "suku": [
+        "a",
+        "dik"
+      ],
+      "gambar": "🧒"
+    },
+    {
+      "jenis": "kata",
+      "kata": "nenek",
+      "suku": [
+        "ne",
+        "nek"
+      ],
+      "gambar": "👵"
+    },
+    {
+      "jenis": "kata",
+      "kata": "kakek",
+      "suku": [
+        "ka",
+        "kek"
+      ],
+      "gambar": "👴"
+    },
+    {
+      "jenis": "kalimat",
+      "kalimat": "Ayah dan ibu sayang padaku.",
+      "gambar": "❤️"
+    },
+    {
+      "jenis": "tips",
+      "isi": "Ceritakan keluargamu kepada teman: berapa orang dan siapa saja."
+    }
+  ],
+  "latihan": [
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Ibu dari ayah atau ibu kita disebut…",
+      "pilihan": [
+        "nenek",
+        "kakak",
+        "adik",
+        "bibi"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Nama-nama anggota keluarga: ayah, ibu, kakak, adik, kakek, nenek."
+    },
+    {
+      "jenis": "pilihan-ganda",
+      "tanya": "Saudara yang lebih muda dari kita disebut…",
+      "pilihan": [
+        "adik",
+        "kakak",
+        "kakek",
+        "paman"
+      ],
+      "jawaban": 0,
+      "penjelasan": "Nama-nama anggota keluarga: ayah, ibu, kakak, adik, kakek, nenek."
+    }
+  ],
+  "bank": [
+    {
+      "jenis": "tabel",
+      "baris": [
+        [
+          "ayah",
+          "orang tua laki-laki"
+        ],
+        [
+          "ibu",
+          "orang tua perempuan"
+        ],
+        [
+          "kakak",
+          "saudara yang lebih tua"
+        ],
+        [
+          "adik",
+          "saudara yang lebih muda"
+        ],
+        [
+          "kakek",
+          "ayah dari ayah atau ibu"
+        ],
+        [
+          "nenek",
+          "ibu dari ayah atau ibu"
+        ],
+        [
+          "paman",
+          "saudara laki-laki ayah atau ibu"
+        ],
+        [
+          "bibi",
+          "saudara perempuan ayah atau ibu"
+        ],
+        [
+          "sepupu",
+          "anak dari paman atau bibi"
+        ]
+      ],
+      "tanyaB": [
+        "{a} adalah…",
+        "Siapakah {a} itu?"
+      ],
+      "tanyaA": [
+        "{b} disebut…",
+        "Sebutan untuk {b} adalah…"
+      ]
+    },
+    {
+      "jenis": "pernyataan",
+      "topik": "keluarga",
+      "benar": [
+        "Ayah dan ibu adalah orang tua kita.",
+        "Kita harus sayang kepada keluarga.",
+        "Kita membantu orang tua di rumah.",
+        "Kakek dan nenek perlu kita hormati.",
+        "Kakak dan adik harus rukun.",
+        "Kita berpamitan sebelum pergi."
+      ],
+      "salah": [
+        "Kita boleh membentak orang tua.",
+        "Kakak dan adik harus selalu bertengkar.",
+        "Kita tidak perlu membantu di rumah.",
+        "Kakek dan nenek boleh diejek.",
+        "Pergi tanpa pamit itu baik.",
+        "Keluarga tidak perlu disayangi."
+      ]
+    }
+  ],
+  "jumlahSoal": 6
+}

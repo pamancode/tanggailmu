@@ -1,0 +1,11 @@
+{
+  "jenis": "mapel",
+  "nama": "Teknik Dasar Otomotif",
+  "ikon": "🔧",
+  "warna": "#ef4444",
+  "keterangan": "Mesin, kelistrikan, keselamatan",
+  "lencana": {
+    "nama": "Mekanik Muda",
+    "ikon": "🔧"
+  }
+}
