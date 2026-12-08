@@ -133,17 +133,17 @@ tanggailmu/
 - **Latihan** di akhir setiap pelajaran, dengan umpan balik ramah ("Hebat!", "Ayo coba lagi!") dan tanpa hukuman.
 - **Bank soal acak**: soal dirakit ulang setiap kali latihan dibuka, dan urutan pilihan jawabannya juga diacak. Saat ini tersedia ±6.000 variasi soal Membaca dan ±35.000 variasi soal Berhitung, bertema kekinian (robot, roket, dino, gim, piza, dan lainnya).
 - **🎲 Tantangan Acak**: 10 soal acak dari seluruh bank soal satu mapel.
-- **Taman Bermain**: Cocokkan Pasangan, Pecahkan Balon, Susun Kata, Kuis Kilat, Hujan Jawaban.
-- **Game arena** (otomatis ada di setiap kelas/jurusan yang punya bank soal, soalnya diambil dari bank soal itu):
+- **Taman Bermain**: Cocokkan Pasangan, Pecahkan Balon, Susun Kata, Kuis Kilat, Hujan Jawaban, Lab Kimia.
+- **Game arena** (otomatis ada di setiap kelas/jurusan yang punya Kuis Kilat atau Hujan Jawaban, soalnya diambil dari soal acak yang sama; PAUD & TK belum punya):
   - 🏃 **Lari Pintar**: berlari di jalan tiga jalur dan pindah ke gerbang jawaban yang benar.
-    Temanya mengikuti jenjang: *Lari di Kebun* (PAUD–SD), *Lari di Kota* (SMP–SMK & Belajar Bahasa), *Lari Malam* (Kuliah & Dewasa).
-  - ✈️ **Pesawat Kertas** (PAUD–SD) / 🚀 **Roket Angkasa** (SMP ke atas): ketuk untuk terbang lewat celah jawaban yang benar.
+    Temanya mengikuti jenjang: *Lari di Kebun* (SD), *Lari di Kota* (SMP–SMK & Belajar Bahasa), *Lari Malam* (Kuliah & Dewasa).
+  - ✈️ **Pesawat Kertas** (SD) / 🚀 **Roket Angkasa** (SMP ke atas): ketuk untuk terbang lewat celah jawaban yang benar.
   - Makin banyak jawaban benar, makin cepat. Ada nyawa, level, bintang bonus, dan rekor pribadi.
 - **Bintang 1–5 & lencana** untuk menambah semangat (100% = 5 bintang, ≥80% = 4, ≥60% = 3, ≥40% = 2, sisanya 1).
 - **Akun (opsional)**: daftar dengan email + kata sandi, atau dengan akun Google. Progres tersimpan di server dan tersinkron
   antar perangkat. Tanpa akun pun semua fitur tetap jalan, dan progres tersimpan di perangkat itu saja.
   Yang disimpan hanya email dan progres belajar.
-- **Halaman orang tua** (dilindungi soal perkalian): progres tiap anak, saran pelajaran untuk diulang, pengaturan suara & ukuran huruf.
+- **Halaman orang tua** (dikunci PIN orang tua 4 angka; sebelum ada PIN, dibuka dengan soal perkalian. Lupa PIN? Jawab soal perkalian yang lebih sulit lalu buat PIN baru): progres tiap anak, saran pelajaran untuk diulang, pengaturan suara & ukuran huruf.
 - **Offline**: setelah dibuka sekali, aplikasi tetap jalan tanpa internet.
 - **Tampilan**: di HP seperti aplikasi anak, di laptop seperti situs dokumentasi (menu samping, jejak halaman, kolom pencarian).
 
@@ -156,12 +156,13 @@ Semua materi ada di `web/src/content/`. **Folder menentukan susunan**, dan setia
 ```
 web/src/content/
 └─ 03-sd/                         ← jenjang      (_info.json: "jenis": "jenjang")
-   └─ 01-awal/                    ← jalur        (_info.json: "jenis": "jalur")
+   └─ 01-kelas-1/                 ← jalur        (_info.json: "jenis": "jalur")
       ├─ _permainan.json          ← daftar permainan
-      └─ 01-membaca/              ← mapel        (_info.json: "jenis": "mapel")
-         └─ 01-huruf/             ← bab          (_info.json: "jenis": "bab")
-            ├─ 01-huruf-vokal.json   ← pelajaran
-            └─ 02-huruf-b-sampai-h.json
+      ├─ _bank.json               ← bahan soal acak
+      └─ 01-bahasa-indonesia/     ← mapel        (_info.json: "jenis": "mapel")
+         └─ 02-huruf-vokal-konsonan/   ← bab     (_info.json: "jenis": "bab")
+            ├─ 01-huruf-vokal.json     ← pelajaran
+            └─ 02-konsonan-b-h.json
 ```
 
 - Angka di depan nama (`01-`, `02-`) menentukan **urutan** tampil. Angka ini tidak ikut menjadi ID.
@@ -200,13 +201,13 @@ Langkah `frasa` (untuk Belajar Bahasa) berisi kata/kalimat asing beserta cara ba
 
 **Jenis soal:** `dengar-pilih`, `pilih-gambar`, `pilihan-ganda`, `hitung-benda`, `susun-kata`.
 
-**Jenis permainan** (di `_permainan.json`): `cocokkan`, `balon`, `susun-kata`.
+**Jenis permainan** (di `_permainan.json`): `cocokkan`, `balon`, `susun-kata`, `kilat` (Kuis Kilat), `hujan` (Hujan Jawaban), `lab-kimia`. Game `lari` dan `terbang` tidak perlu ditulis, karena dibuat otomatis dari soal Kuis Kilat/Hujan Jawaban.
 
-Contoh lengkap setiap jenis bisa dilihat di file-file `web/src/content/03-sd/01-awal/`.
+Contoh lengkap setiap jenis bisa dilihat di file-file `web/src/content/03-sd/01-kelas-1/` dan `web/src/content/02-tk/01-umum/`.
 
 ### Bank soal acak
 
-File `_bank.json` di folder jalur (misalnya `03-sd/01-awal/_bank.json`) berisi **bahan** soal:
+File `_bank.json` di folder jalur (misalnya `03-sd/01-kelas-1/_bank.json`) berisi **bahan** soal:
 - `kata`: kata bergambar beserta suku katanya, contoh `{ "kata": "robot", "suku": ["ro", "bot"], "gambar": "🤖" }`
 - `benda`: emoji untuk soal hitung
 - `nama`: nama anak untuk soal cerita

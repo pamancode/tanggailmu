@@ -6,7 +6,7 @@ Terima kasih sudah mau membantu! Tangga Ilmu dibuat agar siapa pun bisa belajar 
 ## Cara paling mudah: menambah atau memperbaiki materi
 
 1. Buka folder `web/src/content/` dan cari jenjang/mapel yang ingin ditambah
-   (misalnya `03-sd/01-awal/01-membaca/`).
+   (misalnya `03-sd/01-kelas-1/01-bahasa-indonesia/`).
 2. Salin salah satu file pelajaran yang sudah ada sebagai contoh, lalu ubah isinya.
    Angka di depan nama file (`01-`, `02-`) menentukan urutan tampil.
 3. Ikuti format di README bagian **6. Menambah materi**: jenis langkah, jenis soal,
