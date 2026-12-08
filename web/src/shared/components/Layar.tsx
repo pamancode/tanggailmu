@@ -6,11 +6,11 @@ interface Props {
   judul?: ReactNode;
   subjudul?: ReactNode;
   kembaliKe?: string;
-  lebar?: 'sempit' | 'normal' | 'lebar';
+  lebar?: 'sempit' | 'normal' | 'lebar' | 'penuh';
   children: ReactNode;
 }
 
-const LEBAR = { sempit: 'max-w-xl', normal: 'max-w-3xl', lebar: 'max-w-5xl' };
+const LEBAR = { sempit: 'max-w-xl', normal: 'max-w-3xl', lebar: 'max-w-5xl', penuh: 'max-w-7xl' };
 
 export function Layar({ judul, subjudul, kembaliKe, lebar = 'normal', children }: Props) {
   return (

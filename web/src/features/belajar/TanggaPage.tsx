@@ -80,20 +80,35 @@ export function TanggaPage() {
                     />
                     <Link
                       to={alamatPelajaran(p)}
-                      className={`ml-3 flex items-center gap-3 rounded-2xl bg-white p-4 shadow-sm ring-2 transition hover:-translate-y-0.5 hover:shadow-md focus-visible:outline-4 focus-visible:outline-amber-400 ${saran ? '' : 'ring-stone-100'}`}
+                      className={`ml-3 flex items-center gap-3 rounded-2xl bg-white p-3 shadow-sm ring-2 transition hover:-translate-y-0.5 hover:shadow-md focus-visible:outline-4 focus-visible:outline-amber-400 active:scale-[0.98] sm:p-4 ${saran ? '' : 'ring-stone-100'}`}
                       style={saran ? { ['--tw-ring-color' as string]: warna } : undefined}
                     >
-                      <span className="text-3xl" aria-hidden>
-                        {p.ikon ?? '📄'}
+                      <span
+                        className="grid size-12 shrink-0 place-items-center rounded-xl text-2xl sm:size-14 sm:text-3xl"
+                        style={{ backgroundColor: `color-mix(in oklab, ${warna} 12%, white)` }}
+                        aria-hidden
+                      >
+                        {p.ikon ?? mapel.info.ikon}
                       </span>
-                      <span className="flex min-w-0 flex-1 flex-col">
-                        <span className="text-lg font-bold text-stone-800">{p.judul}</span>
-                        {p.ringkasan && <span className="text-sm text-stone-500">{p.ringkasan}</span>}
+                      <span className="flex min-w-0 flex-1 flex-col gap-0.5">
+                        <span className="text-base leading-snug font-bold text-stone-800 sm:text-lg">{p.judul}</span>
+                        {p.ringkasan && <span className="line-clamp-2 text-sm text-stone-500">{p.ringkasan}</span>}
+                        {(pr || p.menit) && (
+                          <span className="mt-1 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-stone-400">
+                            {pr && <Bintang jumlah={pr.bintang} ukuran="text-sm" />}
+                            {p.menit && <span>⏱️ {p.menit} menit</span>}
+                          </span>
+                        )}
                       </span>
-                      <span className="flex shrink-0 flex-col items-end gap-1">
-                        {pr ? <Bintang jumlah={pr.bintang} ukuran="text-base" /> : saran ? <span className="rounded-full px-3 py-1 text-sm font-bold text-white" style={{ backgroundColor: warna }}>Mulai</span> : null}
-                        {p.menit && <span className="text-xs text-stone-400">{p.menit} menit</span>}
-                      </span>
+                      {saran && !pr ? (
+                        <span className="shrink-0 rounded-full px-3 py-1.5 text-sm font-bold text-white shadow-sm" style={{ backgroundColor: warna }}>
+                          Mulai
+                        </span>
+                      ) : (
+                        <span className="shrink-0 text-2xl text-stone-300" aria-hidden>
+                          ›
+                        </span>
+                      )}
                     </Link>
                   </li>
                 );

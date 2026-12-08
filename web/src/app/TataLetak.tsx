@@ -47,7 +47,7 @@ export function TataLetak() {
 
       {/* Menu bawah untuk HP */}
       <nav
-        className={`fixed inset-x-0 bottom-0 z-20 grid grid-cols-4 border-t border-stone-200 bg-white pb-[env(safe-area-inset-bottom)] lg:hidden ${fokus ? 'hidden' : ''}`}
+        className={`fixed inset-x-0 bottom-0 z-20 grid grid-cols-4 gap-1 border-t border-stone-100 bg-white/95 px-2 pt-1 pb-[max(0.25rem,env(safe-area-inset-bottom))] shadow-[0_-6px_24px_rgba(15,23,42,0.08)] backdrop-blur lg:hidden ${fokus ? 'hidden' : ''}`}
         aria-label="Menu bawah"
       >
         <TautanBawah ke="/jenjang" ikon="🏠" label="Belajar" />
@@ -72,11 +72,15 @@ function TautanAtas({ ke, children }: { ke: string; children: ReactNode }) {
 
 function TautanBawah({ ke, ikon, label, akhir }: { ke: string; ikon: string; label: string; akhir?: boolean }) {
   return (
-    <NavLink to={ke} end={akhir} className={({ isActive }) => `flex h-16 flex-col items-center justify-center text-xs font-bold ${isActive ? 'text-ilmu-600' : 'text-stone-500'}`}>
-      <span className="text-2xl" aria-hidden>
-        {ikon}
-      </span>
-      {label}
+    <NavLink to={ke} end={akhir} className={({ isActive }) => `group flex h-16 flex-col items-center justify-center gap-0.5 text-xs font-bold transition active:scale-90 ${isActive ? 'text-ilmu-700' : 'text-stone-500'}`}>
+      {({ isActive }) => (
+        <>
+          <span className={`grid h-8 w-14 place-items-center rounded-full text-2xl transition ${isActive ? 'bg-ilmu-100' : ''}`} aria-hidden>
+            {ikon}
+          </span>
+          {label}
+        </>
+      )}
     </NavLink>
   );
 }
