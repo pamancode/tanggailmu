@@ -1,10 +1,31 @@
+<div align="center">
+
+<img src="web/public/ikon/ikon-192.png" alt="Logo Tangga Ilmu" width="110">
+
 # 🪜 Tangga Ilmu
 
-Aplikasi belajar **gratis** untuk semua kalangan — PAUD, SD, SMP, SMA, SMK, Kuliah,
-sampai Dewasa. Bisa dipakai **offline**, **tanpa iklan**, **tanpa pelacak**, dan
-**tanpa mengumpulkan data pribadi**. Semua progres disimpan di perangkat masing-masing.
+**Aplikasi belajar gratis untuk semua kalangan, dari PAUD sampai Dewasa.**
+<br>Bisa offline · tanpa iklan · tanpa pelacak · tanpa mengumpulkan data pribadi
 
-**🌐 Coba langsung (tanpa install):** <https://pamancode.github.io/tanggailmu/>
+[![Coba demo](https://img.shields.io/badge/▶%20Coba-Demo-2ea44f?style=for-the-badge&logo=github)](https://pamancode.github.io/tanggailmu/)
+[![Lisensi kode MIT](https://img.shields.io/badge/Kode-MIT-blue?style=for-the-badge)](LICENSE)
+[![Lisensi materi CC BY 4.0](https://img.shields.io/badge/Materi-CC%20BY%204.0-lightgrey?style=for-the-badge&logo=creativecommons)](LICENSE-KONTEN.md)
+[![Status demo](https://img.shields.io/github/actions/workflow/status/pamancode/tanggailmu/pages.yml?style=for-the-badge&label=Demo)](https://github.com/pamancode/tanggailmu/actions/workflows/pages.yml)
+
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?logo=tailwindcss&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![PWA](https://img.shields.io/badge/PWA-offline-5A0FC8?logo=pwa&logoColor=white)
+![Android](https://img.shields.io/badge/Android-APK-3DDC84?logo=android&logoColor=white)
+![Commit terakhir](https://img.shields.io/github/last-commit/pamancode/tanggailmu?label=update%20terakhir)
+
+[**Coba Demo**](https://pamancode.github.io/tanggailmu/) · [Fitur](#-fitur) · [Mulai](#-mulai-cepat) · [Tambah Materi](#-menambah-materi-tanpa-ngoding) · [Kontribusi](CONTRIBUTING.md) · [Lapor Masalah](https://github.com/pamancode/tanggailmu/issues)
+
+</div>
 
 <p>
   <img src="docs/screenshots/beranda-laptop.jpg" alt="Halaman pembuka Tangga Ilmu di laptop" width="49%">
@@ -15,110 +36,38 @@ sampai Dewasa. Bisa dipakai **offline**, **tanpa iklan**, **tanpa pelacak**, dan
   <img src="docs/screenshots/game-roket.jpg" alt="Game Roket Angkasa" width="34%">
 </p>
 
+---
+
+## 📖 Daftar isi
+
+- [Sekilas](#-sekilas)
+- [Fitur](#-fitur)
+- [Mulai cepat](#-mulai-cepat)
+- [Struktur proyek](#-struktur-proyek)
+- [Menambah materi](#-menambah-materi-tanpa-ngoding)
+- [Akun & login Google](#-akun--login-google)
+- [Aplikasi Android (APK)](#-aplikasi-android-apk)
+- [Online lewat Cloudflare Tunnel](#-online-lewat-cloudflare-tunnel-gratis)
+- [Prinsip](#-prinsip)
+- [Ikut membantu](#-ikut-membantu)
+- [Lisensi](#-lisensi)
+
+## 💡 Sekilas
+
+| | |
+| --- | --- |
+| 🎒 **9 jalur belajar** | PAUD, TK, SD, SMP, SMA, SMK (6 jurusan), Kuliah, Dewasa, dan Belajar Bahasa |
+| 🌍 **8 bahasa asing** | Inggris, Mandarin, Jepang, Korea, Jerman, Arab, Prancis, Spanyol (A1 sampai C2) |
+| 🎲 **Puluhan ribu variasi soal** | Soal dirakit ulang setiap kali latihan dibuka |
+| 🎮 **Game** | Taman Bermain, Lari Pintar, Pesawat Kertas, dan Roket Angkasa |
+| 🔊 **Dibacakan** | Memakai suara bawaan perangkat, bisa tanpa internet |
+| 👨‍👩‍👧 **Halaman orang tua** | Dikunci PIN, berisi progres tiap anak dan pengaturan |
+| 📴 **Offline** | Setelah dibuka sekali, tetap jalan tanpa internet. Ada juga versi Android |
+
 > Demo online tidak memakai server, jadi fitur akun disembunyikan dan progres tersimpan di perangkat.
 > Mau ikut menambah materi? Baca [CONTRIBUTING.md](CONTRIBUTING.md), tidak perlu bisa ngoding.
 
-> Semua jenjang sudah terbuka: PAUD, TK, SD (Awal & Lanjut), SMP, SMA, SMK (6 jurusan), Kuliah, Dewasa.
-
----
-
-## 1. Install Docker Desktop (sekali saja)
-
-Kamu **tidak perlu** menginstall Node.js. Cukup Docker.
-
-**Windows**
-1. Buka <https://www.docker.com/products/docker-desktop/> → unduh *Docker Desktop for Windows*.
-2. Jalankan installer. Jika diminta, centang **Use WSL 2**.
-3. Restart komputer, lalu buka **Docker Desktop** dan tunggu sampai tulisan *Engine running*.
-
-**Mac**
-1. Unduh *Docker Desktop for Mac* dari alamat yang sama (pilih **Apple Silicon** untuk M1/M2/M3/M4, atau **Intel**).
-2. Buka file `.dmg`, seret Docker ke folder *Applications*, lalu jalankan.
-
-**Linux (Ubuntu)** — ikuti <https://docs.docker.com/engine/install/ubuntu/>.
-
-Cek apakah Docker sudah siap. Buka **Terminal** (Mac/Linux) atau **PowerShell** (Windows), ketik:
-
-```bash
-docker --version
-docker compose version
-```
-
-Jika keduanya menampilkan nomor versi, Docker siap dipakai.
-
----
-
-## 2. Menjalankan aplikasi
-
-Buka Terminal/PowerShell **di folder proyek ini** (folder yang berisi `docker-compose.yml`).
-
-| Tujuan | Mac / Linux | Windows (PowerShell) |
-|---|---|---|
-| Mode pengembangan (hot reload) | `make dev` | `.\scripts\jalankan.ps1 dev` |
-| Mode produksi (Nginx) | `make prod` | `.\scripts\jalankan.ps1 prod` |
-| Lihat log | `make logs` | `.\scripts\jalankan.ps1 logs` |
-| Hentikan | `make stop` | `.\scripts\jalankan.ps1 stop` |
-
-Setelah berjalan, buka **http://localhost:9080** di browser.
-
-- **Mode pengembangan:** setiap kali file di `web/src` disimpan, halaman di browser langsung berubah.
-- **Mode produksi:** versi yang sudah dioptimalkan, sama seperti yang akan dipakai pengguna.
-- Pertama kali dijalankan butuh beberapa menit (mengunduh image). Berikutnya jauh lebih cepat.
-
-> **Windows:** jika muncul *"running scripts is disabled"*, jalankan sekali:
-> `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned`
-
-> **Mac/Linux tanpa `make`:** pakai `bash scripts/jalankan.sh dev` (atau `prod`).
-
-### Membuka dari HP
-
-1. Pastikan HP dan laptop tersambung ke **WiFi yang sama**.
-2. Script akan menampilkan alamatnya, misalnya `http://192.168.1.30:9080`. Ketik alamat itu di browser HP.
-3. Jika tidak bisa terbuka, izinkan Docker di **firewall** laptop.
-
-> Catatan: fitur *install ke layar HP* dan *offline* butuh alamat `localhost` atau `https://`.
-> Lewat alamat IP biasa, aplikasi tetap bisa dibuka dan dicoba, tetapi belum bisa di-install.
-
----
-
-## 3. Mengganti port
-
-Port default **9080**. Untuk menggantinya, buka file `.env` (dibuat otomatis saat pertama
-kali menjalankan) dan ubah:
-
-```
-APP_PORT=9200
-```
-
-Lalu jalankan ulang (`make dev` / `make prod`). Tidak perlu mengubah kode.
-
-Jika port yang dipilih sedang dipakai program lain, script otomatis mencari port kosong
-berikutnya (9081, 9082, …) dan mencatatnya di `.env`.
-
----
-
-## 4. Struktur proyek
-
-```
-tanggailmu/
-├─ docker-compose.yml     # profile "dev" & "prod"
-├─ Makefile               # make dev / prod / stop / logs
-├─ .env.example           # contoh pengaturan port
-├─ scripts/               # jalankan.sh (Mac/Linux), jalankan.ps1 (Windows)
-├─ web/                   # aplikasi React + Vite + TypeScript + Tailwind (PWA)
-│  ├─ Dockerfile          # stage dev → build → prod (Nginx)
-│  ├─ nginx.conf
-│  └─ src/
-│     ├─ app/             # App, router, layout
-│     ├─ shared/          # komponen & fungsi yang dipakai banyak fitur
-│     ├─ features/        # satu folder per fitur (profil, jenjang, membaca, …)
-│     └─ content/         # MATERI PELAJARAN (file JSON)
-└─ backend/               # server Rust (akun & sinkron progres) + database PostgreSQL
-```
-
----
-
-## 5. Fitur
+## ✨ Fitur
 
 - **Profil**: satu perangkat bisa punya banyak profil (nama panggilan + avatar emoji).
 - **Jenjang**: PAUD → TK → SD → SMP → SMA → SMK → Kuliah → Dewasa. Semuanya aktif, dan pengguna bebas memilih.
@@ -147,9 +96,106 @@ tanggailmu/
 - **Offline**: setelah dibuka sekali, aplikasi tetap jalan tanpa internet.
 - **Tampilan**: di HP seperti aplikasi anak, di laptop seperti situs dokumentasi (menu samping, jejak halaman, kolom pencarian).
 
----
+## 🚀 Mulai cepat
 
-## 6. Menambah materi (tanpa mengubah kode)
+Cukup install **Docker Desktop**. Node.js tidak perlu.
+
+<details>
+<summary>📦 Cara install Docker Desktop (Windows, Mac, Linux)</summary>
+
+Kamu **tidak perlu** menginstall Node.js. Cukup Docker.
+
+**Windows**
+1. Buka <https://www.docker.com/products/docker-desktop/> → unduh *Docker Desktop for Windows*.
+2. Jalankan installer. Jika diminta, centang **Use WSL 2**.
+3. Restart komputer, lalu buka **Docker Desktop** dan tunggu sampai tulisan *Engine running*.
+
+**Mac**
+1. Unduh *Docker Desktop for Mac* dari alamat yang sama (pilih **Apple Silicon** untuk M1/M2/M3/M4, atau **Intel**).
+2. Buka file `.dmg`, seret Docker ke folder *Applications*, lalu jalankan.
+
+**Linux (Ubuntu)** — ikuti <https://docs.docker.com/engine/install/ubuntu/>.
+
+Cek apakah Docker sudah siap. Buka **Terminal** (Mac/Linux) atau **PowerShell** (Windows), ketik:
+
+```bash
+docker --version
+docker compose version
+```
+
+Jika keduanya menampilkan nomor versi, Docker siap dipakai.
+
+</details>
+
+Buka Terminal/PowerShell **di folder proyek ini** (folder yang berisi `docker-compose.yml`).
+
+| Tujuan | Mac / Linux | Windows (PowerShell) |
+|---|---|---|
+| Mode pengembangan (hot reload) | `make dev` | `.\scripts\jalankan.ps1 dev` |
+| Mode produksi (Nginx) | `make prod` | `.\scripts\jalankan.ps1 prod` |
+| Lihat log | `make logs` | `.\scripts\jalankan.ps1 logs` |
+| Hentikan | `make stop` | `.\scripts\jalankan.ps1 stop` |
+
+Setelah berjalan, buka **http://localhost:9080** di browser.
+
+- **Mode pengembangan:** setiap kali file di `web/src` disimpan, halaman di browser langsung berubah.
+- **Mode produksi:** versi yang sudah dioptimalkan, sama seperti yang akan dipakai pengguna.
+- Pertama kali dijalankan butuh beberapa menit (mengunduh image). Berikutnya jauh lebih cepat.
+
+> **Windows:** jika muncul *"running scripts is disabled"*, jalankan sekali:
+> `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned`
+
+> **Mac/Linux tanpa `make`:** pakai `bash scripts/jalankan.sh dev` (atau `prod`).
+
+<details>
+<summary>📱 Membuka dari HP di WiFi yang sama</summary>
+
+1. Pastikan HP dan laptop tersambung ke **WiFi yang sama**.
+2. Script akan menampilkan alamatnya, misalnya `http://192.168.1.30:9080`. Ketik alamat itu di browser HP.
+3. Jika tidak bisa terbuka, izinkan Docker di **firewall** laptop.
+
+> Catatan: fitur *install ke layar HP* dan *offline* butuh alamat `localhost` atau `https://`.
+> Lewat alamat IP biasa, aplikasi tetap bisa dibuka dan dicoba, tetapi belum bisa di-install.
+
+</details>
+
+<details>
+<summary>🔌 Mengganti port</summary>
+
+Port default **9080**. Untuk menggantinya, buka file `.env` (dibuat otomatis saat pertama
+kali menjalankan) dan ubah:
+
+```
+APP_PORT=9200
+```
+
+Lalu jalankan ulang (`make dev` / `make prod`). Tidak perlu mengubah kode.
+
+Jika port yang dipilih sedang dipakai program lain, script otomatis mencari port kosong
+berikutnya (9081, 9082, …) dan mencatatnya di `.env`.
+
+</details>
+
+## 📁 Struktur proyek
+
+```
+tanggailmu/
+├─ docker-compose.yml     # profile "dev" & "prod"
+├─ Makefile               # make dev / prod / stop / logs
+├─ .env.example           # contoh pengaturan port
+├─ scripts/               # jalankan.sh (Mac/Linux), jalankan.ps1 (Windows)
+├─ web/                   # aplikasi React + Vite + TypeScript + Tailwind (PWA)
+│  ├─ Dockerfile          # stage dev → build → prod (Nginx)
+│  ├─ nginx.conf
+│  └─ src/
+│     ├─ app/             # App, router, layout
+│     ├─ shared/          # komponen & fungsi yang dipakai banyak fitur
+│     ├─ features/        # satu folder per fitur (profil, jenjang, membaca, …)
+│     └─ content/         # MATERI PELAJARAN (file JSON)
+└─ backend/               # server Rust (akun & sinkron progres) + database PostgreSQL
+```
+
+## 📝 Menambah materi (tanpa ngoding)
 
 Semua materi ada di `web/src/content/`. **Folder menentukan susunan**, dan setiap file `.json` adalah satu pelajaran:
 
@@ -171,7 +217,8 @@ web/src/content/
 - SMK memakai jalur sebagai **jurusan** (`06-smk/02-tkj/...`), Kuliah memakai jalur sebagai **bidang**.
 - Tambahkan `"lencana": { "nama": "...", "ikon": "..." }` di `_info.json` mapel atau bab. Lencana itu otomatis didapat saat semua pelajaran di dalamnya selesai.
 
-### Contoh pelajaran
+<details>
+<summary>Contoh file pelajaran</summary>
 
 ```json
 {
@@ -205,7 +252,10 @@ Langkah `frasa` (untuk Belajar Bahasa) berisi kata/kalimat asing beserta cara ba
 
 Contoh lengkap setiap jenis bisa dilihat di file-file `web/src/content/03-sd/01-kelas-1/` dan `web/src/content/02-tk/01-umum/`.
 
-### Bank soal acak
+</details>
+
+<details>
+<summary>Bank soal acak</summary>
 
 File `_bank.json` di folder jalur (misalnya `03-sd/01-kelas-1/_bank.json`) berisi **bahan** soal:
 - `kata`: kata bergambar beserta suku katanya, contoh `{ "kata": "robot", "suku": ["ro", "bot"], "gambar": "🤖" }`
@@ -233,7 +283,10 @@ Resep yang tersedia:
 
 Semakin banyak bahan di `_bank.json`, semakin banyak variasi soalnya.
 
-### Suara
+</details>
+
+<details>
+<summary>Suara</summary>
 
 Aplikasi membacakan materi dengan **suara bawaan perangkat** (HP/laptop), dan otomatis memilih suara yang paling natural:
 suara Google di Android, Siri/Enhanced di iPhone, atau suara "Natural" di Windows/Edge. Pilihan ini gratis, tidak ada
@@ -244,15 +297,18 @@ urusan lisensi, dan tidak menambah ukuran aplikasi. Saat offline, aplikasi otoma
 - Ingin memakai rekaman suara manusia? Tambahkan `"audio": "audio/nama-file.mp3"` pada langkah atau soal, lalu taruh
   filenya di `web/public/audio/`.
 
-### Memeriksa materi
+</details>
+
+<details>
+<summary>Memeriksa materi</summary>
 
 Pada mode dev (`make dev`), perubahan materi langsung terlihat di browser. Setiap kali `make prod` dijalankan,
 materi diperiksa otomatis, misalnya mencari JSON yang rusak atau jawaban yang di luar pilihan. Jika ada kesalahan,
 build berhenti dan menampilkan file serta letak masalahnya.
 
----
+</details>
 
-## 7. Akun & login Google
+## 🔐 Akun & login Google
 
 Akun memakai server di folder `backend/` dan database PostgreSQL. Keduanya otomatis ikut jalan saat `make prod` / `make dev`.
 Kata sandi database (`DB_PASSWORD` di file `.env`) dibuat otomatis secara acak pada saat pertama dijalankan.
@@ -270,14 +326,6 @@ Pengaturan di `.env`:
 5. Salin Client ID & Client Secret ke `.env`, lalu jalankan `make prod` lagi.
 
 Lupa kata sandi belum tersedia, karena fitur itu butuh layanan pengirim email (SMTP). Untuk sementara, gunakan login Google.
-
----
-
-## Prinsip
-
-- Gratis selamanya, tanpa iklan.
-- Tanpa pelacak dan tanpa analitik. Akun bersifat opsional, dan yang disimpan hanya email + progres belajar.
-- Ringan dan nyaman di HP murah.
 
 ## 📱 Aplikasi Android (APK)
 
@@ -306,7 +354,24 @@ Aplikasi bisa dibuka dari internet di alamat yang ada di `PUBLIC_URL` (mis. `htt
 - Google Console → Authorized redirect URIs harus berisi `${PUBLIC_URL}/api/v1/akun/google/kembali`.
 - `make apk` memakai `PUBLIC_URL` sebagai server akun APK (login email jalan di APK).
 
-## Lisensi
+## 🧭 Prinsip
+
+- Gratis selamanya, tanpa iklan.
+- Tanpa pelacak dan tanpa analitik. Akun bersifat opsional, dan yang disimpan hanya email + progres belajar.
+- Ringan dan nyaman di HP murah.
+
+## 🤝 Ikut membantu
+
+- **Tambah atau perbaiki materi**: cukup ubah file JSON. Panduannya ada di [CONTRIBUTING.md](CONTRIBUTING.md).
+- **Menemukan kesalahan?** [Buka laporan di sini](https://github.com/pamancode/tanggailmu/issues).
+- Kalau aplikasi ini bermanfaat, kasih ⭐ di kanan atas halaman ini supaya lebih banyak orang menemukannya.
+
+## 📄 Lisensi
 
 - **Kode program:** [MIT](LICENSE)
 - **Materi pelajaran** (`web/src/content/`): [CC BY 4.0](LICENSE-KONTEN.md). Boleh dipakai dan diubah, asal mencantumkan sumber.
+
+<div align="center">
+<br>
+<sub>Dibuat dengan ❤️ supaya semua orang bisa belajar · <a href="https://github.com/pamancode">@pamancode</a></sub>
+</div>
